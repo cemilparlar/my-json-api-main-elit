@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 17:19",
+  "updatedAt": "28.11.2026 17:33",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 695,
-      "lost": 344,
-      "total": 1039,
-      "rate": 66.9
+      "won": 723,
+      "lost": 360,
+      "total": 1083,
+      "rate": 66.8
     },
-    "totalAnalyses": 938265,
+    "totalAnalyses": 938391,
     "leagues": 278,
     "pro": {
-      "won": 1518,
-      "lost": 620,
-      "total": 2138,
-      "rate": 71.0
+      "won": 1542,
+      "lost": 624,
+      "total": 2166,
+      "rate": 71.2
     },
     "insights": {
-      "won": 2489,
-      "lost": 1037,
-      "total": 3526,
-      "rate": 70.6
+      "won": 2512,
+      "lost": 1043,
+      "total": 3555,
+      "rate": 70.7
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3218,
-    "analyses30d": 17764
+    "analyses24h": 3212,
+    "analyses30d": 17781
   },
   "recentWins": [
     {
@@ -223,18 +223,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 11:29",
-      "home": "Holstein Kiel",
-      "away": "Kaiserslautern"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 11:29",
-      "home": "Hertha BSC",
-      "away": "Karlsruher SC"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 11:50",
       "home": "Bristol Rovers",
       "away": "Tranmere Rovers"
@@ -262,56 +250,44 @@
       "at": "28.11.2026 12:55",
       "home": "NK Lokomotiva Zagreb",
       "away": "NK Slaven Belupo"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 12:53",
+      "home": "Norrby",
+      "away": "Lunds"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 12:56",
+      "home": "Al Wasl",
+      "away": "Al Dhafra"
     }
   ],
   "today": {
-    "home": "Velez Sarsfiel",
-    "away": "Independiente del Valle",
-    "league": "ARJ",
-    "date": "28.11.2026 23:00",
-    "matchCode": "4582311",
-    "odds": 2.43,
-    "patternScore": 67.11,
-    "patternText": "246.242/366.898",
-    "aiScore": 51,
-    "picks": 8
+    "home": "SC Cambuur",
+    "away": "Sparta Rotterdam",
+    "league": "HOL",
+    "date": "28.11.2026 20:00",
+    "matchCode": "4481608",
+    "odds": 1.73,
+    "patternScore": 67.02,
+    "patternText": "285.691/426.280",
+    "aiScore": 53,
+    "picks": 4
   },
   "todayList": [
     {
-      "home": "Velez Sarsfiel",
-      "away": "Independiente del Valle",
-      "league": "ARJ",
-      "date": "28.11.2026 23:00",
-      "matchCode": "4582311",
-      "odds": 2.43,
-      "patternScore": 67.11,
-      "patternText": "246.242/366.898",
-      "aiScore": 51,
-      "picks": 8
-    },
-    {
-      "home": "Vitoria Guimaraes",
-      "away": "CF Estrela da Amadora",
-      "league": "POR",
-      "date": "28.11.2026 20:30",
-      "matchCode": "4517062",
-      "odds": 1.76,
-      "patternScore": 66.35,
-      "patternText": "200.810/302.635",
-      "aiScore": 52,
-      "picks": 5
-    },
-    {
-      "home": "AS Saint-Etienne",
-      "away": "Villefranche",
-      "league": "FRK",
-      "date": "28.11.2026 18:00",
-      "matchCode": "4582265",
-      "odds": 1.67,
-      "patternScore": 66.88,
-      "patternText": "328.760/491.576",
+      "home": "SC Cambuur",
+      "away": "Sparta Rotterdam",
+      "league": "HOL",
+      "date": "28.11.2026 20:00",
+      "matchCode": "4481608",
+      "odds": 1.73,
+      "patternScore": 67.02,
+      "patternText": "285.691/426.280",
       "aiScore": 53,
-      "picks": 2
+      "picks": 4
     },
     {
       "home": "Servette FC",
@@ -320,25 +296,56 @@
       "date": "28.11.2026 19:30",
       "matchCode": "4482357",
       "odds": 1.47,
-      "patternScore": 67.56,
-      "patternText": "309.568/458.179",
+      "patternScore": 67.55,
+      "patternText": "309.796/458.585",
       "aiScore": 56,
       "picks": 5
     },
     {
-      "home": "Real Valladolid",
-      "away": "Real Sociedad B",
-      "league": "İS2",
-      "date": "28.11.2026 20:00",
-      "matchCode": "4492850",
-      "odds": 1.45,
-      "patternScore": 67.78,
-      "patternText": "184.785/272.617",
-      "aiScore": 54,
-      "picks": 1
+      "home": "Houston Dynamo",
+      "away": "San Jose Earthquakes",
+      "league": "ABD",
+      "date": "28.11.2026 19:30",
+      "matchCode": "4579795",
+      "odds": 1.44,
+      "patternScore": 68.1,
+      "patternText": "189.526/278.320",
+      "aiScore": 57,
+      "picks": 6
+    },
+    {
+      "home": "Vitoria Guimaraes",
+      "away": "CF Estrela da Amadora",
+      "league": "POR",
+      "date": "28.11.2026 20:30",
+      "matchCode": "4517062",
+      "odds": 1.39,
+      "patternScore": 67.81,
+      "patternText": "301.582/444.747",
+      "aiScore": 59,
+      "picks": 4
+    },
+    {
+      "home": "Le Havre AC",
+      "away": "RC Strasbourg",
+      "league": "FR1",
+      "date": "28.11.2026 19:45",
+      "matchCode": "4476606",
+      "odds": 1.32,
+      "patternScore": 67.89,
+      "patternText": "218.839/322.326",
+      "aiScore": 58,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Philadelphia Union",
+      "away": "New England Revolution",
+      "league": "ABD",
+      "at": "28.11.2026 17:21",
+      "count": 5
+    },
     {
       "home": "Real Valladolid",
       "away": "Real Sociedad B",
@@ -401,13 +408,6 @@
       "league": "İTA",
       "at": "28.11.2026 17:09",
       "count": 14
-    },
-    {
-      "home": "Houston Dynamo",
-      "away": "San Jose Earthquakes",
-      "league": "ABD",
-      "at": "28.11.2026 17:08",
-      "count": 9
     }
   ],
   "paywall": {
