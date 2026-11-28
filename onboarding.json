@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 22:00",
+  "updatedAt": "28.11.2026 22:12",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1040,
-      "lost": 536,
-      "total": 1576,
-      "rate": 66.0
+      "won": 1053,
+      "lost": 537,
+      "total": 1590,
+      "rate": 66.2
     },
-    "totalAnalyses": 939318,
+    "totalAnalyses": 939320,
     "leagues": 277,
     "pro": {
-      "won": 1676,
-      "lost": 659,
-      "total": 2335,
+      "won": 1679,
+      "lost": 660,
+      "total": 2339,
       "rate": 71.8
     },
     "insights": {
-      "won": 2775,
-      "lost": 1159,
-      "total": 3934,
-      "rate": 70.5
+      "won": 2783,
+      "lost": 1161,
+      "total": 3944,
+      "rate": 70.6
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 47.1
     },
-    "analyses24h": 3026,
-    "analyses30d": 17821
+    "analyses24h": 3023,
+    "analyses30d": 17818
   },
   "recentWins": [
     {
@@ -80,6 +80,20 @@
       "pro": false
     },
     {
+      "home": "SC Cambuur",
+      "away": "Sparta Rotterdam",
+      "league": "HOL",
+      "date": "28.11.2026 20:00",
+      "prediction": "Total Goals 4-5",
+      "odds": 2.46,
+      "probability": 77.77777777777779,
+      "patternScore": 67.2,
+      "aiScore": 51,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 2",
+      "pro": false
+    },
+    {
       "home": "Musselburgh At",
       "away": "Airdrieonians",
       "league": "İKK",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "3 - 0",
       "finalScore": "4 - 2",
-      "pro": true
-    },
-    {
-      "home": "Rosenborg BK",
-      "away": "Molde FK",
-      "league": "NOR",
-      "date": "28.11.2026 17:00",
-      "prediction": "Total Goals 2-3",
-      "odds": 2.32,
-      "probability": 100.0,
-      "patternScore": 57.79,
-      "aiScore": 51,
-      "firstHalf": "1 - 1",
-      "finalScore": "2 - 1",
       "pro": true
     }
   ],
@@ -172,19 +172,19 @@
     },
     {
       "type": "won",
+      "home": "SC Cambuur",
+      "away": "Sparta Rotterdam",
+      "prediction": "Total Goals 4-5",
+      "odds": 2.46,
+      "at": "28.11.2026 20:00"
+    },
+    {
+      "type": "won",
       "home": "Musselburgh At",
       "away": "Airdrieonians",
       "prediction": "1st Half Result X",
       "odds": 2.46,
       "at": "28.11.2026 15:00"
-    },
-    {
-      "type": "won",
-      "home": "Al Wasl",
-      "away": "Al Dhafra",
-      "prediction": "Over 4.5 Goals",
-      "odds": 2.39,
-      "at": "28.11.2026 14:15"
     },
     {
       "type": "updated",
@@ -200,18 +200,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 16:05",
-      "home": "FC Wil",
-      "away": "Yverdon Sport"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 16:08",
-      "home": "Rosenborg BK",
-      "away": "Molde FK"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 16:20",
       "home": "G.Segoviana",
       "away": "Talavera CF"
@@ -224,15 +212,27 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 16:08",
-      "home": "Grasshopper Club Zurich",
-      "away": "FC Basel"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 16:21",
       "home": "Holywell Town",
       "away": "Llandudno"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 16:22",
+      "home": "Cercle Brugge",
+      "away": "KV Mechelen"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 16:25",
+      "home": "Hartlepool United",
+      "away": "Southend"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 16:27",
+      "home": "Ipswich Town",
+      "away": "Aston Villa"
     }
   ],
   "today": {
@@ -241,11 +241,11 @@
     "league": "ARJ",
     "date": "28.11.2026 23:00",
     "matchCode": "4582311",
-    "odds": 1.87,
-    "patternScore": 67.8,
-    "patternText": "250.787/369.894",
+    "odds": 1.9,
+    "patternScore": 68.13,
+    "patternText": "244.481/358.865",
     "aiScore": 52,
-    "picks": 7
+    "picks": 9
   },
   "todayList": [
     {
@@ -254,11 +254,11 @@
       "league": "ARJ",
       "date": "28.11.2026 23:00",
       "matchCode": "4582311",
-      "odds": 1.87,
-      "patternScore": 67.8,
-      "patternText": "250.787/369.894",
+      "odds": 1.9,
+      "patternScore": 68.13,
+      "patternText": "244.481/358.865",
       "aiScore": 52,
-      "picks": 7
+      "picks": 9
     },
     {
       "home": "Club America",
@@ -268,7 +268,7 @@
       "matchCode": "4582344",
       "odds": 1.8,
       "patternScore": 67.93,
-      "patternText": "226.432/333.323",
+      "patternText": "226.448/333.347",
       "aiScore": 52,
       "picks": 7
     },
@@ -280,7 +280,7 @@
       "matchCode": "4579797",
       "odds": 1.54,
       "patternScore": 68.4,
-      "patternText": "258.444/377.860",
+      "patternText": "258.468/377.894",
       "aiScore": 54,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4487125",
       "odds": 1.53,
       "patternScore": 66.99,
-      "patternText": "180.800/269.883",
+      "patternText": "180.816/269.911",
       "aiScore": 55,
       "picks": 1
     },
@@ -304,7 +304,7 @@
       "matchCode": "4581752",
       "odds": 1.47,
       "patternScore": 67.52,
-      "patternText": "267.071/395.550",
+      "patternText": "267.091/395.576",
       "aiScore": 54,
       "picks": 4
     }
