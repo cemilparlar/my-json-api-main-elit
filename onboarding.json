@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 21:40",
+  "updatedAt": "28.11.2026 21:49",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1004,
-      "lost": 507,
-      "total": 1511,
-      "rate": 66.4
+      "won": 1029,
+      "lost": 531,
+      "total": 1560,
+      "rate": 66.0
     },
-    "totalAnalyses": 939243,
+    "totalAnalyses": 939250,
     "leagues": 277,
     "pro": {
-      "won": 1660,
-      "lost": 652,
-      "total": 2312,
-      "rate": 71.8
+      "won": 1669,
+      "lost": 658,
+      "total": 2327,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2746,
-      "lost": 1147,
-      "total": 3893,
+      "won": 2764,
+      "lost": 1154,
+      "total": 3918,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3032,
-    "analyses30d": 17825
+    "analyses24h": 3027,
+    "analyses30d": 17820
   },
   "recentWins": [
     {
@@ -188,24 +188,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 15:41",
-      "home": "Angers SCO",
-      "away": "RC Lens"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 15:47",
-      "home": "Real Madrid Castilla",
-      "away": "Salamanca CF"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 15:48",
-      "home": "Yeclano",
-      "away": "Cieza"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 16:20",
       "home": "Atletico Baleares",
       "away": "CF Orihuela"
@@ -233,6 +215,24 @@
       "at": "28.11.2026 16:20",
       "home": "G.Segoviana",
       "away": "Talavera CF"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 16:19",
+      "home": "FC Hradec Kralove",
+      "away": "Bohemians 1905"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 16:08",
+      "home": "Grasshopper Club Zurich",
+      "away": "FC Basel"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 16:21",
+      "home": "Holywell Town",
+      "away": "Llandudno"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4582311",
     "odds": 1.87,
     "patternScore": 67.8,
-    "patternText": "250.741/369.834",
+    "patternText": "250.777/369.878",
     "aiScore": 52,
     "picks": 7
   },
@@ -256,7 +256,7 @@
       "matchCode": "4582311",
       "odds": 1.87,
       "patternScore": 67.8,
-      "patternText": "250.741/369.834",
+      "patternText": "250.777/369.878",
       "aiScore": 52,
       "picks": 7
     },
@@ -268,7 +268,7 @@
       "matchCode": "4582344",
       "odds": 1.8,
       "patternScore": 67.93,
-      "patternText": "226.394/333.263",
+      "patternText": "226.408/333.279",
       "aiScore": 52,
       "picks": 7
     },
@@ -280,7 +280,7 @@
       "matchCode": "4579797",
       "odds": 1.54,
       "patternScore": 68.4,
-      "patternText": "258.402/377.796",
+      "patternText": "258.438/377.840",
       "aiScore": 54,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4581752",
       "odds": 1.47,
       "patternScore": 67.52,
-      "patternText": "267.013/395.478",
+      "patternText": "267.061/395.534",
       "aiScore": 54,
       "picks": 4
     },
@@ -304,12 +304,26 @@
       "matchCode": "4583485",
       "odds": 1.42,
       "patternScore": 68.43,
-      "patternText": "265.183/387.513",
+      "patternText": "265.201/387.533",
       "aiScore": 56,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Portland Timbers",
+      "away": "FC Dallas",
+      "league": "ABD",
+      "at": "28.11.2026 21:44",
+      "count": 12
+    },
+    {
+      "home": "Botafogo de Futebol e Regatas",
+      "away": "EC Bahia",
+      "league": "BR1",
+      "at": "28.11.2026 21:43",
+      "count": 3
+    },
     {
       "home": "Philadelphia Union",
       "away": "New England Revolution",
@@ -360,24 +374,10 @@
       "count": 13
     },
     {
-      "home": "Botafogo de Futebol e Regatas",
-      "away": "EC Bahia",
-      "league": "BR1",
-      "at": "28.11.2026 18:39",
-      "count": 9
-    },
-    {
       "home": "FC Cincinnati",
       "away": "Nashville SC",
       "league": "ABD",
       "at": "28.11.2026 18:07",
-      "count": 6
-    },
-    {
-      "home": "Vitoria Guimaraes",
-      "away": "CF Estrela da Amadora",
-      "league": "POR",
-      "at": "28.11.2026 18:05",
       "count": 6
     }
   ],
