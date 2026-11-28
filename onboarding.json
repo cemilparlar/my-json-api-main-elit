@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 19:02",
+  "updatedAt": "28.11.2026 19:10",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 900,
-      "lost": 448,
-      "total": 1348,
-      "rate": 66.8
+      "won": 937,
+      "lost": 461,
+      "total": 1398,
+      "rate": 67.0
     },
-    "totalAnalyses": 938806,
+    "totalAnalyses": 938807,
     "leagues": 278,
     "pro": {
-      "won": 1641,
-      "lost": 652,
-      "total": 2293,
+      "won": 1655,
+      "lost": 655,
+      "total": 2310,
       "rate": 71.6
     },
     "insights": {
-      "won": 2664,
-      "lost": 1119,
-      "total": 3783,
-      "rate": 70.4
+      "won": 2698,
+      "lost": 1130,
+      "total": 3828,
+      "rate": 70.5
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3134,
-    "analyses30d": 17818
+    "analyses24h": 3132,
+    "analyses30d": 17816
   },
   "recentWins": [
     {
@@ -241,27 +241,27 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 13:03",
-      "home": "Maldon And Tip",
-      "away": "St Albans"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 13:06",
-      "home": "Eastleigh",
-      "away": "Halifax"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 13:06",
-      "home": "Boston United",
-      "away": "Kidderminster"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 13:50",
       "home": "Walsall",
       "away": "Northampton Town"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 13:51",
+      "home": "Birmingham City",
+      "away": "Bolton Wanderers"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 14:26",
+      "home": "Leeds United",
+      "away": "Coventry City"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 13:21",
+      "home": "Real Murcia Ii",
+      "away": "Castellon Ii"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4582311",
     "odds": 1.87,
     "patternScore": 67.8,
-    "patternText": "250.431/369.378",
+    "patternText": "250.487/369.470",
     "aiScore": 52,
     "picks": 7
   },
@@ -285,7 +285,7 @@
       "matchCode": "4582311",
       "odds": 1.87,
       "patternScore": 67.8,
-      "patternText": "250.431/369.378",
+      "patternText": "250.487/369.470",
       "aiScore": 52,
       "picks": 7
     },
@@ -296,10 +296,22 @@
       "date": "28.11.2026 20:00",
       "matchCode": "4481608",
       "odds": 1.73,
-      "patternScore": 67.01,
-      "patternText": "287.127/428.452",
+      "patternScore": 67.02,
+      "patternText": "287.383/428.832",
       "aiScore": 53,
       "picks": 4
+    },
+    {
+      "home": "OGC Nice",
+      "away": "ESTAC Troyes",
+      "league": "FR1",
+      "date": "28.11.2026 19:45",
+      "matchCode": "4476609",
+      "odds": 1.56,
+      "patternScore": 67.69,
+      "patternText": "309.087/456.644",
+      "aiScore": 53,
+      "picks": 5
     },
     {
       "home": "FC Cincinnati",
@@ -309,7 +321,7 @@
       "matchCode": "4581752",
       "odds": 1.47,
       "patternScore": 67.52,
-      "patternText": "266.723/395.010",
+      "patternText": "266.779/395.108",
       "aiScore": 55,
       "picks": 4
     },
@@ -321,21 +333,9 @@
       "matchCode": "4583485",
       "odds": 1.42,
       "patternScore": 68.43,
-      "patternText": "264.825/386.981",
+      "patternText": "264.885/387.069",
       "aiScore": 56,
       "picks": 2
-    },
-    {
-      "home": "Real Esteli FC",
-      "away": "Export Sebaco",
-      "league": "NİK",
-      "date": "29.11.2026 01:00",
-      "matchCode": "4583486",
-      "odds": 1.41,
-      "patternScore": 68.23,
-      "patternText": "248.493/364.200",
-      "aiScore": 55,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
