@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 13:50",
+  "updatedAt": "28.11.2026 14:06",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 397,
-      "lost": 180,
-      "total": 577,
-      "rate": 68.8
+      "won": 425,
+      "lost": 188,
+      "total": 613,
+      "rate": 69.3
     },
-    "totalAnalyses": 936972,
+    "totalAnalyses": 937017,
     "leagues": 279,
     "pro": {
-      "won": 1618,
-      "lost": 639,
-      "total": 2257,
-      "rate": 71.7
+      "won": 1594,
+      "lost": 619,
+      "total": 2213,
+      "rate": 72.0
     },
     "insights": {
-      "won": 2662,
-      "lost": 1082,
-      "total": 3744,
-      "rate": 71.1
+      "won": 2624,
+      "lost": 1057,
+      "total": 3681,
+      "rate": 71.3
     },
     "coupons": {
-      "won": 7,
+      "won": 8,
       "lost": 11,
-      "total": 18,
-      "rate": 38.9
+      "total": 19,
+      "rate": 42.1
     },
-    "analyses24h": 3214,
-    "analyses30d": 17684
+    "analyses24h": 3228,
+    "analyses30d": 17702
   },
   "recentWins": [
     {
@@ -123,6 +123,35 @@
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.53,
+      "winChance": 51.31,
+      "completedAt": "28.11.2026 14:06",
+      "legs": [
+        {
+          "home": "Sivasspor",
+          "away": "Bodrum FK",
+          "prediction": "Double Chance 12",
+          "odds": 1.13,
+          "finalScore": "0 - 4"
+        },
+        {
+          "home": "Dynamo Dresden",
+          "away": "St Pauli",
+          "prediction": "Double Chance 12",
+          "odds": 1.15,
+          "finalScore": "2 - 1"
+        },
+        {
+          "home": "Varbergs BoIS",
+          "away": "Ostersunds FK",
+          "prediction": "Double Chance 12",
+          "odds": 1.18,
+          "finalScore": "4 - 1"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.51,
@@ -285,18 +314,6 @@
       "picks": 4
     },
     {
-      "home": "FSV Mainz 05",
-      "away": "Union Berlin",
-      "league": "AL1",
-      "date": "28.11.2026 14:30",
-      "matchCode": "4495525",
-      "odds": 1.64,
-      "patternScore": 65.5,
-      "patternText": "390.267/595.786",
-      "aiScore": 54,
-      "picks": 3
-    },
-    {
       "home": "FK Austria Wien",
       "away": "Wolfsberger AC",
       "league": "AVU",
@@ -307,29 +324,48 @@
       "patternText": "310.726/459.877",
       "aiScore": 56,
       "picks": 4
+    },
+    {
+      "home": "West Ham United",
+      "away": "Stoke City",
+      "league": "İNCL",
+      "date": "28.11.2026 15:00",
+      "matchCode": "4488895",
+      "odds": 1.47,
+      "patternScore": 67.96,
+      "patternText": "353.027/519.469",
+      "aiScore": 55,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Millwall",
+      "away": "Burnley",
+      "league": "İNCL",
+      "at": "28.11.2026 13:53",
+      "count": 8
+    },
+    {
+      "home": "Birmingham City",
+      "away": "Bolton Wanderers",
+      "league": "İNCL",
+      "at": "28.11.2026 13:51",
+      "count": 4
+    },
+    {
+      "home": "Leeds United",
+      "away": "Coventry City",
+      "league": "İNP",
+      "at": "28.11.2026 13:51",
+      "count": 5
+    },
     {
       "home": "FSV Mainz 05",
       "away": "Union Berlin",
       "league": "AL1",
       "at": "28.11.2026 13:35",
       "count": 8
-    },
-    {
-      "home": "Leeds United",
-      "away": "Coventry City",
-      "league": "İNP",
-      "at": "28.11.2026 13:08",
-      "count": 4
-    },
-    {
-      "home": "Birmingham City",
-      "away": "Bolton Wanderers",
-      "league": "İNCL",
-      "at": "28.11.2026 13:07",
-      "count": 7
     },
     {
       "home": "SC Paderborn",
@@ -372,13 +408,6 @@
       "league": "AL1",
       "at": "28.11.2026 10:45",
       "count": 15
-    },
-    {
-      "home": "CSKA Moscow",
-      "away": "Zenit St. Petersburg",
-      "league": "RUS",
-      "at": "28.11.2026 10:43",
-      "count": 6
     }
   ],
   "paywall": {
