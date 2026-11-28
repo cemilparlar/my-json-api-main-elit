@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 17:53",
+  "updatedAt": "28.11.2026 18:02",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 742,
-      "lost": 364,
-      "total": 1106,
+      "won": 727,
+      "lost": 357,
+      "total": 1084,
       "rate": 67.1
     },
-    "totalAnalyses": 938499,
+    "totalAnalyses": 938584,
     "leagues": 278,
     "pro": {
-      "won": 1532,
-      "lost": 613,
-      "total": 2145,
+      "won": 1529,
+      "lost": 612,
+      "total": 2141,
       "rate": 71.4
     },
     "insights": {
-      "won": 2503,
-      "lost": 1034,
-      "total": 3537,
+      "won": 2500,
+      "lost": 1033,
+      "total": 3533,
       "rate": 70.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3209,
-    "analyses30d": 17776
+    "analyses24h": 3172,
+    "analyses30d": 17765
   },
   "recentWins": [
     {
@@ -223,12 +223,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 11:54",
-      "home": "Exeter City",
-      "away": "Crawley Town"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 12:53",
       "home": "Widzew Lodz",
       "away": "Zaglebie Lubin"
@@ -262,6 +256,12 @@
       "at": "28.11.2026 12:56",
       "home": "FK ZP Sport Podbrezova",
       "away": "FC DAC 1904 Dunajska Streda"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 12:57",
+      "home": "Bruk-Bet Termalica Nieciecza",
+      "away": "Stal Rzeszow"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4582311",
     "odds": 1.87,
     "patternScore": 67.8,
-    "patternText": "250.101/368.864",
+    "patternText": "250.137/368.908",
     "aiScore": 52,
     "picks": 7
   },
@@ -285,7 +285,7 @@
       "matchCode": "4582311",
       "odds": 1.87,
       "patternScore": 67.8,
-      "patternText": "250.101/368.864",
+      "patternText": "250.137/368.908",
       "aiScore": 52,
       "picks": 7
     },
@@ -297,7 +297,7 @@
       "matchCode": "4481608",
       "odds": 1.73,
       "patternScore": 67.03,
-      "patternText": "285.977/426.658",
+      "patternText": "286.087/426.788",
       "aiScore": 53,
       "picks": 4
     },
@@ -308,8 +308,8 @@
       "date": "28.11.2026 19:30",
       "matchCode": "4482357",
       "odds": 1.47,
-      "patternScore": 67.56,
-      "patternText": "310.078/458.959",
+      "patternScore": 67.57,
+      "patternText": "310.188/459.089",
       "aiScore": 56,
       "picks": 5
     },
@@ -321,7 +321,7 @@
       "matchCode": "4579795",
       "odds": 1.44,
       "patternScore": 68.1,
-      "patternText": "189.700/278.566",
+      "patternText": "189.742/278.616",
       "aiScore": 57,
       "picks": 6
     },
@@ -333,12 +333,26 @@
       "matchCode": "4583485",
       "odds": 1.42,
       "patternScore": 68.44,
-      "patternText": "264.455/386.413",
+      "patternText": "264.495/386.459",
       "aiScore": 56,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Le Mans FC",
+      "away": "LOSC Lille",
+      "league": "FR1",
+      "at": "28.11.2026 18:02",
+      "count": 6
+    },
+    {
+      "home": "Osnabruck",
+      "away": "Hannover 96",
+      "league": "AL2",
+      "at": "28.11.2026 18:01",
+      "count": 6
+    },
     {
       "home": "Philadelphia Union",
       "away": "New England Revolution",
@@ -394,20 +408,6 @@
       "league": "FR1",
       "at": "28.11.2026 17:11",
       "count": 4
-    },
-    {
-      "home": "Le Mans FC",
-      "away": "LOSC Lille",
-      "league": "FR1",
-      "at": "28.11.2026 17:11",
-      "count": 8
-    },
-    {
-      "home": "Inter",
-      "away": "Genoa CFC",
-      "league": "İTA",
-      "at": "28.11.2026 17:09",
-      "count": 14
     }
   ],
   "paywall": {
