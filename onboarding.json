@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 14:06",
+  "updatedAt": "28.11.2026 14:16",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 425,
-      "lost": 188,
-      "total": 613,
-      "rate": 69.3
+      "won": 435,
+      "lost": 204,
+      "total": 639,
+      "rate": 68.1
     },
-    "totalAnalyses": 937017,
+    "totalAnalyses": 937063,
     "leagues": 279,
     "pro": {
-      "won": 1594,
-      "lost": 619,
-      "total": 2213,
-      "rate": 72.0
+      "won": 1598,
+      "lost": 626,
+      "total": 2224,
+      "rate": 71.9
     },
     "insights": {
-      "won": 2624,
-      "lost": 1057,
-      "total": 3681,
-      "rate": 71.3
+      "won": 2633,
+      "lost": 1068,
+      "total": 3701,
+      "rate": 71.1
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3228,
-    "analyses30d": 17702
+    "analyses24h": 3223,
+    "analyses30d": 17692
   },
   "recentWins": [
     {
@@ -63,20 +63,6 @@
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
-      "pro": false
-    },
-    {
-      "home": "Wofoo Tai Po",
-      "away": "Adelaide United",
-      "league": "AFCŞL2",
-      "date": "26.11.2026 12:15",
-      "prediction": "Handicap (2:0) 2",
-      "odds": 2.39,
-      "probability": 75.0,
-      "patternScore": 63.8,
-      "aiScore": 51,
-      "firstHalf": "0 - 3",
-      "finalScore": "1 - 7",
       "pro": false
     },
     {
@@ -119,6 +105,20 @@
       "aiScore": 53,
       "firstHalf": "1 - 1",
       "finalScore": "3 - 1",
+      "pro": false
+    },
+    {
+      "home": "Buxoro",
+      "away": "Mashal Muborak",
+      "league": "ÖZB",
+      "date": "27.11.2026 12:00",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.99,
+      "probability": 80.0,
+      "patternScore": 66.58,
+      "aiScore": 52,
+      "firstHalf": "1 - 1",
+      "finalScore": "2 - 2",
       "pro": false
     }
   ],
@@ -193,14 +193,6 @@
     },
     {
       "type": "won",
-      "home": "Wofoo Tai Po",
-      "away": "Adelaide United",
-      "prediction": "Handicap (2:0) 2",
-      "odds": 2.39,
-      "at": "26.11.2026 12:15"
-    },
-    {
-      "type": "won",
       "home": "Real Unión De",
       "away": "Anaza",
       "prediction": "Handicap (0:1) 2",
@@ -214,6 +206,14 @@
       "prediction": "Over 3.5 Goals",
       "odds": 2.01,
       "at": "26.11.2026 17:45"
+    },
+    {
+      "type": "won",
+      "home": "FC Heidenheim",
+      "away": "Nuremberg",
+      "prediction": "Match Result 1",
+      "odds": 1.99,
+      "at": "27.11.2026 17:30"
     },
     {
       "type": "coupon",
@@ -272,7 +272,7 @@
     "matchCode": "4517059",
     "odds": 3.49,
     "patternScore": 67.24,
-    "patternText": "224.125/333.341",
+    "patternText": "224.203/333.455",
     "aiScore": 50,
     "picks": 8
   },
@@ -285,7 +285,7 @@
       "matchCode": "4517059",
       "odds": 3.49,
       "patternScore": 67.24,
-      "patternText": "224.125/333.341",
+      "patternText": "224.203/333.455",
       "aiScore": 50,
       "picks": 8
     },
@@ -297,7 +297,7 @@
       "matchCode": "4495235",
       "odds": 2.82,
       "patternScore": 67.25,
-      "patternText": "318.088/472.999",
+      "patternText": "318.250/473.217",
       "aiScore": 51,
       "picks": 2
     },
@@ -309,7 +309,7 @@
       "matchCode": "4496725",
       "odds": 2.48,
       "patternScore": 67.07,
-      "patternText": "310.577/463.061",
+      "patternText": "310.739/463.275",
       "aiScore": 51,
       "picks": 4
     },
@@ -321,7 +321,7 @@
       "matchCode": "4496538",
       "odds": 1.51,
       "patternScore": 67.57,
-      "patternText": "310.726/459.877",
+      "patternText": "310.936/460.163",
       "aiScore": 56,
       "picks": 4
     },
@@ -333,7 +333,7 @@
       "matchCode": "4488895",
       "odds": 1.47,
       "patternScore": 67.96,
-      "patternText": "353.027/519.469",
+      "patternText": "353.189/519.695",
       "aiScore": 55,
       "picks": 3
     }
