@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 18:38",
+  "updatedAt": "28.11.2026 18:50",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 887,
-      "lost": 452,
-      "total": 1339,
-      "rate": 66.2
+      "won": 888,
+      "lost": 456,
+      "total": 1344,
+      "rate": 66.1
     },
-    "totalAnalyses": 938698,
+    "totalAnalyses": 938744,
     "leagues": 278,
     "pro": {
-      "won": 1620,
+      "won": 1621,
       "lost": 648,
-      "total": 2268,
+      "total": 2269,
       "rate": 71.4
     },
     "insights": {
-      "won": 2633,
-      "lost": 1104,
-      "total": 3737,
-      "rate": 70.5
+      "won": 2634,
+      "lost": 1108,
+      "total": 3742,
+      "rate": 70.4
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3193,
-    "analyses30d": 17800
+    "analyses24h": 3232,
+    "analyses30d": 17839
   },
   "recentWins": [
     {
@@ -63,6 +63,20 @@
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
+      "pro": false
+    },
+    {
+      "home": "Musselburgh At",
+      "away": "Airdrieonians",
+      "league": "İKK",
+      "date": "28.11.2026 15:00",
+      "prediction": "1st Half Result X",
+      "odds": 2.46,
+      "probability": 100.0,
+      "patternScore": 58.02,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 2",
       "pro": false
     },
     {
@@ -94,31 +108,17 @@
       "pro": true
     },
     {
-      "home": "Moreirense FC",
-      "away": "CD Santa Clara",
-      "league": "POR",
-      "date": "28.11.2026 15:30",
-      "prediction": "Match Result 2",
-      "odds": 2.1,
-      "probability": 83.33,
-      "patternScore": 67.09,
-      "aiScore": 52,
-      "firstHalf": "0 - 1",
-      "finalScore": "0 - 2",
-      "pro": true
-    },
-    {
-      "home": "FC Viktoria Plzen",
-      "away": "SL Benfica",
-      "league": "AVL",
-      "date": "26.11.2026 17:45",
-      "prediction": "Over 3.5 Goals",
-      "odds": 2.01,
-      "probability": 100.0,
-      "patternScore": 55.7,
+      "home": "Queens Park FC",
+      "away": "Spartans FC",
+      "league": "İKK",
+      "date": "28.11.2026 15:00",
+      "prediction": "1st Half Result X",
+      "odds": 2.27,
+      "probability": 75.0,
+      "patternScore": 67.25,
       "aiScore": 51,
-      "firstHalf": "3 - 0",
-      "finalScore": "4 - 0",
+      "firstHalf": "1 - 1",
+      "finalScore": "4 - 1",
       "pro": false
     }
   ],
@@ -193,6 +193,14 @@
     },
     {
       "type": "won",
+      "home": "Musselburgh At",
+      "away": "Airdrieonians",
+      "prediction": "1st Half Result X",
+      "odds": 2.46,
+      "at": "28.11.2026 15:00"
+    },
+    {
+      "type": "won",
       "home": "Al Wasl",
       "away": "Al Dhafra",
       "prediction": "Over 4.5 Goals",
@@ -206,14 +214,6 @@
       "prediction": "Handicap (0:1) 2",
       "odds": 2.31,
       "at": "27.11.2026 21:00"
-    },
-    {
-      "type": "won",
-      "home": "Moreirense FC",
-      "away": "CD Santa Clara",
-      "prediction": "Match Result 2",
-      "odds": 2.1,
-      "at": "28.11.2026 15:30"
     },
     {
       "type": "coupon",
@@ -272,7 +272,7 @@
     "matchCode": "4582311",
     "odds": 1.87,
     "patternScore": 67.8,
-    "patternText": "250.211/369.020",
+    "patternText": "250.431/369.378",
     "aiScore": 52,
     "picks": 7
   },
@@ -285,21 +285,9 @@
       "matchCode": "4582311",
       "odds": 1.87,
       "patternScore": 67.8,
-      "patternText": "250.211/369.020",
+      "patternText": "250.431/369.378",
       "aiScore": 52,
       "picks": 7
-    },
-    {
-      "home": "Le Mans FC",
-      "away": "LOSC Lille",
-      "league": "FR1",
-      "date": "28.11.2026 19:45",
-      "matchCode": "4476607",
-      "odds": 1.76,
-      "patternScore": 67.12,
-      "patternText": "313.105/466.495",
-      "aiScore": 53,
-      "picks": 5
     },
     {
       "home": "SC Cambuur",
@@ -308,22 +296,10 @@
       "date": "28.11.2026 20:00",
       "matchCode": "4481608",
       "odds": 1.73,
-      "patternScore": 67.03,
-      "patternText": "286.383/427.244",
+      "patternScore": 67.01,
+      "patternText": "287.127/428.452",
       "aiScore": 53,
       "picks": 4
-    },
-    {
-      "home": "Servette FC",
-      "away": "FC Lausanne-Sport",
-      "league": "İSV",
-      "date": "28.11.2026 19:30",
-      "matchCode": "4482357",
-      "odds": 1.47,
-      "patternScore": 67.56,
-      "patternText": "310.408/459.433",
-      "aiScore": 56,
-      "picks": 5
     },
     {
       "home": "FC Cincinnati",
@@ -332,13 +308,51 @@
       "date": "28.11.2026 23:30",
       "matchCode": "4581752",
       "odds": 1.47,
-      "patternScore": 67.53,
-      "patternText": "266.497/394.636",
+      "patternScore": 67.52,
+      "patternText": "266.723/395.010",
       "aiScore": 55,
       "picks": 4
+    },
+    {
+      "home": "Houston Dynamo",
+      "away": "San Jose Earthquakes",
+      "league": "ABD",
+      "date": "28.11.2026 19:30",
+      "matchCode": "4579795",
+      "odds": 1.44,
+      "patternScore": 68.08,
+      "patternText": "190.258/279.458",
+      "aiScore": 57,
+      "picks": 6
+    },
+    {
+      "home": "UNAN Managua",
+      "away": "Walter Ferretti",
+      "league": "NİK",
+      "date": "28.11.2026 23:00",
+      "matchCode": "4583485",
+      "odds": 1.42,
+      "patternScore": 68.43,
+      "patternText": "264.825/386.981",
+      "aiScore": 56,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SL Benfica",
+      "away": "FC Famalicao",
+      "league": "POR",
+      "at": "28.11.2026 18:50",
+      "count": 13
+    },
+    {
+      "home": "Botafogo de Futebol e Regatas",
+      "away": "EC Bahia",
+      "league": "BR1",
+      "at": "28.11.2026 18:39",
+      "count": 9
+    },
     {
       "home": "Le Mans FC",
       "away": "LOSC Lille",
@@ -394,20 +408,6 @@
       "league": "BEL",
       "at": "28.11.2026 18:03",
       "count": 8
-    },
-    {
-      "home": "Paris Saint-Germain",
-      "away": "FC Lorient",
-      "league": "FR1",
-      "at": "28.11.2026 18:03",
-      "count": 14
-    },
-    {
-      "home": "Osnabruck",
-      "away": "Hannover 96",
-      "league": "AL2",
-      "at": "28.11.2026 18:01",
-      "count": 6
     }
   ],
   "paywall": {
