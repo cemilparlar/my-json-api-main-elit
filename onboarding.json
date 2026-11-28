@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 19:31",
+  "updatedAt": "28.11.2026 19:42",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 916,
-      "lost": 457,
-      "total": 1373,
-      "rate": 66.7
+      "won": 955,
+      "lost": 470,
+      "total": 1425,
+      "rate": 67.0
     },
-    "totalAnalyses": 938814,
+    "totalAnalyses": 938842,
     "leagues": 278,
     "pro": {
-      "won": 1650,
-      "lost": 657,
-      "total": 2307,
-      "rate": 71.5
+      "won": 1668,
+      "lost": 659,
+      "total": 2327,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2695,
-      "lost": 1133,
-      "total": 3828,
-      "rate": 70.4
+      "won": 2724,
+      "lost": 1140,
+      "total": 3864,
+      "rate": 70.5
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3090,
-    "analyses30d": 17812
+    "analyses24h": 3102,
+    "analyses30d": 17824
   },
   "recentWins": [
     {
@@ -223,12 +223,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 13:35",
-      "home": "FSV Mainz 05",
-      "away": "Union Berlin"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 13:45",
       "home": "Colchester United",
       "away": "York"
@@ -262,6 +256,12 @@
       "at": "28.11.2026 13:44",
       "home": "Port Vale",
       "away": "Newport County"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 13:54",
+      "home": "Newington Yc",
+      "away": "Glenavon"
     }
   ],
   "today": {
@@ -340,6 +340,27 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Deportivo La Coruna",
+      "away": "FC Barcelona",
+      "league": "İS1",
+      "at": "28.11.2026 19:40",
+      "count": 13
+    },
+    {
+      "home": "Los Angeles FC",
+      "away": "St. Louis City SC",
+      "league": "ABD",
+      "at": "28.11.2026 19:40",
+      "count": 5
+    },
+    {
+      "home": "Philadelphia Union",
+      "away": "New England Revolution",
+      "league": "ABD",
+      "at": "28.11.2026 19:32",
+      "count": 4
+    },
+    {
       "home": "Le Mans FC",
       "away": "LOSC Lille",
       "league": "FR1",
@@ -382,32 +403,11 @@
       "count": 6
     },
     {
-      "home": "Philadelphia Union",
-      "away": "New England Revolution",
-      "league": "ABD",
-      "at": "28.11.2026 18:06",
-      "count": 6
-    },
-    {
       "home": "Vitoria Guimaraes",
       "away": "CF Estrela da Amadora",
       "league": "POR",
       "at": "28.11.2026 18:05",
       "count": 6
-    },
-    {
-      "home": "Sporting Charleroi",
-      "away": "Waasland-Beveren",
-      "league": "BEL",
-      "at": "28.11.2026 18:04",
-      "count": 5
-    },
-    {
-      "home": "Lommel United",
-      "away": "Zulte Waregem",
-      "league": "BEL",
-      "at": "28.11.2026 18:03",
-      "count": 8
     }
   ],
   "paywall": {
