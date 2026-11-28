@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 16:11",
+  "updatedAt": "28.11.2026 16:20",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 588,
-      "lost": 287,
-      "total": 875,
-      "rate": 67.2
+      "won": 621,
+      "lost": 296,
+      "total": 917,
+      "rate": 67.7
     },
-    "totalAnalyses": 937794,
+    "totalAnalyses": 937819,
     "leagues": 279,
     "pro": {
-      "won": 1507,
+      "won": 1519,
       "lost": 606,
-      "total": 2113,
-      "rate": 71.3
+      "total": 2125,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2451,
-      "lost": 1012,
-      "total": 3463,
-      "rate": 70.8
+      "won": 2468,
+      "lost": 1015,
+      "total": 3483,
+      "rate": 70.9
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3219,
-    "analyses30d": 17723
+    "analyses24h": 3213,
+    "analyses30d": 17717
   },
   "recentWins": [
     {
@@ -63,6 +63,20 @@
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
+      "pro": false
+    },
+    {
+      "home": "Al Wasl",
+      "away": "Al Dhafra",
+      "league": "BAE",
+      "date": "28.11.2026 14:15",
+      "prediction": "Over 4.5 Goals",
+      "odds": 2.39,
+      "probability": 75.0,
+      "patternScore": 64.94,
+      "aiScore": 51,
+      "firstHalf": "3 - 0",
+      "finalScore": "4 - 2",
       "pro": false
     },
     {
@@ -105,20 +119,6 @@
       "aiScore": 52,
       "firstHalf": "1 - 1",
       "finalScore": "3 - 1",
-      "pro": false
-    },
-    {
-      "home": "Buxoro",
-      "away": "Mashal Muborak",
-      "league": "ÖZB",
-      "date": "27.11.2026 12:00",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.99,
-      "probability": 80.0,
-      "patternScore": 66.58,
-      "aiScore": 52,
-      "firstHalf": "1 - 1",
-      "finalScore": "2 - 2",
       "pro": false
     }
   ],
@@ -193,6 +193,14 @@
     },
     {
       "type": "won",
+      "home": "Al Wasl",
+      "away": "Al Dhafra",
+      "prediction": "Over 4.5 Goals",
+      "odds": 2.39,
+      "at": "28.11.2026 14:15"
+    },
+    {
+      "type": "won",
       "home": "Real Unión De",
       "away": "Anaza",
       "prediction": "Handicap (0:1) 2",
@@ -206,14 +214,6 @@
       "prediction": "Over 3.5 Goals",
       "odds": 2.01,
       "at": "26.11.2026 17:45"
-    },
-    {
-      "type": "won",
-      "home": "FC Heidenheim",
-      "away": "Nuremberg",
-      "prediction": "Match Result 1",
-      "odds": 1.99,
-      "at": "27.11.2026 17:30"
     },
     {
       "type": "coupon",
@@ -298,7 +298,7 @@
       "odds": 1.76,
       "patternScore": 66.34,
       "patternText": "200.460/302.151",
-      "aiScore": 52,
+      "aiScore": 53,
       "picks": 5
     },
     {
