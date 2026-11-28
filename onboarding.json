@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 13:39",
+  "updatedAt": "28.11.2026 13:50",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 577,
       "rate": 68.8
     },
-    "totalAnalyses": 936841,
+    "totalAnalyses": 936972,
     "leagues": 279,
     "pro": {
-      "won": 1630,
-      "lost": 644,
-      "total": 2274,
+      "won": 1618,
+      "lost": 639,
+      "total": 2257,
       "rate": 71.7
     },
     "insights": {
-      "won": 2678,
-      "lost": 1090,
-      "total": 3768,
+      "won": 2662,
+      "lost": 1082,
+      "total": 3744,
       "rate": 71.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 18,
       "rate": 38.9
     },
-    "analyses24h": 3194,
-    "analyses30d": 17666
+    "analyses24h": 3214,
+    "analyses30d": 17684
   },
   "recentWins": [
     {
@@ -194,12 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 07:45",
-      "home": "Central Coast Mariners",
-      "away": "Auckland"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 08:24",
       "home": "Metalul Buzau",
       "away": "Fc Bacau"
@@ -233,6 +227,12 @@
       "at": "28.11.2026 09:47",
       "home": "Cd Coria",
       "away": "SD Ponferradina"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 10:37",
+      "home": "Dynamo Dresden",
+      "away": "St Pauli"
     }
   ],
   "today": {
@@ -285,6 +285,18 @@
       "picks": 4
     },
     {
+      "home": "FSV Mainz 05",
+      "away": "Union Berlin",
+      "league": "AL1",
+      "date": "28.11.2026 14:30",
+      "matchCode": "4495525",
+      "odds": 1.64,
+      "patternScore": 65.5,
+      "patternText": "390.267/595.786",
+      "aiScore": 54,
+      "picks": 3
+    },
+    {
       "home": "FK Austria Wien",
       "away": "Wolfsberger AC",
       "league": "AVU",
@@ -295,18 +307,6 @@
       "patternText": "310.726/459.877",
       "aiScore": 56,
       "picks": 4
-    },
-    {
-      "home": "West Ham United",
-      "away": "Stoke City",
-      "league": "İNCL",
-      "date": "28.11.2026 15:00",
-      "matchCode": "4488895",
-      "odds": 1.47,
-      "patternScore": 67.96,
-      "patternText": "353.027/519.469",
-      "aiScore": 55,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
