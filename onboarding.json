@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.11.2026 16:57",
+  "updatedAt": "28.11.2026 17:08",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 663,
-      "lost": 315,
-      "total": 978,
-      "rate": 67.8
+      "won": 655,
+      "lost": 319,
+      "total": 974,
+      "rate": 67.2
     },
-    "totalAnalyses": 938049,
-    "leagues": 279,
+    "totalAnalyses": 938150,
+    "leagues": 278,
     "pro": {
-      "won": 1529,
-      "lost": 605,
-      "total": 2134,
-      "rate": 71.6
+      "won": 1509,
+      "lost": 608,
+      "total": 2117,
+      "rate": 71.3
     },
     "insights": {
-      "won": 2477,
-      "lost": 1017,
-      "total": 3494,
-      "rate": 70.9
+      "won": 2459,
+      "lost": 1019,
+      "total": 3478,
+      "rate": 70.7
     },
     "coupons": {
       "won": 8,
@@ -47,8 +47,8 @@
       "total": 19,
       "rate": 42.1
     },
-    "analyses24h": 3207,
-    "analyses30d": 17718
+    "analyses24h": 3195,
+    "analyses30d": 17743
   },
   "recentWins": [
     {
@@ -265,18 +265,30 @@
     }
   ],
   "today": {
-    "home": "Vitoria Guimaraes",
-    "away": "CF Estrela da Amadora",
-    "league": "POR",
-    "date": "28.11.2026 20:30",
-    "matchCode": "4517062",
-    "odds": 1.76,
-    "patternScore": 66.35,
-    "patternText": "200.700/302.499",
-    "aiScore": 53,
-    "picks": 5
+    "home": "Velez Sarsfiel",
+    "away": "Independiente del Valle",
+    "league": "ARJ",
+    "date": "28.11.2026 23:00",
+    "matchCode": "4582311",
+    "odds": 2.43,
+    "patternScore": 67.11,
+    "patternText": "246.192/366.832",
+    "aiScore": 51,
+    "picks": 8
   },
   "todayList": [
+    {
+      "home": "Velez Sarsfiel",
+      "away": "Independiente del Valle",
+      "league": "ARJ",
+      "date": "28.11.2026 23:00",
+      "matchCode": "4582311",
+      "odds": 2.43,
+      "patternScore": 67.11,
+      "patternText": "246.192/366.832",
+      "aiScore": 51,
+      "picks": 8
+    },
     {
       "home": "Vitoria Guimaraes",
       "away": "CF Estrela da Amadora",
@@ -288,6 +300,18 @@
       "patternText": "200.700/302.499",
       "aiScore": 53,
       "picks": 5
+    },
+    {
+      "home": "AS Saint-Etienne",
+      "away": "Villefranche",
+      "league": "FRK",
+      "date": "28.11.2026 18:00",
+      "matchCode": "4582265",
+      "odds": 1.67,
+      "patternScore": 66.88,
+      "patternText": "328.602/491.364",
+      "aiScore": 53,
+      "picks": 2
     },
     {
       "home": "Servette FC",
@@ -312,33 +336,37 @@
       "patternText": "184.653/272.427",
       "aiScore": 54,
       "picks": 1
-    },
-    {
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "date": "28.11.2026 17:30",
-      "matchCode": "4481126",
-      "odds": 1.44,
-      "patternScore": 67.59,
-      "patternText": "336.021/497.130",
-      "aiScore": 54,
-      "picks": 9
-    },
-    {
-      "home": "Motherwell",
-      "away": "Hibernian",
-      "league": "İKP",
-      "date": "28.11.2026 17:45",
-      "matchCode": "4480561",
-      "odds": 1.35,
-      "patternScore": 67.92,
-      "patternText": "217.865/320.779",
-      "aiScore": 60,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Houston Dynamo",
+      "away": "San Jose Earthquakes",
+      "league": "ABD",
+      "at": "28.11.2026 17:08",
+      "count": 9
+    },
+    {
+      "home": "Osnabruck",
+      "away": "Hannover 96",
+      "league": "AL2",
+      "at": "28.11.2026 17:08",
+      "count": 5
+    },
+    {
+      "home": "Palermo FC",
+      "away": "Benevento",
+      "league": "İTB",
+      "at": "28.11.2026 17:04",
+      "count": 6
+    },
+    {
+      "home": "Academico FC Viseu",
+      "away": "FC Alverca",
+      "league": "POR",
+      "at": "28.11.2026 17:02",
+      "count": 5
+    },
     {
       "home": "PSV Eindhoven",
       "away": "Go Ahead Eagles",
@@ -380,34 +408,6 @@
       "league": "FR1",
       "at": "28.11.2026 15:41",
       "count": 7
-    },
-    {
-      "home": "LR Vicenza",
-      "away": "Cesena FC",
-      "league": "İTB",
-      "at": "28.11.2026 15:24",
-      "count": 4
-    },
-    {
-      "home": "Gaziantep FK",
-      "away": "Amed SK",
-      "league": "TSL",
-      "at": "28.11.2026 15:22",
-      "count": 5
-    },
-    {
-      "home": "Baltika Kalini",
-      "away": "Akhmat Grozny",
-      "league": "RUS",
-      "at": "28.11.2026 15:18",
-      "count": 7
-    },
-    {
-      "home": "Leeds United",
-      "away": "Coventry City",
-      "league": "İNP",
-      "at": "28.11.2026 14:26",
-      "count": 6
     }
   ],
   "paywall": {
