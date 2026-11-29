@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 04:20",
+  "updatedAt": "29.11.2026 04:36",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1662,
       "rate": 66.4
     },
-    "totalAnalyses": 939706,
+    "totalAnalyses": 939745,
     "leagues": 277,
     "pro": {
       "won": 1692,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 50.0
     },
-    "analyses24h": 3014,
-    "analyses30d": 17830
+    "analyses24h": 3040,
+    "analyses30d": 17856
   },
   "recentWins": [
     {
@@ -242,8 +242,8 @@
     "date": "29.11.2026 06:00",
     "matchCode": "4487291",
     "odds": 1.98,
-    "patternScore": 67.58,
-    "patternText": "234.529/347.031",
+    "patternScore": 67.57,
+    "patternText": "234.541/347.111",
     "aiScore": 51,
     "picks": 4
   },
@@ -255,8 +255,8 @@
       "date": "29.11.2026 06:00",
       "matchCode": "4487291",
       "odds": 1.98,
-      "patternScore": 67.58,
-      "patternText": "234.529/347.031",
+      "patternScore": 67.57,
+      "patternText": "234.541/347.111",
       "aiScore": 51,
       "picks": 4
     },
@@ -268,48 +268,55 @@
       "matchCode": "4487287",
       "odds": 1.49,
       "patternScore": 67.87,
-      "patternText": "183.097/269.777",
+      "patternText": "183.105/269.801",
       "aiScore": 57,
       "picks": 2
     },
     {
-      "home": "Jeonnam Dragon",
-      "away": "Suwon Samsung Bluewings",
-      "league": "GKOR2",
-      "date": "29.11.2026 05:00",
-      "matchCode": "4442897",
-      "odds": 1.43,
-      "patternScore": 68.26,
-      "patternText": "256.254/375.396",
-      "aiScore": 56,
-      "picks": 4
-    },
-    {
-      "home": "Yokohama F. Marinos",
-      "away": "FC Tokyo",
-      "league": "JAP",
-      "date": "29.11.2026 05:00",
-      "matchCode": "4487289",
-      "odds": 1.36,
-      "patternScore": 67.31,
-      "patternText": "278.295/413.468",
-      "aiScore": 62,
-      "picks": 3
-    },
-    {
-      "home": "Suwon FC",
-      "away": "Cheongju Fc",
-      "league": "GKOR2",
-      "date": "29.11.2026 05:00",
-      "matchCode": "4442898",
-      "odds": 1.33,
-      "patternScore": 68.45,
-      "patternText": "236.991/346.202",
-      "aiScore": 59,
+      "home": "FC Orenburg",
+      "away": "Fk Rodina Moskv",
+      "league": "RUS",
+      "date": "29.11.2026 10:00",
+      "matchCode": "4485931",
+      "odds": 1.26,
+      "patternScore": 67.64,
+      "patternText": "291.786/431.407",
+      "aiScore": 63,
       "picks": 2
+    },
+    {
+      "home": "Neman Grodno",
+      "away": "Gomel",
+      "league": "BLR",
+      "date": "29.11.2026 10:00",
+      "matchCode": "4454496",
+      "odds": 1.23,
+      "patternScore": 69.01,
+      "patternText": "157.798/228.675",
+      "aiScore": 72,
+      "picks": 2
+    },
+    {
+      "home": "Corum FK",
+      "away": "Kocaelispor",
+      "league": "TSL",
+      "date": "29.11.2026 10:30",
+      "matchCode": "4542766",
+      "odds": 1.22,
+      "patternScore": 68.53,
+      "patternText": "264.824/386.444",
+      "aiScore": 68,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Orenburg",
+      "away": "Fk Rodina Moskv",
+      "league": "RUS",
+      "at": "29.11.2026 04:31",
+      "count": 7
+    },
     {
       "home": "Portland Timbers",
       "away": "FC Dallas",
@@ -372,13 +379,6 @@
       "league": "POR",
       "at": "28.11.2026 18:50",
       "count": 13
-    },
-    {
-      "home": "FC Cincinnati",
-      "away": "Nashville SC",
-      "league": "ABD",
-      "at": "28.11.2026 18:07",
-      "count": 6
     }
   ],
   "paywall": {
