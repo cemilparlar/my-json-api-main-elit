@@ -12,12 +12,8 @@
   },
   "stats30": {
     "multi": {
-      "won": 109,
+      "won": 108,
       "lost": 102
-    },
-    "c70_1": {
-      "won": 20,
-      "lost": 3
     },
     "c70_2": {
       "won": 11,
@@ -26,6 +22,10 @@
     "c70_3": {
       "won": 5,
       "lost": 7
+    },
+    "c70_1": {
+      "won": 19,
+      "lost": 3
     },
     "cyz_4": {
       "won": 19,
@@ -44,9 +44,99 @@
       "lost": 20
     }
   },
-  "updatedAt": "29.11.2026 08:59",
-  "updatedAtUtc": "2026-11-29T08:59:00Z",
-  "upcoming": [],
+  "updatedAt": "29.11.2026 09:09",
+  "updatedAtUtc": "2026-11-29T09:09:00Z",
+  "upcoming": [
+    {
+      "id": "20261129-12-1",
+      "createdAt": "29.11.2026 09:09",
+      "createdAtUtc": "2026-11-29T09:09:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.5,
+      "winChance": 53.25,
+      "firstKickoff": "29.11.2026 10:00",
+      "lastKickoff": "29.11.2026 11:30",
+      "status": "upcoming",
+      "completedAt": null,
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 88,
+      "effectiveOdds": 1.5,
+      "legs": [
+        {
+          "matchCode": "4485931",
+          "nesine": null,
+          "date": "29.11.2026 10:00",
+          "kickoffUtc": "2026-11-29T10:00:00Z",
+          "league": "RUS",
+          "home": "FC Orenburg",
+          "away": "Fk Rodina Moskv",
+          "league_tr": "RUS",
+          "home_tr": "Orenburg",
+          "away_tr": "Fk Rodina Moskv",
+          "prediction": "Over 1.5 Goals",
+          "prediction_tr": "1,5 Alt/Üst Üst",
+          "odds": 1.14,
+          "probability": 83.33,
+          "patternScore": 69.75,
+          "patternText": "183.128/262.547",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 89
+        },
+        {
+          "matchCode": "4486590",
+          "nesine": null,
+          "date": "29.11.2026 11:00",
+          "kickoffUtc": "2026-11-29T11:00:00Z",
+          "league": "POL2",
+          "home": "Sokol Kleczew",
+          "away": "Zawisza Bydgosz",
+          "league_tr": "POL2",
+          "home_tr": "Sokol Kleczew",
+          "away_tr": "Zawisza Bydgosz",
+          "prediction": "Under 4.5 Goals",
+          "prediction_tr": "4,5 Alt/Üst Alt",
+          "odds": 1.1,
+          "probability": 80.0,
+          "patternScore": 70.22,
+          "patternText": "175.011/249.221",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 98
+        },
+        {
+          "matchCode": "4475170",
+          "nesine": null,
+          "date": "29.11.2026 11:30",
+          "kickoffUtc": "2026-11-29T11:30:00Z",
+          "league": "İTA",
+          "home": "Udinese",
+          "away": "ACF Fiorentina",
+          "league_tr": "İTA",
+          "home_tr": "Udinese",
+          "away_tr": "Fiorentina",
+          "prediction": "Under 3.5 Goals",
+          "prediction_tr": "3,5 Alt/Üst Alt",
+          "odds": 1.2,
+          "probability": 84.62,
+          "patternScore": 68.51,
+          "patternText": "197.538/288.346",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 81
+        }
+      ]
+    }
+  ],
   "completed": [
     {
       "id": "20261129-05-1",
