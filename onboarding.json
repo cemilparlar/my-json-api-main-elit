@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 11:12",
+  "updatedAt": "29.11.2026 11:30",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1099,
+      "won": 1101,
       "lost": 563,
-      "total": 1662,
-      "rate": 66.1
+      "total": 1664,
+      "rate": 66.2
     },
-    "totalAnalyses": 941077,
+    "totalAnalyses": 941124,
     "leagues": 277,
     "pro": {
-      "won": 1687,
+      "won": 1686,
       "lost": 661,
-      "total": 2348,
+      "total": 2347,
       "rate": 71.8
     },
     "insights": {
-      "won": 2793,
-      "lost": 1156,
-      "total": 3949,
-      "rate": 70.7
+      "won": 2791,
+      "lost": 1153,
+      "total": 3944,
+      "rate": 70.8
     },
     "coupons": {
       "won": 7,
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 46.7
     },
-    "analyses24h": 3000,
-    "analyses30d": 17978
+    "analyses24h": 2976,
+    "analyses30d": 17971
   },
   "recentWins": [
     {
@@ -206,18 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 05:13",
-      "home": "FC Machida Zelvia",
-      "away": "Tokyo Verdy"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 05:14",
-      "home": "Slavia Praha I",
-      "away": "Arsenal Ceska L"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 07:47",
       "home": "Wspg Wels",
       "away": "Floridsdorfer AC"
@@ -233,6 +221,18 @@
       "at": "29.11.2026 09:10",
       "home": "Slavia Mozyr",
       "away": "Dinamo Brest"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 08:28",
+      "home": "Neman Grodno",
+      "away": "Gomel"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 06:27",
+      "home": "Torpedo Zhodin",
+      "away": "Baranovichi"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4496535",
     "odds": 3.61,
     "patternScore": 67.28,
-    "patternText": "275.139/408.962",
+    "patternText": "275.149/408.978",
     "aiScore": 50,
     "picks": 6
   },
@@ -256,7 +256,7 @@
       "matchCode": "4496535",
       "odds": 3.61,
       "patternScore": 67.28,
-      "patternText": "275.139/408.962",
+      "patternText": "275.149/408.978",
       "aiScore": 50,
       "picks": 6
     },
@@ -268,21 +268,9 @@
       "matchCode": "4495524",
       "odds": 2.27,
       "patternScore": 66.96,
-      "patternText": "202.778/302.821",
+      "patternText": "202.800/302.845",
       "aiScore": 52,
       "picks": 8
-    },
-    {
-      "home": "Swansea",
-      "away": "Cardiff City",
-      "league": "İNCL",
-      "date": "29.11.2026 12:00",
-      "matchCode": "4488893",
-      "odds": 1.93,
-      "patternScore": 66.77,
-      "patternText": "188.186/281.858",
-      "aiScore": 52,
-      "picks": 6
     },
     {
       "home": "FK Qarabag",
@@ -292,7 +280,7 @@
       "matchCode": "4523919",
       "odds": 1.69,
       "patternScore": 68.25,
-      "patternText": "292.904/429.159",
+      "patternText": "292.914/429.175",
       "aiScore": 54,
       "picks": 3
     },
@@ -304,12 +292,66 @@
       "matchCode": "4426831",
       "odds": 1.67,
       "patternScore": 68.07,
-      "patternText": "184.824/271.510",
+      "patternText": "184.846/271.534",
       "aiScore": 53,
       "picks": 2
+    },
+    {
+      "home": "FK Novi Pazar",
+      "away": "FK Crvena zvezda",
+      "league": "SIRP",
+      "date": "29.11.2026 14:30",
+      "matchCode": "4478113",
+      "odds": 1.64,
+      "patternScore": 66.72,
+      "patternText": "203.122/304.449",
+      "aiScore": 54,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "29.11.2026 11:23",
+      "count": 6
+    },
+    {
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "league": "İNP",
+      "at": "29.11.2026 11:22",
+      "count": 7
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "league": "İNP",
+      "at": "29.11.2026 11:22",
+      "count": 7
+    },
+    {
+      "home": "US Sassuolo",
+      "away": "SSC Napoli",
+      "league": "İTA",
+      "at": "29.11.2026 11:21",
+      "count": 5
+    },
+    {
+      "home": "AJ Auxerre",
+      "away": "Marseille",
+      "league": "FR1",
+      "at": "29.11.2026 11:20",
+      "count": 4
+    },
+    {
+      "home": "Antalyaspor",
+      "away": "Fatih Karagumruk",
+      "league": "T1L",
+      "at": "29.11.2026 11:17",
+      "count": 5
+    },
     {
       "home": "FC Magdeburg",
       "away": "Energie Cottbus",
@@ -337,48 +379,6 @@
       "league": "İNP",
       "at": "29.11.2026 11:02",
       "count": 8
-    },
-    {
-      "home": "Udinese",
-      "away": "ACF Fiorentina",
-      "league": "İTA",
-      "at": "29.11.2026 10:59",
-      "count": 11
-    },
-    {
-      "home": "Royal Antwerp",
-      "away": "RSC Anderlecht",
-      "league": "BEL",
-      "at": "29.11.2026 10:18",
-      "count": 5
-    },
-    {
-      "home": "Krylya Sovetov",
-      "away": "Dinamo Moscow",
-      "league": "RUS",
-      "at": "29.11.2026 10:17",
-      "count": 8
-    },
-    {
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "league": "AL1",
-      "at": "29.11.2026 10:16",
-      "count": 9
-    },
-    {
-      "home": "Sunderland",
-      "away": "Tottenham Hotspur",
-      "league": "İNP",
-      "at": "29.11.2026 10:14",
-      "count": 4
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Newcastle United",
-      "league": "İNP",
-      "at": "29.11.2026 10:14",
-      "count": 6
     }
   ],
   "paywall": {
