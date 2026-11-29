@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 17:16",
+  "updatedAt": "29.11.2026 17:36",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 771,
-      "lost": 369,
-      "total": 1140,
-      "rate": 67.6
+      "won": 761,
+      "lost": 377,
+      "total": 1138,
+      "rate": 66.9
     },
-    "totalAnalyses": 942511,
-    "leagues": 277,
+    "totalAnalyses": 942541,
+    "leagues": 276,
     "pro": {
-      "won": 1663,
-      "lost": 661,
-      "total": 2324,
-      "rate": 71.6
+      "won": 1664,
+      "lost": 665,
+      "total": 2329,
+      "rate": 71.4
     },
     "insights": {
-      "won": 2720,
-      "lost": 1135,
-      "total": 3855,
-      "rate": 70.6
+      "won": 2724,
+      "lost": 1138,
+      "total": 3862,
+      "rate": 70.5
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 54.5
     },
-    "analyses24h": 1916,
-    "analyses30d": 18034
+    "analyses24h": 1883,
+    "analyses30d": 18052
   },
   "recentWins": [
     {
@@ -230,36 +230,24 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 11:17",
-      "home": "Antalyaspor",
-      "away": "Fatih Karagumruk"
+      "at": "29.11.2026 12:26",
+      "home": "FC Luzern",
+      "away": "FC Lugano"
     }
   ],
   "today": {
-    "home": "MC Oran",
-    "away": "Ol. Safi",
-    "league": "FAS2",
-    "date": "29.11.2026 18:00",
-    "matchCode": "4582826",
-    "odds": 1.87,
-    "patternScore": 67.28,
-    "patternText": "286.450/425.772",
-    "aiScore": 53,
-    "picks": 4
+    "home": "SC Corinthians",
+    "away": "Gremio FBPA",
+    "league": "BR1",
+    "date": "29.11.2026 21:30",
+    "matchCode": "4423392",
+    "odds": 1.47,
+    "patternScore": 67.12,
+    "patternText": "131.470/195.873",
+    "aiScore": 58,
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "MC Oran",
-      "away": "Ol. Safi",
-      "league": "FAS2",
-      "date": "29.11.2026 18:00",
-      "matchCode": "4582826",
-      "odds": 1.87,
-      "patternScore": 67.28,
-      "patternText": "286.450/425.772",
-      "aiScore": 53,
-      "picks": 4
-    },
     {
       "home": "SC Corinthians",
       "away": "Gremio FBPA",
@@ -268,21 +256,9 @@
       "matchCode": "4423392",
       "odds": 1.47,
       "patternScore": 67.12,
-      "patternText": "131.468/195.865",
+      "patternText": "131.470/195.873",
       "aiScore": 58,
       "picks": 3
-    },
-    {
-      "home": "Olympique Lyonnais",
-      "away": "AS Monaco",
-      "league": "FR1",
-      "date": "29.11.2026 19:45",
-      "matchCode": "4476608",
-      "odds": 1.41,
-      "patternScore": 68.35,
-      "patternText": "171.228/250.522",
-      "aiScore": 58,
-      "picks": 4
     },
     {
       "home": "Vitoria Bahia",
@@ -292,7 +268,7 @@
       "matchCode": "4423397",
       "odds": 1.4,
       "patternScore": 67.74,
-      "patternText": "182.613/269.564",
+      "patternText": "182.643/269.638",
       "aiScore": 63,
       "picks": 3
     },
@@ -302,11 +278,35 @@
       "league": "İS1",
       "date": "29.11.2026 20:00",
       "matchCode": "4492397",
-      "odds": 1.37,
-      "patternScore": 67.67,
-      "patternText": "265.537/392.375",
-      "aiScore": 60,
+      "odds": 1.38,
+      "patternScore": 67.64,
+      "patternText": "264.621/391.233",
+      "aiScore": 59,
       "picks": 5
+    },
+    {
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "league": "POR",
+      "date": "29.11.2026 20:30",
+      "matchCode": "4517060",
+      "odds": 1.31,
+      "patternScore": 67.68,
+      "patternText": "177.393/262.096",
+      "aiScore": 68,
+      "picks": 4
+    },
+    {
+      "home": "Deportivo Concepcion",
+      "away": "Universidad de Chile",
+      "league": "ŞİL",
+      "date": "29.11.2026 21:00",
+      "matchCode": "4436027",
+      "odds": 1.27,
+      "patternScore": 68.33,
+      "patternText": "194.733/285.009",
+      "aiScore": 65,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
@@ -314,8 +314,15 @@
       "home": "Como 1907",
       "away": "Juventus",
       "league": "İTA",
+      "at": "29.11.2026 17:35",
+      "count": 9
+    },
+    {
+      "home": "Real Sociedad",
+      "away": "Sevilla FC",
+      "league": "İS1",
       "at": "29.11.2026 17:17",
-      "count": 4
+      "count": 8
     },
     {
       "home": "Olympique Lyonnais",
@@ -372,13 +379,6 @@
       "league": "BEL",
       "at": "29.11.2026 16:18",
       "count": 3
-    },
-    {
-      "home": "SS Arezzo",
-      "away": "AC Pisa",
-      "league": "İTB",
-      "at": "29.11.2026 16:18",
-      "count": 4
     }
   ],
   "paywall": {
