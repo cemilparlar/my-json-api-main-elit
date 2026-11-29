@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 04:49",
+  "updatedAt": "29.11.2026 04:59",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1662,
       "rate": 66.4
     },
-    "totalAnalyses": 939757,
+    "totalAnalyses": 939776,
     "leagues": 277,
     "pro": {
       "won": 1692,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 50.0
     },
-    "analyses24h": 3030,
-    "analyses30d": 17846
+    "analyses24h": 3044,
+    "analyses30d": 17860
   },
   "recentWins": [
     {
@@ -273,6 +273,30 @@
       "picks": 2
     },
     {
+      "home": "Corum FK",
+      "away": "Kocaelispor",
+      "league": "TSL",
+      "date": "29.11.2026 10:30",
+      "matchCode": "4542766",
+      "odds": 1.45,
+      "patternScore": 67.77,
+      "patternText": "253.422/373.958",
+      "aiScore": 57,
+      "picks": 5
+    },
+    {
+      "home": "Dep. Guadalaja",
+      "away": "Atletico Paso",
+      "league": "İS4",
+      "date": "29.11.2026 10:00",
+      "matchCode": "4495234",
+      "odds": 1.39,
+      "patternScore": 68.73,
+      "patternText": "420.934/612.456",
+      "aiScore": 56,
+      "picks": 2
+    },
+    {
       "home": "FC Orenburg",
       "away": "Fk Rodina Moskv",
       "league": "RUS",
@@ -283,33 +307,16 @@
       "patternText": "167.990/246.068",
       "aiScore": 62,
       "picks": 5
-    },
-    {
-      "home": "Corum FK",
-      "away": "Kocaelispor",
-      "league": "TSL",
-      "date": "29.11.2026 10:30",
-      "matchCode": "4542766",
-      "odds": 1.22,
-      "patternScore": 68.53,
-      "patternText": "264.824/386.444",
-      "aiScore": 68,
-      "picks": 5
-    },
-    {
-      "home": "FC Ryukyu",
-      "away": "Renofa Yamaguchi",
-      "league": "JAP3",
-      "date": "29.11.2026 06:00",
-      "matchCode": "4488086",
-      "odds": 1.18,
-      "patternScore": 69.37,
-      "patternText": "247.191/356.353",
-      "aiScore": 85,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Pendikspor",
+      "away": "Igdir FK",
+      "league": "T1L",
+      "at": "29.11.2026 04:50",
+      "count": 3
+    },
     {
       "home": "Corum FK",
       "away": "Kocaelispor",
@@ -372,13 +379,6 @@
       "league": "FR1",
       "at": "28.11.2026 18:59",
       "count": 6
-    },
-    {
-      "home": "Le Havre AC",
-      "away": "RC Strasbourg",
-      "league": "FR1",
-      "at": "28.11.2026 18:59",
-      "count": 3
     }
   ],
   "paywall": {
