@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 14:21",
+  "updatedAt": "29.11.2026 14:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 947,
-      "lost": 472,
-      "total": 1419,
-      "rate": 66.7
+      "won": 924,
+      "lost": 466,
+      "total": 1390,
+      "rate": 66.5
     },
-    "totalAnalyses": 941940,
+    "totalAnalyses": 941952,
     "leagues": 277,
     "pro": {
-      "won": 1623,
-      "lost": 643,
-      "total": 2266,
-      "rate": 71.6
+      "won": 1637,
+      "lost": 652,
+      "total": 2289,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2674,
-      "lost": 1110,
-      "total": 3784,
-      "rate": 70.7
+      "won": 2686,
+      "lost": 1126,
+      "total": 3812,
+      "rate": 70.5
     },
     "coupons": {
       "won": 7,
@@ -47,7 +47,7 @@
       "total": 13,
       "rate": 53.8
     },
-    "analyses24h": 2584,
+    "analyses24h": 2516,
     "analyses30d": 18013
   },
   "recentWins": [
@@ -206,12 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 08:28",
-      "home": "Neman Grodno",
-      "away": "Gomel"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 09:58",
       "home": "Corum FK",
       "away": "Kocaelispor"
@@ -233,6 +227,12 @@
       "at": "29.11.2026 10:03",
       "home": "Spezia Calcio",
       "away": "Pineto Calcio"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 10:58",
+      "home": "Arda Kardzhali",
+      "away": "CSKA-Sofia"
     }
   ],
   "today": {
@@ -273,18 +273,6 @@
       "picks": 2
     },
     {
-      "home": "Caldas",
-      "away": "Cf Os Belenense",
-      "league": "POR3",
-      "date": "29.11.2026 15:00",
-      "matchCode": "4516910",
-      "odds": 1.61,
-      "patternScore": 67.91,
-      "patternText": "266.556/392.513",
-      "aiScore": 53,
-      "picks": 5
-    },
-    {
       "home": "CS Sfaxien",
       "away": "Black Bulls Map",
       "league": "CAFKK",
@@ -307,6 +295,18 @@
       "patternText": "248.055/365.450",
       "aiScore": 54,
       "picks": 6
+    },
+    {
+      "home": "Cadiz CF",
+      "away": "Cordoba CF",
+      "league": "İS2",
+      "date": "29.11.2026 17:30",
+      "matchCode": "4492853",
+      "odds": 1.47,
+      "patternScore": 67.02,
+      "patternText": "307.414/458.672",
+      "aiScore": 55,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
