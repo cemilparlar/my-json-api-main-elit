@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 15:36",
+  "updatedAt": "29.11.2026 15:50",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 751,
-      "lost": 366,
-      "total": 1117,
-      "rate": 67.2
+      "won": 775,
+      "lost": 369,
+      "total": 1144,
+      "rate": 67.7
     },
-    "totalAnalyses": 942263,
+    "totalAnalyses": 942306,
     "leagues": 278,
     "pro": {
-      "won": 1630,
-      "lost": 652,
-      "total": 2282,
-      "rate": 71.4
+      "won": 1645,
+      "lost": 654,
+      "total": 2299,
+      "rate": 71.6
     },
     "insights": {
-      "won": 2678,
-      "lost": 1124,
-      "total": 3802,
-      "rate": 70.4
+      "won": 2700,
+      "lost": 1122,
+      "total": 3822,
+      "rate": 70.6
     },
     "coupons": {
       "won": 7,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 63.6
     },
-    "analyses24h": 2160,
-    "analyses30d": 18057
+    "analyses24h": 2143,
+    "analyses30d": 18046
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 2.93,
       "probability": 100.0,
       "patternScore": 57.92,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 0",
       "pro": false
@@ -242,8 +242,8 @@
     "date": "29.11.2026 19:00",
     "matchCode": "4481605",
     "odds": 2.03,
-    "patternScore": 66.78,
-    "patternText": "193.297/289.449",
+    "patternScore": 66.79,
+    "patternText": "193.425/289.601",
     "aiScore": 52,
     "picks": 9
   },
@@ -255,8 +255,8 @@
       "date": "29.11.2026 19:00",
       "matchCode": "4481605",
       "odds": 2.03,
-      "patternScore": 66.78,
-      "patternText": "193.297/289.449",
+      "patternScore": 66.79,
+      "patternText": "193.425/289.601",
       "aiScore": 52,
       "picks": 9
     },
@@ -268,21 +268,9 @@
       "matchCode": "4582826",
       "odds": 1.87,
       "patternScore": 67.28,
-      "patternText": "285.504/424.380",
+      "patternText": "285.564/424.472",
       "aiScore": 52,
       "picks": 4
-    },
-    {
-      "home": "Aris",
-      "away": "Olympiakos",
-      "league": "YUN",
-      "date": "29.11.2026 17:00",
-      "matchCode": "4540176",
-      "odds": 1.76,
-      "patternScore": 67.85,
-      "patternText": "261.086/384.805",
-      "aiScore": 52,
-      "picks": 2
     },
     {
       "home": "Union St.G",
@@ -291,25 +279,44 @@
       "date": "29.11.2026 18:15",
       "matchCode": "4480788",
       "odds": 1.59,
-      "patternScore": 67.63,
-      "patternText": "217.401/321.452",
+      "patternScore": 67.64,
+      "patternText": "217.537/321.616",
       "aiScore": 55,
       "picks": 1
     },
     {
-      "home": "Hajduk Split",
-      "away": "Rudes",
-      "league": "HIR",
+      "home": "FC Spartak Trnava",
+      "away": "AS Trencin",
+      "league": "SLVK",
       "date": "29.11.2026 17:00",
-      "matchCode": "4474329",
-      "odds": 1.45,
-      "patternScore": 68.08,
-      "patternText": "170.973/251.139",
-      "aiScore": 56,
+      "matchCode": "4484238",
+      "odds": 1.44,
+      "patternScore": 67.61,
+      "patternText": "259.997/384.545",
+      "aiScore": 57,
       "picks": 1
+    },
+    {
+      "home": "Olympique Lyonnais",
+      "away": "AS Monaco",
+      "league": "FR1",
+      "date": "29.11.2026 19:45",
+      "matchCode": "4476608",
+      "odds": 1.41,
+      "patternScore": 68.33,
+      "patternText": "170.588/249.640",
+      "aiScore": 58,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Como 1907",
+      "away": "Juventus",
+      "league": "İTA",
+      "at": "29.11.2026 15:38",
+      "count": 4
+    },
     {
       "home": "Coritiba FBC",
       "away": "CR Flamengo",
@@ -365,13 +372,6 @@
       "league": "İS2",
       "at": "29.11.2026 15:03",
       "count": 2
-    },
-    {
-      "home": "Como 1907",
-      "away": "Juventus",
-      "league": "İTA",
-      "at": "29.11.2026 15:01",
-      "count": 4
     },
     {
       "home": "Olympique Lyonnais",
