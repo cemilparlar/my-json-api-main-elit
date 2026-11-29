@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 18:52",
+  "updatedAt": "29.11.2026 19:01",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 818,
-      "lost": 423,
-      "total": 1241,
+      "won": 801,
+      "lost": 414,
+      "total": 1215,
       "rate": 65.9
     },
     "totalAnalyses": 942631,
     "leagues": 275,
     "pro": {
-      "won": 1714,
-      "lost": 681,
-      "total": 2395,
-      "rate": 71.6
+      "won": 1702,
+      "lost": 679,
+      "total": 2381,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2803,
-      "lost": 1170,
-      "total": 3973,
-      "rate": 70.6
+      "won": 2789,
+      "lost": 1166,
+      "total": 3955,
+      "rate": 70.5
     },
     "coupons": {
-      "won": 6,
+      "won": 7,
       "lost": 5,
-      "total": 11,
-      "rate": 54.5
+      "total": 12,
+      "rate": 58.3
     },
-    "analyses24h": 1793,
-    "analyses30d": 18026
+    "analyses24h": 1764,
+    "analyses30d": 18007
   },
   "recentWins": [
     {
@@ -123,6 +123,35 @@
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.5,
+      "winChance": 53.25,
+      "completedAt": "29.11.2026 19:01",
+      "legs": [
+        {
+          "home": "FC Orenburg",
+          "away": "Fk Rodina Moskv",
+          "prediction": "Over 1.5 Goals",
+          "odds": 1.14,
+          "finalScore": "1 - 2"
+        },
+        {
+          "home": "Sokol Kleczew",
+          "away": "Zawisza Bydgosz",
+          "prediction": "Under 4.5 Goals",
+          "odds": 1.1,
+          "finalScore": null
+        },
+        {
+          "home": "Udinese",
+          "away": "ACF Fiorentina",
+          "prediction": "Under 3.5 Goals",
+          "odds": 1.2,
+          "finalScore": "1 - 0"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.53,
@@ -206,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 12:53",
-      "home": "Modena FC",
-      "away": "Calcio Padova"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 13:14",
       "home": "AJ Auxerre",
       "away": "Marseille"
@@ -230,47 +253,41 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 12:53",
-      "home": "Degerfors IF",
-      "away": "Orgryte IS"
+      "at": "29.11.2026 13:16",
+      "home": "Halmstads BK",
+      "away": "Mjallby AIF"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 13:18",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur"
     }
   ],
   "today": {
-    "home": "SC Corinthians",
-    "away": "Gremio FBPA",
-    "league": "BR1",
-    "date": "29.11.2026 21:30",
-    "matchCode": "4423392",
-    "odds": 1.47,
-    "patternScore": 67.12,
-    "patternText": "131.578/196.027",
-    "aiScore": 58,
+    "home": "Como 1907",
+    "away": "Juventus",
+    "league": "İTA",
+    "date": "29.11.2026 19:45",
+    "matchCode": "4475163",
+    "odds": 1.33,
+    "patternScore": 68.04,
+    "patternText": "196.554/288.900",
+    "aiScore": 61,
     "picks": 3
   },
   "todayList": [
-    {
-      "home": "SC Corinthians",
-      "away": "Gremio FBPA",
-      "league": "BR1",
-      "date": "29.11.2026 21:30",
-      "matchCode": "4423392",
-      "odds": 1.47,
-      "patternScore": 67.12,
-      "patternText": "131.578/196.027",
-      "aiScore": 58,
-      "picks": 3
-    },
     {
       "home": "Como 1907",
       "away": "Juventus",
       "league": "İTA",
       "date": "29.11.2026 19:45",
       "matchCode": "4475163",
-      "odds": 1.32,
-      "patternScore": 67.4,
-      "patternText": "303.703/450.622",
-      "aiScore": 60,
-      "picks": 7
+      "odds": 1.33,
+      "patternScore": 68.04,
+      "patternText": "196.554/288.900",
+      "aiScore": 61,
+      "picks": 3
     },
     {
       "home": "FC Porto",
@@ -280,7 +297,7 @@
       "matchCode": "4517060",
       "odds": 1.31,
       "patternScore": 67.67,
-      "patternText": "177.759/262.668",
+      "patternText": "177.785/262.730",
       "aiScore": 69,
       "picks": 4
     },
@@ -292,7 +309,7 @@
       "matchCode": "4436027",
       "odds": 1.27,
       "patternScore": 68.33,
-      "patternText": "194.887/285.229",
+      "patternText": "194.899/285.249",
       "aiScore": 66,
       "picks": 2
     },
@@ -304,9 +321,21 @@
       "matchCode": "4582797",
       "odds": 1.27,
       "patternScore": 68.14,
-      "patternText": "177.144/259.981",
+      "patternText": "177.174/260.023",
       "aiScore": 63,
       "picks": 2
+    },
+    {
+      "home": "Olympique Lyonnais",
+      "away": "AS Monaco",
+      "league": "FR1",
+      "date": "29.11.2026 19:45",
+      "matchCode": "4476608",
+      "odds": 1.27,
+      "patternScore": 68.58,
+      "patternText": "198.279/289.121",
+      "aiScore": 67,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
