@@ -3,17 +3,17 @@
   "stats7": {
     "multi": {
       "won": 6,
-      "lost": 4
+      "lost": 5
     },
     "cyz_3": {
       "won": 6,
-      "lost": 4
+      "lost": 5
     }
   },
   "stats30": {
     "multi": {
       "won": 105,
-      "lost": 101
+      "lost": 102
     },
     "c70_2": {
       "won": 10,
@@ -41,11 +41,11 @@
     },
     "cyz_3": {
       "won": 16,
-      "lost": 20
+      "lost": 21
     }
   },
-  "updatedAt": "29.11.2026 16:12",
-  "updatedAtUtc": "2026-11-29T16:12:00Z",
+  "updatedAt": "29.11.2026 16:39",
+  "updatedAtUtc": "2026-11-29T16:39:00Z",
   "upcoming": [
     {
       "id": "20261129-12-1",
@@ -133,95 +133,6 @@
           "finalScore": "1 - 0",
           "status": "won",
           "aiScore": 81
-        }
-      ]
-    },
-    {
-      "id": "20261129-15-1",
-      "createdAt": "29.11.2026 12:04",
-      "createdAtUtc": "2026-11-29T12:04:00Z",
-      "size": 3,
-      "mbs": 1,
-      "totalOdds": 1.51,
-      "winChance": 53.48,
-      "firstKickoff": "29.11.2026 13:30",
-      "lastKickoff": "29.11.2026 15:00",
-      "status": "live",
-      "completedAt": null,
-      "kind": "cyz_3",
-      "group": "multi",
-      "formula": "3",
-      "multiScore": 90,
-      "effectiveOdds": 1.51,
-      "legs": [
-        {
-          "matchCode": "4496535",
-          "nesine": null,
-          "date": "29.11.2026 13:30",
-          "kickoffUtc": "2026-11-29T13:30:00Z",
-          "league": "AVU",
-          "home": "SK Sturm Graz",
-          "away": "WSG Tirol Wattens",
-          "league_tr": "AVU",
-          "home_tr": "Sturm Graz",
-          "away_tr": "Wattens",
-          "prediction": "1st Half Over 0.5",
-          "prediction_tr": "1. Yarı 0,5 Alt/Üst Üst",
-          "odds": 1.14,
-          "probability": 100.0,
-          "patternScore": 63.17,
-          "patternText": "215.283/340.797",
-          "mbs": 1,
-          "firstHalf": "0 - 2",
-          "finalScore": "1 - 2",
-          "status": "won",
-          "aiScore": 90
-        },
-        {
-          "matchCode": "4483807",
-          "nesine": null,
-          "date": "29.11.2026 14:00",
-          "kickoffUtc": "2026-11-29T14:00:00Z",
-          "league": "SLVN",
-          "home": "NK Brinje Grosuplje",
-          "away": "NK Olimpija Ljubljana",
-          "league_tr": "SLVN",
-          "home_tr": "Nk Brinje Gros",
-          "away_tr": "Olimpija Ljubli",
-          "prediction": "Over 1.5 Goals",
-          "prediction_tr": "1,5 Alt/Üst Üst",
-          "odds": 1.15,
-          "probability": 83.54,
-          "patternScore": 69.86,
-          "patternText": "198.161/283.664",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 89
-        },
-        {
-          "matchCode": "4474531",
-          "nesine": null,
-          "date": "29.11.2026 15:00",
-          "kickoffUtc": "2026-11-29T15:00:00Z",
-          "league": "DAN",
-          "home": "FC Copenhagen",
-          "away": "FC Midtjylland",
-          "league_tr": "DAN",
-          "home_tr": "Kopenhag",
-          "away_tr": "Midtjylland",
-          "prediction": "Handicap (1:0) 1",
-          "prediction_tr": "Handikaplı Maç Sonucu (1:0) 1",
-          "odds": 1.15,
-          "probability": 73.91304347826086,
-          "patternScore": 0.0,
-          "patternText": null,
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 95
         }
       ]
     },
@@ -316,6 +227,95 @@
     }
   ],
   "completed": [
+    {
+      "id": "20261129-15-1",
+      "createdAt": "29.11.2026 12:04",
+      "createdAtUtc": "2026-11-29T12:04:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.51,
+      "winChance": 53.48,
+      "firstKickoff": "29.11.2026 13:30",
+      "lastKickoff": "29.11.2026 15:00",
+      "status": "lost",
+      "completedAt": "29.11.2026 16:39",
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 90,
+      "effectiveOdds": 1.51,
+      "legs": [
+        {
+          "matchCode": "4496535",
+          "nesine": null,
+          "date": "29.11.2026 13:30",
+          "kickoffUtc": "2026-11-29T13:30:00Z",
+          "league": "AVU",
+          "home": "SK Sturm Graz",
+          "away": "WSG Tirol Wattens",
+          "league_tr": "AVU",
+          "home_tr": "Sturm Graz",
+          "away_tr": "Wattens",
+          "prediction": "1st Half Over 0.5",
+          "prediction_tr": "1. Yarı 0,5 Alt/Üst Üst",
+          "odds": 1.14,
+          "probability": 100.0,
+          "patternScore": 63.17,
+          "patternText": "215.283/340.797",
+          "mbs": 1,
+          "firstHalf": "0 - 2",
+          "finalScore": "1 - 2",
+          "status": "won",
+          "aiScore": 90
+        },
+        {
+          "matchCode": "4483807",
+          "nesine": null,
+          "date": "29.11.2026 14:00",
+          "kickoffUtc": "2026-11-29T14:00:00Z",
+          "league": "SLVN",
+          "home": "NK Brinje Grosuplje",
+          "away": "NK Olimpija Ljubljana",
+          "league_tr": "SLVN",
+          "home_tr": "Nk Brinje Gros",
+          "away_tr": "Olimpija Ljubli",
+          "prediction": "Over 1.5 Goals",
+          "prediction_tr": "1,5 Alt/Üst Üst",
+          "odds": 1.15,
+          "probability": 83.54,
+          "patternScore": 69.86,
+          "patternText": "198.161/283.664",
+          "mbs": 1,
+          "firstHalf": "0 - 0",
+          "finalScore": "0 - 1",
+          "status": "lost",
+          "aiScore": 89
+        },
+        {
+          "matchCode": "4474531",
+          "nesine": null,
+          "date": "29.11.2026 15:00",
+          "kickoffUtc": "2026-11-29T15:00:00Z",
+          "league": "DAN",
+          "home": "FC Copenhagen",
+          "away": "FC Midtjylland",
+          "league_tr": "DAN",
+          "home_tr": "Kopenhag",
+          "away_tr": "Midtjylland",
+          "prediction": "Handicap (1:0) 1",
+          "prediction_tr": "Handikaplı Maç Sonucu (1:0) 1",
+          "odds": 1.15,
+          "probability": 73.91304347826086,
+          "patternScore": 0.0,
+          "patternText": null,
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "live",
+          "aiScore": 95
+        }
+      ]
+    },
     {
       "id": "20261129-05-1",
       "createdAt": "29.11.2026 02:01",
