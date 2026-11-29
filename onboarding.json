@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 04:00",
+  "updatedAt": "29.11.2026 04:10",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1109,
+      "won": 1101,
       "lost": 553,
-      "total": 1662,
-      "rate": 66.7
+      "total": 1654,
+      "rate": 66.6
     },
-    "totalAnalyses": 939688,
+    "totalAnalyses": 939694,
     "leagues": 277,
     "pro": {
-      "won": 1696,
-      "lost": 659,
-      "total": 2355,
+      "won": 1691,
+      "lost": 656,
+      "total": 2347,
       "rate": 72.0
     },
     "insights": {
-      "won": 2814,
-      "lost": 1162,
-      "total": 3976,
+      "won": 2805,
+      "lost": 1155,
+      "total": 3960,
       "rate": 70.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 50.0
     },
-    "analyses24h": 3020,
-    "analyses30d": 17836
+    "analyses24h": 3017,
+    "analyses30d": 17833
   },
   "recentWins": [
     {
@@ -194,21 +194,9 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 22:00",
-      "home": "Velez Sarsfiel",
-      "away": "Independiente del Valle"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 00:16",
       "home": "AD San Carlos",
       "away": "LD Alajuelense"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 22:00",
-      "home": "UPNFM",
-      "away": "Real Sociedad de Tocoa"
     },
     {
       "type": "updated",
@@ -233,6 +221,18 @@
       "at": "28.11.2026 22:17",
       "home": "Vanraure Hachinohe",
       "away": "Fujieda MYFC"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 02:29",
+      "home": "Kagoshima United",
+      "away": "Kamatamare Sanuki"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 23:19",
+      "home": "Fukushima Unit",
+      "away": "Gainare Tottori"
     }
   ],
   "today": {
@@ -273,18 +273,6 @@
       "picks": 2
     },
     {
-      "home": "Yokohama F. Marinos",
-      "away": "FC Tokyo",
-      "league": "JAP",
-      "date": "29.11.2026 05:00",
-      "matchCode": "4487289",
-      "odds": 1.47,
-      "patternScore": 67.82,
-      "patternText": "247.407/364.803",
-      "aiScore": 54,
-      "picks": 5
-    },
-    {
       "home": "Jeonnam Dragon",
       "away": "Suwon Samsung Bluewings",
       "league": "GKOR2",
@@ -297,16 +285,28 @@
       "picks": 4
     },
     {
-      "home": "Gyeongnam",
-      "away": "Seoul E-Land FC",
+      "home": "Yokohama F. Marinos",
+      "away": "FC Tokyo",
+      "league": "JAP",
+      "date": "29.11.2026 05:00",
+      "matchCode": "4487289",
+      "odds": 1.36,
+      "patternScore": 67.31,
+      "patternText": "278.295/413.468",
+      "aiScore": 62,
+      "picks": 3
+    },
+    {
+      "home": "Suwon FC",
+      "away": "Cheongju Fc",
       "league": "GKOR2",
       "date": "29.11.2026 05:00",
-      "matchCode": "4442896",
-      "odds": 1.34,
-      "patternScore": 68.27,
-      "patternText": "250.213/366.530",
+      "matchCode": "4442898",
+      "odds": 1.33,
+      "patternScore": 68.45,
+      "patternText": "236.991/346.202",
       "aiScore": 59,
-      "picks": 3
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
