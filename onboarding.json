@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 21:28",
+  "updatedAt": "29.11.2026 21:36",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 846,
-      "lost": 439,
-      "total": 1285,
+      "won": 840,
+      "lost": 437,
+      "total": 1277,
       "rate": 65.8
     },
-    "totalAnalyses": 942776,
+    "totalAnalyses": 942793,
     "leagues": 273,
     "pro": {
-      "won": 1747,
-      "lost": 704,
-      "total": 2451,
+      "won": 1745,
+      "lost": 701,
+      "total": 2446,
       "rate": 71.3
     },
     "insights": {
-      "won": 2877,
-      "lost": 1214,
-      "total": 4091,
-      "rate": 70.3
+      "won": 2875,
+      "lost": 1211,
+      "total": 4086,
+      "rate": 70.4
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1659,
-    "analyses30d": 18010
+    "analyses24h": 1648,
+    "analyses30d": 18009
   },
   "recentWins": [
     {
@@ -229,30 +229,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 15:31",
-      "home": "Toulouse FC",
-      "away": "Stade Rennais"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 15:32",
-      "home": "Arsenal",
-      "away": "Manchester City"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 15:35",
-      "home": "Aris",
-      "away": "Olympiakos"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 15:35",
-      "home": "Celta de Vigo",
-      "away": "Villarreal CF"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 16:17",
       "home": "Egnatia",
       "away": "Af Elbasani"
@@ -262,6 +238,30 @@
       "at": "29.11.2026 17:13",
       "home": "Rapid Bucharest",
       "away": "FC Botosani"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 17:12",
+      "home": "Gil Vicente FC",
+      "away": "Estoril Praia"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 17:53",
+      "home": "Borussia Dortmund",
+      "away": "Bayer Leverkusen"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 16:18",
+      "home": "SS Arezzo",
+      "away": "AC Pisa"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 17:16",
+      "home": "Aek",
+      "away": "Paok"
     }
   ],
   "today": {
@@ -270,11 +270,11 @@
     "league": "MEK",
     "date": "30.11.2026 03:00",
     "matchCode": "4582343",
-    "odds": 3.03,
-    "patternScore": 67.22,
-    "patternText": "182.928/272.116",
-    "aiScore": 51,
-    "picks": 5
+    "odds": 1.47,
+    "patternScore": 67.71,
+    "patternText": "182.846/270.026",
+    "aiScore": 54,
+    "picks": 6
   },
   "todayList": [
     {
@@ -283,11 +283,11 @@
       "league": "MEK",
       "date": "30.11.2026 03:00",
       "matchCode": "4582343",
-      "odds": 3.03,
-      "patternScore": 67.22,
-      "patternText": "182.928/272.116",
-      "aiScore": 51,
-      "picks": 5
+      "odds": 1.47,
+      "patternScore": 67.71,
+      "patternText": "182.846/270.026",
+      "aiScore": 54,
+      "picks": 6
     },
     {
       "home": "Club Deportivo Guadalajara",
@@ -295,11 +295,23 @@
       "league": "MEK",
       "date": "30.11.2026 01:07",
       "matchCode": "4582342",
-      "odds": 1.47,
-      "patternScore": 68.46,
-      "patternText": "112.193/163.889",
-      "aiScore": 56,
+      "odds": 1.37,
+      "patternScore": 67.98,
+      "patternText": "188.726/277.612",
+      "aiScore": 59,
       "picks": 6
+    },
+    {
+      "home": "Blooming",
+      "away": "San Antonio Bulldogs",
+      "league": "BOLİ",
+      "date": "29.11.2026 23:30",
+      "matchCode": "4577033",
+      "odds": 1.31,
+      "patternScore": 68.45,
+      "patternText": "177.327/259.078",
+      "aiScore": 61,
+      "picks": 1
     },
     {
       "home": "Atletico Mineiro",
@@ -309,7 +321,7 @@
       "matchCode": "4423394",
       "odds": 1.24,
       "patternScore": 68.78,
-      "patternText": "224.781/326.824",
+      "patternText": "224.785/326.828",
       "aiScore": 73,
       "picks": 4
     },
@@ -321,21 +333,9 @@
       "matchCode": "4436025",
       "odds": 1.13,
       "patternScore": 70.51,
-      "patternText": "253.880/360.053",
+      "patternText": "253.886/360.059",
       "aiScore": 84,
       "picks": 1
-    },
-    {
-      "home": "Everton de Vina del Mar",
-      "away": "O'Higgins FC",
-      "league": "ŞİL",
-      "date": "29.11.2026 23:30",
-      "matchCode": "4436024",
-      "odds": 1.1,
-      "patternScore": 70.75,
-      "patternText": "253.187/357.855",
-      "aiScore": 93,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
