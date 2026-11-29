@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 00:04",
+  "updatedAt": "29.11.2026 00:13",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1070,
-      "lost": 544,
-      "total": 1614,
+      "won": 1076,
+      "lost": 546,
+      "total": 1622,
       "rate": 66.3
     },
-    "totalAnalyses": 939471,
+    "totalAnalyses": 939491,
     "leagues": 277,
     "pro": {
-      "won": 1682,
+      "won": 1686,
       "lost": 651,
-      "total": 2333,
+      "total": 2337,
       "rate": 72.1
     },
     "insights": {
-      "won": 2791,
-      "lost": 1153,
-      "total": 3944,
+      "won": 2796,
+      "lost": 1154,
+      "total": 3950,
       "rate": 70.8
     },
     "coupons": {
@@ -212,12 +212,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 18:05",
-      "home": "Vitoria Guimaraes",
-      "away": "CF Estrela da Amadora"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 20:06",
       "home": "Antigua Guatem",
       "away": "Mixco"
@@ -233,6 +227,12 @@
       "at": "28.11.2026 20:26",
       "home": "Suchitepequez",
       "away": "CSD Municipal"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 20:26",
+      "home": "Coquimbo Unido",
+      "away": "Deportes Limache"
     }
   ],
   "today": {
@@ -273,6 +273,18 @@
       "picks": 3
     },
     {
+      "home": "Jeonnam Dragon",
+      "away": "Suwon Samsung Bluewings",
+      "league": "GKOR2",
+      "date": "29.11.2026 05:00",
+      "matchCode": "4442897",
+      "odds": 1.43,
+      "patternScore": 68.26,
+      "patternText": "256.000/375.052",
+      "aiScore": 56,
+      "picks": 4
+    },
+    {
       "home": "Gyeongnam",
       "away": "Seoul E-Land FC",
       "league": "GKOR2",
@@ -294,18 +306,6 @@
       "patternScore": 68.62,
       "patternText": "236.929/345.288",
       "aiScore": 59,
-      "picks": 2
-    },
-    {
-      "home": "Mito HollyHock",
-      "away": "V-Varen Nagasaki",
-      "league": "JAP",
-      "date": "29.11.2026 05:00",
-      "matchCode": "4487285",
-      "odds": 1.28,
-      "patternScore": 68.58,
-      "patternText": "268.162/391.045",
-      "aiScore": 60,
       "picks": 2
     }
   ],
