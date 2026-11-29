@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 21:11",
+  "updatedAt": "29.11.2026 21:19",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 841,
-      "lost": 440,
-      "total": 1281,
-      "rate": 65.7
+      "won": 843,
+      "lost": 439,
+      "total": 1282,
+      "rate": 65.8
     },
     "totalAnalyses": 942771,
     "leagues": 273,
@@ -36,9 +36,9 @@
       "rate": 71.3
     },
     "insights": {
-      "won": 2874,
+      "won": 2875,
       "lost": 1214,
-      "total": 4088,
+      "total": 4089,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1662,
-    "analyses30d": 18012
+    "analyses24h": 1660,
+    "analyses30d": 18011
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 3.33,
       "probability": 100.0,
       "patternScore": 57.15,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "3 - 0",
       "finalScore": "4 - 0",
       "pro": false
@@ -265,40 +265,28 @@
     }
   ],
   "today": {
-    "home": "Boca Juniors",
-    "away": "Gimnasia La Plata",
-    "league": "ARJ",
-    "date": "29.11.2026 23:30",
-    "matchCode": "4582900",
-    "odds": 3.71,
-    "patternScore": 67.26,
-    "patternText": "189.391/281.579",
+    "home": "Cruz Azul",
+    "away": "Club Leon",
+    "league": "MEK",
+    "date": "30.11.2026 03:00",
+    "matchCode": "4582343",
+    "odds": 3.03,
+    "patternScore": 67.22,
+    "patternText": "182.928/272.116",
     "aiScore": 51,
-    "picks": 8
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "Boca Juniors",
-      "away": "Gimnasia La Plata",
-      "league": "ARJ",
-      "date": "29.11.2026 23:30",
-      "matchCode": "4582900",
-      "odds": 3.71,
-      "patternScore": 67.26,
-      "patternText": "189.391/281.579",
-      "aiScore": 51,
-      "picks": 8
-    },
     {
       "home": "Cruz Azul",
       "away": "Club Leon",
       "league": "MEK",
       "date": "30.11.2026 03:00",
       "matchCode": "4582343",
-      "odds": 1.54,
-      "patternScore": 67.26,
-      "patternText": "195.208/290.210",
-      "aiScore": 54,
+      "odds": 3.03,
+      "patternScore": 67.22,
+      "patternText": "182.928/272.116",
+      "aiScore": 51,
       "picks": 5
     },
     {
@@ -309,8 +297,8 @@
       "matchCode": "4582342",
       "odds": 1.47,
       "patternScore": 68.46,
-      "patternText": "112.169/163.855",
-      "aiScore": 57,
+      "patternText": "112.193/163.889",
+      "aiScore": 56,
       "picks": 6
     },
     {
@@ -321,7 +309,7 @@
       "matchCode": "4423394",
       "odds": 1.24,
       "patternScore": 68.78,
-      "patternText": "224.703/326.692",
+      "patternText": "224.781/326.824",
       "aiScore": 73,
       "picks": 4
     },
@@ -333,9 +321,21 @@
       "matchCode": "4436025",
       "odds": 1.13,
       "patternScore": 70.51,
-      "patternText": "253.848/359.995",
+      "patternText": "253.880/360.053",
       "aiScore": 84,
       "picks": 1
+    },
+    {
+      "home": "Everton de Vina del Mar",
+      "away": "O'Higgins FC",
+      "league": "ŞİL",
+      "date": "29.11.2026 23:30",
+      "matchCode": "4436024",
+      "odds": 1.1,
+      "patternScore": 70.75,
+      "patternText": "253.187/357.855",
+      "aiScore": 93,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
