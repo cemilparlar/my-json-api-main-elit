@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 16:39",
+  "updatedAt": "29.11.2026 16:50",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 785,
-      "lost": 379,
+      "won": 786,
+      "lost": 378,
       "total": 1164,
-      "rate": 67.4
+      "rate": 67.5
     },
-    "totalAnalyses": 942419,
+    "totalAnalyses": 942480,
     "leagues": 278,
     "pro": {
-      "won": 1646,
+      "won": 1647,
       "lost": 654,
-      "total": 2300,
+      "total": 2301,
       "rate": 71.6
     },
     "insights": {
-      "won": 2703,
+      "won": 2704,
       "lost": 1129,
-      "total": 3832,
+      "total": 3833,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 54.5
     },
-    "analyses24h": 2002,
-    "analyses30d": 18042
+    "analyses24h": 1997,
+    "analyses30d": 18038
   },
   "recentWins": [
     {
@@ -236,30 +236,18 @@
     }
   ],
   "today": {
-    "home": "NEC Nijmegen",
-    "away": "FC Twente",
-    "league": "HOL",
-    "date": "29.11.2026 19:00",
-    "matchCode": "4481605",
-    "odds": 2.03,
-    "patternScore": 66.8,
-    "patternText": "194.023/290.439",
+    "home": "MC Oran",
+    "away": "Ol. Safi",
+    "league": "FAS2",
+    "date": "29.11.2026 18:00",
+    "matchCode": "4582826",
+    "odds": 1.87,
+    "patternScore": 67.28,
+    "patternText": "286.242/425.422",
     "aiScore": 52,
-    "picks": 9
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "NEC Nijmegen",
-      "away": "FC Twente",
-      "league": "HOL",
-      "date": "29.11.2026 19:00",
-      "matchCode": "4481605",
-      "odds": 2.03,
-      "patternScore": 66.8,
-      "patternText": "194.023/290.439",
-      "aiScore": 52,
-      "picks": 9
-    },
     {
       "home": "MC Oran",
       "away": "Ol. Safi",
@@ -267,22 +255,34 @@
       "date": "29.11.2026 18:00",
       "matchCode": "4582826",
       "odds": 1.87,
-      "patternScore": 67.29,
-      "patternText": "286.162/425.298",
+      "patternScore": 67.28,
+      "patternText": "286.242/425.422",
       "aiScore": 52,
       "picks": 4
     },
     {
-      "home": "Union St.G",
-      "away": "KAA Gent",
-      "league": "BEL",
-      "date": "29.11.2026 18:15",
-      "matchCode": "4480788",
-      "odds": 1.59,
-      "patternScore": 67.65,
-      "patternText": "218.115/322.430",
-      "aiScore": 55,
-      "picks": 1
+      "home": "SC Corinthians",
+      "away": "Gremio FBPA",
+      "league": "BR1",
+      "date": "29.11.2026 21:30",
+      "matchCode": "4423392",
+      "odds": 1.47,
+      "patternScore": 67.12,
+      "patternText": "131.450/195.833",
+      "aiScore": 58,
+      "picks": 3
+    },
+    {
+      "home": "Egnatia",
+      "away": "Af Elbasani",
+      "league": "ARNV",
+      "date": "29.11.2026 17:30",
+      "matchCode": "4523691",
+      "odds": 1.45,
+      "patternScore": 68.62,
+      "patternText": "271.571/395.776",
+      "aiScore": 58,
+      "picks": 2
     },
     {
       "home": "Olympique Lyonnais",
@@ -292,7 +292,7 @@
       "matchCode": "4476608",
       "odds": 1.41,
       "patternScore": 68.34,
-      "patternText": "171.012/250.228",
+      "patternText": "171.096/250.348",
       "aiScore": 58,
       "picks": 4
     },
@@ -304,7 +304,7 @@
       "matchCode": "4423397",
       "odds": 1.4,
       "patternScore": 67.75,
-      "patternText": "182.405/269.250",
+      "patternText": "182.481/269.362",
       "aiScore": 63,
       "picks": 3
     }
