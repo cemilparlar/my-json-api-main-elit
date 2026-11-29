@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 02:21",
+  "updatedAt": "29.11.2026 02:32",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1632,
       "rate": 66.6
     },
-    "totalAnalyses": 939603,
+    "totalAnalyses": 939634,
     "leagues": 277,
     "pro": {
       "won": 1688,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 50.0
     },
-    "analyses24h": 3021,
-    "analyses30d": 17825
+    "analyses24h": 3027,
+    "analyses30d": 17831
   },
   "recentWins": [
     {
@@ -194,24 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 20:26",
-      "home": "Deportivo San",
-      "away": "Deportivo Guastatoya"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 20:26",
-      "home": "Suchitepequez",
-      "away": "CSD Municipal"
-    },
-    {
-      "type": "updated",
-      "at": "28.11.2026 20:26",
-      "home": "Coquimbo Unido",
-      "away": "Deportes Limache"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 20:45",
       "home": "Philadelphia Union",
       "away": "New England Revolution"
@@ -224,30 +206,60 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 21:59",
-      "home": "Fortaleza Ce",
-      "away": "Criciuma"
-    },
-    {
-      "type": "updated",
       "at": "28.11.2026 21:43",
       "home": "Botafogo de Futebol e Regatas",
       "away": "EC Bahia"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 00:16",
+      "home": "AD San Carlos",
+      "away": "LD Alajuelense"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 01:10",
+      "home": "Ca La Paz",
+      "away": "Monarcas Morelia"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 02:29",
+      "home": "Club America",
+      "away": "CF Monterrey"
+    },
+    {
+      "type": "updated",
+      "at": "28.11.2026 21:44",
+      "home": "Portland Timbers",
+      "away": "FC Dallas"
     }
   ],
   "today": {
-    "home": "FC Machida Zelvia",
-    "away": "Tokyo Verdy",
+    "home": "Nagoya Grampus",
+    "away": "Avispa Fukuoka",
     "league": "JAP",
-    "date": "29.11.2026 07:00",
-    "matchCode": "4487287",
-    "odds": 1.49,
-    "patternScore": 67.87,
-    "patternText": "182.983/269.613",
-    "aiScore": 57,
-    "picks": 2
+    "date": "29.11.2026 06:00",
+    "matchCode": "4487291",
+    "odds": 1.98,
+    "patternScore": 67.58,
+    "patternText": "234.429/346.889",
+    "aiScore": 51,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Nagoya Grampus",
+      "away": "Avispa Fukuoka",
+      "league": "JAP",
+      "date": "29.11.2026 06:00",
+      "matchCode": "4487291",
+      "odds": 1.98,
+      "patternScore": 67.58,
+      "patternText": "234.429/346.889",
+      "aiScore": 51,
+      "picks": 4
+    },
     {
       "home": "FC Machida Zelvia",
       "away": "Tokyo Verdy",
@@ -256,21 +268,9 @@
       "matchCode": "4487287",
       "odds": 1.49,
       "patternScore": 67.87,
-      "patternText": "182.983/269.613",
+      "patternText": "183.025/269.671",
       "aiScore": 57,
       "picks": 2
-    },
-    {
-      "home": "Birkenhead Uni",
-      "away": "Miramar",
-      "league": "YZLBÖL",
-      "date": "29.11.2026 03:00",
-      "matchCode": "4566902",
-      "odds": 1.45,
-      "patternScore": 68.07,
-      "patternText": "102.276/150.260",
-      "aiScore": 59,
-      "picks": 1
     },
     {
       "home": "Jeonnam Dragon",
@@ -280,7 +280,7 @@
       "matchCode": "4442897",
       "odds": 1.43,
       "patternScore": 68.26,
-      "patternText": "256.096/375.172",
+      "patternText": "256.158/375.250",
       "aiScore": 56,
       "picks": 4
     },
@@ -292,7 +292,7 @@
       "matchCode": "4442896",
       "odds": 1.34,
       "patternScore": 68.27,
-      "patternText": "250.055/366.290",
+      "patternText": "250.125/366.376",
       "aiScore": 59,
       "picks": 3
     },
@@ -304,7 +304,7 @@
       "matchCode": "4442898",
       "odds": 1.34,
       "patternScore": 68.62,
-      "patternText": "237.025/345.404",
+      "patternText": "237.079/345.482",
       "aiScore": 60,
       "picks": 2
     }
