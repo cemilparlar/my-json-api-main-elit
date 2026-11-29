@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 10:52",
+  "updatedAt": "29.11.2026 11:12",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1113,
-      "lost": 578,
-      "total": 1691,
-      "rate": 65.8
+      "won": 1099,
+      "lost": 563,
+      "total": 1662,
+      "rate": 66.1
     },
-    "totalAnalyses": 941014,
+    "totalAnalyses": 941077,
     "leagues": 277,
     "pro": {
-      "won": 1730,
-      "lost": 671,
-      "total": 2401,
-      "rate": 72.1
+      "won": 1687,
+      "lost": 661,
+      "total": 2348,
+      "rate": 71.8
     },
     "insights": {
-      "won": 2858,
-      "lost": 1181,
-      "total": 4039,
-      "rate": 70.8
+      "won": 2793,
+      "lost": 1156,
+      "total": 3949,
+      "rate": 70.7
     },
     "coupons": {
       "won": 7,
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 46.7
     },
-    "analyses24h": 3006,
-    "analyses30d": 17953
+    "analyses24h": 3000,
+    "analyses30d": 17978
   },
   "recentWins": [
     {
@@ -206,24 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 04:57",
-      "home": "Iwaki FC",
-      "away": "Consadole Sapporo"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 04:56",
-      "home": "Nagoya Grampus",
-      "away": "Avispa Fukuoka"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 04:57",
-      "home": "Kawasaki Frontale",
-      "away": "Gamba Osaka"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 05:13",
       "home": "FC Machida Zelvia",
       "away": "Tokyo Verdy"
@@ -233,6 +215,24 @@
       "at": "29.11.2026 05:14",
       "home": "Slavia Praha I",
       "away": "Arsenal Ceska L"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 07:47",
+      "home": "Wspg Wels",
+      "away": "Floridsdorfer AC"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 07:47",
+      "home": "FC Orenburg",
+      "away": "Fk Rodina Moskv"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 09:10",
+      "home": "Slavia Mozyr",
+      "away": "Dinamo Brest"
     }
   ],
   "today": {
@@ -311,6 +311,41 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "FC Magdeburg",
+      "away": "Energie Cottbus",
+      "league": "AL2",
+      "at": "29.11.2026 11:10",
+      "count": 11
+    },
+    {
+      "home": "Eintracht Braunschweig",
+      "away": "VfL Wolfsburg",
+      "league": "AL2",
+      "at": "29.11.2026 11:08",
+      "count": 19
+    },
+    {
+      "home": "Swansea",
+      "away": "Cardiff City",
+      "league": "İNCL",
+      "at": "29.11.2026 11:04",
+      "count": 10
+    },
+    {
+      "home": "Everton",
+      "away": "Liverpool",
+      "league": "İNP",
+      "at": "29.11.2026 11:02",
+      "count": 8
+    },
+    {
+      "home": "Udinese",
+      "away": "ACF Fiorentina",
+      "league": "İTA",
+      "at": "29.11.2026 10:59",
+      "count": 11
+    },
+    {
       "home": "Royal Antwerp",
       "away": "RSC Anderlecht",
       "league": "BEL",
@@ -343,41 +378,6 @@
       "away": "Newcastle United",
       "league": "İNP",
       "at": "29.11.2026 10:14",
-      "count": 6
-    },
-    {
-      "home": "Fulham",
-      "away": "AFC Bournemouth",
-      "league": "İNP",
-      "at": "29.11.2026 10:13",
-      "count": 6
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "29.11.2026 10:13",
-      "count": 6
-    },
-    {
-      "home": "US Sassuolo",
-      "away": "SSC Napoli",
-      "league": "İTA",
-      "at": "29.11.2026 10:12",
-      "count": 9
-    },
-    {
-      "home": "Modena FC",
-      "away": "Calcio Padova",
-      "league": "İTB",
-      "at": "29.11.2026 10:10",
-      "count": 5
-    },
-    {
-      "home": "AJ Auxerre",
-      "away": "Marseille",
-      "league": "FR1",
-      "at": "29.11.2026 10:09",
       "count": 6
     }
   ],
