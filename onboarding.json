@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 07:25",
+  "updatedAt": "29.11.2026 07:35",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1147,
-      "lost": 583,
-      "total": 1730,
-      "rate": 66.3
+      "won": 1138,
+      "lost": 582,
+      "total": 1720,
+      "rate": 66.2
     },
-    "totalAnalyses": 940246,
+    "totalAnalyses": 940312,
     "leagues": 277,
     "pro": {
-      "won": 1729,
+      "won": 1724,
       "lost": 674,
-      "total": 2403,
-      "rate": 72.0
+      "total": 2398,
+      "rate": 71.9
     },
     "insights": {
-      "won": 2856,
-      "lost": 1181,
-      "total": 4037,
+      "won": 2849,
+      "lost": 1180,
+      "total": 4029,
       "rate": 70.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 46.7
     },
-    "analyses24h": 3084,
-    "analyses30d": 17940
+    "analyses24h": 3088,
+    "analyses30d": 17955
   },
   "recentWins": [
     {
@@ -206,15 +206,15 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 04:19",
-      "home": "Asan Mugunghwa",
-      "away": "Busan Ipark"
+      "at": "29.11.2026 03:24",
+      "home": "Tochigi SC",
+      "away": "SC Sagamihara"
     },
     {
       "type": "updated",
-      "at": "29.11.2026 04:23",
-      "home": "Cheonan City F",
-      "away": "Daegu FC"
+      "at": "29.11.2026 04:19",
+      "home": "Asan Mugunghwa",
+      "away": "Busan Ipark"
     },
     {
       "type": "updated",
@@ -236,18 +236,42 @@
     }
   ],
   "today": {
-    "home": "Udinese",
-    "away": "ACF Fiorentina",
-    "league": "İTA",
-    "date": "29.11.2026 11:30",
-    "matchCode": "4475170",
-    "odds": 1.54,
-    "patternScore": 67.45,
-    "patternText": "174.547/258.774",
-    "aiScore": 54,
-    "picks": 4
+    "home": "SK Sturm Graz",
+    "away": "WSG Tirol Wattens",
+    "league": "AVU",
+    "date": "29.11.2026 13:30",
+    "matchCode": "4496535",
+    "odds": 3.61,
+    "patternScore": 67.28,
+    "patternText": "274.899/408.602",
+    "aiScore": 50,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "SK Sturm Graz",
+      "away": "WSG Tirol Wattens",
+      "league": "AVU",
+      "date": "29.11.2026 13:30",
+      "matchCode": "4496535",
+      "odds": 3.61,
+      "patternScore": 67.28,
+      "patternText": "274.899/408.602",
+      "aiScore": 50,
+      "picks": 6
+    },
+    {
+      "home": "Fredrikstad FK",
+      "away": "Aalesund",
+      "league": "NOR",
+      "date": "29.11.2026 13:30",
+      "matchCode": "4428370",
+      "odds": 1.94,
+      "patternScore": 67.48,
+      "patternText": "269.461/399.294",
+      "aiScore": 51,
+      "picks": 9
+    },
     {
       "home": "Udinese",
       "away": "ACF Fiorentina",
@@ -256,7 +280,7 @@
       "matchCode": "4475170",
       "odds": 1.54,
       "patternScore": 67.45,
-      "patternText": "174.547/258.774",
+      "patternText": "174.673/258.974",
       "aiScore": 54,
       "picks": 4
     },
@@ -268,45 +292,21 @@
       "matchCode": "4488893",
       "odds": 1.5,
       "patternScore": 66.8,
-      "patternText": "208.616/312.301",
+      "patternText": "208.758/312.519",
       "aiScore": 54,
       "picks": 6
     },
     {
-      "home": "ADO Den Haag",
-      "away": "FC Utrecht",
-      "league": "HOL",
-      "date": "29.11.2026 11:15",
-      "matchCode": "4481600",
+      "home": "Ravenna FC",
+      "away": "Sassari Torres",
+      "league": "İTC",
+      "date": "29.11.2026 13:30",
+      "matchCode": "4535593",
       "odds": 1.41,
-      "patternScore": 68.09,
-      "patternText": "294.902/433.105",
-      "aiScore": 56,
-      "picks": 3
-    },
-    {
-      "home": "Sogdiyona Jizz",
-      "away": "Navbahor Namang",
-      "league": "ÖZB",
-      "date": "29.11.2026 11:15",
-      "matchCode": "4447668",
-      "odds": 1.4,
-      "patternScore": 69.26,
-      "patternText": "285.522/412.234",
-      "aiScore": 59,
-      "picks": 2
-    },
-    {
-      "home": "Dep. Guadalaja",
-      "away": "Atletico Paso",
-      "league": "İS4",
-      "date": "29.11.2026 10:00",
-      "matchCode": "4495234",
-      "odds": 1.39,
-      "patternScore": 68.73,
-      "patternText": "421.228/612.836",
-      "aiScore": 56,
-      "picks": 2
+      "patternScore": 67.52,
+      "patternText": "283.283/419.537",
+      "aiScore": 57,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
