@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 05:53",
+  "updatedAt": "29.11.2026 06:02",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1088,
+      "won": 1086,
       "lost": 554,
-      "total": 1642,
-      "rate": 66.3
+      "total": 1640,
+      "rate": 66.2
     },
-    "totalAnalyses": 939913,
+    "totalAnalyses": 939955,
     "leagues": 277,
     "pro": {
-      "won": 1689,
+      "won": 1688,
       "lost": 657,
-      "total": 2346,
+      "total": 2345,
       "rate": 72.0
     },
     "insights": {
-      "won": 2800,
+      "won": 2798,
       "lost": 1154,
-      "total": 3954,
+      "total": 3952,
       "rate": 70.8
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 50.0
     },
     "analyses24h": 3023,
-    "analyses30d": 17871
+    "analyses30d": 17873
   },
   "recentWins": [
     {
@@ -218,12 +218,6 @@
     },
     {
       "type": "updated",
-      "at": "28.11.2026 23:55",
-      "home": "Jeonnam Dragon",
-      "away": "Suwon Samsung Bluewings"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 04:19",
       "home": "Asan Mugunghwa",
       "away": "Busan Ipark"
@@ -233,21 +227,39 @@
       "at": "29.11.2026 04:23",
       "home": "Cheonan City F",
       "away": "Daegu FC"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 04:25",
+      "home": "Jubilo Iwata",
+      "away": "Tochigi City FC"
     }
   ],
   "today": {
-    "home": "Incheon United",
-    "away": "Gangwon FC",
-    "league": "GKOR",
-    "date": "29.11.2026 07:30",
-    "matchCode": "4580559",
-    "odds": 2.07,
-    "patternScore": 67.63,
-    "patternText": "245.060/362.346",
-    "aiScore": 52,
-    "picks": 1
+    "home": "Swansea",
+    "away": "Cardiff City",
+    "league": "İNCL",
+    "date": "29.11.2026 12:00",
+    "matchCode": "4488893",
+    "odds": 2.41,
+    "patternScore": 66.67,
+    "patternText": "191.736/287.570",
+    "aiScore": 51,
+    "picks": 7
   },
   "todayList": [
+    {
+      "home": "Swansea",
+      "away": "Cardiff City",
+      "league": "İNCL",
+      "date": "29.11.2026 12:00",
+      "matchCode": "4488893",
+      "odds": 2.41,
+      "patternScore": 66.67,
+      "patternText": "191.736/287.570",
+      "aiScore": 51,
+      "picks": 7
+    },
     {
       "home": "Incheon United",
       "away": "Gangwon FC",
@@ -279,10 +291,10 @@
       "date": "29.11.2026 11:15",
       "matchCode": "4481600",
       "odds": 1.41,
-      "patternScore": 67.53,
-      "patternText": "271.266/401.691",
-      "aiScore": 57,
-      "picks": 4
+      "patternScore": 68.08,
+      "patternText": "294.756/432.925",
+      "aiScore": 56,
+      "picks": 3
     },
     {
       "home": "Dep. Guadalaja",
@@ -295,18 +307,6 @@
       "patternText": "420.990/612.552",
       "aiScore": 56,
       "picks": 2
-    },
-    {
-      "home": "Dos Hermanas 1",
-      "away": "Chiclana",
-      "league": "İSTL",
-      "date": "29.11.2026 11:00",
-      "matchCode": "4531046",
-      "odds": 1.36,
-      "patternScore": 67.69,
-      "patternText": "302.678/447.168",
-      "aiScore": 59,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
@@ -314,8 +314,8 @@
       "home": "Udinese",
       "away": "ACF Fiorentina",
       "league": "İTA",
-      "at": "29.11.2026 05:45",
-      "count": 4
+      "at": "29.11.2026 05:55",
+      "count": 7
     },
     {
       "home": "ADO Den Haag",
