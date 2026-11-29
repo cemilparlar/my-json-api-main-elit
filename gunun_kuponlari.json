@@ -2,11 +2,11 @@
   "version": 1,
   "stats7": {
     "multi": {
-      "won": 7,
+      "won": 6,
       "lost": 4
     },
     "cyz_3": {
-      "won": 7,
+      "won": 6,
       "lost": 4
     }
   },
@@ -44,8 +44,8 @@
       "lost": 20
     }
   },
-  "updatedAt": "29.11.2026 15:50",
-  "updatedAtUtc": "2026-11-29T15:50:00Z",
+  "updatedAt": "29.11.2026 16:01",
+  "updatedAtUtc": "2026-11-29T16:01:00Z",
   "upcoming": [
     {
       "id": "20261129-12-1",
@@ -222,6 +222,95 @@
           "finalScore": null,
           "status": "live",
           "aiScore": 95
+        }
+      ]
+    },
+    {
+      "id": "20261129-19-1",
+      "createdAt": "29.11.2026 16:01",
+      "createdAtUtc": "2026-11-29T16:01:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.51,
+      "winChance": 52.29,
+      "firstKickoff": "29.11.2026 16:40",
+      "lastKickoff": "29.11.2026 19:00",
+      "status": "upcoming",
+      "completedAt": null,
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 87,
+      "effectiveOdds": 1.51,
+      "legs": [
+        {
+          "matchCode": "4545745",
+          "nesine": null,
+          "date": "29.11.2026 16:40",
+          "kickoffUtc": "2026-11-29T16:40:00Z",
+          "league": "KUV",
+          "home": "Al Sahel",
+          "away": "Al Shabab",
+          "league_tr": "KUV",
+          "home_tr": "Al Sahel",
+          "away_tr": "Al Shabab",
+          "prediction": "Under 3.5 Goals",
+          "prediction_tr": "3,5 Alt/Üst Alt",
+          "odds": 1.15,
+          "probability": 73.77,
+          "patternScore": 68.83,
+          "patternText": "294.001/427.126",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 82
+        },
+        {
+          "matchCode": "4517737",
+          "nesine": null,
+          "date": "29.11.2026 18:30",
+          "kickoffUtc": "2026-11-29T18:30:00Z",
+          "league": "AL3",
+          "home": "FC Ingolstadt",
+          "away": "Jahn Regensburg",
+          "league_tr": "AL3",
+          "home_tr": "Ingolstadt",
+          "away_tr": "Regensburg",
+          "prediction": "Double Chance 12",
+          "prediction_tr": "Çifte Şans 1-2",
+          "odds": 1.14,
+          "probability": 80.0,
+          "patternScore": 70.58,
+          "patternText": "263.117/372.776",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 92
+        },
+        {
+          "matchCode": "4571246",
+          "nesine": null,
+          "date": "29.11.2026 19:00",
+          "kickoffUtc": "2026-11-29T19:00:00Z",
+          "league": "LUBN",
+          "home": "Al Ansar",
+          "away": "Tripoli Sc",
+          "league_tr": "LUBN",
+          "home_tr": "Ansar",
+          "away_tr": "Tripoli Sc",
+          "prediction": "Match Result 1",
+          "prediction_tr": "Maç Sonucu 1",
+          "odds": 1.15,
+          "probability": 87.5,
+          "patternScore": 68.75,
+          "patternText": "191.756/278.930",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 92
         }
       ]
     }
