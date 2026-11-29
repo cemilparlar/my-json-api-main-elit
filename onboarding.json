@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 08:29",
+  "updatedAt": "29.11.2026 08:45",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1152,
-      "lost": 586,
-      "total": 1738,
-      "rate": 66.3
+      "won": 1140,
+      "lost": 582,
+      "total": 1722,
+      "rate": 66.2
     },
-    "totalAnalyses": 940513,
+    "totalAnalyses": 940586,
     "leagues": 277,
     "pro": {
       "won": 1735,
-      "lost": 675,
-      "total": 2410,
+      "lost": 674,
+      "total": 2409,
       "rate": 72.0
     },
     "insights": {
-      "won": 2864,
-      "lost": 1184,
-      "total": 4048,
+      "won": 2863,
+      "lost": 1183,
+      "total": 4046,
       "rate": 70.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 46.7
     },
-    "analyses24h": 3080,
-    "analyses30d": 17959
+    "analyses24h": 3104,
+    "analyses30d": 17990
   },
   "recentWins": [
     {
@@ -200,18 +200,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 02:29",
-      "home": "Club America",
-      "away": "CF Monterrey"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 02:29",
-      "home": "Kagoshima United",
-      "away": "Kamatamare Sanuki"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 03:24",
       "home": "Tochigi SC",
       "away": "SC Sagamihara"
@@ -233,6 +221,18 @@
       "at": "29.11.2026 04:25",
       "home": "Gyeongnam",
       "away": "Seoul E-Land FC"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 04:25",
+      "home": "Gimpo Citizen",
+      "away": "Hwaseong FC"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 04:24",
+      "home": "Shonan Bellmare",
+      "away": "Kataller Toyama"
     }
   ],
   "today": {
@@ -293,7 +293,7 @@
       "odds": 1.52,
       "patternScore": 66.48,
       "patternText": "200.809/302.066",
-      "aiScore": 54,
+      "aiScore": 55,
       "picks": 1
     },
     {
@@ -311,11 +311,32 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "FC Sudtirol",
+      "away": "Mantova 1911",
+      "league": "İTB",
+      "at": "29.11.2026 08:44",
+      "count": 4
+    },
+    {
       "home": "Fortuna Sittar",
       "away": "SC Heerenveen",
       "league": "HOL",
-      "at": "29.11.2026 08:04",
+      "at": "29.11.2026 08:39",
+      "count": 6
+    },
+    {
+      "home": "AJ Auxerre",
+      "away": "Marseille",
+      "league": "FR1",
+      "at": "29.11.2026 08:39",
       "count": 11
+    },
+    {
+      "home": "Eyupspor",
+      "away": "Istanbul Basaksehir",
+      "league": "TSL",
+      "at": "29.11.2026 08:32",
+      "count": 13
     },
     {
       "home": "Feyenoord",
@@ -358,27 +379,6 @@
       "league": "İNP",
       "at": "29.11.2026 07:52",
       "count": 5
-    },
-    {
-      "home": "Pendikspor",
-      "away": "Igdir FK",
-      "league": "T1L",
-      "at": "29.11.2026 07:49",
-      "count": 5
-    },
-    {
-      "home": "Corum FK",
-      "away": "Kocaelispor",
-      "league": "TSL",
-      "at": "29.11.2026 07:48",
-      "count": 8
-    },
-    {
-      "home": "FC Orenburg",
-      "away": "Fk Rodina Moskv",
-      "league": "RUS",
-      "at": "29.11.2026 07:47",
-      "count": 6
     }
   ],
   "paywall": {
