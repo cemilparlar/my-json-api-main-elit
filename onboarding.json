@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 02:10",
+  "updatedAt": "29.11.2026 02:21",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1076,
-      "lost": 541,
-      "total": 1617,
-      "rate": 66.5
+      "won": 1087,
+      "lost": 545,
+      "total": 1632,
+      "rate": 66.6
     },
-    "totalAnalyses": 939592,
+    "totalAnalyses": 939603,
     "leagues": 277,
     "pro": {
-      "won": 1680,
-      "lost": 650,
-      "total": 2330,
+      "won": 1688,
+      "lost": 654,
+      "total": 2342,
       "rate": 72.1
     },
     "insights": {
-      "won": 2790,
-      "lost": 1153,
-      "total": 3943,
+      "won": 2801,
+      "lost": 1157,
+      "total": 3958,
       "rate": 70.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 50.0
     },
-    "analyses24h": 3017,
-    "analyses30d": 17821
+    "analyses24h": 3021,
+    "analyses30d": 17825
   },
   "recentWins": [
     {
@@ -261,6 +261,18 @@
       "picks": 2
     },
     {
+      "home": "Birkenhead Uni",
+      "away": "Miramar",
+      "league": "YZLBÖL",
+      "date": "29.11.2026 03:00",
+      "matchCode": "4566902",
+      "odds": 1.45,
+      "patternScore": 68.07,
+      "patternText": "102.276/150.260",
+      "aiScore": 59,
+      "picks": 1
+    },
+    {
       "home": "Jeonnam Dragon",
       "away": "Suwon Samsung Bluewings",
       "league": "GKOR2",
@@ -295,18 +307,6 @@
       "patternText": "237.025/345.404",
       "aiScore": 60,
       "picks": 2
-    },
-    {
-      "home": "Club America",
-      "away": "CF Monterrey",
-      "league": "MEK",
-      "date": "29.11.2026 03:10",
-      "matchCode": "4582344",
-      "odds": 1.31,
-      "patternScore": 68.74,
-      "patternText": "252.466/367.277",
-      "aiScore": 66,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
