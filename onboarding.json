@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 18:23",
+  "updatedAt": "29.11.2026 18:33",
   "config": {
     "pages": [
       "engine",
@@ -22,13 +22,13 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 782,
-      "lost": 407,
-      "total": 1189,
-      "rate": 65.8
+      "won": 781,
+      "lost": 402,
+      "total": 1183,
+      "rate": 66.0
     },
-    "totalAnalyses": 942604,
-    "leagues": 276,
+    "totalAnalyses": 942610,
+    "leagues": 275,
     "pro": {
       "won": 1688,
       "lost": 675,
@@ -36,9 +36,9 @@
       "rate": 71.4
     },
     "insights": {
-      "won": 2766,
+      "won": 2768,
       "lost": 1157,
-      "total": 3923,
+      "total": 3925,
       "rate": 70.5
     },
     "coupons": {
@@ -47,7 +47,7 @@
       "total": 11,
       "rate": 54.5
     },
-    "analyses24h": 1808,
+    "analyses24h": 1791,
     "analyses30d": 18024
   },
   "recentWins": [
@@ -206,33 +206,33 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 12:27",
-      "home": "Boluspor",
-      "away": "Esenler Erokspor"
+      "at": "29.11.2026 12:50",
+      "home": "LKS Lodz",
+      "away": "Lechia Gdansk"
     },
     {
       "type": "updated",
-      "at": "29.11.2026 12:27",
-      "home": "Al Shamal",
-      "away": "Al Rayyan"
+      "at": "29.11.2026 12:51",
+      "home": "Lech Poznan",
+      "away": "Pogon Szczecin"
     },
     {
       "type": "updated",
-      "at": "29.11.2026 12:26",
-      "home": "FC Luzern",
-      "away": "FC Lugano"
+      "at": "29.11.2026 12:53",
+      "home": "Modena FC",
+      "away": "Calcio Padova"
     },
     {
       "type": "updated",
-      "at": "29.11.2026 12:26",
-      "home": "Valencia CF",
-      "away": "CA Osasuna"
+      "at": "29.11.2026 13:14",
+      "home": "AJ Auxerre",
+      "away": "Marseille"
     },
     {
       "type": "updated",
-      "at": "29.11.2026 12:25",
-      "home": "Randers FC",
-      "away": "AC Horsens"
+      "at": "29.11.2026 13:14",
+      "home": "East Bengal FC",
+      "away": "Atk Mohun Bagan"
     }
   ],
   "today": {
@@ -261,40 +261,16 @@
       "picks": 3
     },
     {
-      "home": "Vitoria Bahia",
-      "away": "FC Santos",
-      "league": "BR1",
-      "date": "29.11.2026 19:00",
-      "matchCode": "4423397",
-      "odds": 1.4,
-      "patternScore": 67.73,
-      "patternText": "182.883/270.028",
-      "aiScore": 63,
-      "picks": 3
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "Sevilla FC",
-      "league": "İS1",
-      "date": "29.11.2026 20:00",
-      "matchCode": "4492397",
-      "odds": 1.38,
-      "patternScore": 67.64,
-      "patternText": "265.005/391.815",
-      "aiScore": 59,
-      "picks": 5
-    },
-    {
       "home": "Como 1907",
       "away": "Juventus",
       "league": "İTA",
       "date": "29.11.2026 19:45",
       "matchCode": "4475163",
       "odds": 1.32,
-      "patternScore": 67.4,
-      "patternText": "303.517/450.328",
-      "aiScore": 60,
-      "picks": 7
+      "patternScore": 68.0,
+      "patternText": "194.280/285.710",
+      "aiScore": 61,
+      "picks": 5
     },
     {
       "home": "FC Porto",
@@ -305,11 +281,42 @@
       "odds": 1.31,
       "patternScore": 67.67,
       "patternText": "177.649/262.510",
-      "aiScore": 68,
+      "aiScore": 69,
       "picks": 4
+    },
+    {
+      "home": "Deportivo Concepcion",
+      "away": "Universidad de Chile",
+      "league": "ŞİL",
+      "date": "29.11.2026 21:00",
+      "matchCode": "4436027",
+      "odds": 1.27,
+      "patternScore": 68.33,
+      "patternText": "194.835/285.153",
+      "aiScore": 66,
+      "picks": 2
+    },
+    {
+      "home": "Uts Rabat",
+      "away": "Kawkab Marrakech",
+      "league": "FAS",
+      "date": "29.11.2026 20:00",
+      "matchCode": "4582797",
+      "odds": 1.27,
+      "patternScore": 68.14,
+      "patternText": "177.038/259.827",
+      "aiScore": 63,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Como 1907",
+      "away": "Juventus",
+      "league": "İTA",
+      "at": "29.11.2026 18:33",
+      "count": 9
+    },
     {
       "home": "Atletico Mineiro",
       "away": "Club de Regatas Vasco da Gama",
@@ -323,13 +330,6 @@
       "league": "İS1",
       "at": "29.11.2026 18:19",
       "count": 4
-    },
-    {
-      "home": "Como 1907",
-      "away": "Juventus",
-      "league": "İTA",
-      "at": "29.11.2026 18:18",
-      "count": 5
     },
     {
       "home": "Borussia Dortmund",
