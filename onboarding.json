@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 07:03",
+  "updatedAt": "29.11.2026 07:13",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1102,
-      "lost": 554,
-      "total": 1656,
+      "won": 1106,
+      "lost": 558,
+      "total": 1664,
       "rate": 66.5
     },
-    "totalAnalyses": 940126,
+    "totalAnalyses": 940162,
     "leagues": 277,
     "pro": {
-      "won": 1698,
-      "lost": 660,
-      "total": 2358,
+      "won": 1700,
+      "lost": 661,
+      "total": 2361,
       "rate": 72.0
     },
     "insights": {
-      "won": 2814,
-      "lost": 1157,
-      "total": 3971,
-      "rate": 70.9
+      "won": 2818,
+      "lost": 1161,
+      "total": 3979,
+      "rate": 70.8
     },
     "coupons": {
       "won": 8,
-      "lost": 8,
-      "total": 16,
-      "rate": 50.0
+      "lost": 7,
+      "total": 15,
+      "rate": 53.3
     },
-    "analyses24h": 3053,
-    "analyses30d": 17909
+    "analyses24h": 3055,
+    "analyses30d": 17911
   },
   "recentWins": [
     {
@@ -194,12 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 01:10",
-      "home": "Ca La Paz",
-      "away": "Monarcas Morelia"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 02:29",
       "home": "Club America",
       "away": "CF Monterrey"
@@ -233,6 +227,12 @@
       "at": "29.11.2026 04:25",
       "home": "Gyeongnam",
       "away": "Seoul E-Land FC"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 04:25",
+      "home": "Gimpo Citizen",
+      "away": "Hwaseong FC"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4488893",
     "odds": 1.5,
     "patternScore": 66.8,
-    "patternText": "208.594/312.263",
+    "patternText": "208.600/312.269",
     "aiScore": 54,
     "picks": 6
   },
@@ -256,7 +256,7 @@
       "matchCode": "4488893",
       "odds": 1.5,
       "patternScore": 66.8,
-      "patternText": "208.594/312.263",
+      "patternText": "208.600/312.269",
       "aiScore": 54,
       "picks": 6
     },
@@ -268,7 +268,7 @@
       "matchCode": "4481124",
       "odds": 1.46,
       "patternScore": 65.5,
-      "patternText": "339.162/517.818",
+      "patternText": "339.188/517.844",
       "aiScore": 55,
       "picks": 6
     },
@@ -280,7 +280,7 @@
       "matchCode": "4481600",
       "odds": 1.41,
       "patternScore": 68.09,
-      "patternText": "294.860/433.047",
+      "patternText": "294.886/433.073",
       "aiScore": 56,
       "picks": 3
     },
@@ -291,8 +291,8 @@
       "date": "29.11.2026 10:00",
       "matchCode": "4495234",
       "odds": 1.39,
-      "patternScore": 68.73,
-      "patternText": "421.162/612.746",
+      "patternScore": 68.74,
+      "patternText": "421.204/612.788",
       "aiScore": 56,
       "picks": 2
     },
@@ -304,12 +304,26 @@
       "matchCode": "4492845",
       "odds": 1.38,
       "patternScore": 67.23,
-      "patternText": "292.921/435.709",
+      "patternText": "292.939/435.727",
       "aiScore": 56,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Udinese",
+      "away": "ACF Fiorentina",
+      "league": "İTA",
+      "at": "29.11.2026 07:07",
+      "count": 9
+    },
+    {
+      "home": "Everton",
+      "away": "Liverpool",
+      "league": "İNP",
+      "at": "29.11.2026 07:07",
+      "count": 4
+    },
     {
       "home": "SpVgg Greuther Furth",
       "away": "Arminia Bielefe",
@@ -339,13 +353,6 @@
       "count": 3
     },
     {
-      "home": "Udinese",
-      "away": "ACF Fiorentina",
-      "league": "İTA",
-      "at": "29.11.2026 06:48",
-      "count": 7
-    },
-    {
       "home": "Corum FK",
       "away": "Kocaelispor",
       "league": "TSL",
@@ -358,13 +365,6 @@
       "league": "İNCL",
       "at": "29.11.2026 06:12",
       "count": 6
-    },
-    {
-      "home": "Everton",
-      "away": "Liverpool",
-      "league": "İNP",
-      "at": "29.11.2026 06:10",
-      "count": 11
     },
     {
       "home": "ADO Den Haag",
