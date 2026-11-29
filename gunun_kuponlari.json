@@ -12,16 +12,16 @@
   },
   "stats30": {
     "multi": {
-      "won": 106,
+      "won": 105,
       "lost": 101
-    },
-    "c70_1": {
-      "won": 18,
-      "lost": 3
     },
     "c70_2": {
       "won": 10,
       "lost": 5
+    },
+    "c70_1": {
+      "won": 17,
+      "lost": 3
     },
     "c70_3": {
       "won": 5,
@@ -44,8 +44,8 @@
       "lost": 20
     }
   },
-  "updatedAt": "29.11.2026 14:55",
-  "updatedAtUtc": "2026-11-29T14:55:00Z",
+  "updatedAt": "29.11.2026 15:10",
+  "updatedAtUtc": "2026-11-29T15:10:00Z",
   "upcoming": [
     {
       "id": "20261129-12-1",
@@ -220,7 +220,7 @@
           "mbs": 1,
           "firstHalf": null,
           "finalScore": null,
-          "status": "pending",
+          "status": "live",
           "aiScore": 95
         }
       ]
