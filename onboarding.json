@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.11.2026 11:49",
+  "updatedAt": "29.11.2026 12:04",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 1098,
-      "lost": 559,
-      "total": 1657,
-      "rate": 66.3
+      "won": 1070,
+      "lost": 534,
+      "total": 1604,
+      "rate": 66.7
     },
-    "totalAnalyses": 941227,
+    "totalAnalyses": 941302,
     "leagues": 277,
     "pro": {
       "won": 1679,
@@ -36,9 +36,9 @@
       "rate": 71.8
     },
     "insights": {
-      "won": 2768,
-      "lost": 1132,
-      "total": 3900,
+      "won": 2759,
+      "lost": 1129,
+      "total": 3888,
       "rate": 71.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 46.7
     },
-    "analyses24h": 2971,
-    "analyses30d": 17967
+    "analyses24h": 2917,
+    "analyses30d": 17987
   },
   "recentWins": [
     {
@@ -189,6 +189,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.51,
+      "at": "29.11.2026 12:04"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.5,
       "at": "29.11.2026 09:09"
     },
@@ -227,12 +233,6 @@
       "at": "29.11.2026 08:28",
       "home": "Neman Grodno",
       "away": "Gomel"
-    },
-    {
-      "type": "updated",
-      "at": "29.11.2026 06:27",
-      "home": "Torpedo Zhodin",
-      "away": "Baranovichi"
     }
   ],
   "today": {
@@ -311,6 +311,62 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "A. Keciorengucu",
+      "away": "Kayserispor",
+      "league": "T1L",
+      "at": "29.11.2026 12:03",
+      "count": 4
+    },
+    {
+      "home": "Deportivo La Coruna",
+      "away": "FC Barcelona",
+      "league": "İS1",
+      "at": "29.11.2026 11:55",
+      "count": 13
+    },
+    {
+      "home": "RCD Mallorca",
+      "away": "Castellon",
+      "league": "İS2",
+      "at": "29.11.2026 11:54",
+      "count": 7
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "29.11.2026 11:52",
+      "count": 9
+    },
+    {
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "league": "İNP",
+      "at": "29.11.2026 11:51",
+      "count": 6
+    },
+    {
+      "home": "FC Sudtirol",
+      "away": "Mantova 1911",
+      "league": "İTB",
+      "at": "29.11.2026 11:50",
+      "count": 4
+    },
+    {
+      "home": "Fulham",
+      "away": "AFC Bournemouth",
+      "league": "İNP",
+      "at": "29.11.2026 11:50",
+      "count": 6
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "league": "İNP",
+      "at": "29.11.2026 11:50",
+      "count": 4
+    },
+    {
       "home": "Valencia CF",
       "away": "CA Osasuna",
       "league": "İS1",
@@ -323,62 +379,6 @@
       "league": "AL2",
       "at": "29.11.2026 11:44",
       "count": 2
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "29.11.2026 11:23",
-      "count": 6
-    },
-    {
-      "home": "Sunderland",
-      "away": "Tottenham Hotspur",
-      "league": "İNP",
-      "at": "29.11.2026 11:22",
-      "count": 7
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Newcastle United",
-      "league": "İNP",
-      "at": "29.11.2026 11:22",
-      "count": 7
-    },
-    {
-      "home": "US Sassuolo",
-      "away": "SSC Napoli",
-      "league": "İTA",
-      "at": "29.11.2026 11:21",
-      "count": 5
-    },
-    {
-      "home": "AJ Auxerre",
-      "away": "Marseille",
-      "league": "FR1",
-      "at": "29.11.2026 11:20",
-      "count": 4
-    },
-    {
-      "home": "Antalyaspor",
-      "away": "Fatih Karagumruk",
-      "league": "T1L",
-      "at": "29.11.2026 11:17",
-      "count": 5
-    },
-    {
-      "home": "Eintracht Braunschweig",
-      "away": "VfL Wolfsburg",
-      "league": "AL2",
-      "at": "29.11.2026 11:08",
-      "count": 19
-    },
-    {
-      "home": "Swansea",
-      "away": "Cardiff City",
-      "league": "İNCL",
-      "at": "29.11.2026 11:04",
-      "count": 10
     }
   ],
   "paywall": {
