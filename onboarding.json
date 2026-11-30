@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 12:07",
+  "updatedAt": "30.11.2026 12:16",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 602,
-      "lost": 316,
-      "total": 918,
-      "rate": 65.6
+      "won": 599,
+      "lost": 313,
+      "total": 912,
+      "rate": 65.7
     },
-    "totalAnalyses": 944544,
+    "totalAnalyses": 944547,
     "leagues": 279,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1721,
-    "analyses30d": 18537
+    "analyses24h": 1708,
+    "analyses30d": 18528
   },
   "recentWins": [
     {
@@ -247,6 +247,12 @@
     },
     {
       "type": "updated",
+      "at": "30.11.2026 12:03",
+      "home": "Targoviste",
+      "away": "Ramnicu Valcea"
+    },
+    {
+      "type": "updated",
       "at": "30.11.2026 09:32",
       "home": "Tekstilshchik",
       "away": "Yenisey Krasnoyarsk"
@@ -256,12 +262,6 @@
       "at": "30.11.2026 10:33",
       "home": "SL Benfica U23",
       "away": "FC Famalicao U23"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 10:32",
-      "home": "Arsenal Tula",
-      "away": "Pfc Sochi"
     }
   ],
   "today": {
@@ -288,6 +288,18 @@
       "patternText": "224.158/330.410",
       "aiScore": 52,
       "picks": 3
+    },
+    {
+      "home": "Besiktas",
+      "away": "Galatasaray",
+      "league": "TSL",
+      "date": "30.11.2026 18:00",
+      "matchCode": "4542768",
+      "odds": 1.44,
+      "patternScore": 66.84,
+      "patternText": "235.589/352.462",
+      "aiScore": 55,
+      "picks": 4
     },
     {
       "home": "Goztepe",
@@ -324,18 +336,6 @@
       "patternText": "217.554/319.041",
       "aiScore": 61,
       "picks": 4
-    },
-    {
-      "home": "Kazma SC",
-      "away": "Al Fahaheel",
-      "league": "KUV",
-      "date": "30.11.2026 16:35",
-      "matchCode": "4545746",
-      "odds": 1.25,
-      "patternScore": 68.47,
-      "patternText": "215.722/315.051",
-      "aiScore": 68,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
