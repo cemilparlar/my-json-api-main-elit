@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 11:40",
+  "updatedAt": "30.11.2026 11:49",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 630,
-      "lost": 336,
-      "total": 966,
-      "rate": 65.2
+      "lost": 335,
+      "total": 965,
+      "rate": 65.3
     },
-    "totalAnalyses": 944473,
+    "totalAnalyses": 944506,
     "leagues": 279,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1751,
-    "analyses30d": 18532
+    "analyses24h": 1760,
+    "analyses30d": 18542
   },
   "recentWins": [
     {
@@ -340,6 +340,13 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "US Lecce",
+      "away": "Atalanta",
+      "league": "İTA",
+      "at": "30.11.2026 11:46",
+      "count": 8
+    },
+    {
       "home": "FK Fakel Voronezh",
       "away": "Spartak Moscow",
       "league": "RUS",
@@ -401,13 +408,6 @@
       "league": "BR1",
       "at": "30.11.2026 09:54",
       "count": 5
-    },
-    {
-      "home": "Red Bull Bragantino",
-      "away": "Fluminense FC",
-      "league": "BR1",
-      "at": "30.11.2026 08:51",
-      "count": 10
     }
   ],
   "paywall": {
