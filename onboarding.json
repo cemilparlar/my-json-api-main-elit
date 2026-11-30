@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 06:38",
+  "updatedAt": "30.11.2026 06:48",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1184,
       "rate": 65.3
     },
-    "totalAnalyses": 942860,
+    "totalAnalyses": 942885,
     "leagues": 272,
     "pro": {
       "won": 1765,
@@ -246,34 +246,40 @@
       "away": "Gor Mahia"
     },
     {
+      "type": "updated",
+      "at": "30.11.2026 06:36",
+      "home": "Drenica Skende",
+      "away": "Kosovo Vushtrri"
+    },
+    {
       "type": "analysis",
       "count": 1438
     }
   ],
   "today": {
-    "home": "Marek Dupnitza",
-    "away": "Fratria",
-    "league": "BULB",
+    "home": "Metaloglobus Bucharest",
+    "away": "Cetatea",
+    "league": "ROM2",
     "date": "30.11.2026 12:30",
-    "matchCode": "4505923",
-    "odds": 1.23,
-    "patternScore": 68.36,
-    "patternText": "209.298/306.176",
-    "aiScore": 69,
-    "picks": 2
+    "matchCode": "4513351",
+    "odds": 1.22,
+    "patternScore": 68.72,
+    "patternText": "205.827/299.534",
+    "aiScore": 64,
+    "picks": 3
   },
   "todayList": [
     {
-      "home": "Marek Dupnitza",
-      "away": "Fratria",
-      "league": "BULB",
+      "home": "Metaloglobus Bucharest",
+      "away": "Cetatea",
+      "league": "ROM2",
       "date": "30.11.2026 12:30",
-      "matchCode": "4505923",
-      "odds": 1.23,
-      "patternScore": 68.36,
-      "patternText": "209.298/306.176",
-      "aiScore": 69,
-      "picks": 2
+      "matchCode": "4513351",
+      "odds": 1.22,
+      "patternScore": 68.72,
+      "patternText": "205.827/299.534",
+      "aiScore": 64,
+      "picks": 3
     },
     {
       "home": "Mombasa United",
@@ -300,18 +306,6 @@
       "picks": 2
     },
     {
-      "home": "Metaloglobus Bucharest",
-      "away": "Cetatea",
-      "league": "ROM2",
-      "date": "30.11.2026 12:30",
-      "matchCode": "4513351",
-      "odds": 1.15,
-      "patternScore": 70.52,
-      "patternText": "276.565/392.160",
-      "aiScore": 78,
-      "picks": 2
-    },
-    {
       "home": "Cska Sofia Ii",
       "away": "Vihren",
       "league": "BULB",
@@ -321,6 +315,18 @@
       "patternScore": 70.65,
       "patternText": "279.182/395.163",
       "aiScore": 89,
+      "picks": 1
+    },
+    {
+      "home": "Al Anwar",
+      "away": "Al Zulfi",
+      "league": "SUUD1",
+      "date": "30.11.2026 12:05",
+      "matchCode": "4538744",
+      "odds": 1.12,
+      "patternScore": 69.51,
+      "patternText": "217.025/312.238",
+      "aiScore": 97,
       "picks": 1
     }
   ],
