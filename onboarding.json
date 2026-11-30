@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 09:39",
+  "updatedAt": "30.11.2026 09:51",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1140,
       "rate": 65.2
     },
-    "totalAnalyses": 944111,
+    "totalAnalyses": 944197,
     "leagues": 278,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1779,
-    "analyses30d": 18393
+    "analyses24h": 1796,
+    "analyses30d": 18410
   },
   "recentWins": [
     {
@@ -272,7 +272,7 @@
     "matchCode": "4498060",
     "odds": 1.79,
     "patternScore": 67.84,
-    "patternText": "224.148/330.398",
+    "patternText": "224.150/330.402",
     "aiScore": 52,
     "picks": 3
   },
@@ -285,9 +285,21 @@
       "matchCode": "4498060",
       "odds": 1.79,
       "patternScore": 67.84,
-      "patternText": "224.148/330.398",
+      "patternText": "224.150/330.402",
       "aiScore": 52,
       "picks": 3
+    },
+    {
+      "home": "FC Septemvri Sofia",
+      "away": "PFC Levski Sofia",
+      "league": "BUL1",
+      "date": "30.11.2026 14:00",
+      "matchCode": "4476064",
+      "odds": 1.59,
+      "patternScore": 67.38,
+      "patternText": "149.838/222.383",
+      "aiScore": 55,
+      "picks": 1
     },
     {
       "home": "Biskra",
@@ -302,40 +314,28 @@
       "picks": 1
     },
     {
+      "home": "Sheger Ketema",
+      "away": "Gamo Chencha",
+      "league": "ETH",
+      "date": "30.11.2026 15:00",
+      "matchCode": "4571958",
+      "odds": 1.33,
+      "patternScore": 66.83,
+      "patternText": "232.282/347.565",
+      "aiScore": 60,
+      "picks": 2
+    },
+    {
       "home": "Northeast Unit",
       "away": "Punjab FC",
       "league": "HİNSL",
       "date": "30.11.2026 14:00",
       "matchCode": "4572357",
       "odds": 1.31,
-      "patternScore": 68.17,
-      "patternText": "217.570/319.171",
+      "patternScore": 68.19,
+      "patternText": "217.546/319.033",
       "aiScore": 60,
-      "picks": 3
-    },
-    {
-      "home": "Sheger Ketema",
-      "away": "Gamo Chencha",
-      "league": "ETH",
-      "date": "30.11.2026 15:00",
-      "matchCode": "4571958",
-      "odds": 1.28,
-      "patternScore": 68.14,
-      "patternText": "223.017/327.315",
-      "aiScore": 60,
-      "picks": 2
-    },
-    {
-      "home": "Usm Khenchela",
-      "away": "ES Setif",
-      "league": "CZYR",
-      "date": "30.11.2026 13:00",
-      "matchCode": "4546172",
-      "odds": 1.27,
-      "patternScore": 67.92,
-      "patternText": "195.152/287.345",
-      "aiScore": 60,
-      "picks": 3
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
