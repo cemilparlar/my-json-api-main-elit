@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 17:12",
+  "updatedAt": "30.11.2026 17:20",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 181,
+      "won": 179,
       "lost": 107,
-      "total": 288,
-      "rate": 62.8
+      "total": 286,
+      "rate": 62.6
     },
-    "totalAnalyses": 945139,
+    "totalAnalyses": 945142,
     "leagues": 282,
     "pro": {
       "won": 1756,
-      "lost": 715,
-      "total": 2471,
-      "rate": 71.1
+      "lost": 717,
+      "total": 2473,
+      "rate": 71.0
     },
     "insights": {
       "won": 2894,
-      "lost": 1225,
-      "total": 4119,
-      "rate": 70.3
+      "lost": 1227,
+      "total": 4121,
+      "rate": 70.2
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1061,
-    "analyses30d": 18569
+    "analyses24h": 1052,
+    "analyses30d": 18564
   },
   "recentWins": [
     {
@@ -236,18 +236,30 @@
     }
   ],
   "today": {
-    "home": "RCD Espanyol",
-    "away": "Getafe CF",
-    "league": "İS1",
-    "date": "30.11.2026 20:00",
-    "matchCode": "4492393",
-    "odds": 1.56,
-    "patternScore": 65.81,
-    "patternText": "129.334/196.532",
-    "aiScore": 53,
-    "picks": 7
+    "home": "Besiktas",
+    "away": "Galatasaray",
+    "league": "TSL",
+    "date": "30.11.2026 18:00",
+    "matchCode": "4542768",
+    "odds": 3.27,
+    "patternScore": 66.74,
+    "patternText": "148.504/222.525",
+    "aiScore": 51,
+    "picks": 9
   },
   "todayList": [
+    {
+      "home": "Besiktas",
+      "away": "Galatasaray",
+      "league": "TSL",
+      "date": "30.11.2026 18:00",
+      "matchCode": "4542768",
+      "odds": 3.27,
+      "patternScore": 66.74,
+      "patternText": "148.504/222.525",
+      "aiScore": 51,
+      "picks": 9
+    },
     {
       "home": "RCD Espanyol",
       "away": "Getafe CF",
@@ -256,7 +268,7 @@
       "matchCode": "4492393",
       "odds": 1.56,
       "patternScore": 65.81,
-      "patternText": "129.334/196.532",
+      "patternText": "129.362/196.574",
       "aiScore": 53,
       "picks": 7
     },
@@ -268,21 +280,9 @@
       "matchCode": "4492849",
       "odds": 1.52,
       "patternScore": 67.46,
-      "patternText": "165.246/244.967",
-      "aiScore": 57,
+      "patternText": "165.274/245.009",
+      "aiScore": 58,
       "picks": 1
-    },
-    {
-      "home": "Besiktas",
-      "away": "Galatasaray",
-      "league": "TSL",
-      "date": "30.11.2026 18:00",
-      "matchCode": "4542768",
-      "odds": 1.38,
-      "patternScore": 67.34,
-      "patternText": "258.561/383.980",
-      "aiScore": 59,
-      "picks": 7
     },
     {
       "home": "Kecskemeti",
@@ -292,21 +292,21 @@
       "matchCode": "4503653",
       "odds": 1.29,
       "patternScore": 68.59,
-      "patternText": "256.963/374.663",
+      "patternText": "257.019/374.745",
       "aiScore": 63,
       "picks": 2
     },
     {
-      "home": "Lillestrom SK",
-      "away": "Ham-Kam",
-      "league": "NOR",
-      "date": "30.11.2026 18:00",
-      "matchCode": "4428371",
-      "odds": 1.22,
-      "patternScore": 67.13,
-      "patternText": "160.603/239.236",
-      "aiScore": 70,
-      "picks": 3
+      "home": "US Catanzaro",
+      "away": "US Avellino",
+      "league": "İTB",
+      "date": "30.11.2026 19:30",
+      "matchCode": "4534810",
+      "odds": 1.19,
+      "patternScore": 68.91,
+      "patternText": "151.572/219.941",
+      "aiScore": 88,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
