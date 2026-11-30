@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 06:29",
+  "updatedAt": "30.11.2026 06:38",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1184,
       "rate": 65.3
     },
-    "totalAnalyses": 942856,
+    "totalAnalyses": 942860,
     "leagues": 272,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1437,
-    "analyses30d": 18006
+    "analyses24h": 1438,
+    "analyses30d": 18007
   },
   "recentWins": [
     {
@@ -217,9 +217,15 @@
     },
     {
       "type": "updated",
-      "at": "30.11.2026 00:31",
-      "home": "Club Deportivo Guadalajara",
-      "away": "CF Pachuca"
+      "at": "30.11.2026 06:37",
+      "home": "Metaloglobus Bucharest",
+      "away": "Cetatea"
+    },
+    {
+      "type": "updated",
+      "at": "30.11.2026 06:36",
+      "home": "Marek Dupnitza",
+      "away": "Fratria"
     },
     {
       "type": "updated",
@@ -234,33 +240,51 @@
       "away": "Cbe"
     },
     {
+      "type": "updated",
+      "at": "30.11.2026 06:37",
+      "home": "Mathare United",
+      "away": "Gor Mahia"
+    },
+    {
       "type": "analysis",
-      "count": 1437
+      "count": 1438
     }
   ],
   "today": {
-    "home": "Mombasa United",
-    "away": "Aps Bomet",
-    "league": "KEN",
-    "date": "30.11.2026 12:00",
-    "matchCode": "4581430",
-    "odds": 1.17,
-    "patternScore": 68.65,
-    "patternText": "200.736/292.408",
-    "aiScore": 73,
-    "picks": 1
+    "home": "Marek Dupnitza",
+    "away": "Fratria",
+    "league": "BULB",
+    "date": "30.11.2026 12:30",
+    "matchCode": "4505923",
+    "odds": 1.23,
+    "patternScore": 68.36,
+    "patternText": "209.298/306.176",
+    "aiScore": 69,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Marek Dupnitza",
+      "away": "Fratria",
+      "league": "BULB",
+      "date": "30.11.2026 12:30",
+      "matchCode": "4505923",
+      "odds": 1.23,
+      "patternScore": 68.36,
+      "patternText": "209.298/306.176",
+      "aiScore": 69,
+      "picks": 2
+    },
     {
       "home": "Mombasa United",
       "away": "Aps Bomet",
       "league": "KEN",
       "date": "30.11.2026 12:00",
       "matchCode": "4581430",
-      "odds": 1.17,
-      "patternScore": 68.65,
-      "patternText": "200.736/292.408",
-      "aiScore": 73,
+      "odds": 1.18,
+      "patternScore": 70.27,
+      "patternText": "266.804/379.670",
+      "aiScore": 79,
       "picks": 1
     },
     {
@@ -276,40 +300,28 @@
       "picks": 2
     },
     {
-      "home": "Al Anwar",
-      "away": "Al Zulfi",
-      "league": "SUUD1",
-      "date": "30.11.2026 12:05",
-      "matchCode": "4538744",
+      "home": "Metaloglobus Bucharest",
+      "away": "Cetatea",
+      "league": "ROM2",
+      "date": "30.11.2026 12:30",
+      "matchCode": "4513351",
+      "odds": 1.15,
+      "patternScore": 70.52,
+      "patternText": "276.565/392.160",
+      "aiScore": 78,
+      "picks": 2
+    },
+    {
+      "home": "Cska Sofia Ii",
+      "away": "Vihren",
+      "league": "BULB",
+      "date": "30.11.2026 12:30",
+      "matchCode": "4505927",
       "odds": 1.12,
-      "patternScore": 69.51,
-      "patternText": "217.025/312.238",
-      "aiScore": 97,
+      "patternScore": 70.65,
+      "patternText": "279.182/395.163",
+      "aiScore": 89,
       "picks": 1
-    },
-    {
-      "home": "Bokelj Kotor",
-      "away": "Jezero Plav",
-      "league": "KARA",
-      "date": "30.11.2026 12:00",
-      "matchCode": "4485004",
-      "odds": 1.1,
-      "patternScore": 70.97,
-      "patternText": "204.946/288.786",
-      "aiScore": 97,
-      "picks": 1
-    },
-    {
-      "home": "FC Ural",
-      "away": "Shinnik Yarosla",
-      "league": "RUS1",
-      "date": "30.11.2026 14:00",
-      "matchCode": "4498060",
-      "odds": 1.79,
-      "patternScore": 67.84,
-      "patternText": "224.148/330.398",
-      "aiScore": 52,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
