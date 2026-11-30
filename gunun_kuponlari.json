@@ -3,17 +3,17 @@
   "stats7": {
     "multi": {
       "won": 5,
-      "lost": 5
+      "lost": 6
     },
     "cyz_3": {
       "won": 5,
-      "lost": 5
+      "lost": 6
     }
   },
   "stats30": {
     "multi": {
       "won": 100,
-      "lost": 97
+      "lost": 98
     },
     "c70_1": {
       "won": 14,
@@ -41,101 +41,12 @@
     },
     "cyz_3": {
       "won": 17,
-      "lost": 22
+      "lost": 23
     }
   },
-  "updatedAt": "30.11.2026 18:00",
-  "updatedAtUtc": "2026-11-30T18:00:00Z",
+  "updatedAt": "30.11.2026 18:09",
+  "updatedAtUtc": "2026-11-30T18:09:00Z",
   "upcoming": [
-    {
-      "id": "20261130-16-1",
-      "createdAt": "30.11.2026 13:02",
-      "createdAtUtc": "2026-11-30T13:02:00Z",
-      "size": 3,
-      "mbs": 1,
-      "totalOdds": 1.53,
-      "winChance": 52.08,
-      "firstKickoff": "30.11.2026 15:00",
-      "lastKickoff": "30.11.2026 16:00",
-      "status": "live",
-      "completedAt": null,
-      "kind": "cyz_3",
-      "group": "multi",
-      "formula": "3",
-      "multiScore": 87,
-      "effectiveOdds": 1.53,
-      "legs": [
-        {
-          "matchCode": "4513356",
-          "nesine": null,
-          "date": "30.11.2026 15:00",
-          "kickoffUtc": "2026-11-30T15:00:00Z",
-          "league": "ROM2",
-          "home": "Targoviste",
-          "away": "Ramnicu Valcea",
-          "league_tr": "ROM2",
-          "home_tr": "Targoviste",
-          "away_tr": "Ramnicu Valcea",
-          "prediction": "1st Half Double Chance 12",
-          "prediction_tr": "1. Yarı Çifte Şans 1-2",
-          "odds": 1.21,
-          "probability": 91.67,
-          "patternScore": 67.22,
-          "patternText": "87.458/130.111",
-          "mbs": 1,
-          "firstHalf": "1 - 0",
-          "finalScore": "3 - 1",
-          "status": "won",
-          "aiScore": 81
-        },
-        {
-          "matchCode": "4542765",
-          "nesine": null,
-          "date": "30.11.2026 16:00",
-          "kickoffUtc": "2026-11-30T16:00:00Z",
-          "league": "TSL",
-          "home": "Goztepe",
-          "away": "Trabzonspor",
-          "league_tr": "TSL",
-          "home_tr": "Göztepe",
-          "away_tr": "Trabzonspor",
-          "prediction": "1st Half Double Chance X2",
-          "prediction_tr": "1. Yarı Çifte Şans X-2",
-          "odds": 1.11,
-          "probability": 85.71,
-          "patternScore": 68.06,
-          "patternText": "174.848/256.888",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 96
-        },
-        {
-          "matchCode": "4581993",
-          "nesine": null,
-          "date": "30.11.2026 16:00",
-          "kickoffUtc": "2026-11-30T16:00:00Z",
-          "league": "BAH2",
-          "home": "Al Hala Muharr",
-          "away": "Umm Al Hassam",
-          "league_tr": "BAH2",
-          "home_tr": "Al Hala Muharr",
-          "away_tr": "Umm Al Hassam",
-          "prediction": "Double Chance 12",
-          "prediction_tr": "Çifte Şans 1-2",
-          "odds": 1.14,
-          "probability": 75.51,
-          "patternScore": 70.11,
-          "patternText": "274.736/391.892",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 87
-        }
-      ]
-    },
     {
       "id": "20261130-20-1",
       "createdAt": "30.11.2026 17:03",
@@ -227,6 +138,95 @@
     }
   ],
   "completed": [
+    {
+      "id": "20261130-16-1",
+      "createdAt": "30.11.2026 13:02",
+      "createdAtUtc": "2026-11-30T13:02:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.53,
+      "winChance": 52.08,
+      "firstKickoff": "30.11.2026 15:00",
+      "lastKickoff": "30.11.2026 16:00",
+      "status": "lost",
+      "completedAt": "30.11.2026 18:09",
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 87,
+      "effectiveOdds": 1.53,
+      "legs": [
+        {
+          "matchCode": "4513356",
+          "nesine": null,
+          "date": "30.11.2026 15:00",
+          "kickoffUtc": "2026-11-30T15:00:00Z",
+          "league": "ROM2",
+          "home": "Targoviste",
+          "away": "Ramnicu Valcea",
+          "league_tr": "ROM2",
+          "home_tr": "Targoviste",
+          "away_tr": "Ramnicu Valcea",
+          "prediction": "1st Half Double Chance 12",
+          "prediction_tr": "1. Yarı Çifte Şans 1-2",
+          "odds": 1.21,
+          "probability": 91.67,
+          "patternScore": 67.22,
+          "patternText": "87.458/130.111",
+          "mbs": 1,
+          "firstHalf": "1 - 0",
+          "finalScore": "3 - 1",
+          "status": "won",
+          "aiScore": 81
+        },
+        {
+          "matchCode": "4542765",
+          "nesine": null,
+          "date": "30.11.2026 16:00",
+          "kickoffUtc": "2026-11-30T16:00:00Z",
+          "league": "TSL",
+          "home": "Goztepe",
+          "away": "Trabzonspor",
+          "league_tr": "TSL",
+          "home_tr": "Göztepe",
+          "away_tr": "Trabzonspor",
+          "prediction": "1st Half Double Chance X2",
+          "prediction_tr": "1. Yarı Çifte Şans X-2",
+          "odds": 1.11,
+          "probability": 85.71,
+          "patternScore": 68.06,
+          "patternText": "174.848/256.888",
+          "mbs": 1,
+          "firstHalf": "0 - 0",
+          "finalScore": "0 - 1",
+          "status": "won",
+          "aiScore": 96
+        },
+        {
+          "matchCode": "4581993",
+          "nesine": null,
+          "date": "30.11.2026 16:00",
+          "kickoffUtc": "2026-11-30T16:00:00Z",
+          "league": "BAH2",
+          "home": "Al Hala Muharr",
+          "away": "Umm Al Hassam",
+          "league_tr": "BAH2",
+          "home_tr": "Al Hala Muharr",
+          "away_tr": "Umm Al Hassam",
+          "prediction": "Double Chance 12",
+          "prediction_tr": "Çifte Şans 1-2",
+          "odds": 1.14,
+          "probability": 75.51,
+          "patternScore": 70.11,
+          "patternText": "274.736/391.892",
+          "mbs": 1,
+          "firstHalf": "0 - 0",
+          "finalScore": "1 - 1",
+          "status": "lost",
+          "aiScore": 87
+        }
+      ]
+    },
     {
       "id": "20261129-19-1",
       "createdAt": "29.11.2026 16:01",
