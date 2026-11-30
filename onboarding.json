@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 16:18",
+  "updatedAt": "30.11.2026 16:28",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 240,
-      "lost": 130,
-      "total": 370,
-      "rate": 64.9
+      "won": 247,
+      "lost": 134,
+      "total": 381,
+      "rate": 64.8
     },
-    "totalAnalyses": 945016,
+    "totalAnalyses": 945037,
     "leagues": 282,
     "pro": {
-      "won": 1759,
-      "lost": 715,
-      "total": 2474,
+      "won": 1762,
+      "lost": 717,
+      "total": 2479,
       "rate": 71.1
     },
     "insights": {
-      "won": 2892,
-      "lost": 1223,
-      "total": 4115,
-      "rate": 70.3
+      "won": 2895,
+      "lost": 1226,
+      "total": 4121,
+      "rate": 70.2
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1140,
-    "analyses30d": 18547
+    "analyses24h": 1159,
+    "analyses30d": 18566
   },
   "recentWins": [
     {
@@ -194,12 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "30.11.2026 10:27",
-      "home": "Kudrivka",
-      "away": "Fc Kharkiv"
-    },
-    {
-      "type": "updated",
       "at": "30.11.2026 11:08",
       "home": "Metaloglobus Bucharest",
       "away": "Cetatea"
@@ -233,6 +227,12 @@
       "at": "30.11.2026 14:08",
       "home": "Tekstilshchik",
       "away": "Yenisey Krasnoyarsk"
+    },
+    {
+      "type": "updated",
+      "at": "30.11.2026 10:33",
+      "home": "SL Benfica U23",
+      "away": "FC Famalicao U23"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4492393",
     "odds": 1.56,
     "patternScore": 65.81,
-    "patternText": "129.310/196.490",
+    "patternText": "129.320/196.510",
     "aiScore": 53,
     "picks": 7
   },
@@ -256,7 +256,7 @@
       "matchCode": "4492393",
       "odds": 1.56,
       "patternScore": 65.81,
-      "patternText": "129.310/196.490",
+      "patternText": "129.320/196.510",
       "aiScore": 53,
       "picks": 7
     },
@@ -268,7 +268,7 @@
       "matchCode": "4492849",
       "odds": 1.52,
       "patternScore": 67.46,
-      "patternText": "165.222/244.925",
+      "patternText": "165.232/244.945",
       "aiScore": 57,
       "picks": 1
     },
@@ -280,7 +280,7 @@
       "matchCode": "4542768",
       "odds": 1.47,
       "patternScore": 67.36,
-      "patternText": "229.751/341.099",
+      "patternText": "229.789/341.151",
       "aiScore": 54,
       "picks": 8
     },
@@ -292,7 +292,7 @@
       "matchCode": "4475162",
       "odds": 1.41,
       "patternScore": 67.96,
-      "patternText": "175.531/258.296",
+      "patternText": "175.545/258.320",
       "aiScore": 60,
       "picks": 4
     },
@@ -304,12 +304,26 @@
       "matchCode": "4503653",
       "odds": 1.29,
       "patternScore": 68.59,
-      "patternText": "256.911/374.581",
+      "patternText": "256.949/374.637",
       "aiScore": 63,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "US Lecce",
+      "away": "Atalanta",
+      "league": "İTA",
+      "at": "30.11.2026 16:26",
+      "count": 17
+    },
+    {
+      "home": "Cagliari Calcio",
+      "away": "AC Milan",
+      "league": "İTA",
+      "at": "30.11.2026 16:26",
+      "count": 15
+    },
     {
       "home": "FC Barcelona",
       "away": "Atletico Madrid",
@@ -330,20 +344,6 @@
       "league": "POR",
       "at": "30.11.2026 16:07",
       "count": 8
-    },
-    {
-      "home": "Cagliari Calcio",
-      "away": "AC Milan",
-      "league": "İTA",
-      "at": "30.11.2026 16:06",
-      "count": 5
-    },
-    {
-      "home": "US Lecce",
-      "away": "Atalanta",
-      "league": "İTA",
-      "at": "30.11.2026 16:05",
-      "count": 11
     },
     {
       "home": "Besiktas",
