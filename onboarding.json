@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 00:33",
+  "updatedAt": "30.11.2026 00:42",
   "config": {
     "pages": [
       "engine",
@@ -22,9 +22,9 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 862,
+      "won": 863,
       "lost": 457,
-      "total": 1319,
+      "total": 1320,
       "rate": 65.4
     },
     "totalAnalyses": 942820,
@@ -36,9 +36,9 @@
       "rate": 71.0
     },
     "insights": {
-      "won": 2895,
+      "won": 2896,
       "lost": 1224,
-      "total": 4119,
+      "total": 4120,
       "rate": 70.3
     },
     "coupons": {
@@ -223,12 +223,6 @@
     },
     {
       "type": "updated",
-      "at": "29.11.2026 18:33",
-      "home": "Murcia",
-      "away": "Sant Andreu"
-    },
-    {
-      "type": "updated",
       "at": "29.11.2026 18:48",
       "home": "Como 1907",
       "away": "Juventus"
@@ -262,33 +256,27 @@
       "at": "29.11.2026 20:49",
       "home": "Mirassol FC",
       "away": "Atletico Paranaense"
+    },
+    {
+      "type": "updated",
+      "at": "29.11.2026 20:49",
+      "home": "Sport Club Internacional",
+      "away": "Red Bull Bragantino"
     }
   ],
   "today": {
-    "home": "Club Deportivo Guadalajara",
-    "away": "CF Pachuca",
+    "home": "Cruz Azul",
+    "away": "Club Leon",
     "league": "MEK",
-    "date": "30.11.2026 01:07",
-    "matchCode": "4582342",
-    "odds": 4.54,
-    "patternScore": 67.23,
-    "patternText": "190.204/282.906",
-    "aiScore": 51,
-    "picks": 10
+    "date": "30.11.2026 03:00",
+    "matchCode": "4582343",
+    "odds": 1.17,
+    "patternScore": 68.44,
+    "patternText": "193.829/283.210",
+    "aiScore": 71,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Club Deportivo Guadalajara",
-      "away": "CF Pachuca",
-      "league": "MEK",
-      "date": "30.11.2026 01:07",
-      "matchCode": "4582342",
-      "odds": 4.54,
-      "patternScore": 67.23,
-      "patternText": "190.204/282.906",
-      "aiScore": 51,
-      "picks": 10
-    },
     {
       "home": "Cruz Azul",
       "away": "Club Leon",
@@ -297,7 +285,7 @@
       "matchCode": "4582343",
       "odds": 1.17,
       "patternScore": 68.44,
-      "patternText": "193.749/283.088",
+      "patternText": "193.829/283.210",
       "aiScore": 71,
       "picks": 4
     },
@@ -308,8 +296,8 @@
       "date": "30.11.2026 12:30",
       "matchCode": "4505923",
       "odds": 1.23,
-      "patternScore": 68.35,
-      "patternText": "209.126/305.950",
+      "patternScore": 68.36,
+      "patternText": "209.186/306.028",
       "aiScore": 69,
       "picks": 2
     },
@@ -321,8 +309,8 @@
       "matchCode": "4571961",
       "odds": 1.21,
       "patternScore": 69.24,
-      "patternText": "240.194/346.885",
-      "aiScore": 77,
+      "patternText": "240.250/346.975",
+      "aiScore": 76,
       "picks": 3
     },
     {
@@ -333,8 +321,20 @@
       "matchCode": "4581429",
       "odds": 1.19,
       "patternScore": 70.25,
-      "patternText": "258.104/367.401",
+      "patternText": "258.156/367.471",
       "aiScore": 81,
+      "picks": 1
+    },
+    {
+      "home": "Mombasa United",
+      "away": "Aps Bomet",
+      "league": "KEN",
+      "date": "30.11.2026 12:00",
+      "matchCode": "4581430",
+      "odds": 1.17,
+      "patternScore": 68.65,
+      "patternText": "200.630/292.270",
+      "aiScore": 73,
       "picks": 1
     }
   ],
