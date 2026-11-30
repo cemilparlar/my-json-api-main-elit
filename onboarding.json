@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 10:31",
+  "updatedAt": "30.11.2026 10:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1079,
       "rate": 64.7
     },
-    "totalAnalyses": 944282,
+    "totalAnalyses": 944350,
     "leagues": 278,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1784,
-    "analyses30d": 18454
+    "analyses24h": 1844,
+    "analyses30d": 18514
   },
   "recentWins": [
     {
@@ -235,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "30.11.2026 10:30",
-      "home": "Marek Dupnitza",
-      "away": "Fratria"
-    },
-    {
-      "type": "updated",
       "at": "30.11.2026 09:31",
       "home": "Northeast Unit",
       "away": "Punjab FC"
@@ -253,15 +247,21 @@
     },
     {
       "type": "updated",
-      "at": "30.11.2026 10:28",
-      "home": "Bokelj Kotor",
-      "away": "Jezero Plav"
+      "at": "30.11.2026 10:33",
+      "home": "SL Benfica U23",
+      "away": "FC Famalicao U23"
     },
     {
       "type": "updated",
-      "at": "30.11.2026 08:24",
-      "home": "Usm Khenchela",
-      "away": "ES Setif"
+      "at": "30.11.2026 10:32",
+      "home": "Arsenal Tula",
+      "away": "Pfc Sochi"
+    },
+    {
+      "type": "updated",
+      "at": "30.11.2026 10:34",
+      "home": "Shakhtar Donetsk",
+      "away": "Bukovyna"
     }
   ],
   "today": {
@@ -290,30 +290,6 @@
       "picks": 3
     },
     {
-      "home": "Biskra",
-      "away": "AS Rouisset",
-      "league": "CZYR",
-      "date": "30.11.2026 13:00",
-      "matchCode": "4546171",
-      "odds": 1.52,
-      "patternScore": 67.26,
-      "patternText": "159.727/237.474",
-      "aiScore": 57,
-      "picks": 1
-    },
-    {
-      "home": "Goztepe",
-      "away": "Trabzonspor",
-      "league": "TSL",
-      "date": "30.11.2026 16:00",
-      "matchCode": "4542765",
-      "odds": 1.41,
-      "patternScore": 67.52,
-      "patternText": "237.459/351.678",
-      "aiScore": 59,
-      "picks": 5
-    },
-    {
       "home": "Sheger Ketema",
       "away": "Gamo Chencha",
       "league": "ETH",
@@ -336,9 +312,47 @@
       "patternText": "217.548/319.035",
       "aiScore": 60,
       "picks": 4
+    },
+    {
+      "home": "Kazma SC",
+      "away": "Al Fahaheel",
+      "league": "KUV",
+      "date": "30.11.2026 16:35",
+      "matchCode": "4545746",
+      "odds": 1.27,
+      "patternScore": 68.5,
+      "patternText": "219.670/320.709",
+      "aiScore": 66,
+      "picks": 3
+    },
+    {
+      "home": "Usm Khenchela",
+      "away": "ES Setif",
+      "league": "CZYR",
+      "date": "30.11.2026 13:00",
+      "matchCode": "4546172",
+      "odds": 1.27,
+      "patternScore": 67.92,
+      "patternText": "195.156/287.351",
+      "aiScore": 61,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Remo",
+      "away": "SC Corinthians",
+      "league": "BR1",
+      "at": "30.11.2026 10:38",
+      "count": 4
+    },
+    {
+      "home": "Goztepe",
+      "away": "Trabzonspor",
+      "league": "TSL",
+      "at": "30.11.2026 10:33",
+      "count": 5
+    },
     {
       "home": "San Jose Earthquakes",
       "away": "Houston Dynamo",
@@ -394,20 +408,6 @@
       "league": "BR1",
       "at": "30.11.2026 08:50",
       "count": 9
-    },
-    {
-      "home": "Atletico Paranaense",
-      "away": "Sao Paulo FC",
-      "league": "BR1",
-      "at": "30.11.2026 08:49",
-      "count": 5
-    },
-    {
-      "home": "New England Revolution",
-      "away": "Philadelphia Union",
-      "league": "ABD",
-      "at": "30.11.2026 08:49",
-      "count": 6
     }
   ],
   "paywall": {
