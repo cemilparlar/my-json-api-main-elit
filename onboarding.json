@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 09:51",
+  "updatedAt": "30.11.2026 10:04",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 743,
-      "lost": 397,
-      "total": 1140,
-      "rate": 65.2
+      "won": 721,
+      "lost": 389,
+      "total": 1110,
+      "rate": 65.0
     },
-    "totalAnalyses": 944197,
+    "totalAnalyses": 944254,
     "leagues": 278,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1796,
-    "analyses30d": 18410
+    "analyses24h": 1820,
+    "analyses30d": 18456
   },
   "recentWins": [
     {
@@ -272,7 +272,7 @@
     "matchCode": "4498060",
     "odds": 1.79,
     "patternScore": 67.84,
-    "patternText": "224.150/330.402",
+    "patternText": "224.152/330.404",
     "aiScore": 52,
     "picks": 3
   },
@@ -285,7 +285,7 @@
       "matchCode": "4498060",
       "odds": 1.79,
       "patternScore": 67.84,
-      "patternText": "224.150/330.402",
+      "patternText": "224.152/330.404",
       "aiScore": 52,
       "picks": 3
     },
@@ -314,6 +314,18 @@
       "picks": 1
     },
     {
+      "home": "Goztepe",
+      "away": "Trabzonspor",
+      "league": "TSL",
+      "date": "30.11.2026 16:00",
+      "matchCode": "4542765",
+      "odds": 1.41,
+      "patternScore": 67.52,
+      "patternText": "237.459/351.678",
+      "aiScore": 59,
+      "picks": 5
+    },
+    {
       "home": "Sheger Ketema",
       "away": "Gamo Chencha",
       "league": "ETH",
@@ -321,24 +333,47 @@
       "matchCode": "4571958",
       "odds": 1.33,
       "patternScore": 66.83,
-      "patternText": "232.282/347.565",
+      "patternText": "232.288/347.571",
       "aiScore": 60,
       "picks": 2
-    },
-    {
-      "home": "Northeast Unit",
-      "away": "Punjab FC",
-      "league": "HİNSL",
-      "date": "30.11.2026 14:00",
-      "matchCode": "4572357",
-      "odds": 1.31,
-      "patternScore": 68.19,
-      "patternText": "217.546/319.033",
-      "aiScore": 60,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "San Jose Earthquakes",
+      "away": "Houston Dynamo",
+      "league": "ABD",
+      "at": "30.11.2026 09:55",
+      "count": 7
+    },
+    {
+      "home": "FC Santos",
+      "away": "Botafogo de Futebol e Regatas",
+      "league": "BR1",
+      "at": "30.11.2026 09:55",
+      "count": 7
+    },
+    {
+      "home": "EC Bahia",
+      "away": "Atletico Mineiro",
+      "league": "BR1",
+      "at": "30.11.2026 09:54",
+      "count": 8
+    },
+    {
+      "home": "SE Palmeiras",
+      "away": "Coritiba FBC",
+      "league": "BR1",
+      "at": "30.11.2026 09:54",
+      "count": 8
+    },
+    {
+      "home": "Gremio FBPA",
+      "away": "Mirassol FC",
+      "league": "BR1",
+      "at": "30.11.2026 09:54",
+      "count": 5
+    },
     {
       "home": "Red Bull Bragantino",
       "away": "Fluminense FC",
@@ -373,41 +408,6 @@
       "league": "ABD",
       "at": "30.11.2026 08:49",
       "count": 6
-    },
-    {
-      "home": "Boca Juniors",
-      "away": "Club Deportivo Platense",
-      "league": "ARJK",
-      "at": "30.11.2026 08:48",
-      "count": 14
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Everton",
-      "league": "İNP",
-      "at": "30.11.2026 08:48",
-      "count": 6
-    },
-    {
-      "home": "Brentford",
-      "away": "Arsenal",
-      "league": "İNP",
-      "at": "30.11.2026 08:47",
-      "count": 6
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "30.11.2026 08:47",
-      "count": 10
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "30.11.2026 08:47",
-      "count": 7
     }
   ],
   "paywall": {
