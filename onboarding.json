@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 08:58",
+  "updatedAt": "30.11.2026 09:09",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 753,
-      "lost": 399,
-      "total": 1152,
+      "won": 752,
+      "lost": 398,
+      "total": 1150,
       "rate": 65.4
     },
-    "totalAnalyses": 943946,
+    "totalAnalyses": 943988,
     "leagues": 277,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1756,
-    "analyses30d": 18355
+    "analyses24h": 1750,
+    "analyses30d": 18353
   },
   "recentWins": [
     {
@@ -314,6 +314,18 @@
       "picks": 3
     },
     {
+      "home": "Sheger Ketema",
+      "away": "Gamo Chencha",
+      "league": "ETH",
+      "date": "30.11.2026 15:00",
+      "matchCode": "4571958",
+      "odds": 1.28,
+      "patternScore": 68.14,
+      "patternText": "223.017/327.315",
+      "aiScore": 60,
+      "picks": 2
+    },
+    {
       "home": "Usm Khenchela",
       "away": "ES Setif",
       "league": "CZYR",
@@ -324,18 +336,6 @@
       "patternText": "195.152/287.345",
       "aiScore": 60,
       "picks": 3
-    },
-    {
-      "home": "Foolad Novin",
-      "away": "Saipa",
-      "league": "IRANAZ",
-      "date": "30.11.2026 13:00",
-      "matchCode": "4580295",
-      "odds": 1.23,
-      "patternScore": 69.84,
-      "patternText": "287.826/412.110",
-      "aiScore": 69,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
