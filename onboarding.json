@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 19:05",
+  "updatedAt": "30.11.2026 19:17",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 142,
+      "won": 139,
       "lost": 68,
-      "total": 210,
-      "rate": 67.6
+      "total": 207,
+      "rate": 67.1
     },
-    "totalAnalyses": 945351,
+    "totalAnalyses": 945364,
     "leagues": 282,
     "pro": {
       "won": 1735,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 952,
-    "analyses30d": 18512
+    "analyses24h": 949,
+    "analyses30d": 18508
   },
   "recentWins": [
     {
@@ -261,30 +261,6 @@
       "picks": 4
     },
     {
-      "home": "Carshalton Ath",
-      "away": "Afc Whyteleafe",
-      "league": "İNGNLP",
-      "date": "30.11.2026 19:45",
-      "matchCode": "4518255",
-      "odds": 1.08,
-      "patternScore": 71.63,
-      "patternText": "197.206/275.296",
-      "aiScore": 98,
-      "picks": 1
-    },
-    {
-      "home": "Reggiana",
-      "away": "Ostia Mare Lido",
-      "league": "İTC",
-      "date": "30.11.2026 19:45",
-      "matchCode": "4535594",
-      "odds": 1.06,
-      "patternScore": 70.49,
-      "patternText": "469.303/665.780",
-      "aiScore": 94,
-      "picks": 1
-    },
-    {
       "home": "Kashiwa Reysol",
       "away": "Cand",
       "league": "AŞMP",
@@ -307,6 +283,30 @@
       "patternText": "121.163/177.099",
       "aiScore": 63,
       "picks": 2
+    },
+    {
+      "home": "Olympique Akbo",
+      "away": "GCR Temouchent",
+      "league": "CZYR",
+      "date": "01.12.2026 13:00",
+      "matchCode": "4546174",
+      "odds": 1.28,
+      "patternScore": 66.93,
+      "patternText": "224.364/335.226",
+      "aiScore": 63,
+      "picks": 1
+    },
+    {
+      "home": "Buriram United",
+      "away": "Kyoto Sanga FC",
+      "league": "AŞMP",
+      "date": "01.12.2026 12:15",
+      "matchCode": "4550107",
+      "odds": 1.22,
+      "patternScore": 68.77,
+      "patternText": "210.780/306.489",
+      "aiScore": 77,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
