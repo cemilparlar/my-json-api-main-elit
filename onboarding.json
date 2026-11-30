@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 10:43",
+  "updatedAt": "30.11.2026 10:55",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 698,
-      "lost": 381,
-      "total": 1079,
+      "won": 696,
+      "lost": 380,
+      "total": 1076,
       "rate": 64.7
     },
-    "totalAnalyses": 944350,
+    "totalAnalyses": 944396,
     "leagues": 278,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1844,
-    "analyses30d": 18514
+    "analyses24h": 1857,
+    "analyses30d": 18530
   },
   "recentWins": [
     {
@@ -290,6 +290,30 @@
       "picks": 3
     },
     {
+      "home": "Goztepe",
+      "away": "Trabzonspor",
+      "league": "TSL",
+      "date": "30.11.2026 16:00",
+      "matchCode": "4542765",
+      "odds": 1.37,
+      "patternScore": 66.96,
+      "patternText": "224.022/334.582",
+      "aiScore": 59,
+      "picks": 4
+    },
+    {
+      "home": "Shakhtar Donetsk",
+      "away": "Bukovyna",
+      "league": "UKR",
+      "date": "30.11.2026 16:00",
+      "matchCode": "4508217",
+      "odds": 1.34,
+      "patternScore": 68.55,
+      "patternText": "223.804/326.502",
+      "aiScore": 58,
+      "picks": 1
+    },
+    {
       "home": "Sheger Ketema",
       "away": "Gamo Chencha",
       "league": "ETH",
@@ -312,33 +336,23 @@
       "patternText": "217.548/319.035",
       "aiScore": 60,
       "picks": 4
-    },
-    {
-      "home": "Kazma SC",
-      "away": "Al Fahaheel",
-      "league": "KUV",
-      "date": "30.11.2026 16:35",
-      "matchCode": "4545746",
-      "odds": 1.27,
-      "patternScore": 68.5,
-      "patternText": "219.670/320.709",
-      "aiScore": 66,
-      "picks": 3
-    },
-    {
-      "home": "Usm Khenchela",
-      "away": "ES Setif",
-      "league": "CZYR",
-      "date": "30.11.2026 13:00",
-      "matchCode": "4546172",
-      "odds": 1.27,
-      "patternScore": 67.92,
-      "patternText": "195.156/287.351",
-      "aiScore": 61,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FK Fakel Voronezh",
+      "away": "Spartak Moscow",
+      "league": "RUS",
+      "at": "30.11.2026 10:53",
+      "count": 5
+    },
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "30.11.2026 10:47",
+      "count": 4
+    },
     {
       "home": "Remo",
       "away": "SC Corinthians",
@@ -394,20 +408,6 @@
       "league": "BR1",
       "at": "30.11.2026 08:51",
       "count": 10
-    },
-    {
-      "home": "Cruzeiro EC",
-      "away": "Sport Club Internacional",
-      "league": "BR1",
-      "at": "30.11.2026 08:50",
-      "count": 7
-    },
-    {
-      "home": "Club de Regatas Vasco da Gama",
-      "away": "Vitoria Bahia",
-      "league": "BR1",
-      "at": "30.11.2026 08:50",
-      "count": 9
     }
   ],
   "paywall": {
