@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 16:54",
+  "updatedAt": "30.11.2026 17:03",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 205,
-      "lost": 111,
-      "total": 316,
-      "rate": 64.9
+      "won": 171,
+      "lost": 104,
+      "total": 275,
+      "rate": 62.2
     },
-    "totalAnalyses": 945123,
+    "totalAnalyses": 945130,
     "leagues": 282,
     "pro": {
-      "won": 1761,
-      "lost": 717,
-      "total": 2478,
+      "won": 1751,
+      "lost": 713,
+      "total": 2464,
       "rate": 71.1
     },
     "insights": {
-      "won": 2894,
-      "lost": 1226,
-      "total": 4120,
+      "won": 2884,
+      "lost": 1222,
+      "total": 4106,
       "rate": 70.2
     },
     "coupons": {
@@ -47,7 +47,7 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1094,
+    "analyses24h": 1053,
     "analyses30d": 18561
   },
   "recentWins": [
@@ -189,6 +189,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.51,
+      "at": "30.11.2026 17:03"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.53,
       "at": "30.11.2026 13:02"
     },
@@ -227,12 +233,6 @@
       "at": "30.11.2026 14:08",
       "home": "Tekstilshchik",
       "away": "Yenisey Krasnoyarsk"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 14:44",
-      "home": "Arsenal Tula",
-      "away": "Pfc Sochi"
     }
   ],
   "today": {
@@ -281,7 +281,7 @@
       "odds": 1.38,
       "patternScore": 67.34,
       "patternText": "258.561/383.980",
-      "aiScore": 58,
+      "aiScore": 59,
       "picks": 7
     },
     {
