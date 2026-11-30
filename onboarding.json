@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 06:57",
+  "updatedAt": "30.11.2026 07:05",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 773,
-      "lost": 411,
-      "total": 1184,
-      "rate": 65.3
+      "won": 767,
+      "lost": 409,
+      "total": 1176,
+      "rate": 65.2
     },
-    "totalAnalyses": 942917,
+    "totalAnalyses": 943036,
     "leagues": 272,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1443,
-    "analyses30d": 18012
+    "analyses24h": 1434,
+    "analyses30d": 18011
   },
   "recentWins": [
     {
@@ -246,14 +246,8 @@
       "away": "Gor Mahia"
     },
     {
-      "type": "updated",
-      "at": "30.11.2026 06:55",
-      "home": "Drenica Skende",
-      "away": "Kosovo Vushtrri"
-    },
-    {
       "type": "analysis",
-      "count": 1443
+      "count": 1434
     }
   ],
   "today": {
@@ -282,6 +276,18 @@
       "picks": 3
     },
     {
+      "home": "Usm Khenchela",
+      "away": "ES Setif",
+      "league": "CZYR",
+      "date": "30.11.2026 13:00",
+      "matchCode": "4546172",
+      "odds": 1.2,
+      "patternScore": 66.96,
+      "patternText": "329.010/491.331",
+      "aiScore": 66,
+      "picks": 2
+    },
+    {
       "home": "Mombasa United",
       "away": "Aps Bomet",
       "league": "KEN",
@@ -290,7 +296,7 @@
       "odds": 1.18,
       "patternScore": 70.27,
       "patternText": "266.804/379.670",
-      "aiScore": 79,
+      "aiScore": 78,
       "picks": 1
     },
     {
@@ -315,18 +321,6 @@
       "patternScore": 70.65,
       "patternText": "279.182/395.163",
       "aiScore": 89,
-      "picks": 1
-    },
-    {
-      "home": "Al Anwar",
-      "away": "Al Zulfi",
-      "league": "SUUD1",
-      "date": "30.11.2026 12:05",
-      "matchCode": "4538744",
-      "odds": 1.12,
-      "patternScore": 69.51,
-      "patternText": "217.025/312.238",
-      "aiScore": 97,
       "picks": 1
     }
   ],
