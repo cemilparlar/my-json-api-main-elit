@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 19:17",
+  "updatedAt": "30.11.2026 19:31",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 139,
-      "lost": 68,
-      "total": 207,
-      "rate": 67.1
+      "won": 138,
+      "lost": 67,
+      "total": 205,
+      "rate": 67.3
     },
-    "totalAnalyses": 945364,
+    "totalAnalyses": 945389,
     "leagues": 282,
     "pro": {
-      "won": 1735,
+      "won": 1732,
       "lost": 703,
-      "total": 2438,
-      "rate": 71.2
+      "total": 2435,
+      "rate": 71.1
     },
     "insights": {
-      "won": 2863,
+      "won": 2856,
       "lost": 1206,
-      "total": 4069,
-      "rate": 70.4
+      "total": 4062,
+      "rate": 70.3
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 949,
-    "analyses30d": 18508
+    "analyses24h": 940,
+    "analyses30d": 18495
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": false
     },
     {
-      "home": "Eibar",
-      "away": "Burgos CF",
-      "league": "İS2",
-      "date": "28.11.2026 17:30",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 2.93,
-      "probability": 100.0,
-      "patternScore": 57.92,
-      "aiScore": 51,
-      "firstHalf": "2 - 0",
-      "finalScore": "3 - 0",
-      "pro": false
-    },
-    {
       "home": "FK Fakel Voronezh",
       "away": "Spartak Moscow",
       "league": "RUS",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": true
+    },
+    {
+      "home": "SC Cambuur",
+      "away": "Sparta Rotterdam",
+      "league": "HOL",
+      "date": "28.11.2026 20:00",
+      "prediction": "Total Goals 4-5",
+      "odds": 2.46,
+      "probability": 77.77777777777779,
+      "patternScore": 67.2,
+      "aiScore": 51,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 2",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -180,11 +180,11 @@
     },
     {
       "type": "won",
-      "home": "Eibar",
-      "away": "Burgos CF",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 2.93,
-      "at": "28.11.2026 17:30"
+      "home": "FK Fakel Voronezh",
+      "away": "Spartak Moscow",
+      "prediction": "1st Half Under 0.5",
+      "odds": 2.71,
+      "at": "30.11.2026 16:30"
     },
     {
       "type": "coupon",
@@ -197,12 +197,6 @@
       "size": 3,
       "odds": 1.53,
       "at": "30.11.2026 13:02"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 13:25",
-      "home": "Northeast Unit",
-      "away": "Punjab FC"
     },
     {
       "type": "updated",
@@ -233,33 +227,27 @@
       "at": "30.11.2026 17:09",
       "home": "Besiktas",
       "away": "Galatasaray"
+    },
+    {
+      "type": "updated",
+      "at": "30.11.2026 17:09",
+      "home": "Korona Kielce",
+      "away": "KS Cracovia"
     }
   ],
   "today": {
-    "home": "RCD Espanyol",
-    "away": "Getafe CF",
-    "league": "İS1",
-    "date": "30.11.2026 20:00",
-    "matchCode": "4492393",
-    "odds": 1.15,
-    "patternScore": 67.05,
-    "patternText": "157.515/234.915",
-    "aiScore": 82,
-    "picks": 4
+    "home": "Kashiwa Reysol",
+    "away": "Cand",
+    "league": "AŞMP",
+    "date": "01.12.2026 10:00",
+    "matchCode": "4550102",
+    "odds": 1.86,
+    "patternScore": 67.86,
+    "patternText": "142.300/209.697",
+    "aiScore": 54,
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "RCD Espanyol",
-      "away": "Getafe CF",
-      "league": "İS1",
-      "date": "30.11.2026 20:00",
-      "matchCode": "4492393",
-      "odds": 1.15,
-      "patternScore": 67.05,
-      "patternText": "157.515/234.915",
-      "aiScore": 82,
-      "picks": 4
-    },
     {
       "home": "Kashiwa Reysol",
       "away": "Cand",
@@ -307,15 +295,34 @@
       "patternText": "210.780/306.489",
       "aiScore": 77,
       "picks": 3
+    },
+    {
+      "home": "Hull City U21",
+      "away": "Sheffield United",
+      "league": "INGPDL",
+      "date": "01.12.2026 13:00",
+      "matchCode": "4540690",
+      "odds": 1.22,
+      "patternScore": 69.3,
+      "patternText": "232.288/335.208",
+      "aiScore": 73,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "RCD Espanyol",
+      "away": "Getafe CF",
+      "league": "İS1",
+      "at": "30.11.2026 19:24",
+      "count": 7
+    },
+    {
       "home": "Casa Pia AC",
       "away": "SC Braga",
       "league": "POR",
-      "at": "30.11.2026 18:51",
-      "count": 14
+      "at": "30.11.2026 19:24",
+      "count": 8
     },
     {
       "home": "US Catanzaro",
@@ -330,13 +337,6 @@
       "league": "İS2",
       "at": "30.11.2026 18:50",
       "count": 8
-    },
-    {
-      "home": "RCD Espanyol",
-      "away": "Getafe CF",
-      "league": "İS1",
-      "at": "30.11.2026 18:31",
-      "count": 10
     },
     {
       "home": "Cagliari Calcio",
