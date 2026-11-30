@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 08:25",
+  "updatedAt": "30.11.2026 08:37",
   "config": {
     "pages": [
       "engine",
@@ -22,13 +22,13 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 756,
-      "lost": 401,
-      "total": 1157,
-      "rate": 65.3
+      "won": 753,
+      "lost": 399,
+      "total": 1152,
+      "rate": 65.4
     },
-    "totalAnalyses": 943657,
-    "leagues": 274,
+    "totalAnalyses": 943707,
+    "leagues": 276,
     "pro": {
       "won": 1765,
       "lost": 721,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1566,
-    "analyses30d": 18160
+    "analyses24h": 1602,
+    "analyses30d": 18201
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 3.33,
       "probability": 100.0,
       "patternScore": 57.15,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "3 - 0",
       "finalScore": "4 - 0",
       "pro": false
@@ -217,6 +217,12 @@
     },
     {
       "type": "updated",
+      "at": "30.11.2026 08:21",
+      "home": "Kudrivka",
+      "away": "Fc Kharkiv"
+    },
+    {
+      "type": "updated",
       "at": "30.11.2026 06:37",
       "home": "Metaloglobus Bucharest",
       "away": "Cetatea"
@@ -235,6 +241,12 @@
     },
     {
       "type": "updated",
+      "at": "30.11.2026 08:24",
+      "home": "Usm Khenchela",
+      "away": "ES Setif"
+    },
+    {
+      "type": "updated",
       "at": "30.11.2026 07:18",
       "home": "Biskra",
       "away": "AS Rouisset"
@@ -250,18 +262,6 @@
       "at": "30.11.2026 06:01",
       "home": "Welwalo Adigrat University",
       "away": "Cbe"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 06:56",
-      "home": "Mathare United",
-      "away": "Gor Mahia"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 08:23",
-      "home": "Al Anwar",
-      "away": "Al Zulfi"
     }
   ],
   "today": {
@@ -302,16 +302,28 @@
       "picks": 1
     },
     {
-      "home": "Al Rayyan Ii",
-      "away": "Al Bidda",
-      "league": "KATQ",
-      "date": "30.11.2026 14:15",
-      "matchCode": "4536812",
-      "odds": 1.37,
-      "patternScore": 66.74,
-      "patternText": "86.316/129.332",
-      "aiScore": 58,
-      "picks": 1
+      "home": "Northeast Unit",
+      "away": "Punjab FC",
+      "league": "HİNSL",
+      "date": "30.11.2026 14:00",
+      "matchCode": "4572357",
+      "odds": 1.31,
+      "patternScore": 68.17,
+      "patternText": "217.570/319.171",
+      "aiScore": 60,
+      "picks": 3
+    },
+    {
+      "home": "Usm Khenchela",
+      "away": "ES Setif",
+      "league": "CZYR",
+      "date": "30.11.2026 13:00",
+      "matchCode": "4546172",
+      "odds": 1.27,
+      "patternScore": 67.92,
+      "patternText": "195.152/287.345",
+      "aiScore": 60,
+      "picks": 3
     },
     {
       "home": "Metaloglobus Bucharest",
@@ -324,21 +336,23 @@
       "patternText": "205.827/299.534",
       "aiScore": 64,
       "picks": 3
-    },
-    {
-      "home": "Mombasa United",
-      "away": "Aps Bomet",
-      "league": "KEN",
-      "date": "30.11.2026 12:00",
-      "matchCode": "4581430",
-      "odds": 1.18,
-      "patternScore": 70.27,
-      "patternText": "266.804/379.670",
-      "aiScore": 78,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Olympiakos",
+      "away": "Panathinaikos",
+      "league": "YUK",
+      "at": "30.11.2026 08:33",
+      "count": 3
+    },
+    {
+      "home": "Kaiserslautern",
+      "away": "SC Freiburg",
+      "league": "AFK",
+      "at": "30.11.2026 08:33",
+      "count": 2
+    },
     {
       "home": "Coventry City",
       "away": "Ipswich Town",
@@ -394,20 +408,6 @@
       "league": "İS1",
       "at": "29.11.2026 19:14",
       "count": 7
-    },
-    {
-      "home": "Olympique Lyonnais",
-      "away": "AS Monaco",
-      "league": "FR1",
-      "at": "29.11.2026 19:13",
-      "count": 4
-    },
-    {
-      "home": "SC Corinthians",
-      "away": "Gremio FBPA",
-      "league": "BR1",
-      "at": "29.11.2026 18:50",
-      "count": 4
     }
   ],
   "paywall": {
