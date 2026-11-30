@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 12:53",
+  "updatedAt": "30.11.2026 13:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 571,
-      "lost": 295,
-      "total": 866,
-      "rate": 65.9
+      "won": 505,
+      "lost": 266,
+      "total": 771,
+      "rate": 65.5
     },
-    "totalAnalyses": 944619,
+    "totalAnalyses": 944621,
     "leagues": 280,
     "pro": {
-      "won": 1761,
-      "lost": 719,
-      "total": 2480,
-      "rate": 71.0
+      "won": 1759,
+      "lost": 715,
+      "total": 2474,
+      "rate": 71.1
     },
     "insights": {
-      "won": 2892,
-      "lost": 1224,
-      "total": 4116,
-      "rate": 70.3
+      "won": 2890,
+      "lost": 1218,
+      "total": 4108,
+      "rate": 70.4
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1670,
-    "analyses30d": 18540
+    "analyses24h": 1559,
+    "analyses30d": 18531
   },
   "recentWins": [
     {
@@ -216,6 +216,12 @@
       "at": "28.11.2026 17:30"
     },
     {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.53,
+      "at": "30.11.2026 13:02"
+    },
+    {
       "type": "updated",
       "at": "30.11.2026 09:31",
       "home": "FC Septemvri Sofia",
@@ -256,39 +262,21 @@
       "at": "30.11.2026 12:45",
       "home": "Targoviste",
       "away": "Ramnicu Valcea"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 12:44",
-      "home": "Tekstilshchik",
-      "away": "Yenisey Krasnoyarsk"
     }
   ],
   "today": {
-    "home": "FC Ural",
-    "away": "Shinnik Yarosla",
-    "league": "RUS1",
-    "date": "30.11.2026 14:00",
-    "matchCode": "4498060",
-    "odds": 1.79,
-    "patternScore": 67.84,
-    "patternText": "224.158/330.410",
-    "aiScore": 52,
-    "picks": 3
+    "home": "Besiktas",
+    "away": "Galatasaray",
+    "league": "TSL",
+    "date": "30.11.2026 18:00",
+    "matchCode": "4542768",
+    "odds": 1.44,
+    "patternScore": 66.84,
+    "patternText": "235.589/352.462",
+    "aiScore": 55,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "FC Ural",
-      "away": "Shinnik Yarosla",
-      "league": "RUS1",
-      "date": "30.11.2026 14:00",
-      "matchCode": "4498060",
-      "odds": 1.79,
-      "patternScore": 67.84,
-      "patternText": "224.158/330.410",
-      "aiScore": 52,
-      "picks": 3
-    },
     {
       "home": "Besiktas",
       "away": "Galatasaray",
@@ -302,40 +290,52 @@
       "picks": 4
     },
     {
-      "home": "Goztepe",
-      "away": "Trabzonspor",
-      "league": "TSL",
+      "home": "Al Tamadun",
+      "away": "Bahrain SC",
+      "league": "BAH2",
       "date": "30.11.2026 16:00",
-      "matchCode": "4542765",
-      "odds": 1.37,
-      "patternScore": 66.96,
-      "patternText": "224.028/334.588",
-      "aiScore": 59,
-      "picks": 4
+      "matchCode": "4581995",
+      "odds": 1.41,
+      "patternScore": 67.94,
+      "patternText": "201.186/296.144",
+      "aiScore": 55,
+      "picks": 2
     },
     {
-      "home": "Shakhtar Donetsk",
-      "away": "Bukovyna",
-      "league": "UKR",
-      "date": "30.11.2026 16:00",
-      "matchCode": "4508217",
-      "odds": 1.34,
-      "patternScore": 68.55,
-      "patternText": "223.810/326.508",
-      "aiScore": 58,
+      "home": "Kazma SC",
+      "away": "Al Fahaheel",
+      "league": "KUV",
+      "date": "30.11.2026 16:35",
+      "matchCode": "4545746",
+      "odds": 1.25,
+      "patternScore": 68.47,
+      "patternText": "215.722/315.051",
+      "aiScore": 68,
+      "picks": 2
+    },
+    {
+      "home": "FC Ural",
+      "away": "Shinnik Yarosla",
+      "league": "RUS1",
+      "date": "30.11.2026 14:00",
+      "matchCode": "4498060",
+      "odds": 1.25,
+      "patternScore": 68.44,
+      "patternText": "235.768/344.504",
+      "aiScore": 63,
       "picks": 1
     },
     {
-      "home": "Northeast Unit",
-      "away": "Punjab FC",
-      "league": "HİNSL",
-      "date": "30.11.2026 14:00",
-      "matchCode": "4572357",
-      "odds": 1.31,
-      "patternScore": 68.19,
-      "patternText": "217.554/319.041",
-      "aiScore": 61,
-      "picks": 4
+      "home": "Tekstilshchik",
+      "away": "Yenisey Krasnoyarsk",
+      "league": "RUS1",
+      "date": "30.11.2026 15:00",
+      "matchCode": "4498145",
+      "odds": 1.24,
+      "patternScore": 68.69,
+      "patternText": "218.463/318.046",
+      "aiScore": 68,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
