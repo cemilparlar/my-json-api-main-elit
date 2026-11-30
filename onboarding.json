@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 14:08",
+  "updatedAt": "30.11.2026 14:18",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 588,
       "rate": 64.8
     },
-    "totalAnalyses": 944792,
+    "totalAnalyses": 944808,
     "leagues": 281,
     "pro": {
       "won": 1760,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1343,
-    "analyses30d": 18501
+    "analyses24h": 1339,
+    "analyses30d": 18497
   },
   "recentWins": [
     {
@@ -273,18 +273,6 @@
       "picks": 4
     },
     {
-      "home": "Al Tamadun",
-      "away": "Bahrain SC",
-      "league": "BAH2",
-      "date": "30.11.2026 16:00",
-      "matchCode": "4581995",
-      "odds": 1.41,
-      "patternScore": 67.93,
-      "patternText": "201.234/296.220",
-      "aiScore": 55,
-      "picks": 2
-    },
-    {
       "home": "Kecskemeti",
       "away": "Soroksar",
       "league": "MAC2",
@@ -307,9 +295,28 @@
       "patternText": "215.766/315.123",
       "aiScore": 68,
       "picks": 2
+    },
+    {
+      "home": "Lillestrom SK",
+      "away": "Ham-Kam",
+      "league": "NOR",
+      "date": "30.11.2026 18:00",
+      "matchCode": "4428371",
+      "odds": 1.22,
+      "patternScore": 67.13,
+      "patternText": "160.503/239.078",
+      "aiScore": 69,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "RCD Espanyol",
+      "away": "Getafe CF",
+      "league": "İS1",
+      "at": "30.11.2026 14:09",
+      "count": 8
+    },
     {
       "home": "Cagliari Calcio",
       "away": "AC Milan",
@@ -372,13 +379,6 @@
       "league": "BR1",
       "at": "30.11.2026 10:38",
       "count": 4
-    },
-    {
-      "home": "San Jose Earthquakes",
-      "away": "Houston Dynamo",
-      "league": "ABD",
-      "at": "30.11.2026 09:55",
-      "count": 7
     }
   ],
   "paywall": {
