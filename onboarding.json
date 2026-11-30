@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 07:44",
+  "updatedAt": "30.11.2026 07:57",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1167,
       "rate": 65.1
     },
-    "totalAnalyses": 943331,
+    "totalAnalyses": 943483,
     "leagues": 274,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1469,
-    "analyses30d": 18053
+    "analyses24h": 1566,
+    "analyses30d": 18150
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 3.33,
       "probability": 100.0,
       "patternScore": 57.15,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "3 - 0",
       "finalScore": "4 - 0",
       "pro": false
@@ -253,7 +253,7 @@
     },
     {
       "type": "analysis",
-      "count": 1469
+      "count": 1566
     }
   ],
   "today": {
@@ -314,7 +314,7 @@
       "odds": 1.17,
       "patternScore": 69.21,
       "patternText": "132.987/192.142",
-      "aiScore": 77,
+      "aiScore": 76,
       "picks": 2
     },
     {
@@ -326,11 +326,25 @@
       "odds": 1.12,
       "patternScore": 70.65,
       "patternText": "279.182/395.163",
-      "aiScore": 89,
+      "aiScore": 88,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Borussia Monchengladbach",
+      "away": "SV Darmstadt 98",
+      "league": "AFK",
+      "at": "30.11.2026 07:49",
+      "count": 1
+    },
+    {
+      "home": "Bayern Munich",
+      "away": "Hertha BSC",
+      "league": "AFK",
+      "at": "30.11.2026 07:47",
+      "count": 8
+    },
     {
       "home": "Holstein Kiel",
       "away": "FC Koln",
@@ -386,20 +400,6 @@
       "league": "İTA",
       "at": "29.11.2026 18:48",
       "count": 3
-    },
-    {
-      "home": "Atletico Mineiro",
-      "away": "Club de Regatas Vasco da Gama",
-      "league": "BR1",
-      "at": "29.11.2026 18:20",
-      "count": 9
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "Bayer Leverkusen",
-      "league": "AL1",
-      "at": "29.11.2026 17:53",
-      "count": 12
     }
   ],
   "paywall": {
