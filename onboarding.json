@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 07:31",
+  "updatedAt": "30.11.2026 07:44",
   "config": {
     "pages": [
       "engine",
@@ -27,8 +27,8 @@
       "total": 1167,
       "rate": 65.1
     },
-    "totalAnalyses": 943253,
-    "leagues": 272,
+    "totalAnalyses": 943331,
+    "leagues": 274,
     "pro": {
       "won": 1765,
       "lost": 721,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1427,
-    "analyses30d": 18011
+    "analyses24h": 1469,
+    "analyses30d": 18053
   },
   "recentWins": [
     {
@@ -253,7 +253,7 @@
     },
     {
       "type": "analysis",
-      "count": 1427
+      "count": 1469
     }
   ],
   "today": {
@@ -332,6 +332,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Holstein Kiel",
+      "away": "FC Koln",
+      "league": "AFK",
+      "at": "30.11.2026 07:40",
+      "count": 4
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "Dynamo Dresden",
+      "league": "AFK",
+      "at": "30.11.2026 07:40",
+      "count": 4
+    },
+    {
       "home": "Mirassol FC",
       "away": "Atletico Paranaense",
       "league": "BR1",
@@ -386,20 +400,6 @@
       "league": "AL1",
       "at": "29.11.2026 17:53",
       "count": 12
-    },
-    {
-      "home": "Gil Vicente FC",
-      "away": "Estoril Praia",
-      "league": "POR",
-      "at": "29.11.2026 17:12",
-      "count": 8
-    },
-    {
-      "home": "NEC Nijmegen",
-      "away": "FC Twente",
-      "league": "HOL",
-      "at": "29.11.2026 16:20",
-      "count": 3
     }
   ],
   "paywall": {
