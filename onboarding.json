@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 15:08",
+  "updatedAt": "30.11.2026 15:18",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 322,
-      "lost": 179,
-      "total": 501,
-      "rate": 64.3
+      "lost": 172,
+      "total": 494,
+      "rate": 65.2
     },
-    "totalAnalyses": 944910,
+    "totalAnalyses": 944915,
     "leagues": 281,
     "pro": {
-      "won": 1760,
-      "lost": 715,
-      "total": 2475,
+      "won": 1762,
+      "lost": 717,
+      "total": 2479,
       "rate": 71.1
     },
     "insights": {
-      "won": 2888,
-      "lost": 1220,
-      "total": 4108,
+      "won": 2896,
+      "lost": 1224,
+      "total": 4120,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1270,
-    "analyses30d": 18525
+    "analyses24h": 1251,
+    "analyses30d": 18527
   },
   "recentWins": [
     {
@@ -236,18 +236,30 @@
     }
   ],
   "today": {
-    "home": "Real Oviedo",
-    "away": "Celta Vigo B",
-    "league": "İS2",
-    "date": "30.11.2026 19:30",
-    "matchCode": "4492849",
-    "odds": 1.52,
-    "patternScore": 67.46,
-    "patternText": "165.160/244.835",
-    "aiScore": 57,
-    "picks": 1
+    "home": "RCD Espanyol",
+    "away": "Getafe CF",
+    "league": "İS1",
+    "date": "30.11.2026 20:00",
+    "matchCode": "4492393",
+    "odds": 1.56,
+    "patternScore": 65.8,
+    "patternText": "129.276/196.454",
+    "aiScore": 53,
+    "picks": 7
   },
   "todayList": [
+    {
+      "home": "RCD Espanyol",
+      "away": "Getafe CF",
+      "league": "İS1",
+      "date": "30.11.2026 20:00",
+      "matchCode": "4492393",
+      "odds": 1.56,
+      "patternScore": 65.8,
+      "patternText": "129.276/196.454",
+      "aiScore": 53,
+      "picks": 7
+    },
     {
       "home": "Real Oviedo",
       "away": "Celta Vigo B",
@@ -256,7 +268,7 @@
       "matchCode": "4492849",
       "odds": 1.52,
       "patternScore": 67.46,
-      "patternText": "165.160/244.835",
+      "patternText": "165.188/244.885",
       "aiScore": 57,
       "picks": 1
     },
@@ -268,7 +280,7 @@
       "matchCode": "4542768",
       "odds": 1.44,
       "patternScore": 66.84,
-      "patternText": "235.685/352.614",
+      "patternText": "235.737/352.692",
       "aiScore": 55,
       "picks": 4
     },
@@ -280,21 +292,9 @@
       "matchCode": "4503653",
       "odds": 1.29,
       "patternScore": 68.58,
-      "patternText": "256.837/374.483",
+      "patternText": "256.873/374.537",
       "aiScore": 63,
       "picks": 2
-    },
-    {
-      "home": "RCD Espanyol",
-      "away": "Getafe CF",
-      "league": "İS1",
-      "date": "30.11.2026 20:00",
-      "matchCode": "4492393",
-      "odds": 1.27,
-      "patternScore": 68.89,
-      "patternText": "136.272/197.823",
-      "aiScore": 67,
-      "picks": 5
     },
     {
       "home": "Kazma SC",
@@ -304,7 +304,7 @@
       "matchCode": "4545746",
       "odds": 1.25,
       "patternScore": 68.47,
-      "patternText": "215.802/315.179",
+      "patternText": "215.834/315.225",
       "aiScore": 68,
       "picks": 2
     }
