@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.11.2026 06:20",
+  "updatedAt": "30.11.2026 06:29",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1184,
       "rate": 65.3
     },
-    "totalAnalyses": 942853,
+    "totalAnalyses": 942856,
     "leagues": 272,
     "pro": {
       "won": 1765,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1435,
-    "analyses30d": 18004
+    "analyses24h": 1437,
+    "analyses30d": 18006
   },
   "recentWins": [
     {
@@ -223,40 +223,34 @@
     },
     {
       "type": "updated",
+      "at": "30.11.2026 06:21",
+      "home": "Mombasa United",
+      "away": "Aps Bomet"
+    },
+    {
+      "type": "updated",
       "at": "30.11.2026 06:01",
       "home": "Welwalo Adigrat University",
       "away": "Cbe"
     },
     {
       "type": "analysis",
-      "count": 1435
+      "count": 1437
     }
   ],
   "today": {
-    "home": "Transmara Suga",
-    "away": "Kakamega Homeboyz",
+    "home": "Mombasa United",
+    "away": "Aps Bomet",
     "league": "KEN",
     "date": "30.11.2026 12:00",
-    "matchCode": "4581429",
-    "odds": 1.19,
-    "patternScore": 70.25,
-    "patternText": "258.288/367.649",
-    "aiScore": 81,
+    "matchCode": "4581430",
+    "odds": 1.17,
+    "patternScore": 68.65,
+    "patternText": "200.736/292.408",
+    "aiScore": 73,
     "picks": 1
   },
   "todayList": [
-    {
-      "home": "Transmara Suga",
-      "away": "Kakamega Homeboyz",
-      "league": "KEN",
-      "date": "30.11.2026 12:00",
-      "matchCode": "4581429",
-      "odds": 1.19,
-      "patternScore": 70.25,
-      "patternText": "258.288/367.649",
-      "aiScore": 81,
-      "picks": 1
-    },
     {
       "home": "Mombasa United",
       "away": "Aps Bomet",
@@ -304,6 +298,18 @@
       "patternText": "204.946/288.786",
       "aiScore": 97,
       "picks": 1
+    },
+    {
+      "home": "FC Ural",
+      "away": "Shinnik Yarosla",
+      "league": "RUS1",
+      "date": "30.11.2026 14:00",
+      "matchCode": "4498060",
+      "odds": 1.79,
+      "patternScore": 67.84,
+      "patternText": "224.148/330.398",
+      "aiScore": 52,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
