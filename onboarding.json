@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 13:55",
+  "updatedAt": "01.12.2026 14:04",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 136,
-      "lost": 70,
-      "total": 206,
-      "rate": 66.0
+      "lost": 72,
+      "total": 208,
+      "rate": 65.4
     },
-    "totalAnalyses": 946229,
+    "totalAnalyses": 946255,
     "leagues": 284,
     "pro": {
       "won": 1710,
-      "lost": 684,
-      "total": 2394,
+      "lost": 685,
+      "total": 2395,
       "rate": 71.4
     },
     "insights": {
-      "won": 2838,
+      "won": 2839,
       "lost": 1201,
-      "total": 4039,
+      "total": 4040,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 896,
-    "analyses30d": 17057
+    "analyses24h": 877,
+    "analyses30d": 16977
   },
   "recentWins": [
     {
@@ -259,9 +259,9 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 13:51",
-      "home": "Chesterfield",
-      "away": "Exeter City"
+      "at": "01.12.2026 14:03",
+      "home": "Cambridge United",
+      "away": "Leicester City"
     }
   ],
   "today": {
@@ -288,6 +288,18 @@
       "patternText": "238.180/353.736",
       "aiScore": 53,
       "picks": 4
+    },
+    {
+      "home": "Petrolul Ploiesti",
+      "away": "Sepsi OSK",
+      "league": "ROMK",
+      "date": "01.12.2026 15:00",
+      "matchCode": "4549808",
+      "odds": 1.51,
+      "patternScore": 67.9,
+      "patternText": "137.856/203.034",
+      "aiScore": 56,
+      "picks": 2
     },
     {
       "home": "Fc Steaua",
@@ -324,21 +336,16 @@
       "patternText": "209.717/308.068",
       "aiScore": 55,
       "picks": 2
-    },
-    {
-      "home": "CD Antequera",
-      "away": "Levante UD",
-      "league": "İSPK",
-      "date": "01.12.2026 18:00",
-      "matchCode": "4582299",
-      "odds": 1.28,
-      "patternScore": 68.12,
-      "patternText": "234.401/344.125",
-      "aiScore": 65,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bayern Munich",
+      "away": "Hertha BSC",
+      "league": "AFK",
+      "at": "01.12.2026 14:04",
+      "count": 3
+    },
     {
       "home": "VfB Stuttgart",
       "away": "Dynamo Dresden",
@@ -401,13 +408,6 @@
       "league": "İTA",
       "at": "30.11.2026 16:45",
       "count": 11
-    },
-    {
-      "home": "FC Barcelona",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "30.11.2026 16:08",
-      "count": 13
     }
   ],
   "paywall": {
