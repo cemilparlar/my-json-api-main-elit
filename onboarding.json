@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 18:23",
+  "updatedAt": "01.12.2026 18:35",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 116,
-      "lost": 56,
-      "total": 172,
-      "rate": 67.4
+      "won": 121,
+      "lost": 57,
+      "total": 178,
+      "rate": 68.0
     },
-    "totalAnalyses": 946746,
+    "totalAnalyses": 946776,
     "leagues": 283,
     "pro": {
-      "won": 1707,
-      "lost": 685,
-      "total": 2392,
+      "won": 1709,
+      "lost": 686,
+      "total": 2395,
       "rate": 71.4
     },
     "insights": {
-      "won": 2830,
-      "lost": 1203,
-      "total": 4033,
+      "won": 2833,
+      "lost": 1204,
+      "total": 4037,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 810,
-    "analyses30d": 16659
+    "analyses24h": 821,
+    "analyses30d": 16653
   },
   "recentWins": [
     {
@@ -217,7 +217,7 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 14:38",
+      "at": "01.12.2026 18:26",
       "home": "Leyton Orient",
       "away": "Peterborough United"
     },
@@ -247,7 +247,7 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 15:43",
+      "at": "01.12.2026 18:31",
       "home": "Cambridge United",
       "away": "Leicester City"
     },
@@ -265,30 +265,18 @@
     }
   ],
   "today": {
-    "home": "Wycombe Wander",
-    "away": "Derby County U21",
-    "league": "İNPLK",
-    "date": "01.12.2026 19:00",
-    "matchCode": "4540522",
-    "odds": 1.95,
-    "patternScore": 67.32,
-    "patternText": "238.412/354.142",
+    "home": "Huddersfield Town",
+    "away": "Stevenage",
+    "league": "İN1",
+    "date": "01.12.2026 19:45",
+    "matchCode": "4489442",
+    "odds": 1.6,
+    "patternScore": 66.62,
+    "patternText": "154.375/231.717",
     "aiScore": 53,
-    "picks": 4
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "Wycombe Wander",
-      "away": "Derby County U21",
-      "league": "İNPLK",
-      "date": "01.12.2026 19:00",
-      "matchCode": "4540522",
-      "odds": 1.95,
-      "patternScore": 67.32,
-      "patternText": "238.412/354.142",
-      "aiScore": 53,
-      "picks": 4
-    },
     {
       "home": "Huddersfield Town",
       "away": "Stevenage",
@@ -297,7 +285,7 @@
       "matchCode": "4489442",
       "odds": 1.6,
       "patternScore": 66.62,
-      "patternText": "154.357/231.697",
+      "patternText": "154.375/231.717",
       "aiScore": 53,
       "picks": 5
     },
@@ -309,8 +297,8 @@
       "matchCode": "4583254",
       "odds": 1.32,
       "patternScore": 68.33,
-      "patternText": "185.136/270.960",
-      "aiScore": 59,
+      "patternText": "185.142/270.968",
+      "aiScore": 60,
       "picks": 2
     },
     {
@@ -321,7 +309,7 @@
       "matchCode": "4583116",
       "odds": 1.28,
       "patternScore": 67.15,
-      "patternText": "256.899/382.572",
+      "patternText": "256.921/382.600",
       "aiScore": 64,
       "picks": 1
     },
@@ -333,32 +321,44 @@
       "matchCode": "4489992",
       "odds": 1.28,
       "patternScore": 68.6,
-      "patternText": "213.309/310.963",
+      "patternText": "213.331/310.991",
       "aiScore": 64,
+      "picks": 4
+    },
+    {
+      "home": "Ballymena",
+      "away": "Larne Fc",
+      "league": "KİRL",
+      "date": "01.12.2026 19:45",
+      "matchCode": "4486854",
+      "odds": 1.28,
+      "patternScore": 68.38,
+      "patternText": "137.877/201.635",
+      "aiScore": 68,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Inter",
-      "away": "Genoa CFC",
-      "league": "İTK",
-      "at": "01.12.2026 18:15",
-      "count": 13
-    },
-    {
       "home": "Coventry City",
       "away": "Ipswich Town",
       "league": "İNP",
-      "at": "01.12.2026 17:51",
+      "at": "01.12.2026 18:34",
+      "count": 3
+    },
+    {
+      "home": "Inter",
+      "away": "Genoa CFC",
+      "league": "İTK",
+      "at": "01.12.2026 18:34",
       "count": 7
     },
     {
       "home": "Bayern Munich",
       "away": "Hertha BSC",
       "league": "AFK",
-      "at": "01.12.2026 17:03",
-      "count": 7
+      "at": "01.12.2026 18:32",
+      "count": 5
     },
     {
       "home": "VfB Stuttgart",
