@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 04:00",
+  "updatedAt": "01.12.2026 04:18",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 220,
       "rate": 63.2
     },
-    "totalAnalyses": 945509,
+    "totalAnalyses": 945514,
     "leagues": 283,
     "pro": {
       "won": 1727,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 846,
-    "analyses30d": 17332
+    "analyses24h": 850,
+    "analyses30d": 17336
   },
   "recentWins": [
     {
@@ -234,8 +234,20 @@
       "away": "Chapelton"
     },
     {
+      "type": "updated",
+      "at": "01.12.2026 04:11",
+      "home": "Kashiwa Reysol",
+      "away": "Cand"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 04:11",
+      "home": "Pohang Steelers",
+      "away": "Shanghai Port FC"
+    },
+    {
       "type": "analysis",
-      "count": 846
+      "count": 850
     }
   ],
   "today": {
@@ -262,6 +274,18 @@
       "patternText": "142.366/209.811",
       "aiScore": 53,
       "picks": 3
+    },
+    {
+      "home": "Pohang Steelers",
+      "away": "Shanghai Port FC",
+      "league": "AŞMP",
+      "date": "01.12.2026 10:00",
+      "matchCode": "4550104",
+      "odds": 1.12,
+      "patternScore": 71.91,
+      "patternText": "163.425/227.274",
+      "aiScore": 94,
+      "picks": 1
     },
     {
       "home": "Johor Darul Tazim",
@@ -298,18 +322,6 @@
       "patternText": "224.448/335.374",
       "aiScore": 62,
       "picks": 1
-    },
-    {
-      "home": "Buriram United",
-      "away": "Kyoto Sanga FC",
-      "league": "AŞMP",
-      "date": "01.12.2026 12:15",
-      "matchCode": "4550107",
-      "odds": 1.22,
-      "patternScore": 68.77,
-      "patternText": "210.858/306.619",
-      "aiScore": 76,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
