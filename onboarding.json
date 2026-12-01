@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 19:19",
+  "updatedAt": "01.12.2026 19:30",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 213,
       "rate": 62.4
     },
-    "totalAnalyses": 946860,
+    "totalAnalyses": 946888,
     "leagues": 283,
     "pro": {
       "won": 1699,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 820,
-    "analyses30d": 16648
+    "analyses24h": 804,
+    "analyses30d": 16646
   },
   "recentWins": [
     {
@@ -261,30 +261,6 @@
       "picks": 2
     },
     {
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "league": "İNP",
-      "date": "01.12.2026 20:00",
-      "matchCode": "4481135",
-      "odds": 1.22,
-      "patternScore": 68.28,
-      "patternText": "198.195/290.252",
-      "aiScore": 76,
-      "picks": 3
-    },
-    {
-      "home": "Reading",
-      "away": "Doncaster Rovers",
-      "league": "İN1",
-      "date": "01.12.2026 20:00",
-      "matchCode": "4489448",
-      "odds": 1.11,
-      "patternScore": 69.67,
-      "patternText": "134.030/192.376",
-      "aiScore": 98,
-      "picks": 2
-    },
-    {
       "home": "Atletico Bucaramanga",
       "away": "Deportivo Cali",
       "league": "KOL",
@@ -306,6 +282,30 @@
       "patternScore": 71.83,
       "patternText": "116.977/162.861",
       "aiScore": 97,
+      "picks": 1
+    },
+    {
+      "home": "Not FC Seoul - check data",
+      "away": "Melbourne Victory",
+      "league": "AFCŞL2",
+      "date": "02.12.2026 10:00",
+      "matchCode": "4550024",
+      "odds": 1.45,
+      "patternScore": 68.21,
+      "patternText": "112.672/165.189",
+      "aiScore": 56,
+      "picks": 4
+    },
+    {
+      "home": "Chirundu Unite",
+      "away": "Green Buffaloes",
+      "league": "ZAM",
+      "date": "02.12.2026 13:00",
+      "matchCode": "4570578",
+      "odds": 1.17,
+      "patternScore": 69.28,
+      "patternText": "224.504/324.050",
+      "aiScore": 75,
       "picks": 1
     }
   ],
