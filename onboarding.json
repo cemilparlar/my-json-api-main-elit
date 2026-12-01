@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 12:57",
+  "updatedAt": "01.12.2026 13:06",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 137,
-      "lost": 73,
-      "total": 210,
-      "rate": 65.2
+      "won": 135,
+      "lost": 70,
+      "total": 205,
+      "rate": 65.9
     },
-    "totalAnalyses": 946080,
+    "totalAnalyses": 946094,
     "leagues": 284,
     "pro": {
-      "won": 1718,
-      "lost": 688,
-      "total": 2406,
+      "won": 1712,
+      "lost": 685,
+      "total": 2397,
       "rate": 71.4
     },
     "insights": {
-      "won": 2849,
-      "lost": 1207,
-      "total": 4056,
-      "rate": 70.2
+      "won": 2841,
+      "lost": 1202,
+      "total": 4043,
+      "rate": 70.3
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 890,
-    "analyses30d": 17213
+    "analyses24h": 888,
+    "analyses30d": 17111
   },
   "recentWins": [
     {
@@ -247,6 +247,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 12:56",
+      "home": "CD Antequera",
+      "away": "Levante UD"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 12:36",
       "home": "Reddis",
       "away": "Racing Santander"
@@ -256,27 +262,33 @@
       "at": "01.12.2026 08:38",
       "home": "Al Adalah",
       "away": "Al Raed"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 12:02",
-      "home": "Fc Iberia",
-      "away": "FC Dinamo Batumi"
     }
   ],
   "today": {
-    "home": "Fc Steaua",
-    "away": "Csikszereda",
-    "league": "ROMK",
-    "date": "01.12.2026 18:00",
-    "matchCode": "4549816",
-    "odds": 1.39,
-    "patternScore": 66.81,
-    "patternText": "233.293/349.186",
-    "aiScore": 56,
-    "picks": 3
+    "home": "Wycombe Wander",
+    "away": "Derby County U21",
+    "league": "İNPLK",
+    "date": "01.12.2026 19:00",
+    "matchCode": "4540522",
+    "odds": 1.55,
+    "patternScore": 68.17,
+    "patternText": "147.326/216.106",
+    "aiScore": 54,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Wycombe Wander",
+      "away": "Derby County U21",
+      "league": "İNPLK",
+      "date": "01.12.2026 19:00",
+      "matchCode": "4540522",
+      "odds": 1.55,
+      "patternScore": 68.17,
+      "patternText": "147.326/216.106",
+      "aiScore": 54,
+      "picks": 4
+    },
     {
       "home": "Fc Steaua",
       "away": "Csikszereda",
@@ -314,28 +326,16 @@
       "picks": 1
     },
     {
-      "home": "Al Adalah",
-      "away": "Al Raed",
-      "league": "SUUD1",
-      "date": "01.12.2026 14:30",
-      "matchCode": "4538750",
-      "odds": 1.22,
-      "patternScore": 68.79,
-      "patternText": "221.313/321.702",
-      "aiScore": 65,
-      "picks": 3
-    },
-    {
-      "home": "Finland Women",
-      "away": "Italy Women",
-      "league": "KDK",
-      "date": "01.12.2026 16:30",
-      "matchCode": "4583111",
-      "odds": 1.22,
-      "patternScore": 68.66,
-      "patternText": "221.691/322.879",
-      "aiScore": 71,
-      "picks": 2
+      "home": "Afc Amsterdams",
+      "away": "Purmersteijn",
+      "league": "HOK",
+      "date": "01.12.2026 19:00",
+      "matchCode": "4579597",
+      "odds": 1.3,
+      "patternScore": 68.12,
+      "patternText": "228.838/335.914",
+      "aiScore": 59,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
