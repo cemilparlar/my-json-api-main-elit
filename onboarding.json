@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 16:56",
+  "updatedAt": "01.12.2026 17:08",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 121,
-      "lost": 69,
-      "total": 190,
-      "rate": 63.7
+      "won": 129,
+      "lost": 72,
+      "total": 201,
+      "rate": 64.2
     },
-    "totalAnalyses": 946647,
+    "totalAnalyses": 946653,
     "leagues": 283,
     "pro": {
-      "won": 1707,
-      "lost": 685,
-      "total": 2392,
+      "won": 1711,
+      "lost": 686,
+      "total": 2397,
       "rate": 71.4
     },
     "insights": {
-      "won": 2835,
-      "lost": 1203,
-      "total": 4038,
+      "won": 2841,
+      "lost": 1205,
+      "total": 4046,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 838,
-    "analyses30d": 16749
+    "analyses24h": 844,
+    "analyses30d": 16710
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Royal Antwerp",
-      "away": "RSC Anderlecht",
-      "league": "BEL",
-      "date": "29.11.2026 15:00",
-      "prediction": "Both Teams to Score - No",
-      "odds": 2.07,
-      "probability": 75.0,
-      "patternScore": 63.99,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 1",
-      "pro": false
-    },
-    {
       "home": "Petro Atletico",
       "away": "Nouadhibou",
       "league": "CAFŞL",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": false
+    },
+    {
+      "home": "Real Oviedo",
+      "away": "Celta Vigo B",
+      "league": "İS2",
+      "date": "30.11.2026 19:30",
+      "prediction": "Double Chance X2",
+      "odds": 2.05,
+      "probability": 73.33,
+      "patternScore": 68.16,
+      "aiScore": 51,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 2",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -209,11 +209,11 @@
     },
     {
       "type": "won",
-      "home": "Royal Antwerp",
-      "away": "RSC Anderlecht",
-      "prediction": "Both Teams to Score - No",
-      "odds": 2.07,
-      "at": "29.11.2026 15:00"
+      "home": "Petro Atletico",
+      "away": "Nouadhibou",
+      "prediction": "1st Half Result X",
+      "odds": 2.06,
+      "at": "29.11.2026 16:00"
     },
     {
       "type": "updated",
@@ -272,7 +272,7 @@
     "matchCode": "4540522",
     "odds": 1.95,
     "patternScore": 67.33,
-    "patternText": "238.306/353.942",
+    "patternText": "238.346/354.000",
     "aiScore": 53,
     "picks": 4
   },
@@ -285,7 +285,7 @@
       "matchCode": "4540522",
       "odds": 1.95,
       "patternScore": 67.33,
-      "patternText": "238.306/353.942",
+      "patternText": "238.346/354.000",
       "aiScore": 53,
       "picks": 4
     },
@@ -297,7 +297,7 @@
       "matchCode": "4582279",
       "odds": 1.95,
       "patternScore": 66.36,
-      "patternText": "124.801/188.065",
+      "patternText": "124.825/188.095",
       "aiScore": 51,
       "picks": 4
     },
@@ -309,7 +309,7 @@
       "matchCode": "4549816",
       "odds": 1.39,
       "patternScore": 66.81,
-      "patternText": "233.449/349.420",
+      "patternText": "233.501/349.498",
       "aiScore": 57,
       "picks": 3
     },
@@ -321,7 +321,7 @@
       "matchCode": "4582283",
       "odds": 1.37,
       "patternScore": 68.5,
-      "patternText": "162.566/237.327",
+      "patternText": "162.602/237.369",
       "aiScore": 58,
       "picks": 1
     },
@@ -332,8 +332,8 @@
       "date": "01.12.2026 20:00",
       "matchCode": "4481135",
       "odds": 1.3,
-      "patternScore": 69.26,
-      "patternText": "123.309/178.028",
+      "patternScore": 69.27,
+      "patternText": "123.333/178.058",
       "aiScore": 64,
       "picks": 4
     }
@@ -343,8 +343,8 @@
       "home": "Bayern Munich",
       "away": "Hertha BSC",
       "league": "AFK",
-      "at": "01.12.2026 16:02",
-      "count": 2
+      "at": "01.12.2026 17:03",
+      "count": 7
     },
     {
       "home": "VfB Stuttgart",
