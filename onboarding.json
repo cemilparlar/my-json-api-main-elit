@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 20:24",
+  "updatedAt": "01.12.2026 20:32",
   "config": {
     "pages": [
       "engine",
@@ -23,9 +23,9 @@
     "days": 7,
     "last24h": {
       "won": 115,
-      "lost": 60,
-      "total": 175,
-      "rate": 65.7
+      "lost": 62,
+      "total": 177,
+      "rate": 65.0
     },
     "totalAnalyses": 946915,
     "leagues": 283,
@@ -36,9 +36,9 @@
       "rate": 71.7
     },
     "insights": {
-      "won": 2677,
-      "lost": 1123,
-      "total": 3800,
+      "won": 2678,
+      "lost": 1124,
+      "total": 3802,
       "rate": 70.4
     },
     "coupons": {
@@ -47,24 +47,10 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 757,
-    "analyses30d": 16614
+    "analyses24h": 755,
+    "analyses30d": 16600
   },
   "recentWins": [
-    {
-      "home": "Borussia Dortmund",
-      "away": "Bayer Leverkusen",
-      "league": "AL1",
-      "date": "29.11.2026 18:30",
-      "prediction": "Handicap (1:0) X",
-      "odds": 4.69,
-      "probability": 100.0,
-      "patternScore": 57.25,
-      "aiScore": 50,
-      "firstHalf": "1 - 0",
-      "finalScore": "1 - 2",
-      "pro": false
-    },
     {
       "home": "FK Fakel Voronezh",
       "away": "Spartak Moscow",
@@ -120,6 +106,20 @@
       "firstHalf": "1 - 1",
       "finalScore": "2 - 1",
       "pro": true
+    },
+    {
+      "home": "Sheger Ketema",
+      "away": "Gamo Chencha",
+      "league": "ETH",
+      "date": "30.11.2026 15:00",
+      "prediction": "1st Half Under 0.5",
+      "odds": 1.82,
+      "probability": 72.22,
+      "patternScore": 68.18,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 0",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -156,14 +156,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "Borussia Dortmund",
-      "away": "Bayer Leverkusen",
-      "prediction": "Handicap (1:0) X",
-      "odds": 4.69,
-      "at": "29.11.2026 18:30"
-    },
-    {
-      "type": "won",
       "home": "FK Fakel Voronezh",
       "away": "Spartak Moscow",
       "prediction": "1st Half Under 0.5",
@@ -185,6 +177,14 @@
       "prediction": "Over 3.5 Goals",
       "odds": 2.04,
       "at": "30.11.2026 11:00"
+    },
+    {
+      "type": "won",
+      "home": "OB Odense",
+      "away": "FC Nordsjaelland",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.98,
+      "at": "30.11.2026 18:00"
     },
     {
       "type": "updated",
