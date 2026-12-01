@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 17:54",
+  "updatedAt": "01.12.2026 18:04",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 128,
-      "lost": 75,
-      "total": 203,
-      "rate": 63.1
+      "won": 109,
+      "lost": 54,
+      "total": 163,
+      "rate": 66.9
     },
     "totalAnalyses": 946704,
     "leagues": 283,
     "pro": {
-      "won": 1710,
-      "lost": 686,
-      "total": 2396,
+      "won": 1706,
+      "lost": 685,
+      "total": 2391,
       "rate": 71.4
     },
     "insights": {
-      "won": 2835,
-      "lost": 1204,
-      "total": 4039,
+      "won": 2830,
+      "lost": 1202,
+      "total": 4032,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 850,
-    "analyses30d": 16693
+    "analyses24h": 805,
+    "analyses30d": 16666
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Petro Atletico",
-      "away": "Nouadhibou",
-      "league": "CAFŞL",
-      "date": "29.11.2026 16:00",
-      "prediction": "1st Half Result X",
-      "odds": 2.06,
-      "probability": 100.0,
-      "patternScore": 56.91,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 0",
-      "pro": false
-    },
-    {
       "home": "Real Oviedo",
       "away": "Celta Vigo B",
       "league": "İS2",
@@ -120,6 +106,20 @@
       "firstHalf": "1 - 0",
       "finalScore": "2 - 2",
       "pro": true
+    },
+    {
+      "home": "Kudrivka",
+      "away": "Fc Kharkiv",
+      "league": "UKR",
+      "date": "30.11.2026 11:00",
+      "prediction": "Over 3.5 Goals",
+      "odds": 2.04,
+      "probability": 100.0,
+      "patternScore": 55.64,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "2 - 2",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -209,11 +209,11 @@
     },
     {
       "type": "won",
-      "home": "Petro Atletico",
-      "away": "Nouadhibou",
-      "prediction": "1st Half Result X",
-      "odds": 2.06,
-      "at": "29.11.2026 16:00"
+      "home": "Real Oviedo",
+      "away": "Celta Vigo B",
+      "prediction": "Double Chance X2",
+      "odds": 2.05,
+      "at": "30.11.2026 19:30"
     },
     {
       "type": "updated",
@@ -290,6 +290,18 @@
       "picks": 4
     },
     {
+      "home": "Huddersfield Town",
+      "away": "Stevenage",
+      "league": "İN1",
+      "date": "01.12.2026 19:45",
+      "matchCode": "4489442",
+      "odds": 1.6,
+      "patternScore": 66.62,
+      "patternText": "154.345/231.669",
+      "aiScore": 53,
+      "picks": 5
+    },
+    {
       "home": "CD Numancia",
       "away": "Athletic Bilbao",
       "league": "İSPK",
@@ -324,18 +336,6 @@
       "patternText": "256.847/382.488",
       "aiScore": 64,
       "picks": 1
-    },
-    {
-      "home": "Chesterfield",
-      "away": "Exeter City",
-      "league": "İN2",
-      "date": "01.12.2026 19:45",
-      "matchCode": "4489992",
-      "odds": 1.28,
-      "patternScore": 68.6,
-      "patternText": "213.285/310.931",
-      "aiScore": 63,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
