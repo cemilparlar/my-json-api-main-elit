@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 18:35",
+  "updatedAt": "01.12.2026 18:44",
   "config": {
     "pages": [
       "engine",
@@ -23,9 +23,9 @@
     "days": 7,
     "last24h": {
       "won": 121,
-      "lost": 57,
-      "total": 178,
-      "rate": 68.0
+      "lost": 70,
+      "total": 191,
+      "rate": 63.4
     },
     "totalAnalyses": 946776,
     "leagues": 283,
@@ -37,9 +37,9 @@
     },
     "insights": {
       "won": 2833,
-      "lost": 1204,
-      "total": 4037,
-      "rate": 70.2
+      "lost": 1206,
+      "total": 4039,
+      "rate": 70.1
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 821,
-    "analyses30d": 16653
+    "analyses24h": 814,
+    "analyses30d": 16646
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 2.71,
       "probability": 100.0,
       "patternScore": 56.0,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": true
@@ -102,7 +102,7 @@
       "odds": 2.05,
       "probability": 73.33,
       "patternScore": 68.16,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 2",
       "pro": true
@@ -241,42 +241,54 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 15:41",
+      "home": "Poland Women",
+      "away": "Republic of Ireland"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 12:56",
       "home": "CD Antequera",
       "away": "Levante UD"
     },
     {
       "type": "updated",
-      "at": "01.12.2026 18:31",
-      "home": "Cambridge United",
-      "away": "Leicester City"
+      "at": "01.12.2026 18:27",
+      "home": "SD Ponferradina",
+      "away": "FC Andorra"
     },
     {
       "type": "updated",
-      "at": "01.12.2026 14:10",
-      "home": "Notts County",
-      "away": "AFC Wimbledon"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 14:03",
-      "home": "Oxford United",
-      "away": "Sheffield Wednesday"
+      "at": "01.12.2026 13:37",
+      "home": "Scotland Women",
+      "away": "Sweden Women"
     }
   ],
   "today": {
-    "home": "Huddersfield Town",
-    "away": "Stevenage",
-    "league": "İN1",
+    "home": "Bayern Munich",
+    "away": "Hertha BSC",
+    "league": "AFK",
     "date": "01.12.2026 19:45",
-    "matchCode": "4489442",
-    "odds": 1.6,
-    "patternScore": 66.62,
-    "patternText": "154.375/231.717",
-    "aiScore": 53,
-    "picks": 5
+    "matchCode": "4578086",
+    "odds": 1.67,
+    "patternScore": 68.32,
+    "patternText": "241.098/352.916",
+    "aiScore": 54,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Bayern Munich",
+      "away": "Hertha BSC",
+      "league": "AFK",
+      "date": "01.12.2026 19:45",
+      "matchCode": "4578086",
+      "odds": 1.67,
+      "patternScore": 68.32,
+      "patternText": "241.098/352.916",
+      "aiScore": 54,
+      "picks": 4
+    },
     {
       "home": "Huddersfield Town",
       "away": "Stevenage",
@@ -284,8 +296,8 @@
       "date": "01.12.2026 19:45",
       "matchCode": "4489442",
       "odds": 1.6,
-      "patternScore": 66.62,
-      "patternText": "154.375/231.717",
+      "patternScore": 66.63,
+      "patternText": "154.417/231.761",
       "aiScore": 53,
       "picks": 5
     },
@@ -297,7 +309,7 @@
       "matchCode": "4583254",
       "odds": 1.32,
       "patternScore": 68.33,
-      "patternText": "185.142/270.968",
+      "patternText": "185.144/270.972",
       "aiScore": 60,
       "picks": 2
     },
@@ -309,7 +321,7 @@
       "matchCode": "4583116",
       "odds": 1.28,
       "patternScore": 67.15,
-      "patternText": "256.921/382.600",
+      "patternText": "256.967/382.656",
       "aiScore": 64,
       "picks": 1
     },
@@ -321,20 +333,8 @@
       "matchCode": "4489992",
       "odds": 1.28,
       "patternScore": 68.6,
-      "patternText": "213.331/310.991",
+      "patternText": "213.345/311.011",
       "aiScore": 64,
-      "picks": 4
-    },
-    {
-      "home": "Ballymena",
-      "away": "Larne Fc",
-      "league": "KİRL",
-      "date": "01.12.2026 19:45",
-      "matchCode": "4486854",
-      "odds": 1.28,
-      "patternScore": 68.38,
-      "patternText": "137.877/201.635",
-      "aiScore": 68,
       "picks": 4
     }
   ],
