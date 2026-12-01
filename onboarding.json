@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 09:45",
+  "updatedAt": "01.12.2026 09:55",
   "config": {
     "pages": [
       "engine",
@@ -27,8 +27,8 @@
       "total": 220,
       "rate": 63.2
     },
-    "totalAnalyses": 945816,
-    "leagues": 284,
+    "totalAnalyses": 945821,
+    "leagues": 285,
     "pro": {
       "won": 1725,
       "lost": 695,
@@ -235,7 +235,13 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 09:34",
+      "at": "01.12.2026 09:39",
+      "home": "Avia Swidnik",
+      "away": "Gornik Zabrze"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 09:49",
       "home": "Concordia Chia",
       "away": "CFR Cluj"
     },
@@ -256,39 +262,21 @@
       "at": "01.12.2026 09:41",
       "home": "Johor Darul Tazim",
       "away": "Daejeon Citizen"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 09:41",
-      "home": "Beijing Guoan",
-      "away": "Ratchaburi Mitr Phol FC"
     }
   ],
   "today": {
-    "home": "Johor Darul Tazim",
-    "away": "Daejeon Citizen",
-    "league": "AŞMP",
-    "date": "01.12.2026 12:15",
-    "matchCode": "4550106",
-    "odds": 1.73,
-    "patternScore": 68.37,
-    "patternText": "192.167/281.084",
-    "aiScore": 52,
-    "picks": 5
+    "home": "Kitara",
+    "away": "Maroons",
+    "league": "UGA",
+    "date": "01.12.2026 13:00",
+    "matchCode": "4547738",
+    "odds": 1.47,
+    "patternScore": 67.96,
+    "patternText": "196.545/289.213",
+    "aiScore": 53,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Johor Darul Tazim",
-      "away": "Daejeon Citizen",
-      "league": "AŞMP",
-      "date": "01.12.2026 12:15",
-      "matchCode": "4550106",
-      "odds": 1.73,
-      "patternScore": 68.37,
-      "patternText": "192.167/281.084",
-      "aiScore": 52,
-      "picks": 5
-    },
     {
       "home": "Kitara",
       "away": "Maroons",
@@ -314,18 +302,6 @@
       "picks": 2
     },
     {
-      "home": "Beijing Guoan",
-      "away": "Ratchaburi Mitr Phol FC",
-      "league": "AŞMP",
-      "date": "01.12.2026 12:15",
-      "matchCode": "4550105",
-      "odds": 1.34,
-      "patternScore": 68.6,
-      "patternText": "206.324/300.782",
-      "aiScore": 62,
-      "picks": 1
-    },
-    {
       "home": "Al Nairyah",
       "away": "Hottain",
       "league": "SUUD2",
@@ -336,6 +312,30 @@
       "patternText": "193.414/282.158",
       "aiScore": 64,
       "picks": 1
+    },
+    {
+      "home": "Farmel",
+      "away": "Cilegon United",
+      "league": "ENLK",
+      "date": "01.12.2026 12:00",
+      "matchCode": "4582512",
+      "odds": 1.27,
+      "patternScore": 68.33,
+      "patternText": "212.160/310.478",
+      "aiScore": 70,
+      "picks": 2
+    },
+    {
+      "home": "Avia Swidnik",
+      "away": "Gornik Zabrze",
+      "league": "POLK",
+      "date": "01.12.2026 11:00",
+      "matchCode": "4579209",
+      "odds": 1.25,
+      "patternScore": 67.99,
+      "patternText": "209.167/307.627",
+      "aiScore": 66,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
