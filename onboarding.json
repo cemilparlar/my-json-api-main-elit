@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 14:27",
+  "updatedAt": "01.12.2026 14:38",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 136,
-      "lost": 71,
-      "total": 207,
-      "rate": 65.7
+      "won": 138,
+      "lost": 74,
+      "total": 212,
+      "rate": 65.1
     },
-    "totalAnalyses": 946365,
+    "totalAnalyses": 946375,
     "leagues": 284,
     "pro": {
       "won": 1717,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 863,
-    "analyses30d": 16979
+    "analyses24h": 867,
+    "analyses30d": 16969
   },
   "recentWins": [
     {
@@ -217,7 +217,7 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 13:16",
+      "at": "01.12.2026 14:38",
       "home": "Leyton Orient",
       "away": "Peterborough United"
     },
@@ -235,7 +235,7 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 11:24",
+      "at": "01.12.2026 14:36",
       "home": "Holstein Kiel",
       "away": "FC Koln"
     },
@@ -272,7 +272,7 @@
     "matchCode": "4540522",
     "odds": 1.95,
     "patternScore": 67.33,
-    "patternText": "238.256/353.868",
+    "patternText": "238.264/353.882",
     "aiScore": 53,
     "picks": 4
   },
@@ -285,21 +285,9 @@
       "matchCode": "4540522",
       "odds": 1.95,
       "patternScore": 67.33,
-      "patternText": "238.256/353.868",
+      "patternText": "238.264/353.882",
       "aiScore": 53,
       "picks": 4
-    },
-    {
-      "home": "Petrolul Ploiesti",
-      "away": "Sepsi OSK",
-      "league": "ROMK",
-      "date": "01.12.2026 15:00",
-      "matchCode": "4549808",
-      "odds": 1.51,
-      "patternScore": 67.9,
-      "patternText": "137.912/203.122",
-      "aiScore": 56,
-      "picks": 2
     },
     {
       "home": "Fc Steaua",
@@ -309,7 +297,7 @@
       "matchCode": "4549816",
       "odds": 1.39,
       "patternScore": 66.81,
-      "patternText": "233.403/349.350",
+      "patternText": "233.407/349.360",
       "aiScore": 57,
       "picks": 3
     },
@@ -321,7 +309,7 @@
       "matchCode": "4582283",
       "odds": 1.38,
       "patternScore": 68.29,
-      "patternText": "249.844/365.863",
+      "patternText": "249.848/365.877",
       "aiScore": 57,
       "picks": 1
     },
@@ -333,12 +321,38 @@
       "matchCode": "4582298",
       "odds": 1.34,
       "patternScore": 67.19,
-      "patternText": "148.646/221.225",
+      "patternText": "148.650/221.239",
       "aiScore": 60,
       "picks": 1
+    },
+    {
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "league": "İNP",
+      "date": "01.12.2026 20:00",
+      "matchCode": "4481135",
+      "odds": 1.3,
+      "patternScore": 69.27,
+      "patternText": "123.283/177.984",
+      "aiScore": 64,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "VfB Stuttgart",
+      "away": "Dynamo Dresden",
+      "league": "AFK",
+      "at": "01.12.2026 14:37",
+      "count": 5
+    },
+    {
+      "home": "Holstein Kiel",
+      "away": "FC Koln",
+      "league": "AFK",
+      "at": "01.12.2026 14:36",
+      "count": 4
+    },
     {
       "home": "Borussia Monchengladbach",
       "away": "SV Darmstadt 98",
@@ -352,20 +366,6 @@
       "league": "AFK",
       "at": "01.12.2026 14:04",
       "count": 3
-    },
-    {
-      "home": "VfB Stuttgart",
-      "away": "Dynamo Dresden",
-      "league": "AFK",
-      "at": "01.12.2026 13:33",
-      "count": 7
-    },
-    {
-      "home": "Holstein Kiel",
-      "away": "FC Koln",
-      "league": "AFK",
-      "at": "01.12.2026 11:24",
-      "count": 5
     },
     {
       "home": "Casa Pia AC",
