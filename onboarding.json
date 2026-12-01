@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 06:24",
+  "updatedAt": "01.12.2026 06:36",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 220,
       "rate": 63.2
     },
-    "totalAnalyses": 945587,
+    "totalAnalyses": 945615,
     "leagues": 284,
     "pro": {
       "won": 1727,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 863,
-    "analyses30d": 17335
+    "analyses24h": 874,
+    "analyses30d": 17346
   },
   "recentWins": [
     {
@@ -223,6 +223,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 06:27",
+      "home": "Al Jandal",
+      "away": "Jeddah Club"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 04:49",
       "home": "Kashiwa Reysol",
       "away": "Cand"
@@ -235,25 +241,27 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 06:26",
+      "home": "Johor Darul Tazim",
+      "away": "Daejeon Citizen"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 06:25",
+      "home": "Beijing Guoan",
+      "away": "Ratchaburi Mitr Phol FC"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 06:25",
+      "home": "Buriram United",
+      "away": "Kyoto Sanga FC"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 06:03",
       "home": "Sheffield Wednesday",
       "away": "Barnsley U21"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 05:28",
-      "home": "Fk Skopje",
-      "away": "Shkendija Harac"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 06:04",
-      "home": "Farmel",
-      "away": "Cilegon United"
-    },
-    {
-      "type": "analysis",
-      "count": 863
     }
   ],
   "today": {
@@ -294,6 +302,18 @@
       "picks": 2
     },
     {
+      "home": "Beijing Guoan",
+      "away": "Ratchaburi Mitr Phol FC",
+      "league": "AŞMP",
+      "date": "01.12.2026 12:15",
+      "matchCode": "4550105",
+      "odds": 1.34,
+      "patternScore": 68.6,
+      "patternText": "206.322/300.780",
+      "aiScore": 62,
+      "picks": 1
+    },
+    {
       "home": "Johor Darul Tazim",
       "away": "Daejeon Citizen",
       "league": "AŞMP",
@@ -316,18 +336,6 @@
       "patternText": "210.858/306.619",
       "aiScore": 76,
       "picks": 3
-    },
-    {
-      "home": "Pohang Steelers",
-      "away": "Shanghai Port FC",
-      "league": "AŞMP",
-      "date": "01.12.2026 10:00",
-      "matchCode": "4550104",
-      "odds": 1.13,
-      "patternScore": 69.43,
-      "patternText": "206.219/297.008",
-      "aiScore": 90,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
