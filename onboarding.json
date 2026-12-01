@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 10:42",
+  "updatedAt": "01.12.2026 10:51",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 220,
       "rate": 63.2
     },
-    "totalAnalyses": 945871,
+    "totalAnalyses": 945873,
     "leagues": 285,
     "pro": {
       "won": 1723,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 913,
-    "analyses30d": 17336
+    "analyses24h": 908,
+    "analyses30d": 17331
   },
   "recentWins": [
     {
@@ -223,6 +223,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 10:43",
+      "home": "Finland Women",
+      "away": "Italy Women"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 08:38",
       "home": "Al Adalah",
       "away": "Al Raed"
@@ -241,6 +247,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 10:43",
+      "home": "Al Kuwait SC",
+      "away": "Al Salmiyah"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 09:39",
       "home": "Avia Swidnik",
       "away": "Gornik Zabrze"
@@ -250,18 +262,6 @@
       "at": "01.12.2026 08:56",
       "home": "Kashiwa Reysol",
       "away": "Cand"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 09:14",
-      "home": "Pohang Steelers",
-      "away": "Shanghai Port FC"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 10:41",
-      "home": "Johor Darul Tazim",
-      "away": "Daejeon Citizen"
     }
   ],
   "today": {
@@ -290,30 +290,6 @@
       "picks": 4
     },
     {
-      "home": "Sheffield Wednesday",
-      "away": "Barnsley U21",
-      "league": "INGPDL",
-      "date": "01.12.2026 12:00",
-      "matchCode": "4540686",
-      "odds": 1.38,
-      "patternScore": 67.22,
-      "patternText": "220.763/328.441",
-      "aiScore": 56,
-      "picks": 3
-    },
-    {
-      "home": "Balikesirspor",
-      "away": "Istanbulspor",
-      "league": "TÜK",
-      "date": "01.12.2026 12:00",
-      "matchCode": "4578552",
-      "odds": 1.35,
-      "patternScore": 68.7,
-      "patternText": "207.537/302.070",
-      "aiScore": 62,
-      "picks": 2
-    },
-    {
       "home": "Al Nairyah",
       "away": "Hottain",
       "league": "SUUD2",
@@ -336,6 +312,30 @@
       "patternText": "212.162/310.482",
       "aiScore": 70,
       "picks": 2
+    },
+    {
+      "home": "Sheffield Wednesday",
+      "away": "Barnsley U21",
+      "league": "INGPDL",
+      "date": "01.12.2026 12:00",
+      "matchCode": "4540686",
+      "odds": 1.26,
+      "patternScore": 68.14,
+      "patternText": "167.733/246.149",
+      "aiScore": 69,
+      "picks": 2
+    },
+    {
+      "home": "Hull City U21",
+      "away": "Sheffield United",
+      "league": "INGPDL",
+      "date": "01.12.2026 13:00",
+      "matchCode": "4540690",
+      "odds": 1.24,
+      "patternScore": 68.82,
+      "patternText": "217.274/315.734",
+      "aiScore": 64,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
