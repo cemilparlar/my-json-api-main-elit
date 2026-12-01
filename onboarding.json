@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 22:43",
+  "updatedAt": "01.12.2026 22:51",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 275,
       "rate": 64.0
     },
-    "totalAnalyses": 946933,
+    "totalAnalyses": 946934,
     "leagues": 283,
     "pro": {
       "won": 1645,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 761,
-    "analyses30d": 16538
+    "analyses24h": 759,
+    "analyses30d": 16536
   },
   "recentWins": [
     {
@@ -206,6 +206,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 18:50",
+      "home": "Notts County",
+      "away": "AFC Wimbledon"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 18:48",
       "home": "Oxford United",
       "away": "Sheffield Wednesday"
@@ -227,12 +233,6 @@
       "at": "01.12.2026 19:03",
       "home": "Bayern Munich",
       "away": "Hertha BSC"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 18:49",
-      "home": "Plymouth Argyle",
-      "away": "Bromley"
     }
   ],
   "today": {
@@ -267,21 +267,9 @@
       "date": "02.12.2026 01:30",
       "matchCode": "4582088",
       "odds": 1.08,
-      "patternScore": 70.48,
-      "patternText": "202.003/286.603",
-      "aiScore": 97,
-      "picks": 1
-    },
-    {
-      "home": "Atletico Bucaramanga",
-      "away": "Deportivo Cali",
-      "league": "KOL",
-      "date": "01.12.2026 23:20",
-      "matchCode": "4582087",
-      "odds": 1.08,
-      "patternScore": 70.36,
-      "patternText": "205.116/291.503",
-      "aiScore": 96,
+      "patternScore": 70.45,
+      "patternText": "201.665/286.267",
+      "aiScore": 95,
       "picks": 1
     },
     {
@@ -292,7 +280,7 @@
       "matchCode": "4550024",
       "odds": 1.45,
       "patternScore": 68.22,
-      "patternText": "112.738/165.267",
+      "patternText": "112.746/165.277",
       "aiScore": 55,
       "picks": 4
     },
@@ -306,6 +294,18 @@
       "patternScore": 69.56,
       "patternText": "217.100/312.104",
       "aiScore": 83,
+      "picks": 1
+    },
+    {
+      "home": "Skenderbeu",
+      "away": "Fk Vora",
+      "league": "ARNV",
+      "date": "02.12.2026 15:00",
+      "matchCode": "4523697",
+      "odds": 1.25,
+      "patternScore": 68.31,
+      "patternText": "218.256/319.515",
+      "aiScore": 67,
       "picks": 1
     }
   ],
