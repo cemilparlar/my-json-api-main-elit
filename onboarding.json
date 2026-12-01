@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 02:53",
+  "updatedAt": "01.12.2026 03:06",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 143,
-      "lost": 83,
-      "total": 226,
-      "rate": 63.3
+      "won": 139,
+      "lost": 81,
+      "total": 220,
+      "rate": 63.2
     },
     "totalAnalyses": 945507,
     "leagues": 283,
@@ -42,12 +42,12 @@
       "rate": 70.2
     },
     "coupons": {
-      "won": 5,
+      "won": 6,
       "lost": 6,
-      "total": 11,
-      "rate": 45.5
+      "total": 12,
+      "rate": 50.0
     },
-    "analyses24h": 852,
+    "analyses24h": 846,
     "analyses30d": 17358
   },
   "recentWins": [
@@ -123,6 +123,35 @@
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 51.24,
+      "completedAt": "01.12.2026 03:06",
+      "legs": [
+        {
+          "home": "OB Odense",
+          "away": "FC Nordsjaelland",
+          "prediction": "Double Chance 12",
+          "odds": 1.1,
+          "finalScore": "2 - 1"
+        },
+        {
+          "home": "Blackburn Rovers",
+          "away": "Arsenal U21",
+          "prediction": "Double Chance X2",
+          "odds": 1.15,
+          "finalScore": null
+        },
+        {
+          "home": "US Catanzaro",
+          "away": "US Avellino",
+          "prediction": "Under 3.5 Goals",
+          "odds": 1.19,
+          "finalScore": "2 - 1"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.5,
@@ -206,7 +235,7 @@
     },
     {
       "type": "analysis",
-      "count": 852
+      "count": 846
     }
   ],
   "today": {
