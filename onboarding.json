@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 18:14",
+  "updatedAt": "01.12.2026 18:23",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 111,
-      "lost": 55,
-      "total": 166,
-      "rate": 66.9
+      "won": 116,
+      "lost": 56,
+      "total": 172,
+      "rate": 67.4
     },
-    "totalAnalyses": 946721,
+    "totalAnalyses": 946746,
     "leagues": 283,
     "pro": {
-      "won": 1708,
+      "won": 1707,
       "lost": 685,
-      "total": 2393,
+      "total": 2392,
       "rate": 71.4
     },
     "insights": {
-      "won": 2832,
-      "lost": 1202,
-      "total": 4034,
+      "won": 2830,
+      "lost": 1203,
+      "total": 4033,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 809,
-    "analyses30d": 16670
+    "analyses24h": 810,
+    "analyses30d": 16659
   },
   "recentWins": [
     {
@@ -241,27 +241,27 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 12:20",
-      "home": "Switzerland Women",
-      "away": "Austria Women"
-    },
-    {
-      "type": "updated",
       "at": "01.12.2026 12:56",
       "home": "CD Antequera",
       "away": "Levante UD"
     },
     {
       "type": "updated",
-      "at": "01.12.2026 18:11",
-      "home": "SD Ponferradina",
-      "away": "FC Andorra"
-    },
-    {
-      "type": "updated",
       "at": "01.12.2026 15:43",
       "home": "Cambridge United",
       "away": "Leicester City"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 14:10",
+      "home": "Notts County",
+      "away": "AFC Wimbledon"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 14:03",
+      "home": "Oxford United",
+      "away": "Sheffield Wednesday"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4540522",
     "odds": 1.95,
     "patternScore": 67.32,
-    "patternText": "238.392/354.116",
+    "patternText": "238.412/354.142",
     "aiScore": 53,
     "picks": 4
   },
@@ -285,7 +285,7 @@
       "matchCode": "4540522",
       "odds": 1.95,
       "patternScore": 67.32,
-      "patternText": "238.392/354.116",
+      "patternText": "238.412/354.142",
       "aiScore": 53,
       "picks": 4
     },
@@ -297,21 +297,9 @@
       "matchCode": "4489442",
       "odds": 1.6,
       "patternScore": 66.62,
-      "patternText": "154.349/231.675",
+      "patternText": "154.357/231.697",
       "aiScore": 53,
       "picks": 5
-    },
-    {
-      "home": "CD Numancia",
-      "away": "Athletic Bilbao",
-      "league": "İSPK",
-      "date": "01.12.2026 20:00",
-      "matchCode": "4582280",
-      "odds": 1.54,
-      "patternScore": 66.47,
-      "patternText": "124.872/187.860",
-      "aiScore": 53,
-      "picks": 3
     },
     {
       "home": "Deportivo Tachira",
@@ -321,8 +309,8 @@
       "matchCode": "4583254",
       "odds": 1.32,
       "patternScore": 68.33,
-      "patternText": "185.132/270.956",
-      "aiScore": 60,
+      "patternText": "185.136/270.960",
+      "aiScore": 59,
       "picks": 2
     },
     {
@@ -333,9 +321,21 @@
       "matchCode": "4583116",
       "odds": 1.28,
       "patternScore": 67.15,
-      "patternText": "256.859/382.506",
+      "patternText": "256.899/382.572",
       "aiScore": 64,
       "picks": 1
+    },
+    {
+      "home": "Chesterfield",
+      "away": "Exeter City",
+      "league": "İN2",
+      "date": "01.12.2026 19:45",
+      "matchCode": "4489992",
+      "odds": 1.28,
+      "patternScore": 68.6,
+      "patternText": "213.309/310.963",
+      "aiScore": 64,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
@@ -343,8 +343,8 @@
       "home": "Inter",
       "away": "Genoa CFC",
       "league": "İTK",
-      "at": "01.12.2026 17:52",
-      "count": 6
+      "at": "01.12.2026 18:15",
+      "count": 13
     },
     {
       "home": "Coventry City",
