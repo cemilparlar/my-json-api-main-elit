@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 13:15",
+  "updatedAt": "01.12.2026 13:25",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 135,
+      "won": 136,
       "lost": 70,
-      "total": 205,
-      "rate": 65.9
+      "total": 206,
+      "rate": 66.0
     },
-    "totalAnalyses": 946128,
+    "totalAnalyses": 946176,
     "leagues": 284,
     "pro": {
       "won": 1712,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 896,
-    "analyses30d": 17119
+    "analyses24h": 892,
+    "analyses30d": 17112
   },
   "recentWins": [
     {
@@ -217,6 +217,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 13:16",
+      "home": "Leyton Orient",
+      "away": "Peterborough United"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 10:18",
       "home": "Gil Vicente U23",
       "away": "Torreense U23"
@@ -226,12 +232,6 @@
       "at": "01.12.2026 11:02",
       "home": "Finland Women",
       "away": "Italy Women"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 13:14",
-      "home": "VfB Stuttgart",
-      "away": "Dynamo Dresden"
     },
     {
       "type": "updated",
@@ -270,10 +270,10 @@
     "league": "İNPLK",
     "date": "01.12.2026 19:00",
     "matchCode": "4540522",
-    "odds": 1.55,
-    "patternScore": 68.17,
-    "patternText": "147.342/216.124",
-    "aiScore": 54,
+    "odds": 1.95,
+    "patternScore": 67.33,
+    "patternText": "238.170/353.726",
+    "aiScore": 53,
     "picks": 4
   },
   "todayList": [
@@ -283,10 +283,10 @@
       "league": "İNPLK",
       "date": "01.12.2026 19:00",
       "matchCode": "4540522",
-      "odds": 1.55,
-      "patternScore": 68.17,
-      "patternText": "147.342/216.124",
-      "aiScore": 54,
+      "odds": 1.95,
+      "patternScore": 67.33,
+      "patternText": "238.170/353.726",
+      "aiScore": 53,
       "picks": 4
     },
     {
@@ -314,27 +314,27 @@
       "picks": 1
     },
     {
-      "home": "Bihor",
-      "away": "FC Arges Pitesti",
-      "league": "ROMK",
+      "home": "CD Antequera",
+      "away": "Levante UD",
+      "league": "İSPK",
       "date": "01.12.2026 18:00",
-      "matchCode": "4549818",
-      "odds": 1.33,
-      "patternScore": 68.03,
-      "patternText": "232.792/342.205",
-      "aiScore": 58,
+      "matchCode": "4582299",
+      "odds": 1.28,
+      "patternScore": 68.11,
+      "patternText": "234.391/344.115",
+      "aiScore": 65,
       "picks": 1
     },
     {
-      "home": "Afc Amsterdams",
-      "away": "Purmersteijn",
-      "league": "HOK",
-      "date": "01.12.2026 19:00",
-      "matchCode": "4579597",
-      "odds": 1.3,
-      "patternScore": 68.12,
-      "patternText": "228.846/335.928",
-      "aiScore": 59,
+      "home": "Uzbekistan Women",
+      "away": "Ghana Women",
+      "league": "DKKE",
+      "date": "01.12.2026 16:30",
+      "matchCode": "4582759",
+      "odds": 1.25,
+      "patternScore": 67.1,
+      "patternText": "225.538/336.136",
+      "aiScore": 64,
       "picks": 1
     }
   ],
