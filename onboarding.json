@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 15:32",
+  "updatedAt": "01.12.2026 15:42",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 65.2
     },
-    "totalAnalyses": 946525,
+    "totalAnalyses": 946535,
     "leagues": 283,
     "pro": {
       "won": 1710,
@@ -236,12 +236,18 @@
     {
       "type": "updated",
       "at": "01.12.2026 15:24",
+      "home": "VfB Stuttgart",
+      "away": "Dynamo Dresden"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 15:41",
       "home": "Holstein Kiel",
       "away": "FC Koln"
     },
     {
       "type": "updated",
-      "at": "01.12.2026 15:23",
+      "at": "01.12.2026 15:41",
       "home": "Poland Women",
       "away": "Republic of Ireland"
     },
@@ -256,12 +262,6 @@
       "at": "01.12.2026 12:56",
       "home": "CD Antequera",
       "away": "Levante UD"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 15:25",
-      "home": "Reddis",
-      "away": "Racing Santander"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4540522",
     "odds": 1.95,
     "patternScore": 67.33,
-    "patternText": "238.290/353.914",
+    "patternText": "238.298/353.922",
     "aiScore": 53,
     "picks": 4
   },
@@ -285,9 +285,21 @@
       "matchCode": "4540522",
       "odds": 1.95,
       "patternScore": 67.33,
-      "patternText": "238.290/353.914",
+      "patternText": "238.298/353.922",
       "aiScore": 53,
       "picks": 4
+    },
+    {
+      "home": "G.Torrelavega",
+      "away": "Deportivo Alaves",
+      "league": "İSPK",
+      "date": "01.12.2026 20:00",
+      "matchCode": "4582279",
+      "odds": 1.66,
+      "patternScore": 66.51,
+      "patternText": "199.616/300.113",
+      "aiScore": 52,
+      "picks": 2
     },
     {
       "home": "Plymouth Argyle",
@@ -296,22 +308,22 @@
       "date": "01.12.2026 19:45",
       "matchCode": "4489447",
       "odds": 1.52,
-      "patternScore": 67.4,
-      "patternText": "231.395/343.296",
-      "aiScore": 54,
+      "patternScore": 67.41,
+      "patternText": "231.415/343.316",
+      "aiScore": 53,
       "picks": 2
     },
     {
-      "home": "Uzbekistan Women",
-      "away": "Ghana Women",
-      "league": "DKKE",
-      "date": "01.12.2026 16:30",
-      "matchCode": "4582759",
-      "odds": 1.43,
-      "patternScore": 66.26,
-      "patternText": "145.896/220.194",
-      "aiScore": 58,
-      "picks": 2
+      "home": "Al Kuwait SC",
+      "away": "Al Salmiyah",
+      "league": "KUV",
+      "date": "01.12.2026 16:35",
+      "matchCode": "4545744",
+      "odds": 1.45,
+      "patternScore": 67.79,
+      "patternText": "143.598/211.821",
+      "aiScore": 57,
+      "picks": 3
     },
     {
       "home": "Fc Steaua",
@@ -321,37 +333,25 @@
       "matchCode": "4549816",
       "odds": 1.39,
       "patternScore": 66.81,
-      "patternText": "233.433/349.392",
+      "patternText": "233.441/349.400",
       "aiScore": 57,
       "picks": 3
-    },
-    {
-      "home": "Reddis",
-      "away": "Racing Santander",
-      "league": "İSPK",
-      "date": "01.12.2026 18:00",
-      "matchCode": "4582283",
-      "odds": 1.38,
-      "patternScore": 68.29,
-      "patternText": "249.874/365.913",
-      "aiScore": 57,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Holstein Kiel",
+      "away": "FC Koln",
+      "league": "AFK",
+      "at": "01.12.2026 15:41",
+      "count": 4
+    },
     {
       "home": "VfB Stuttgart",
       "away": "Dynamo Dresden",
       "league": "AFK",
       "at": "01.12.2026 15:24",
       "count": 2
-    },
-    {
-      "home": "Holstein Kiel",
-      "away": "FC Koln",
-      "league": "AFK",
-      "at": "01.12.2026 15:24",
-      "count": 3
     },
     {
       "home": "Bayern Munich",
