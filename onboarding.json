@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 15:20",
+  "updatedAt": "01.12.2026 15:32",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 133,
-      "lost": 72,
-      "total": 205,
-      "rate": 64.9
+      "lost": 71,
+      "total": 204,
+      "rate": 65.2
     },
-    "totalAnalyses": 946510,
+    "totalAnalyses": 946525,
     "leagues": 283,
     "pro": {
-      "won": 1709,
+      "won": 1710,
       "lost": 685,
-      "total": 2394,
+      "total": 2395,
       "rate": 71.4
     },
     "insights": {
-      "won": 2839,
+      "won": 2841,
       "lost": 1202,
-      "total": 4041,
+      "total": 4043,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 851,
-    "analyses30d": 16911
+    "analyses24h": 835,
+    "analyses30d": 16855
   },
   "recentWins": [
     {
@@ -229,15 +229,21 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 11:02",
+      "at": "01.12.2026 15:23",
       "home": "Finland Women",
       "away": "Italy Women"
     },
     {
       "type": "updated",
-      "at": "01.12.2026 14:36",
+      "at": "01.12.2026 15:24",
       "home": "Holstein Kiel",
       "away": "FC Koln"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 15:23",
+      "home": "Poland Women",
+      "away": "Republic of Ireland"
     },
     {
       "type": "updated",
@@ -253,15 +259,9 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 12:36",
+      "at": "01.12.2026 15:25",
       "home": "Reddis",
       "away": "Racing Santander"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 14:03",
-      "home": "Cambridge United",
-      "away": "Leicester City"
     }
   ],
   "today": {
@@ -340,6 +340,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "VfB Stuttgart",
+      "away": "Dynamo Dresden",
+      "league": "AFK",
+      "at": "01.12.2026 15:24",
+      "count": 2
+    },
+    {
+      "home": "Holstein Kiel",
+      "away": "FC Koln",
+      "league": "AFK",
+      "at": "01.12.2026 15:24",
+      "count": 3
+    },
+    {
       "home": "Bayern Munich",
       "away": "Hertha BSC",
       "league": "AFK",
@@ -351,20 +365,6 @@
       "away": "Genoa CFC",
       "league": "İTK",
       "at": "01.12.2026 14:49",
-      "count": 4
-    },
-    {
-      "home": "VfB Stuttgart",
-      "away": "Dynamo Dresden",
-      "league": "AFK",
-      "at": "01.12.2026 14:37",
-      "count": 5
-    },
-    {
-      "home": "Holstein Kiel",
-      "away": "FC Koln",
-      "league": "AFK",
-      "at": "01.12.2026 14:36",
       "count": 4
     },
     {
