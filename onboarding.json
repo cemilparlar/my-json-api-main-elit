@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 12:37",
+  "updatedAt": "01.12.2026 12:46",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 139,
+      "won": 137,
       "lost": 73,
-      "total": 212,
-      "rate": 65.6
+      "total": 210,
+      "rate": 65.2
     },
-    "totalAnalyses": 946071,
+    "totalAnalyses": 946072,
     "leagues": 284,
     "pro": {
       "won": 1718,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 893,
-    "analyses30d": 17216
+    "analyses24h": 890,
+    "analyses30d": 17215
   },
   "recentWins": [
     {
@@ -247,6 +247,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 12:36",
+      "home": "Reddis",
+      "away": "Racing Santander"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 08:38",
       "home": "Al Adalah",
       "away": "Al Raed"
@@ -256,12 +262,6 @@
       "at": "01.12.2026 12:02",
       "home": "Fc Iberia",
       "away": "FC Dinamo Batumi"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 12:18",
-      "home": "JS Saoura",
-      "away": "JS Kabylie"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4549816",
     "odds": 1.39,
     "patternScore": 66.81,
-    "patternText": "233.273/349.166",
+    "patternText": "233.293/349.186",
     "aiScore": 56,
     "picks": 3
   },
@@ -285,9 +285,21 @@
       "matchCode": "4549816",
       "odds": 1.39,
       "patternScore": 66.81,
-      "patternText": "233.273/349.166",
+      "patternText": "233.293/349.186",
       "aiScore": 56,
       "picks": 3
+    },
+    {
+      "home": "Reddis",
+      "away": "Racing Santander",
+      "league": "İSPK",
+      "date": "01.12.2026 18:00",
+      "matchCode": "4582283",
+      "odds": 1.38,
+      "patternScore": 68.29,
+      "patternText": "249.742/365.683",
+      "aiScore": 57,
+      "picks": 1
     },
     {
       "home": "Bihor",
@@ -295,10 +307,10 @@
       "league": "ROMK",
       "date": "01.12.2026 18:00",
       "matchCode": "4549818",
-      "odds": 1.28,
-      "patternScore": 67.58,
-      "patternText": "76.924/113.821",
-      "aiScore": 68,
+      "odds": 1.33,
+      "patternScore": 68.03,
+      "patternText": "232.784/342.191",
+      "aiScore": 58,
       "picks": 1
     },
     {
@@ -309,7 +321,7 @@
       "matchCode": "4538750",
       "odds": 1.22,
       "patternScore": 68.79,
-      "patternText": "221.293/321.682",
+      "patternText": "221.313/321.702",
       "aiScore": 65,
       "picks": 3
     },
@@ -321,21 +333,9 @@
       "matchCode": "4583111",
       "odds": 1.22,
       "patternScore": 68.66,
-      "patternText": "221.671/322.859",
+      "patternText": "221.691/322.879",
       "aiScore": 71,
       "picks": 2
-    },
-    {
-      "home": "JS Saoura",
-      "away": "JS Kabylie",
-      "league": "CZYR",
-      "date": "01.12.2026 16:00",
-      "matchCode": "4546176",
-      "odds": 1.2,
-      "patternScore": 69.15,
-      "patternText": "241.833/349.743",
-      "aiScore": 73,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
