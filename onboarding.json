@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 10:24",
+  "updatedAt": "01.12.2026 10:33",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 220,
       "rate": 63.2
     },
-    "totalAnalyses": 945861,
+    "totalAnalyses": 945862,
     "leagues": 285,
     "pro": {
-      "won": 1722,
-      "lost": 693,
-      "total": 2415,
+      "won": 1723,
+      "lost": 694,
+      "total": 2417,
       "rate": 71.3
     },
     "insights": {
-      "won": 2849,
-      "lost": 1211,
-      "total": 4060,
+      "won": 2851,
+      "lost": 1212,
+      "total": 4063,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 913,
-    "analyses30d": 17355
+    "analyses24h": 905,
+    "analyses30d": 17328
   },
   "recentWins": [
     {
@@ -235,6 +235,12 @@
     },
     {
       "type": "updated",
+      "at": "01.12.2026 10:22",
+      "home": "JS Saoura",
+      "away": "JS Kabylie"
+    },
+    {
+      "type": "updated",
       "at": "01.12.2026 09:39",
       "home": "Avia Swidnik",
       "away": "Gornik Zabrze"
@@ -256,12 +262,6 @@
       "at": "01.12.2026 10:20",
       "home": "Johor Darul Tazim",
       "away": "Daejeon Citizen"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 09:42",
-      "home": "Buriram United",
-      "away": "Kyoto Sanga FC"
     }
   ],
   "today": {
@@ -290,15 +290,27 @@
       "picks": 4
     },
     {
-      "home": "Gil Vicente U23",
-      "away": "Torreense U23",
-      "league": "PORU23",
-      "date": "01.12.2026 11:00",
-      "matchCode": "4523189",
-      "odds": 1.37,
-      "patternScore": 68.19,
-      "patternText": "187.656/275.194",
+      "home": "Sheffield Wednesday",
+      "away": "Barnsley U21",
+      "league": "INGPDL",
+      "date": "01.12.2026 12:00",
+      "matchCode": "4540686",
+      "odds": 1.38,
+      "patternScore": 67.22,
+      "patternText": "220.761/328.437",
       "aiScore": 56,
+      "picks": 3
+    },
+    {
+      "home": "Balikesirspor",
+      "away": "Istanbulspor",
+      "league": "TÜK",
+      "date": "01.12.2026 12:00",
+      "matchCode": "4578552",
+      "odds": 1.35,
+      "patternScore": 68.71,
+      "patternText": "207.535/302.062",
+      "aiScore": 62,
       "picks": 2
     },
     {
@@ -323,18 +335,6 @@
       "patternScore": 68.33,
       "patternText": "212.160/310.478",
       "aiScore": 70,
-      "picks": 2
-    },
-    {
-      "home": "Avia Swidnik",
-      "away": "Gornik Zabrze",
-      "league": "POLK",
-      "date": "01.12.2026 11:00",
-      "matchCode": "4579209",
-      "odds": 1.25,
-      "patternScore": 67.99,
-      "patternText": "209.167/307.627",
-      "aiScore": 66,
       "picks": 2
     }
   ],
