@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.12.2026 00:44",
+  "updatedAt": "01.12.2026 01:01",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 233,
       "rate": 63.1
     },
-    "totalAnalyses": 945483,
+    "totalAnalyses": 945487,
     "leagues": 282,
     "pro": {
-      "won": 1729,
-      "lost": 700,
-      "total": 2429,
-      "rate": 71.2
+      "won": 1726,
+      "lost": 696,
+      "total": 2422,
+      "rate": 71.3
     },
     "insights": {
-      "won": 2855,
-      "lost": 1217,
-      "total": 4072,
-      "rate": 70.1
+      "won": 2852,
+      "lost": 1213,
+      "total": 4065,
+      "rate": 70.2
     },
     "coupons": {
       "won": 5,
@@ -48,7 +48,7 @@
       "rate": 45.5
     },
     "analyses24h": 859,
-    "analyses30d": 17369
+    "analyses30d": 17367
   },
   "recentWins": [
     {
@@ -63,20 +63,6 @@
       "aiScore": 50,
       "firstHalf": "1 - 0",
       "finalScore": "1 - 2",
-      "pro": false
-    },
-    {
-      "home": "Auckland Ii",
-      "away": "Auckland City",
-      "league": "YZLBÖL",
-      "date": "28.11.2026 23:00",
-      "prediction": "Handicap (2:0) X",
-      "odds": 3.6,
-      "probability": 100.0,
-      "patternScore": 56.87,
-      "aiScore": 50,
-      "firstHalf": "0 - 2",
-      "finalScore": "0 - 2",
       "pro": false
     },
     {
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": false
+    },
+    {
+      "home": "Incheon United",
+      "away": "Gangwon FC",
+      "league": "GKOR",
+      "date": "29.11.2026 07:30",
+      "prediction": "Over 2.5 Goals",
+      "odds": 2.07,
+      "probability": 75.0,
+      "patternScore": 67.64,
+      "aiScore": 51,
+      "firstHalf": "0 - 1",
+      "finalScore": "1 - 4",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -164,14 +164,6 @@
     },
     {
       "type": "won",
-      "home": "Auckland Ii",
-      "away": "Auckland City",
-      "prediction": "Handicap (2:0) X",
-      "odds": 3.6,
-      "at": "28.11.2026 23:00"
-    },
-    {
-      "type": "won",
       "home": "AS Roma",
       "away": "AC Monza",
       "prediction": "1st Half Over 2.5",
@@ -187,6 +179,14 @@
       "at": "30.11.2026 16:30"
     },
     {
+      "type": "won",
+      "home": "Royal Antwerp",
+      "away": "RSC Anderlecht",
+      "prediction": "Both Teams to Score - No",
+      "odds": 2.07,
+      "at": "29.11.2026 15:00"
+    },
+    {
       "type": "coupon",
       "size": 3,
       "odds": 1.51,
@@ -197,18 +197,6 @@
       "size": 3,
       "odds": 1.53,
       "at": "30.11.2026 13:02"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 18:50",
-      "home": "US Catanzaro",
-      "away": "US Avellino"
-    },
-    {
-      "type": "updated",
-      "at": "30.11.2026 18:50",
-      "home": "Real Oviedo",
-      "away": "Celta Vigo B"
     },
     {
       "type": "updated",
@@ -233,6 +221,10 @@
       "at": "30.11.2026 23:58",
       "home": "Arnett Gardens",
       "away": "Chapelton"
+    },
+    {
+      "type": "analysis",
+      "count": 859
     }
   ],
   "today": {
@@ -273,6 +265,18 @@
       "picks": 2
     },
     {
+      "home": "Olympique Akbo",
+      "away": "GCR Temouchent",
+      "league": "CZYR",
+      "date": "01.12.2026 13:00",
+      "matchCode": "4546174",
+      "odds": 1.28,
+      "patternScore": 66.92,
+      "patternText": "224.440/335.364",
+      "aiScore": 62,
+      "picks": 1
+    },
+    {
       "home": "Buriram United",
       "away": "Kyoto Sanga FC",
       "league": "AŞMP",
@@ -285,27 +289,15 @@
       "picks": 3
     },
     {
-      "home": "Al Jandal",
-      "away": "Jeddah Club",
-      "league": "SUUD1",
-      "date": "01.12.2026 12:25",
-      "matchCode": "4538746",
-      "odds": 1.15,
-      "patternScore": 70.62,
-      "patternText": "280.381/397.002",
-      "aiScore": 79,
-      "picks": 1
-    },
-    {
-      "home": "Pohang Steelers",
-      "away": "Shanghai Port FC",
-      "league": "AŞMP",
-      "date": "01.12.2026 10:00",
-      "matchCode": "4550104",
-      "odds": 1.12,
-      "patternScore": 71.91,
-      "patternText": "163.411/227.258",
-      "aiScore": 94,
+      "home": "Hull City U21",
+      "away": "Sheffield United",
+      "league": "INGPDL",
+      "date": "01.12.2026 13:00",
+      "matchCode": "4540690",
+      "odds": 1.22,
+      "patternScore": 69.29,
+      "patternText": "232.346/335.320",
+      "aiScore": 72,
       "picks": 1
     }
   ],
