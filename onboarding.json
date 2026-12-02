@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 10:16",
+  "updatedAt": "02.12.2026 10:25",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 368,
       "rate": 65.2
     },
-    "totalAnalyses": 1088807,
+    "totalAnalyses": 1088812,
     "leagues": 284,
     "pro": {
       "won": 1645,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 891,
-    "analyses30d": 16616
+    "analyses24h": 896,
+    "analyses30d": 16621
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.02,
       "probability": 100.0,
       "patternScore": 55.24,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
@@ -194,6 +194,12 @@
     },
     {
       "type": "updated",
+      "at": "02.12.2026 10:15",
+      "home": "Dynamo Kyiv",
+      "away": "Livyi Bereh"
+    },
+    {
+      "type": "updated",
       "at": "02.12.2026 08:57",
       "home": "Seoul E-Land FC",
       "away": "Busan Ipark"
@@ -212,7 +218,7 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 09:48",
+      "at": "02.12.2026 10:18",
       "home": "CF Estrela da Amadora U23",
       "away": "Rio Ave U23"
     },
@@ -227,12 +233,6 @@
       "at": "02.12.2026 09:16",
       "home": "Jeonbuk Hm",
       "away": "Gamba Osaka"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 10:16",
-      "home": "Port FC",
-      "away": "Kashima Antlers"
     }
   ],
   "today": {
@@ -261,6 +261,18 @@
       "picks": 1
     },
     {
+      "home": "Dynamo Kyiv",
+      "away": "Livyi Bereh",
+      "league": "UKR",
+      "date": "02.12.2026 11:00",
+      "matchCode": "4508223",
+      "odds": 1.29,
+      "patternScore": 68.46,
+      "patternText": "189.491/276.785",
+      "aiScore": 62,
+      "picks": 2
+    },
+    {
       "home": "Bsk Banja Luka",
       "away": "FK Siroki Brijeg",
       "league": "BOSN",
@@ -269,7 +281,7 @@
       "odds": 1.25,
       "patternScore": 68.7,
       "patternText": "200.305/291.582",
-      "aiScore": 61,
+      "aiScore": 62,
       "picks": 2
     },
     {
@@ -279,8 +291,8 @@
       "date": "02.12.2026 12:30",
       "matchCode": "4523694",
       "odds": 1.25,
-      "patternScore": 68.53,
-      "patternText": "187.304/273.336",
+      "patternScore": 68.48,
+      "patternText": "186.922/272.978",
       "aiScore": 64,
       "picks": 2
     },
@@ -293,20 +305,8 @@
       "odds": 1.24,
       "patternScore": 68.56,
       "patternText": "199.502/290.999",
-      "aiScore": 60,
+      "aiScore": 61,
       "picks": 1
-    },
-    {
-      "home": "Kataka",
-      "away": "Mbarara City",
-      "league": "UGA",
-      "date": "02.12.2026 13:00",
-      "matchCode": "4547694",
-      "odds": 1.23,
-      "patternScore": 68.82,
-      "patternText": "360.136/523.322",
-      "aiScore": 65,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
