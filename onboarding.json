@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 00:55",
+  "updatedAt": "02.12.2026 01:04",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 229,
-      "lost": 116,
-      "total": 345,
-      "rate": 66.4
+      "won": 235,
+      "lost": 118,
+      "total": 353,
+      "rate": 66.6
     },
     "totalAnalyses": 946960,
     "leagues": 283,
     "pro": {
-      "won": 1676,
-      "lost": 653,
-      "total": 2329,
-      "rate": 72.0
+      "won": 1679,
+      "lost": 656,
+      "total": 2335,
+      "rate": 71.9
     },
     "insights": {
-      "won": 2766,
-      "lost": 1154,
-      "total": 3920,
+      "won": 2772,
+      "lost": 1157,
+      "total": 3929,
       "rate": 70.6
     },
     "coupons": {
@@ -47,7 +47,7 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 759,
+    "analyses24h": 757,
     "analyses30d": 16519
   },
   "recentWins": [
@@ -188,24 +188,6 @@
     },
     {
       "type": "updated",
-      "at": "01.12.2026 19:03",
-      "home": "Cambridge United",
-      "away": "Leicester City"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 19:03",
-      "home": "Bayern Munich",
-      "away": "Hertha BSC"
-    },
-    {
-      "type": "updated",
-      "at": "01.12.2026 19:03",
-      "home": "Grimsby Town",
-      "away": "Colchester United"
-    },
-    {
-      "type": "updated",
       "at": "01.12.2026 19:04",
       "home": "Northampton Town",
       "away": "Fleetwood Town"
@@ -233,33 +215,39 @@
       "at": "01.12.2026 19:20",
       "home": "G.Torrelavega",
       "away": "Deportivo Alaves"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 22:37",
+      "home": "Atletico Bucaramanga",
+      "away": "Deportivo Cali"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 23:13",
+      "home": "America de Cali",
+      "away": "Los Millionarios"
+    },
+    {
+      "type": "updated",
+      "at": "01.12.2026 23:32",
+      "home": "Real Potosi",
+      "away": "Universitario D"
     }
   ],
   "today": {
-    "home": "America de Cali",
-    "away": "Los Millionarios",
-    "league": "KOL",
-    "date": "02.12.2026 01:30",
-    "matchCode": "4582088",
-    "odds": 1.14,
-    "patternScore": 69.66,
-    "patternText": "197.103/282.955",
-    "aiScore": 83,
-    "picks": 2
+    "home": "Not FC Seoul - check data",
+    "away": "Melbourne Victory",
+    "league": "AFCŞL2",
+    "date": "02.12.2026 10:00",
+    "matchCode": "4550024",
+    "odds": 1.45,
+    "patternScore": 68.22,
+    "patternText": "112.782/165.329",
+    "aiScore": 55,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "America de Cali",
-      "away": "Los Millionarios",
-      "league": "KOL",
-      "date": "02.12.2026 01:30",
-      "matchCode": "4582088",
-      "odds": 1.14,
-      "patternScore": 69.66,
-      "patternText": "197.103/282.955",
-      "aiScore": 83,
-      "picks": 2
-    },
     {
       "home": "Not FC Seoul - check data",
       "away": "Melbourne Victory",
@@ -271,6 +259,30 @@
       "patternText": "112.782/165.329",
       "aiScore": 55,
       "picks": 4
+    },
+    {
+      "home": "Chirundu Unite",
+      "away": "Green Buffaloes",
+      "league": "ZAM",
+      "date": "02.12.2026 13:00",
+      "matchCode": "4570578",
+      "odds": 1.17,
+      "patternScore": 69.28,
+      "patternText": "224.744/324.390",
+      "aiScore": 74,
+      "picks": 1
+    },
+    {
+      "home": "Kataka",
+      "away": "Mbarara City",
+      "league": "UGA",
+      "date": "02.12.2026 13:00",
+      "matchCode": "4547694",
+      "odds": 1.15,
+      "patternScore": 70.42,
+      "patternText": "279.458/396.868",
+      "aiScore": 94,
+      "picks": 1
     },
     {
       "home": "Viettel FC",
@@ -295,18 +307,6 @@
       "patternText": "226.030/322.654",
       "aiScore": 94,
       "picks": 1
-    },
-    {
-      "home": "Legia Warsaw",
-      "away": "Sandecja Nowy Sacz",
-      "league": "POL2",
-      "date": "02.12.2026 11:00",
-      "matchCode": "4486571",
-      "odds": 1.11,
-      "patternScore": 70.92,
-      "patternText": "282.183/397.880",
-      "aiScore": 96,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
