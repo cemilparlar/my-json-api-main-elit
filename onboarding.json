@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 10:52",
+  "updatedAt": "02.12.2026 11:02",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 237,
-      "lost": 128,
-      "total": 365,
-      "rate": 64.9
+      "won": 232,
+      "lost": 127,
+      "total": 359,
+      "rate": 64.6
     },
-    "totalAnalyses": 1088912,
+    "totalAnalyses": 1088925,
     "leagues": 284,
     "pro": {
-      "won": 1642,
-      "lost": 650,
-      "total": 2292,
-      "rate": 71.6
+      "won": 1639,
+      "lost": 648,
+      "total": 2287,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2712,
-      "lost": 1149,
-      "total": 3861,
+      "won": 2707,
+      "lost": 1147,
+      "total": 3854,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 889,
-    "analyses30d": 16620
+    "analyses24h": 883,
+    "analyses30d": 16621
   },
   "recentWins": [
     {
@@ -261,6 +261,18 @@
       "picks": 1
     },
     {
+      "home": "Kaiserslautern",
+      "away": "SC Freiburg",
+      "league": "AFK",
+      "date": "02.12.2026 17:00",
+      "matchCode": "4578088",
+      "odds": 1.38,
+      "patternScore": 67.76,
+      "patternText": "210.599/310.801",
+      "aiScore": 59,
+      "picks": 1
+    },
+    {
       "home": "Zanaco",
       "away": "Nchanga Rangers",
       "league": "ZAM",
@@ -270,6 +282,18 @@
       "patternScore": 68.99,
       "patternText": "219.864/318.690",
       "aiScore": 59,
+      "picks": 1
+    },
+    {
+      "home": "FK Sarajevo",
+      "away": "FK Velez Mostar",
+      "league": "BOSN",
+      "date": "02.12.2026 17:00",
+      "matchCode": "4550904",
+      "odds": 1.28,
+      "patternScore": 67.81,
+      "patternText": "227.100/334.902",
+      "aiScore": 60,
       "picks": 1
     },
     {
@@ -283,30 +307,6 @@
       "patternText": "200.307/291.596",
       "aiScore": 61,
       "picks": 2
-    },
-    {
-      "home": "Bodrum FK",
-      "away": "Eskisehirspor",
-      "league": "TÜK",
-      "date": "02.12.2026 12:00",
-      "matchCode": "4578547",
-      "odds": 1.24,
-      "patternScore": 68.56,
-      "patternText": "199.504/291.013",
-      "aiScore": 60,
-      "picks": 1
-    },
-    {
-      "home": "Nairobi United",
-      "away": "AFC Leopards",
-      "league": "KEN",
-      "date": "02.12.2026 13:00",
-      "matchCode": "4581407",
-      "odds": 1.22,
-      "patternScore": 68.53,
-      "patternText": "201.047/293.352",
-      "aiScore": 68,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [

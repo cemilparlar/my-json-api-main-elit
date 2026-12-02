@@ -267,7 +267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "02.12.2026 19:30",
@@ -777,7 +777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 88
     },
     {
         "date": "02.12.2026 19:45",
@@ -987,7 +987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 19:45",
@@ -3387,7 +3387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 94
     },
     {
         "date": "03.12.2026 00:00",
@@ -4137,7 +4137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "03.12.2026 11:00",
@@ -5037,7 +5037,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 96
     },
     {
         "date": "01.12.2026 12:00",
@@ -6417,7 +6417,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 98
     },
     {
         "date": "01.12.2026 19:45",
@@ -8667,7 +8667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 88
     },
     {
         "date": "02.12.2026 01:30",
@@ -8772,7 +8772,7 @@
         "odds": "1.09",
         "matchCount": "115",
         "matchLink": "4573293",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "2-2",
         "predictedScoreText": "7/54",
         "mbs": 3,
@@ -9267,7 +9267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 93
     },
     {
         "date": "03.12.2026 10:00",
@@ -10587,7 +10587,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "02.12.2026 10:30",
@@ -10708,36 +10708,6 @@
             "b": 100.0
         },
         "aiScore": 96
-    },
-    {
-        "date": "02.12.2026 14:30",
-        "league": "SIRBK",
-        "matchCode": "4582786",
-        "home": "FK Radnik Surdulica",
-        "away": "Graficar",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "81.48",
-        "odds": "1.07",
-        "matchCount": "54",
-        "matchLink": "4582786",
-        "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "9/66",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.12.2026 10:51",
-        "patternScore": 71.97,
-        "patternText": "190.458/264.617",
-        "patternInfo": {
-            "m": 58,
-            "s": 9,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 98
     },
     {
         "date": "02.12.2026 15:00",
@@ -11278,5 +11248,95 @@
             "b": 100.0
         },
         "aiScore": 91
+    },
+    {
+        "date": "02.12.2026 14:30",
+        "league": "SIRBK",
+        "matchCode": "4582786",
+        "home": "FK Radnik Surdulica",
+        "away": "Graficar",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "75.76",
+        "odds": "1.08",
+        "matchCount": "66",
+        "matchLink": "4582786",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "9/66",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.12.2026 10:51",
+        "patternScore": 71.02,
+        "patternText": "300.265/422.791",
+        "patternInfo": {
+            "m": 62,
+            "s": 11,
+            "f": 5,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "02.12.2026 15:00",
+        "league": "NIJ",
+        "matchCode": "4552273",
+        "home": "Sporting Lagos",
+        "away": "Rivers United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:1) 2",
+        "ihtimal": "74.6268656716418",
+        "odds": "1.23",
+        "matchCount": "67",
+        "matchLink": "4552273",
+        "status": "Pending",
+        "predictedScore": "0-0",
+        "predictedScoreText": "14/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.12.2026 10:51",
+        "patternScore": 68.62,
+        "patternText": "207.215/301.965",
+        "patternInfo": {
+            "m": 48,
+            "s": 4,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 63
+    },
+    {
+        "date": "02.12.2026 15:00",
+        "league": "ARNV",
+        "matchCode": "4523697",
+        "home": "Skenderbeu",
+        "away": "Fk Vora",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "70.09",
+        "odds": "1.22",
+        "matchCount": "117",
+        "matchLink": "4523697",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "19/117",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.12.2026 10:52",
+        "patternScore": 68.38,
+        "patternText": "219.456/320.923",
+        "patternInfo": {
+            "m": 52,
+            "s": 4,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 62
     }
 ]
