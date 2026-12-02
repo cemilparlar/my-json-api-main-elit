@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 23:22",
+  "updatedAt": "02.12.2026 23:31",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 206,
-      "lost": 119,
-      "total": 325,
-      "rate": 63.4
+      "won": 208,
+      "lost": 121,
+      "total": 329,
+      "rate": 63.2
     },
     "totalAnalyses": 1091198,
     "leagues": 283,
     "pro": {
-      "won": 1627,
+      "won": 1628,
       "lost": 644,
-      "total": 2271,
-      "rate": 71.6
+      "total": 2272,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2687,
-      "lost": 1148,
-      "total": 3835,
-      "rate": 70.1
+      "won": 2689,
+      "lost": 1150,
+      "total": 3839,
+      "rate": 70.0
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 36.4
     },
-    "analyses24h": 587,
-    "analyses30d": 16367
+    "analyses24h": 586,
+    "analyses30d": 16363
   },
   "recentWins": [
     {
@@ -281,20 +281,8 @@
       "odds": 1.33,
       "patternScore": 68.08,
       "patternText": "182.063/267.421",
-      "aiScore": 58,
+      "aiScore": 59,
       "picks": 7
-    },
-    {
-      "home": "Varbergs BoIS",
-      "away": "Orgryte IS",
-      "league": "İSÇ",
-      "date": "03.12.2026 00:00",
-      "matchCode": "4583499",
-      "odds": 1.31,
-      "patternScore": 68.49,
-      "patternText": "203.154/296.637",
-      "aiScore": 66,
-      "picks": 3
     },
     {
       "home": "SE Palmeiras",
@@ -307,6 +295,18 @@
       "patternText": "198.589/288.963",
       "aiScore": 67,
       "picks": 3
+    },
+    {
+      "home": "Real Esteli FC",
+      "away": "Deportivo Diriangen",
+      "league": "NİK",
+      "date": "03.12.2026 02:00",
+      "matchCode": "4583859",
+      "odds": 1.24,
+      "patternScore": 67.74,
+      "patternText": "202.913/299.535",
+      "aiScore": 64,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
