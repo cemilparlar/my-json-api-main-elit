@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 06:02",
+  "updatedAt": "02.12.2026 06:12",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 379,
       "rate": 66.0
     },
-    "totalAnalyses": 947024,
+    "totalAnalyses": 947025,
     "leagues": 283,
     "pro": {
       "won": 1683,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 777,
-    "analyses30d": 16499
+    "analyses24h": 776,
+    "analyses30d": 16495
   },
   "recentWins": [
     {
@@ -188,6 +188,12 @@
     },
     {
       "type": "updated",
+      "at": "02.12.2026 06:02",
+      "home": "Bsk Banja Luka",
+      "away": "FK Siroki Brijeg"
+    },
+    {
+      "type": "updated",
       "at": "02.12.2026 05:06",
       "home": "Viettel FC",
       "away": "Persib Bandung"
@@ -218,7 +224,7 @@
     },
     {
       "type": "analysis",
-      "count": 777
+      "count": 776
     }
   ],
   "today": {
@@ -245,6 +251,18 @@
       "patternText": "102.223/148.081",
       "aiScore": 65,
       "picks": 1
+    },
+    {
+      "home": "Bsk Banja Luka",
+      "away": "FK Siroki Brijeg",
+      "league": "BOSN",
+      "date": "02.12.2026 12:00",
+      "matchCode": "4550902",
+      "odds": 1.25,
+      "patternScore": 68.7,
+      "patternText": "200.297/291.570",
+      "aiScore": 61,
+      "picks": 2
     },
     {
       "home": "Struga",
@@ -280,18 +298,6 @@
       "patternScore": 69.95,
       "patternText": "212.008/303.087",
       "aiScore": 80,
-      "picks": 2
-    },
-    {
-      "home": "Viettel FC",
-      "away": "Persib Bandung",
-      "league": "AFCŞL2",
-      "date": "02.12.2026 10:00",
-      "matchCode": "4550025",
-      "odds": 1.11,
-      "patternScore": 70.69,
-      "patternText": "268.620/379.973",
-      "aiScore": 93,
       "picks": 2
     }
   ],
