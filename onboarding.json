@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 14:44",
+  "updatedAt": "02.12.2026 14:54",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 357,
       "rate": 65.0
     },
-    "totalAnalyses": 1089647,
+    "totalAnalyses": 1089682,
     "leagues": 284,
     "pro": {
       "won": 1635,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 861,
-    "analyses30d": 16651
+    "analyses24h": 879,
+    "analyses30d": 16669
   },
   "recentWins": [
     {
@@ -212,9 +212,15 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 12:21",
+      "at": "02.12.2026 14:53",
       "home": "Olympiakos",
       "away": "Panathinaikos"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 14:54",
+      "home": "Rapid Bucharest",
+      "away": "UTA Arad"
     },
     {
       "type": "updated",
@@ -227,12 +233,6 @@
       "at": "02.12.2026 14:12",
       "home": "Liverpool",
       "away": "Sunderland"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 14:41",
-      "home": "Chelsea",
-      "away": "Crystal Palace"
     }
   ],
   "today": {
@@ -266,11 +266,23 @@
       "league": "İKP",
       "date": "02.12.2026 19:45",
       "matchCode": "4480567",
+      "odds": 1.42,
+      "patternScore": 67.54,
+      "patternText": "136.617/202.278",
+      "aiScore": 60,
+      "picks": 5
+    },
+    {
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "İNP",
+      "date": "02.12.2026 19:30",
+      "matchCode": "4481134",
       "odds": 1.41,
-      "patternScore": 66.73,
-      "patternText": "81.630/122.320",
-      "aiScore": 62,
-      "picks": 4
+      "patternScore": 67.83,
+      "patternText": "226.491/333.904",
+      "aiScore": 55,
+      "picks": 3
     },
     {
       "home": "AFC Bournemouth",
@@ -295,21 +307,44 @@
       "patternText": "133.948/201.299",
       "aiScore": 62,
       "picks": 5
-    },
-    {
-      "home": "Bayer Leverkusen",
-      "away": "RB Leipzig",
-      "league": "AFK",
-      "date": "02.12.2026 17:00",
-      "matchCode": "4578085",
-      "odds": 1.28,
-      "patternScore": 68.5,
-      "patternText": "216.326/315.791",
-      "aiScore": 65,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Olympiakos",
+      "away": "Panathinaikos",
+      "league": "YUK",
+      "at": "02.12.2026 14:53",
+      "count": 5
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "02.12.2026 14:52",
+      "count": 10
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "İNP",
+      "at": "02.12.2026 14:51",
+      "count": 8
+    },
+    {
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "İNP",
+      "at": "02.12.2026 14:51",
+      "count": 10
+    },
+    {
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "İNP",
+      "at": "02.12.2026 14:50",
+      "count": 9
+    },
     {
       "home": "Chelsea",
       "away": "Crystal Palace",
@@ -344,41 +379,6 @@
       "league": "İNP",
       "at": "02.12.2026 13:53",
       "count": 5
-    },
-    {
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "at": "02.12.2026 13:35",
-      "count": 11
-    },
-    {
-      "home": "Kaiserslautern",
-      "away": "SC Freiburg",
-      "league": "AFK",
-      "at": "02.12.2026 13:31",
-      "count": 4
-    },
-    {
-      "home": "Olympiakos",
-      "away": "Panathinaikos",
-      "league": "YUK",
-      "at": "02.12.2026 12:21",
-      "count": 4
-    },
-    {
-      "home": "Bayer Leverkusen",
-      "away": "RB Leipzig",
-      "league": "AFK",
-      "at": "02.12.2026 11:11",
-      "count": 6
-    },
-    {
-      "home": "Como 1907",
-      "away": "US Cremonese",
-      "league": "İTK",
-      "at": "02.12.2026 07:53",
-      "count": 15
     }
   ],
   "paywall": {
