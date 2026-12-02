@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 13:11",
+  "updatedAt": "02.12.2026 13:21",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 353,
       "rate": 64.3
     },
-    "totalAnalyses": 1089377,
+    "totalAnalyses": 1089421,
     "leagues": 284,
     "pro": {
       "won": 1642,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 841,
-    "analyses30d": 16627
+    "analyses24h": 856,
+    "analyses30d": 16639
   },
   "recentWins": [
     {
@@ -80,6 +80,20 @@
       "pro": true
     },
     {
+      "home": "Mashal Muborak",
+      "away": "Neftchi Fargona",
+      "league": "ÖZB",
+      "date": "02.12.2026 11:00",
+      "prediction": "1st Half Result X",
+      "odds": 2.57,
+      "probability": 100.0,
+      "patternScore": 55.56,
+      "aiScore": 50,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 0",
+      "pro": false
+    },
+    {
       "home": "Real Oviedo",
       "away": "Celta Vigo B",
       "league": "İS2",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 1",
-      "pro": true
-    },
-    {
-      "home": "Sheger Ketema",
-      "away": "Gamo Chencha",
-      "league": "ETH",
-      "date": "30.11.2026 15:00",
-      "prediction": "1st Half Under 0.5",
-      "odds": 1.82,
-      "probability": 72.22,
-      "patternScore": 68.18,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 0",
       "pro": true
     }
   ],
@@ -172,19 +172,19 @@
     },
     {
       "type": "won",
+      "home": "Mashal Muborak",
+      "away": "Neftchi Fargona",
+      "prediction": "1st Half Result X",
+      "odds": 2.57,
+      "at": "02.12.2026 11:00"
+    },
+    {
+      "type": "won",
       "home": "Real Oviedo",
       "away": "Celta Vigo B",
       "prediction": "Double Chance X2",
       "odds": 2.05,
       "at": "30.11.2026 19:30"
-    },
-    {
-      "type": "won",
-      "home": "OB Odense",
-      "away": "FC Nordsjaelland",
-      "prediction": "Total Goals 2-3",
-      "odds": 1.98,
-      "at": "30.11.2026 18:00"
     },
     {
       "type": "updated",
@@ -200,7 +200,7 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 11:45",
+      "at": "02.12.2026 13:14",
       "home": "Ofi",
       "away": "Volos Nfc"
     },
@@ -224,15 +224,15 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 08:57",
-      "home": "Seoul E-Land FC",
-      "away": "Busan Ipark"
+      "at": "02.12.2026 13:19",
+      "home": "FC Copenhagen",
+      "away": "FC Midtjylland"
     },
     {
       "type": "updated",
-      "at": "02.12.2026 11:11",
-      "home": "Kifisias",
-      "away": "Larisa"
+      "at": "02.12.2026 08:57",
+      "home": "Seoul E-Land FC",
+      "away": "Busan Ipark"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4579617",
     "odds": 1.64,
     "patternScore": 66.33,
-    "patternText": "143.819/216.832",
+    "patternText": "143.851/216.866",
     "aiScore": 54,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4579617",
       "odds": 1.64,
       "patternScore": 66.33,
-      "patternText": "143.819/216.832",
+      "patternText": "143.851/216.866",
       "aiScore": 54,
       "picks": 1
     },
@@ -268,7 +268,7 @@
       "matchCode": "4549799",
       "odds": 1.6,
       "patternScore": 67.26,
-      "patternText": "221.680/329.604",
+      "patternText": "221.724/329.650",
       "aiScore": 53,
       "picks": 2
     },
@@ -280,7 +280,7 @@
       "matchCode": "4523194",
       "odds": 1.36,
       "patternScore": 69.0,
-      "patternText": "228.531/331.215",
+      "patternText": "228.579/331.265",
       "aiScore": 57,
       "picks": 2
     },
@@ -292,7 +292,7 @@
       "matchCode": "4578085",
       "odds": 1.28,
       "patternScore": 68.5,
-      "patternText": "216.232/315.683",
+      "patternText": "216.280/315.733",
       "aiScore": 65,
       "picks": 3
     },
@@ -304,7 +304,7 @@
       "matchCode": "4579187",
       "odds": 1.28,
       "patternScore": 67.72,
-      "patternText": "220.408/325.465",
+      "patternText": "220.452/325.511",
       "aiScore": 61,
       "picks": 1
     }
