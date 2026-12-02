@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 15:59",
+  "updatedAt": "02.12.2026 16:08",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 236,
-      "lost": 130,
-      "total": 366,
-      "rate": 64.5
+      "won": 231,
+      "lost": 128,
+      "total": 359,
+      "rate": 64.3
     },
-    "totalAnalyses": 1089866,
+    "totalAnalyses": 1089877,
     "leagues": 284,
     "pro": {
-      "won": 1632,
-      "lost": 637,
-      "total": 2269,
-      "rate": 71.9
+      "won": 1623,
+      "lost": 636,
+      "total": 2259,
+      "rate": 71.8
     },
     "insights": {
-      "won": 2693,
-      "lost": 1135,
-      "total": 3828,
-      "rate": 70.4
+      "won": 2684,
+      "lost": 1132,
+      "total": 3816,
+      "rate": 70.3
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 859,
-    "analyses30d": 16647
+    "analyses24h": 847,
+    "analyses30d": 16595
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 2.05,
       "probability": 73.33,
       "patternScore": 68.16,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 2",
       "pro": true
@@ -194,31 +194,37 @@
     },
     {
       "type": "updated",
+      "at": "02.12.2026 16:04",
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig"
+    },
+    {
+      "type": "updated",
       "at": "02.12.2026 10:15",
       "home": "Dynamo Kyiv",
       "away": "Livyi Bereh"
     },
     {
       "type": "updated",
-      "at": "02.12.2026 14:33",
+      "at": "02.12.2026 16:06",
       "home": "Ofi",
       "away": "Volos Nfc"
     },
     {
       "type": "updated",
-      "at": "02.12.2026 11:13",
+      "at": "02.12.2026 16:07",
       "home": "FK Sarajevo",
       "away": "FK Velez Mostar"
     },
     {
       "type": "updated",
-      "at": "02.12.2026 13:31",
+      "at": "02.12.2026 16:05",
       "home": "Kaiserslautern",
       "away": "SC Freiburg"
     },
     {
       "type": "updated",
-      "at": "02.12.2026 14:53",
+      "at": "02.12.2026 16:06",
       "home": "Olympiakos",
       "away": "Panathinaikos"
     },
@@ -227,12 +233,6 @@
       "at": "02.12.2026 14:54",
       "home": "Rapid Bucharest",
       "away": "UTA Arad"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 14:56",
-      "home": "FC Copenhagen",
-      "away": "FC Midtjylland"
     }
   ],
   "today": {
@@ -311,18 +311,32 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Olympiakos",
+      "away": "Panathinaikos",
+      "league": "YUK",
+      "at": "02.12.2026 16:06",
+      "count": 5
+    },
+    {
+      "home": "Kaiserslautern",
+      "away": "SC Freiburg",
+      "league": "AFK",
+      "at": "02.12.2026 16:05",
+      "count": 4
+    },
+    {
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "league": "AFK",
+      "at": "02.12.2026 16:04",
+      "count": 4
+    },
+    {
       "home": "FC Barcelona",
       "away": "Atletico Madrid",
       "league": "İS1",
       "at": "02.12.2026 15:01",
       "count": 17
-    },
-    {
-      "home": "Olympiakos",
-      "away": "Panathinaikos",
-      "league": "YUK",
-      "at": "02.12.2026 14:53",
-      "count": 5
     },
     {
       "home": "Newcastle United",
@@ -365,20 +379,6 @@
       "league": "İNP",
       "at": "02.12.2026 14:12",
       "count": 6
-    },
-    {
-      "home": "Bochum",
-      "away": "FC Augsburg",
-      "league": "AFK",
-      "at": "02.12.2026 13:56",
-      "count": 4
-    },
-    {
-      "home": "Eintracht Frankfurt",
-      "away": "Borussia Dortmund",
-      "league": "AFK",
-      "at": "02.12.2026 13:55",
-      "count": 5
     }
   ],
   "paywall": {
