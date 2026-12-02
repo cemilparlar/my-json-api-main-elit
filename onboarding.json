@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 19:36",
+  "updatedAt": "02.12.2026 19:48",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 217,
-      "lost": 96,
-      "total": 313,
-      "rate": 69.3
+      "won": 134,
+      "lost": 68,
+      "total": 202,
+      "rate": 66.3
     },
-    "totalAnalyses": 1090413,
+    "totalAnalyses": 1090426,
     "leagues": 283,
     "pro": {
-      "won": 1610,
+      "won": 1600,
       "lost": 628,
-      "total": 2238,
-      "rate": 71.9
+      "total": 2228,
+      "rate": 71.8
     },
     "insights": {
-      "won": 2669,
-      "lost": 1124,
-      "total": 3793,
-      "rate": 70.4
+      "won": 2644,
+      "lost": 1123,
+      "total": 3767,
+      "rate": 70.2
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 724,
-    "analyses30d": 16435
+    "analyses24h": 616,
+    "analyses30d": 16420
   },
   "recentWins": [
     {
@@ -108,18 +108,18 @@
       "pro": true
     },
     {
-      "home": "Rapid Bucharest",
-      "away": "UTA Arad",
-      "league": "ROMK",
-      "date": "02.12.2026 17:30",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.75,
+      "home": "G.Torrelavega",
+      "away": "Deportivo Alaves",
+      "league": "İSPK",
+      "date": "01.12.2026 20:00",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.66,
       "probability": 80.0,
-      "patternScore": 67.85,
+      "patternScore": 66.07,
       "aiScore": 52,
-      "firstHalf": "1 - 0",
-      "finalScore": "1 - 1",
-      "pro": false
+      "firstHalf": "0 - 1",
+      "finalScore": "0 - 2",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -218,12 +218,6 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 16:51",
-      "home": "Rapid Bucharest",
-      "away": "UTA Arad"
-    },
-    {
-      "type": "updated",
       "at": "02.12.2026 16:13",
       "home": "SL Benfica B",
       "away": "AVS"
@@ -233,6 +227,12 @@
       "at": "02.12.2026 17:31",
       "home": "FC Copenhagen",
       "away": "FC Midtjylland"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 18:46",
+      "home": "Liverpool",
+      "away": "Sunderland"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4423406",
     "odds": 2.07,
     "patternScore": 67.29,
-    "patternText": "187.793/279.089",
+    "patternText": "187.803/279.103",
     "aiScore": 51,
     "picks": 4
   },
@@ -256,7 +256,7 @@
       "matchCode": "4423406",
       "odds": 2.07,
       "patternScore": 67.29,
-      "patternText": "187.793/279.089",
+      "patternText": "187.803/279.103",
       "aiScore": 51,
       "picks": 4
     },
@@ -268,7 +268,7 @@
       "matchCode": "4583858",
       "odds": 1.56,
       "patternScore": 66.95,
-      "patternText": "183.878/274.653",
+      "patternText": "183.886/274.673",
       "aiScore": 52,
       "picks": 5
     },
@@ -280,7 +280,7 @@
       "matchCode": "4423401",
       "odds": 1.51,
       "patternScore": 68.11,
-      "patternText": "184.168/270.396",
+      "patternText": "184.182/270.416",
       "aiScore": 56,
       "picks": 7
     },
@@ -292,8 +292,8 @@
       "matchCode": "4423405",
       "odds": 1.41,
       "patternScore": 68.25,
-      "patternText": "170.294/249.528",
-      "aiScore": 54,
+      "patternText": "170.310/249.552",
+      "aiScore": 53,
       "picks": 6
     },
     {
@@ -304,18 +304,25 @@
       "matchCode": "4423403",
       "odds": 1.38,
       "patternScore": 67.78,
-      "patternText": "191.487/282.524",
+      "patternText": "191.495/282.536",
       "aiScore": 57,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "St. Louis City SC",
+      "away": "Los Angeles FC",
+      "league": "ABD",
+      "at": "02.12.2026 19:47",
+      "count": 5
+    },
+    {
       "home": "FC Barcelona",
       "away": "Atletico Madrid",
       "league": "İS1",
-      "at": "02.12.2026 19:29",
-      "count": 3
+      "at": "02.12.2026 19:46",
+      "count": 14
     },
     {
       "home": "AFC Bournemouth",
@@ -369,13 +376,6 @@
     {
       "home": "Atletico Paranaense",
       "away": "Sao Paulo FC",
-      "league": "BR1",
-      "at": "02.12.2026 18:53",
-      "count": 6
-    },
-    {
-      "home": "Gremio FBPA",
-      "away": "Mirassol FC",
       "league": "BR1",
       "at": "02.12.2026 18:53",
       "count": 6
