@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 07:41",
+  "updatedAt": "02.12.2026 07:55",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 378,
       "rate": 65.9
     },
-    "totalAnalyses": 947112,
+    "totalAnalyses": 947149,
     "leagues": 283,
     "pro": {
-      "won": 1684,
+      "won": 1683,
       "lost": 656,
-      "total": 2340,
+      "total": 2339,
       "rate": 72.0
     },
     "insights": {
-      "won": 2781,
+      "won": 2778,
       "lost": 1160,
-      "total": 3941,
-      "rate": 70.6
+      "total": 3938,
+      "rate": 70.5
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 790,
-    "analyses30d": 16500
+    "analyses24h": 799,
+    "analyses30d": 16509
   },
   "recentWins": [
     {
@@ -188,15 +188,9 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 07:06",
+      "at": "02.12.2026 07:43",
       "home": "Zanaco",
       "away": "Nchanga Rangers"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 07:38",
-      "home": "Dynamo Kyiv",
-      "away": "Livyi Bereh"
     },
     {
       "type": "updated",
@@ -224,42 +218,36 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 07:38",
-      "home": "Viettel FC",
-      "away": "Persib Bandung"
-    },
-    {
-      "type": "updated",
       "at": "02.12.2026 07:41",
       "home": "Kf Laci",
       "away": "Dinamo Tirana"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 07:37",
+      "home": "Not FC Seoul - check data",
+      "away": "Melbourne Victory"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 07:39",
+      "home": "Migori Youth",
+      "away": "3k"
     }
   ],
   "today": {
-    "home": "PSIM Yogyakarta",
-    "away": "Persikad Depok",
-    "league": "ENLK",
-    "date": "02.12.2026 08:30",
-    "matchCode": "4582493",
-    "odds": 1.92,
-    "patternScore": 68.19,
-    "patternText": "188.309/276.137",
-    "aiScore": 52,
-    "picks": 4
+    "home": "Zanaco",
+    "away": "Nchanga Rangers",
+    "league": "ZAM",
+    "date": "02.12.2026 13:00",
+    "matchCode": "4570462",
+    "odds": 1.34,
+    "patternScore": 68.99,
+    "patternText": "219.856/318.666",
+    "aiScore": 58,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "PSIM Yogyakarta",
-      "away": "Persikad Depok",
-      "league": "ENLK",
-      "date": "02.12.2026 08:30",
-      "matchCode": "4582493",
-      "odds": 1.92,
-      "patternScore": 68.19,
-      "patternText": "188.309/276.137",
-      "aiScore": 52,
-      "picks": 4
-    },
     {
       "home": "Zanaco",
       "away": "Nchanga Rangers",
@@ -273,43 +261,62 @@
       "picks": 1
     },
     {
-      "home": "Viettel FC",
-      "away": "Persib Bandung",
-      "league": "AFCŞL2",
-      "date": "02.12.2026 10:00",
-      "matchCode": "4550025",
-      "odds": 1.28,
-      "patternScore": 68.79,
-      "patternText": "250.439/364.068",
-      "aiScore": 58,
-      "picks": 3
-    },
-    {
-      "home": "Dynamo Kyiv",
-      "away": "Livyi Bereh",
-      "league": "UKR",
+      "home": "Struga",
+      "away": "Tikves",
+      "league": "MAKE1",
       "date": "02.12.2026 11:00",
-      "matchCode": "4508223",
-      "odds": 1.27,
-      "patternScore": 68.1,
-      "patternText": "221.417/325.155",
-      "aiScore": 64,
-      "picks": 1
+      "matchCode": "4477295",
+      "odds": 1.26,
+      "patternScore": 68.14,
+      "patternText": "194.370/285.267",
+      "aiScore": 68,
+      "picks": 2
     },
     {
-      "home": "Port FC",
-      "away": "Kashima Antlers",
-      "league": "AŞMP",
-      "date": "02.12.2026 12:15",
-      "matchCode": "4550109",
-      "odds": 1.27,
-      "patternScore": 67.16,
-      "patternText": "224.048/333.625",
-      "aiScore": 59,
+      "home": "Bsk Banja Luka",
+      "away": "FK Siroki Brijeg",
+      "league": "BOSN",
+      "date": "02.12.2026 12:00",
+      "matchCode": "4550902",
+      "odds": 1.25,
+      "patternScore": 68.7,
+      "patternText": "200.299/291.572",
+      "aiScore": 60,
+      "picks": 2
+    },
+    {
+      "home": "Kf Laci",
+      "away": "Dinamo Tirana",
+      "league": "ARNV",
+      "date": "02.12.2026 12:30",
+      "matchCode": "4523694",
+      "odds": 1.25,
+      "patternScore": 68.53,
+      "patternText": "187.298/273.326",
+      "aiScore": 63,
+      "picks": 2
+    },
+    {
+      "home": "Legia Warsaw",
+      "away": "Sandecja Nowy Sacz",
+      "league": "POL2",
+      "date": "02.12.2026 11:00",
+      "matchCode": "4486571",
+      "odds": 1.21,
+      "patternScore": 69.78,
+      "patternText": "223.621/320.450",
+      "aiScore": 78,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Como 1907",
+      "away": "US Cremonese",
+      "league": "İTK",
+      "at": "02.12.2026 07:53",
+      "count": 15
+    },
     {
       "home": "Coventry City",
       "away": "Ipswich Town",
@@ -372,13 +379,6 @@
       "league": "İTB",
       "at": "30.11.2026 18:50",
       "count": 5
-    },
-    {
-      "home": "Real Oviedo",
-      "away": "Celta Vigo B",
-      "league": "İS2",
-      "at": "30.11.2026 18:50",
-      "count": 8
     }
   ],
   "paywall": {
