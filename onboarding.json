@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 13:34",
+  "updatedAt": "02.12.2026 13:44",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 353,
       "rate": 64.3
     },
-    "totalAnalyses": 1089447,
+    "totalAnalyses": 1089467,
     "leagues": 284,
     "pro": {
       "won": 1640,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 856,
-    "analyses30d": 16639
+    "analyses24h": 865,
+    "analyses30d": 16648
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 2.71,
       "probability": 100.0,
       "patternScore": 56.0,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": true
@@ -88,7 +88,7 @@
       "odds": 2.57,
       "probability": 100.0,
       "patternScore": 55.56,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": false
@@ -102,7 +102,7 @@
       "odds": 2.05,
       "probability": 73.33,
       "patternScore": 68.16,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 2",
       "pro": true
@@ -188,12 +188,6 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 07:43",
-      "home": "Zanaco",
-      "away": "Nchanga Rangers"
-    },
-    {
-      "type": "updated",
       "at": "02.12.2026 10:15",
       "home": "Dynamo Kyiv",
       "away": "Livyi Bereh"
@@ -224,15 +218,21 @@
     },
     {
       "type": "updated",
+      "at": "02.12.2026 13:35",
+      "home": "Liverpool",
+      "away": "Sunderland"
+    },
+    {
+      "type": "updated",
       "at": "02.12.2026 13:34",
       "home": "Chelsea",
       "away": "Crystal Palace"
     },
     {
       "type": "updated",
-      "at": "02.12.2026 13:34",
-      "home": "Manchester City",
-      "away": "Leeds United"
+      "at": "02.12.2026 13:35",
+      "home": "Hull City",
+      "away": "Nottingham Forest"
     }
   ],
   "today": {
@@ -269,7 +269,7 @@
       "odds": 1.6,
       "patternScore": 67.26,
       "patternText": "221.724/329.650",
-      "aiScore": 53,
+      "aiScore": 54,
       "picks": 2
     },
     {
@@ -279,21 +279,9 @@
       "date": "02.12.2026 15:00",
       "matchCode": "4523194",
       "odds": 1.36,
-      "patternScore": 69.0,
-      "patternText": "228.579/331.265",
-      "aiScore": 57,
-      "picks": 2
-    },
-    {
-      "home": "Kifisias",
-      "away": "Larisa",
-      "league": "YUK",
-      "date": "02.12.2026 17:00",
-      "matchCode": "4579188",
-      "odds": 1.34,
-      "patternScore": 68.33,
-      "patternText": "128.886/188.632",
-      "aiScore": 60,
+      "patternScore": 68.81,
+      "patternText": "220.709/320.739",
+      "aiScore": 61,
       "picks": 1
     },
     {
@@ -305,11 +293,37 @@
       "odds": 1.28,
       "patternScore": 68.5,
       "patternText": "216.280/315.733",
-      "aiScore": 65,
+      "aiScore": 66,
       "picks": 3
+    },
+    {
+      "home": "Kalamata",
+      "away": "Paok",
+      "league": "YUK",
+      "date": "02.12.2026 17:00",
+      "matchCode": "4579187",
+      "odds": 1.28,
+      "patternScore": 67.72,
+      "patternText": "220.452/325.511",
+      "aiScore": 61,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "İNP",
+      "at": "02.12.2026 13:35",
+      "count": 14
+    },
+    {
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "at": "02.12.2026 13:35",
+      "count": 11
+    },
     {
       "home": "Chelsea",
       "away": "Crystal Palace",
@@ -365,20 +379,6 @@
       "league": "AFK",
       "at": "01.12.2026 19:03",
       "count": 4
-    },
-    {
-      "home": "Borussia Monchengladbach",
-      "away": "SV Darmstadt 98",
-      "league": "AFK",
-      "at": "01.12.2026 19:02",
-      "count": 2
-    },
-    {
-      "home": "Inter",
-      "away": "Genoa CFC",
-      "league": "İTK",
-      "at": "01.12.2026 18:52",
-      "count": 13
     }
   ],
   "paywall": {
