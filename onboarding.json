@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 11:49",
+  "updatedAt": "02.12.2026 11:57",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 231,
-      "lost": 127,
-      "total": 358,
-      "rate": 64.5
+      "lost": 126,
+      "total": 357,
+      "rate": 64.7
     },
-    "totalAnalyses": 1089024,
+    "totalAnalyses": 1089120,
     "leagues": 284,
     "pro": {
       "won": 1638,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 890,
-    "analyses30d": 16629
+    "analyses24h": 884,
+    "analyses30d": 16624
   },
   "recentWins": [
     {
@@ -200,6 +200,12 @@
     },
     {
       "type": "updated",
+      "at": "02.12.2026 11:45",
+      "home": "Ofi",
+      "away": "Volos Nfc"
+    },
+    {
+      "type": "updated",
       "at": "02.12.2026 11:13",
       "home": "FK Sarajevo",
       "away": "FK Velez Mostar"
@@ -227,12 +233,6 @@
       "at": "02.12.2026 06:02",
       "home": "Bsk Banja Luka",
       "away": "FK Siroki Brijeg"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 11:11",
-      "home": "Kifisias",
-      "away": "Larisa"
     }
   ],
   "today": {
@@ -285,18 +285,6 @@
       "picks": 1
     },
     {
-      "home": "Kalamata",
-      "away": "Paok",
-      "league": "YUK",
-      "date": "02.12.2026 17:00",
-      "matchCode": "4579187",
-      "odds": 1.31,
-      "patternScore": 67.8,
-      "patternText": "229.486/338.497",
-      "aiScore": 57,
-      "picks": 1
-    },
-    {
       "home": "Bayer Leverkusen",
       "away": "RB Leipzig",
       "league": "AFK",
@@ -307,6 +295,18 @@
       "patternText": "216.096/315.465",
       "aiScore": 65,
       "picks": 3
+    },
+    {
+      "home": "Kalamata",
+      "away": "Paok",
+      "league": "YUK",
+      "date": "02.12.2026 17:00",
+      "matchCode": "4579187",
+      "odds": 1.28,
+      "patternScore": 67.72,
+      "patternText": "220.256/325.239",
+      "aiScore": 60,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
