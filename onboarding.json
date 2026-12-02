@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 16:08",
+  "updatedAt": "02.12.2026 16:20",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 231,
-      "lost": 128,
-      "total": 359,
-      "rate": 64.3
+      "lost": 129,
+      "total": 360,
+      "rate": 64.2
     },
-    "totalAnalyses": 1089877,
+    "totalAnalyses": 1089892,
     "leagues": 284,
     "pro": {
       "won": 1623,
-      "lost": 636,
-      "total": 2259,
+      "lost": 637,
+      "total": 2260,
       "rate": 71.8
     },
     "insights": {
       "won": 2684,
-      "lost": 1132,
-      "total": 3816,
+      "lost": 1133,
+      "total": 3817,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 847,
-    "analyses30d": 16595
+    "analyses24h": 845,
+    "analyses30d": 16591
   },
   "recentWins": [
     {
@@ -200,12 +200,6 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 10:15",
-      "home": "Dynamo Kyiv",
-      "away": "Livyi Bereh"
-    },
-    {
-      "type": "updated",
       "at": "02.12.2026 16:06",
       "home": "Ofi",
       "away": "Volos Nfc"
@@ -233,6 +227,12 @@
       "at": "02.12.2026 14:54",
       "home": "Rapid Bucharest",
       "away": "UTA Arad"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 16:14",
+      "home": "FC Copenhagen",
+      "away": "FC Midtjylland"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4480567",
     "odds": 1.42,
     "patternScore": 67.54,
-    "patternText": "136.671/202.358",
+    "patternText": "136.683/202.372",
     "aiScore": 60,
     "picks": 5
   },
@@ -256,7 +256,7 @@
       "matchCode": "4480567",
       "odds": 1.42,
       "patternScore": 67.54,
-      "patternText": "136.671/202.358",
+      "patternText": "136.683/202.372",
       "aiScore": 60,
       "picks": 5
     },
@@ -267,9 +267,9 @@
       "date": "02.12.2026 19:30",
       "matchCode": "4481134",
       "odds": 1.41,
-      "patternScore": 67.83,
-      "patternText": "226.581/334.020",
-      "aiScore": 56,
+      "patternScore": 67.84,
+      "patternText": "226.601/334.046",
+      "aiScore": 55,
       "picks": 3
     },
     {
@@ -278,11 +278,11 @@
       "league": "AFK",
       "date": "02.12.2026 17:00",
       "matchCode": "4578085",
-      "odds": 1.28,
-      "patternScore": 68.51,
-      "patternText": "216.404/315.895",
+      "odds": 1.29,
+      "patternScore": 67.62,
+      "patternText": "231.949/342.999",
       "aiScore": 65,
-      "picks": 3
+      "picks": 2
     },
     {
       "home": "AD Ceuta",
@@ -292,7 +292,7 @@
       "matchCode": "4582304",
       "odds": 1.28,
       "patternScore": 67.94,
-      "patternText": "211.480/311.283",
+      "patternText": "211.508/311.325",
       "aiScore": 61,
       "picks": 1
     },
@@ -303,13 +303,34 @@
       "date": "02.12.2026 19:45",
       "matchCode": "4480569",
       "odds": 1.28,
-      "patternScore": 68.36,
-      "patternText": "155.014/226.747",
+      "patternScore": 68.37,
+      "patternText": "155.030/226.765",
       "aiScore": 64,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "at": "02.12.2026 16:20",
+      "count": 8
+    },
+    {
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "league": "İNP",
+      "at": "02.12.2026 16:19",
+      "count": 4
+    },
+    {
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "İNP",
+      "at": "02.12.2026 16:18",
+      "count": 4
+    },
     {
       "home": "Olympiakos",
       "away": "Panathinaikos",
@@ -358,27 +379,6 @@
       "league": "İNP",
       "at": "02.12.2026 14:51",
       "count": 10
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Everton",
-      "league": "İNP",
-      "at": "02.12.2026 14:50",
-      "count": 9
-    },
-    {
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "league": "İNP",
-      "at": "02.12.2026 14:41",
-      "count": 3
-    },
-    {
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "league": "İNP",
-      "at": "02.12.2026 14:12",
-      "count": 6
     }
   ],
   "paywall": {
