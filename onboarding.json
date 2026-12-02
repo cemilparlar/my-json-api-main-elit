@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 22:26",
+  "updatedAt": "02.12.2026 22:34",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 294,
       "rate": 66.7
     },
-    "totalAnalyses": 1091005,
+    "totalAnalyses": 1091007,
     "leagues": 283,
     "pro": {
       "won": 1623,
@@ -36,10 +36,10 @@
       "rate": 71.8
     },
     "insights": {
-      "won": 2684,
+      "won": 2682,
       "lost": 1142,
-      "total": 3826,
-      "rate": 70.2
+      "total": 3824,
+      "rate": 70.1
     },
     "coupons": {
       "won": 4,
@@ -48,7 +48,7 @@
       "rate": 36.4
     },
     "analyses24h": 582,
-    "analyses30d": 16369
+    "analyses30d": 16368
   },
   "recentWins": [
     {
@@ -80,6 +80,20 @@
       "pro": false
     },
     {
+      "home": "Heart of Midlothian",
+      "away": "Aberdeen",
+      "league": "İKP",
+      "date": "02.12.2026 19:45",
+      "prediction": "1st Half Result 1",
+      "odds": 1.74,
+      "probability": 75.0,
+      "patternScore": 66.86,
+      "aiScore": 51,
+      "firstHalf": "3 - 1",
+      "finalScore": "4 - 1",
+      "pro": true
+    },
+    {
       "home": "Liverpool",
       "away": "Sunderland",
       "league": "İNP",
@@ -106,20 +120,6 @@
       "firstHalf": "1 - 1",
       "finalScore": "1 - 3",
       "pro": true
-    },
-    {
-      "home": "Fortuna Sittar",
-      "away": "FC Twente",
-      "league": "HOK",
-      "date": "02.12.2026 20:00",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.7,
-      "probability": 80.0,
-      "patternScore": 66.07,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 0",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -172,19 +172,19 @@
     },
     {
       "type": "won",
+      "home": "Heart of Midlothian",
+      "away": "Aberdeen",
+      "prediction": "1st Half Result 1",
+      "odds": 1.74,
+      "at": "02.12.2026 19:45"
+    },
+    {
+      "type": "won",
       "home": "Liverpool",
       "away": "Sunderland",
       "prediction": "Both Teams to Score - Yes",
       "odds": 1.73,
       "at": "02.12.2026 19:30"
-    },
-    {
-      "type": "won",
-      "home": "Dundee",
-      "away": "Celtic",
-      "prediction": "1st Half Double Chance 1X",
-      "odds": 1.71,
-      "at": "02.12.2026 19:45"
     },
     {
       "type": "coupon",
@@ -230,9 +230,9 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 16:29",
-      "home": "Falkirk",
-      "away": "Motherwell"
+      "at": "02.12.2026 19:15",
+      "home": "Bochum",
+      "away": "FC Augsburg"
     }
   ],
   "today": {
@@ -242,8 +242,8 @@
     "date": "03.12.2026 00:30",
     "matchCode": "4423403",
     "odds": 1.54,
-    "patternScore": 68.74,
-    "patternText": "193.639/281.680",
+    "patternScore": 68.75,
+    "patternText": "193.701/281.748",
     "aiScore": 54,
     "picks": 5
   },
@@ -255,8 +255,8 @@
       "date": "03.12.2026 00:30",
       "matchCode": "4423403",
       "odds": 1.54,
-      "patternScore": 68.74,
-      "patternText": "193.639/281.680",
+      "patternScore": 68.75,
+      "patternText": "193.701/281.748",
       "aiScore": 54,
       "picks": 5
     },
@@ -267,22 +267,10 @@
       "date": "03.12.2026 00:30",
       "matchCode": "4423401",
       "odds": 1.51,
-      "patternScore": 68.11,
-      "patternText": "184.250/270.516",
+      "patternScore": 68.12,
+      "patternText": "184.312/270.584",
       "aiScore": 57,
       "picks": 7
-    },
-    {
-      "home": "Gremio FBPA",
-      "away": "Mirassol FC",
-      "league": "BR1",
-      "date": "03.12.2026 00:30",
-      "matchCode": "4423405",
-      "odds": 1.41,
-      "patternScore": 68.25,
-      "patternText": "170.416/249.692",
-      "aiScore": 54,
-      "picks": 6
     },
     {
       "home": "Club de Regatas Vasco da Gama",
@@ -292,7 +280,7 @@
       "matchCode": "4423400",
       "odds": 1.37,
       "patternScore": 67.52,
-      "patternText": "215.448/319.085",
+      "patternText": "215.502/319.145",
       "aiScore": 60,
       "picks": 3
     },
@@ -304,9 +292,21 @@
       "matchCode": "4423404",
       "odds": 1.33,
       "patternScore": 68.08,
-      "patternText": "181.993/267.339",
+      "patternText": "182.055/267.407",
       "aiScore": 59,
       "picks": 7
+    },
+    {
+      "home": "SE Palmeiras",
+      "away": "Coritiba FBC",
+      "league": "BR1",
+      "date": "03.12.2026 00:30",
+      "matchCode": "4423402",
+      "odds": 1.33,
+      "patternScore": 69.08,
+      "patternText": "204.481/296.020",
+      "aiScore": 59,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
