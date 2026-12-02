@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 04:58",
+  "updatedAt": "02.12.2026 05:08",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 379,
       "rate": 66.0
     },
-    "totalAnalyses": 946984,
+    "totalAnalyses": 947009,
     "leagues": 283,
     "pro": {
-      "won": 1684,
-      "lost": 657,
-      "total": 2341,
-      "rate": 71.9
+      "won": 1683,
+      "lost": 656,
+      "total": 2339,
+      "rate": 72.0
     },
     "insights": {
-      "won": 2780,
-      "lost": 1161,
-      "total": 3941,
-      "rate": 70.5
+      "won": 2779,
+      "lost": 1160,
+      "total": 3939,
+      "rate": 70.6
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 50.0
     },
-    "analyses24h": 758,
-    "analyses30d": 16491
+    "analyses24h": 777,
+    "analyses30d": 16510
   },
   "recentWins": [
     {
@@ -199,8 +199,26 @@
       "away": "Universitario D"
     },
     {
+      "type": "updated",
+      "at": "02.12.2026 05:06",
+      "home": "Viettel FC",
+      "away": "Persib Bandung"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 05:05",
+      "home": "Not FC Seoul - check data",
+      "away": "Melbourne Victory"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 05:07",
+      "home": "Legia Warsaw",
+      "away": "Sandecja Nowy Sacz"
+    },
+    {
       "type": "analysis",
-      "count": 758
+      "count": 777
     }
   ],
   "today": {
@@ -241,6 +259,18 @@
       "picks": 1
     },
     {
+      "home": "Legia Warsaw",
+      "away": "Sandecja Nowy Sacz",
+      "league": "POL2",
+      "date": "02.12.2026 11:00",
+      "matchCode": "4486571",
+      "odds": 1.11,
+      "patternScore": 70.92,
+      "patternText": "282.255/397.984",
+      "aiScore": 96,
+      "picks": 2
+    },
+    {
       "home": "Australia Women",
       "away": "Colombia Women",
       "league": "HAZK",
@@ -253,27 +283,15 @@
       "picks": 1
     },
     {
-      "home": "Skenderbeu",
-      "away": "Fk Vora",
-      "league": "ARNV",
-      "date": "02.12.2026 15:00",
-      "matchCode": "4523697",
-      "odds": 1.25,
-      "patternScore": 68.31,
-      "patternText": "218.436/319.757",
-      "aiScore": 67,
-      "picks": 1
-    },
-    {
-      "home": "Chirundu Unite",
-      "away": "Green Buffaloes",
-      "league": "ZAM",
-      "date": "02.12.2026 13:00",
-      "matchCode": "4570578",
-      "odds": 1.17,
-      "patternScore": 69.28,
-      "patternText": "224.814/324.498",
-      "aiScore": 74,
+      "home": "Kaiserslautern",
+      "away": "SC Freiburg",
+      "league": "AFK",
+      "date": "02.12.2026 17:00",
+      "matchCode": "4578088",
+      "odds": 1.38,
+      "patternScore": 67.76,
+      "patternText": "210.591/310.777",
+      "aiScore": 59,
       "picks": 1
     }
   ],
