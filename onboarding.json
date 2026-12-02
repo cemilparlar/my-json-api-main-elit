@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 21:33",
+  "updatedAt": "02.12.2026 21:42",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 138,
-      "lost": 69,
-      "total": 207,
-      "rate": 66.7
+      "won": 145,
+      "lost": 71,
+      "total": 216,
+      "rate": 67.1
     },
-    "totalAnalyses": 1090879,
+    "totalAnalyses": 1090952,
     "leagues": 283,
     "pro": {
-      "won": 1596,
+      "won": 1602,
       "lost": 630,
-      "total": 2226,
-      "rate": 71.7
+      "total": 2232,
+      "rate": 71.8
     },
     "insights": {
-      "won": 2643,
-      "lost": 1130,
-      "total": 3773,
+      "won": 2650,
+      "lost": 1131,
+      "total": 3781,
       "rate": 70.1
     },
     "coupons": {
@@ -80,6 +80,20 @@
       "pro": false
     },
     {
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "İNP",
+      "date": "02.12.2026 19:30",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.73,
+      "probability": 100.0,
+      "patternScore": 56.27,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "2 - 1",
+      "pro": false
+    },
+    {
       "home": "G.Torrelavega",
       "away": "Deportivo Alaves",
       "league": "İSPK",
@@ -106,20 +120,6 @@
       "firstHalf": "2 - 0",
       "finalScore": "5 - 0",
       "pro": false
-    },
-    {
-      "home": "SC Heerenveen",
-      "away": "De Treffers",
-      "league": "HOK",
-      "date": "02.12.2026 17:45",
-      "prediction": "Under 3.5 Goals",
-      "odds": 1.65,
-      "probability": 75.0,
-      "patternScore": 64.38,
-      "aiScore": 52,
-      "firstHalf": "2 - 0",
-      "finalScore": "3 - 0",
-      "pro": true
     }
   ],
   "recentCoupons": [
@@ -172,19 +172,19 @@
     },
     {
       "type": "won",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.73,
+      "at": "02.12.2026 19:30"
+    },
+    {
+      "type": "won",
       "home": "G.Torrelavega",
       "away": "Deportivo Alaves",
       "prediction": "Both Teams to Score - No",
       "odds": 1.66,
       "at": "01.12.2026 20:00"
-    },
-    {
-      "type": "won",
-      "home": "Kashiwa Reysol",
-      "away": "Cand",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.66,
-      "at": "01.12.2026 10:00"
     },
     {
       "type": "coupon",
@@ -243,8 +243,8 @@
     "matchCode": "4423403",
     "odds": 1.54,
     "patternScore": 68.75,
-    "patternText": "193.613/281.632",
-    "aiScore": 55,
+    "patternText": "193.625/281.654",
+    "aiScore": 54,
     "picks": 5
   },
   "todayList": [
@@ -256,8 +256,8 @@
       "matchCode": "4423403",
       "odds": 1.54,
       "patternScore": 68.75,
-      "patternText": "193.613/281.632",
-      "aiScore": 55,
+      "patternText": "193.625/281.654",
+      "aiScore": 54,
       "picks": 5
     },
     {
@@ -268,7 +268,7 @@
       "matchCode": "4423401",
       "odds": 1.51,
       "patternScore": 68.11,
-      "patternText": "184.220/270.468",
+      "patternText": "184.236/270.492",
       "aiScore": 57,
       "picks": 7
     },
@@ -280,7 +280,7 @@
       "matchCode": "4423405",
       "odds": 1.41,
       "patternScore": 68.25,
-      "patternText": "170.384/249.638",
+      "patternText": "170.400/249.664",
       "aiScore": 54,
       "picks": 6
     },
@@ -292,8 +292,8 @@
       "matchCode": "4423400",
       "odds": 1.37,
       "patternScore": 67.52,
-      "patternText": "215.406/319.019",
-      "aiScore": 60,
+      "patternText": "215.422/319.043",
+      "aiScore": 59,
       "picks": 3
     },
     {
@@ -304,8 +304,8 @@
       "matchCode": "4423404",
       "odds": 1.33,
       "patternScore": 68.08,
-      "patternText": "181.963/267.285",
-      "aiScore": 59,
+      "patternText": "181.979/267.311",
+      "aiScore": 58,
       "picks": 7
     }
   ],
