@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 12:53",
+  "updatedAt": "02.12.2026 13:02",
   "config": {
     "pages": [
       "engine",
@@ -22,32 +22,32 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 231,
-      "lost": 127,
-      "total": 358,
-      "rate": 64.5
+      "won": 215,
+      "lost": 125,
+      "total": 340,
+      "rate": 63.2
     },
-    "totalAnalyses": 1089315,
+    "totalAnalyses": 1089338,
     "leagues": 284,
     "pro": {
-      "won": 1637,
-      "lost": 643,
-      "total": 2280,
+      "won": 1632,
+      "lost": 641,
+      "total": 2273,
       "rate": 71.8
     },
     "insights": {
-      "won": 2702,
-      "lost": 1143,
-      "total": 3845,
+      "won": 2697,
+      "lost": 1138,
+      "total": 3835,
       "rate": 70.3
     },
     "coupons": {
-      "won": 6,
+      "won": 5,
       "lost": 6,
-      "total": 12,
-      "rate": 50.0
+      "total": 11,
+      "rate": 45.5
     },
-    "analyses24h": 862,
+    "analyses24h": 841,
     "analyses30d": 16627
   },
   "recentWins": [
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Kudrivka",
-      "away": "Fc Kharkiv",
-      "league": "UKR",
-      "date": "30.11.2026 11:00",
-      "prediction": "Over 3.5 Goals",
-      "odds": 2.04,
-      "probability": 100.0,
-      "patternScore": 55.64,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 2",
-      "pro": false
-    },
-    {
       "home": "OB Odense",
       "away": "FC Nordsjaelland",
       "league": "DAN",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 1",
+      "pro": true
+    },
+    {
+      "home": "Sheger Ketema",
+      "away": "Gamo Chencha",
+      "league": "ETH",
+      "date": "30.11.2026 15:00",
+      "prediction": "1st Half Under 0.5",
+      "odds": 1.82,
+      "probability": 72.22,
+      "patternScore": 68.18,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 0",
       "pro": true
     }
   ],
@@ -180,11 +180,11 @@
     },
     {
       "type": "won",
-      "home": "Kudrivka",
-      "away": "Fc Kharkiv",
-      "prediction": "Over 3.5 Goals",
-      "odds": 2.04,
-      "at": "30.11.2026 11:00"
+      "home": "OB Odense",
+      "away": "FC Nordsjaelland",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.98,
+      "at": "30.11.2026 18:00"
     },
     {
       "type": "updated",
