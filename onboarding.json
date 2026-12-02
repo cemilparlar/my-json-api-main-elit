@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.12.2026 22:03",
+  "updatedAt": "02.12.2026 22:12",
   "config": {
     "pages": [
       "engine",
@@ -22,30 +22,30 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 165,
-      "lost": 88,
-      "total": 253,
-      "rate": 65.2
+      "won": 172,
+      "lost": 94,
+      "total": 266,
+      "rate": 64.7
     },
-    "totalAnalyses": 1090961,
+    "totalAnalyses": 1090981,
     "leagues": 283,
     "pro": {
-      "won": 1606,
+      "won": 1607,
       "lost": 635,
-      "total": 2241,
+      "total": 2242,
       "rate": 71.7
     },
     "insights": {
-      "won": 2659,
+      "won": 2662,
       "lost": 1138,
-      "total": 3797,
-      "rate": 70.0
+      "total": 3800,
+      "rate": 70.1
     },
     "coupons": {
-      "won": 5,
+      "won": 4,
       "lost": 7,
-      "total": 12,
-      "rate": 41.7
+      "total": 11,
+      "rate": 36.4
     },
     "analyses24h": 580,
     "analyses30d": 16367
@@ -94,6 +94,20 @@
       "pro": false
     },
     {
+      "home": "Fortuna Sittar",
+      "away": "FC Twente",
+      "league": "HOK",
+      "date": "02.12.2026 20:00",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.7,
+      "probability": 80.0,
+      "patternScore": 66.07,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 0",
+      "pro": false
+    },
+    {
       "home": "G.Torrelavega",
       "away": "Deportivo Alaves",
       "league": "İSPK",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 1",
       "finalScore": "0 - 2",
       "pro": true
-    },
-    {
-      "home": "Kashiwa Reysol",
-      "away": "Cand",
-      "league": "AŞMP",
-      "date": "01.12.2026 10:00",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.66,
-      "probability": 100.0,
-      "patternScore": 55.67,
-      "aiScore": 51,
-      "firstHalf": "2 - 0",
-      "finalScore": "5 - 0",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -180,41 +180,17 @@
     },
     {
       "type": "won",
-      "home": "G.Torrelavega",
-      "away": "Deportivo Alaves",
+      "home": "Fortuna Sittar",
+      "away": "FC Twente",
       "prediction": "Both Teams to Score - No",
-      "odds": 1.66,
-      "at": "01.12.2026 20:00"
+      "odds": 1.7,
+      "at": "02.12.2026 20:00"
     },
     {
       "type": "coupon",
       "size": 3,
       "odds": 1.51,
       "at": "02.12.2026 15:04"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 16:06",
-      "home": "Ofi",
-      "away": "Volos Nfc"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 16:07",
-      "home": "FK Sarajevo",
-      "away": "FK Velez Mostar"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 16:05",
-      "home": "Kaiserslautern",
-      "away": "SC Freiburg"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 16:06",
-      "home": "Olympiakos",
-      "away": "Panathinaikos"
     },
     {
       "type": "updated",
@@ -233,6 +209,30 @@
       "at": "02.12.2026 18:46",
       "home": "Liverpool",
       "away": "Sunderland"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 18:47",
+      "home": "Chelsea",
+      "away": "Crystal Palace"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 18:12",
+      "home": "Hull City",
+      "away": "Nottingham Forest"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 18:48",
+      "home": "Manchester City",
+      "away": "Leeds United"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 18:13",
+      "home": "HFK Zrinjski Mostar",
+      "away": "FK Borac Banja Luka"
     }
   ],
   "today": {
@@ -242,8 +242,8 @@
     "date": "03.12.2026 00:30",
     "matchCode": "4423403",
     "odds": 1.54,
-    "patternScore": 68.75,
-    "patternText": "193.635/281.670",
+    "patternScore": 68.74,
+    "patternText": "193.639/281.680",
     "aiScore": 54,
     "picks": 5
   },
@@ -255,8 +255,8 @@
       "date": "03.12.2026 00:30",
       "matchCode": "4423403",
       "odds": 1.54,
-      "patternScore": 68.75,
-      "patternText": "193.635/281.670",
+      "patternScore": 68.74,
+      "patternText": "193.639/281.680",
       "aiScore": 54,
       "picks": 5
     },
@@ -268,7 +268,7 @@
       "matchCode": "4423401",
       "odds": 1.51,
       "patternScore": 68.11,
-      "patternText": "184.246/270.504",
+      "patternText": "184.250/270.514",
       "aiScore": 57,
       "picks": 7
     },
@@ -280,8 +280,8 @@
       "matchCode": "4423405",
       "odds": 1.41,
       "patternScore": 68.25,
-      "patternText": "170.410/249.676",
-      "aiScore": 54,
+      "patternText": "170.416/249.692",
+      "aiScore": 53,
       "picks": 6
     },
     {
@@ -292,7 +292,7 @@
       "matchCode": "4423400",
       "odds": 1.37,
       "patternScore": 67.52,
-      "patternText": "215.432/319.055",
+      "patternText": "215.448/319.083",
       "aiScore": 60,
       "picks": 3
     },
@@ -304,7 +304,7 @@
       "matchCode": "4423404",
       "odds": 1.33,
       "patternScore": 68.08,
-      "patternText": "181.989/267.323",
+      "patternText": "181.993/267.339",
       "aiScore": 58,
       "picks": 7
     }
