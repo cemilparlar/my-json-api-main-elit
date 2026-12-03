@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 10:28",
+  "updatedAt": "03.12.2026 10:44",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 275,
-      "lost": 129,
-      "total": 404,
-      "rate": 68.1
+      "won": 266,
+      "lost": 121,
+      "total": 387,
+      "rate": 68.7
     },
-    "totalAnalyses": 1094521,
+    "totalAnalyses": 1094647,
     "leagues": 285,
     "pro": {
       "won": 1659,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 33.3
     },
-    "analyses24h": 1209,
-    "analyses30d": 16947
+    "analyses24h": 1261,
+    "analyses30d": 17016
   },
   "recentWins": [
     {
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "03.12.2026 10:33",
+      "home": "Al Wahda",
+      "away": "Al Wasl"
+    },
+    {
+      "type": "updated",
       "at": "03.12.2026 09:06",
       "home": "Al Shabab",
       "away": "Al Ettifaq"
@@ -293,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "03.12.2026 09:48",
+      "at": "03.12.2026 10:33",
       "home": "Al Shamal",
       "away": "Al Arabi"
     },
@@ -314,12 +320,6 @@
       "at": "03.12.2026 08:18",
       "home": "Gornik Leczna",
       "away": "Wisla Plock"
-    },
-    {
-      "type": "updated",
-      "at": "03.12.2026 09:04",
-      "home": "Jerash",
-      "away": "Amman"
     }
   ],
   "today": {
@@ -360,18 +360,6 @@
       "picks": 4
     },
     {
-      "home": "Kitchee SC",
-      "away": "Kuching FA",
-      "league": "AFCŞL2",
-      "date": "03.12.2026 12:15",
-      "matchCode": "4550060",
-      "odds": 1.29,
-      "patternScore": 68.66,
-      "patternText": "210.508/306.617",
-      "aiScore": 61,
-      "picks": 2
-    },
-    {
       "home": "Al Taawon",
       "away": "Abha",
       "league": "SUUD",
@@ -384,19 +372,38 @@
       "picks": 2
     },
     {
-      "home": "Gornik Leczna",
-      "away": "Wisla Plock",
-      "league": "POLK",
-      "date": "03.12.2026 11:00",
-      "matchCode": "4579214",
+      "home": "FC Mosul",
+      "away": "Al Minaa Basra",
+      "league": "IRAK",
+      "date": "03.12.2026 15:30",
+      "matchCode": "4540957",
       "odds": 1.23,
-      "patternScore": 68.27,
-      "patternText": "204.555/299.622",
-      "aiScore": 73,
+      "patternScore": 69.92,
+      "patternText": "142.117/203.244",
+      "aiScore": 75,
       "picks": 2
+    },
+    {
+      "home": "Kahraba Ismailia",
+      "away": "Haras El Hodood",
+      "league": "MSR2",
+      "date": "03.12.2026 12:30",
+      "matchCode": "4538140",
+      "odds": 1.17,
+      "patternScore": 70.22,
+      "patternText": "272.338/387.857",
+      "aiScore": 74,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Akron Togliatti",
+      "away": "FC Orenburg",
+      "league": "RUS",
+      "at": "03.12.2026 10:38",
+      "count": 5
+    },
     {
       "home": "SC Telstar",
       "away": "FC Groningen",
@@ -458,13 +465,6 @@
       "away": "Ascoli Calcio",
       "league": "İTB",
       "at": "03.12.2026 08:02",
-      "count": 7
-    },
-    {
-      "home": "AC Monza",
-      "away": "Como 1907",
-      "league": "İTA",
-      "at": "03.12.2026 08:01",
       "count": 7
     }
   ],
