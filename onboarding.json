@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 03:01",
+  "updatedAt": "03.12.2026 03:11",
   "config": {
     "pages": [
       "engine",
@@ -22,18 +22,18 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 267,
-      "lost": 129,
-      "total": 396,
+      "won": 269,
+      "lost": 130,
+      "total": 399,
       "rate": 67.4
     },
     "totalAnalyses": 1091637,
     "leagues": 283,
     "pro": {
-      "won": 1653,
+      "won": 1654,
       "lost": 648,
-      "total": 2301,
-      "rate": 71.8
+      "total": 2302,
+      "rate": 71.9
     },
     "insights": {
       "won": 2730,
@@ -151,6 +151,93 @@
           "finalScore": "2 - 1"
         }
       ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.5,
+      "winChance": 53.25,
+      "completedAt": "29.11.2026 19:01",
+      "legs": [
+        {
+          "home": "FC Orenburg",
+          "away": "Fk Rodina Moskv",
+          "prediction": "Over 1.5 Goals",
+          "odds": 1.14,
+          "finalScore": "1 - 2"
+        },
+        {
+          "home": "Sokol Kleczew",
+          "away": "Zawisza Bydgosz",
+          "prediction": "Under 4.5 Goals",
+          "odds": 1.1,
+          "finalScore": null
+        },
+        {
+          "home": "Udinese",
+          "away": "ACF Fiorentina",
+          "prediction": "Under 3.5 Goals",
+          "odds": 1.2,
+          "finalScore": "1 - 0"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.53,
+      "winChance": 51.31,
+      "completedAt": "28.11.2026 14:06",
+      "legs": [
+        {
+          "home": "Sivasspor",
+          "away": "Bodrum FK",
+          "prediction": "Double Chance 12",
+          "odds": 1.13,
+          "finalScore": "0 - 4"
+        },
+        {
+          "home": "Dynamo Dresden",
+          "away": "St Pauli",
+          "prediction": "Double Chance 12",
+          "odds": 1.15,
+          "finalScore": "2 - 1"
+        },
+        {
+          "home": "Varbergs BoIS",
+          "away": "Ostersunds FK",
+          "prediction": "Double Chance 12",
+          "odds": 1.18,
+          "finalScore": "4 - 1"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 51.92,
+      "completedAt": "26.11.2026 19:56",
+      "legs": [
+        {
+          "home": "Olympiakos",
+          "away": "AC Milan",
+          "prediction": "Over 1.5 Goals",
+          "odds": 1.13,
+          "finalScore": "2 - 4"
+        },
+        {
+          "home": "Kauno Zalgiris",
+          "away": "Riga Fc",
+          "prediction": "Double Chance 12",
+          "odds": 1.17,
+          "finalScore": "2 - 0"
+        },
+        {
+          "home": "SK Brann",
+          "away": "AGF Aarhus",
+          "prediction": "Double Chance 12",
+          "odds": 1.14,
+          "finalScore": "1 - 4"
+        }
+      ]
     }
   ],
   "ticker": [
@@ -193,12 +280,6 @@
       "at": "02.12.2026 23:01"
     },
     {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.51,
-      "at": "02.12.2026 15:04"
-    },
-    {
       "type": "updated",
       "at": "02.12.2026 23:55",
       "home": "Atletico Paranaense",
@@ -233,6 +314,12 @@
       "at": "02.12.2026 23:54",
       "home": "FC Santos",
       "away": "Botafogo de Futebol e Regatas"
+    },
+    {
+      "type": "updated",
+      "at": "03.12.2026 00:12",
+      "home": "San Jose Earthquakes",
+      "away": "Houston Dynamo"
     }
   ],
   "today": {
