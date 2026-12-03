@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 15:38",
+  "updatedAt": "03.12.2026 15:50",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 387,
       "rate": 69.3
     },
-    "totalAnalyses": 1097696,
+    "totalAnalyses": 1097812,
     "leagues": 285,
     "pro": {
       "won": 1671,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 33.3
     },
-    "analyses24h": 1677,
-    "analyses30d": 17456
+    "analyses24h": 1762,
+    "analyses30d": 17541
   },
   "recentWins": [
     {
@@ -360,6 +360,18 @@
       "picks": 4
     },
     {
+      "home": "Amorebieta",
+      "away": "CA Osasuna",
+      "league": "İSPK",
+      "date": "03.12.2026 20:00",
+      "matchCode": "4582284",
+      "odds": 1.54,
+      "patternScore": 66.41,
+      "patternText": "200.767/302.297",
+      "aiScore": 52,
+      "picks": 4
+    },
+    {
       "home": "Fc Bacau",
       "away": "Voluntari",
       "league": "ROMK",
@@ -370,18 +382,6 @@
       "patternText": "219.357/322.619",
       "aiScore": 54,
       "picks": 2
-    },
-    {
-      "home": "Amorebieta",
-      "away": "CA Osasuna",
-      "league": "İSPK",
-      "date": "03.12.2026 20:00",
-      "matchCode": "4582284",
-      "odds": 1.35,
-      "patternScore": 67.54,
-      "patternText": "125.300/185.513",
-      "aiScore": 58,
-      "picks": 4
     },
     {
       "home": "Cirbonero",
@@ -397,6 +397,13 @@
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Norwich City",
+      "away": "Wrexham AFC",
+      "league": "İNCL",
+      "at": "03.12.2026 15:39",
+      "count": 6
+    },
     {
       "home": "Juventus",
       "away": "US Sassuolo",
@@ -459,13 +466,6 @@
       "league": "İTB",
       "at": "03.12.2026 11:47",
       "count": 3
-    },
-    {
-      "home": "Fk Rodina Mosk",
-      "away": "CSKA Moscow",
-      "league": "RUS",
-      "at": "03.12.2026 10:50",
-      "count": 7
     }
   ],
   "paywall": {
