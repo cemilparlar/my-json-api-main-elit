@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 19:43",
+  "updatedAt": "03.12.2026 19:56",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 259,
-      "lost": 114,
-      "total": 373,
-      "rate": 69.4
+      "won": 235,
+      "lost": 91,
+      "total": 326,
+      "rate": 72.1
     },
-    "totalAnalyses": 1099726,
+    "totalAnalyses": 1099887,
     "leagues": 285,
     "pro": {
-      "won": 1672,
+      "won": 1676,
       "lost": 635,
-      "total": 2307,
+      "total": 2311,
       "rate": 72.5
     },
     "insights": {
-      "won": 2738,
+      "won": 2742,
       "lost": 1145,
-      "total": 3883,
+      "total": 3887,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 33.3
     },
-    "analyses24h": 2159,
-    "analyses30d": 17980
+    "analyses24h": 2197,
+    "analyses30d": 18021
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 2.57,
       "probability": 100.0,
       "patternScore": 55.56,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": false
@@ -116,7 +116,7 @@
       "odds": 1.91,
       "probability": 100.0,
       "patternScore": 55.26,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 5",
       "finalScore": "3 - 6",
       "pro": false
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Shahaniya SC",
-    "away": "Al Gharafa",
-    "league": "KAT",
-    "date": "04.12.2026 13:00",
-    "matchCode": "4583508",
-    "odds": 1.65,
-    "patternScore": 67.69,
-    "patternText": "240.577/355.400",
-    "aiScore": 52,
-    "picks": 5
+    "home": "Estrella Roja",
+    "away": "Real Espana",
+    "league": "HON",
+    "date": "04.12.2026 01:00",
+    "matchCode": "4583850",
+    "odds": 1.15,
+    "patternScore": 70.44,
+    "patternText": "291.326/413.564",
+    "aiScore": 81,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Estrella Roja",
+      "away": "Real Espana",
+      "league": "HON",
+      "date": "04.12.2026 01:00",
+      "matchCode": "4583850",
+      "odds": 1.15,
+      "patternScore": 70.44,
+      "patternText": "291.326/413.564",
+      "aiScore": 81,
+      "picks": 2
+    },
     {
       "home": "Shahaniya SC",
       "away": "Al Gharafa",
@@ -368,7 +380,7 @@
       "odds": 1.32,
       "patternScore": 69.45,
       "patternText": "257.120/370.229",
-      "aiScore": 62,
+      "aiScore": 61,
       "picks": 1
     },
     {
@@ -382,21 +394,65 @@
       "patternText": "233.594/339.705",
       "aiScore": 63,
       "picks": 2
-    },
-    {
-      "home": "Smail",
-      "away": "Sur SC",
-      "league": "UMM",
-      "date": "04.12.2026 12:40",
-      "matchCode": "4573364",
-      "odds": 1.25,
-      "patternScore": 69.3,
-      "patternText": "251.607/363.072",
-      "aiScore": 64,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "CA Osasuna",
+      "away": "Elche CF",
+      "league": "İS1",
+      "at": "03.12.2026 19:56",
+      "count": 7
+    },
+    {
+      "home": "Genclerbirligi",
+      "away": "Eyupspor",
+      "league": "TSL",
+      "at": "03.12.2026 19:55",
+      "count": 12
+    },
+    {
+      "home": "St Pauli",
+      "away": "FC Heidenheim",
+      "league": "AL2",
+      "at": "03.12.2026 19:54",
+      "count": 7
+    },
+    {
+      "home": "SV Darmstadt 98",
+      "away": "Eintracht Braunschweig",
+      "league": "AL2",
+      "at": "03.12.2026 19:54",
+      "count": 4
+    },
+    {
+      "home": "VfL Wolfsburg",
+      "away": "FC Magdeburg",
+      "league": "AL2",
+      "at": "03.12.2026 19:53",
+      "count": 11
+    },
+    {
+      "home": "Burnley",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "at": "03.12.2026 19:49",
+      "count": 5
+    },
+    {
+      "home": "Genoa CFC",
+      "away": "Torino FC",
+      "league": "İTA",
+      "at": "03.12.2026 19:45",
+      "count": 8
+    },
+    {
+      "home": "FK Fakel Voronezh",
+      "away": "FC Rostov",
+      "league": "RUS",
+      "at": "03.12.2026 19:44",
+      "count": 5
+    },
     {
       "home": "SC Heerenveen",
       "away": "SC Cambuur",
@@ -410,62 +466,6 @@
       "league": "T1L",
       "at": "03.12.2026 19:12",
       "count": 3
-    },
-    {
-      "home": "Batman Petrolspor",
-      "away": "A. Keciorengucu",
-      "league": "T1L",
-      "at": "03.12.2026 19:12",
-      "count": 4
-    },
-    {
-      "home": "Brentford",
-      "away": "Manchester City",
-      "league": "İNP",
-      "at": "03.12.2026 18:31",
-      "count": 8
-    },
-    {
-      "home": "CD Tenerife",
-      "away": "CD Eldense",
-      "league": "İS2",
-      "at": "03.12.2026 18:31",
-      "count": 6
-    },
-    {
-      "home": "Fortuna Sittar",
-      "away": "Zwolle",
-      "league": "HOL",
-      "at": "03.12.2026 18:29",
-      "count": 5
-    },
-    {
-      "home": "RC Lens",
-      "away": "Le Havre AC",
-      "league": "FR1",
-      "at": "03.12.2026 18:28",
-      "count": 4
-    },
-    {
-      "home": "AS Saint-Etienne",
-      "away": "AS Nancy",
-      "league": "FR2",
-      "at": "03.12.2026 18:28",
-      "count": 4
-    },
-    {
-      "home": "RC Strasbourg",
-      "away": "FC Lorient",
-      "league": "FR1",
-      "at": "03.12.2026 18:27",
-      "count": 7
-    },
-    {
-      "home": "SSC Napoli",
-      "away": "US Lecce",
-      "league": "İTA",
-      "at": "03.12.2026 18:26",
-      "count": 7
     }
   ],
   "paywall": {
