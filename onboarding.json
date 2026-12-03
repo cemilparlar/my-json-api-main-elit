@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 06:22",
+  "updatedAt": "03.12.2026 06:31",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 425,
       "rate": 67.8
     },
-    "totalAnalyses": 1091755,
+    "totalAnalyses": 1091767,
     "leagues": 283,
     "pro": {
       "won": 1665,
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "03.12.2026 00:27",
-      "home": "St. Louis City SC",
-      "away": "Los Angeles FC"
-    },
-    {
-      "type": "updated",
       "at": "03.12.2026 01:29",
       "home": "Deportivo Toluca",
       "away": "Cruz Azul"
@@ -320,6 +314,12 @@
       "at": "03.12.2026 05:28",
       "home": "Bunyodkor",
       "away": "Qizilqum Zarafs"
+    },
+    {
+      "type": "updated",
+      "at": "03.12.2026 05:29",
+      "home": "Navbahor Naman",
+      "away": "Kuruvchi Kokand"
     }
   ],
   "today": {
@@ -372,6 +372,18 @@
       "picks": 2
     },
     {
+      "home": "Team",
+      "away": "Nasr",
+      "league": "MSR2",
+      "date": "03.12.2026 12:30",
+      "matchCode": "4538138",
+      "odds": 1.2,
+      "patternScore": 70.28,
+      "patternText": "267.273/380.297",
+      "aiScore": 73,
+      "picks": 1
+    },
+    {
       "home": "Gornik Leczna",
       "away": "Wisla Plock",
       "league": "POLK",
@@ -382,18 +394,6 @@
       "patternText": "214.230/310.702",
       "aiScore": 84,
       "picks": 3
-    },
-    {
-      "home": "Kitchee SC",
-      "away": "Kuching FA",
-      "league": "AFCŞL2",
-      "date": "03.12.2026 12:15",
-      "matchCode": "4550060",
-      "odds": 1.13,
-      "patternScore": 69.76,
-      "patternText": "221.234/317.129",
-      "aiScore": 83,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
