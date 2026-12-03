@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 01:24",
+  "updatedAt": "03.12.2026 01:33",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 220,
-      "lost": 117,
-      "total": 337,
-      "rate": 65.3
+      "lost": 120,
+      "total": 340,
+      "rate": 64.7
     },
-    "totalAnalyses": 1091349,
+    "totalAnalyses": 1091352,
     "leagues": 283,
     "pro": {
-      "won": 1625,
-      "lost": 645,
+      "won": 1624,
+      "lost": 646,
       "total": 2270,
-      "rate": 71.6
+      "rate": 71.5
     },
     "insights": {
       "won": 2686,
-      "lost": 1151,
-      "total": 3837,
+      "lost": 1152,
+      "total": 3838,
       "rate": 70.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 36.4
     },
-    "analyses24h": 568,
-    "analyses30d": 16340
+    "analyses24h": 570,
+    "analyses30d": 16344
   },
   "recentWins": [
     {
@@ -200,30 +200,6 @@
     },
     {
       "type": "updated",
-      "at": "02.12.2026 19:28",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 19:27",
-      "home": "Newcastle United",
-      "away": "Manchester United"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 19:27",
-      "home": "Brentford",
-      "away": "Arsenal"
-    },
-    {
-      "type": "updated",
-      "at": "02.12.2026 19:29",
-      "home": "Once Caldas",
-      "away": "Independiente Medellin"
-    },
-    {
-      "type": "updated",
       "at": "02.12.2026 20:22",
       "home": "Club de Regatas Vasco da Gama",
       "away": "Vitoria Bahia"
@@ -233,45 +209,45 @@
       "at": "02.12.2026 20:22",
       "home": "Cruzeiro EC",
       "away": "Sport Club Internacional"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 23:55",
+      "home": "Red Bull Bragantino",
+      "away": "Fluminense FC"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 22:22",
+      "home": "Gremio FBPA",
+      "away": "Mirassol FC"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 23:55",
+      "home": "SE Palmeiras",
+      "away": "Coritiba FBC"
+    },
+    {
+      "type": "updated",
+      "at": "02.12.2026 23:55",
+      "home": "EC Bahia",
+      "away": "Atletico Mineiro"
     }
   ],
   "today": {
-    "home": "Real Esteli FC",
-    "away": "Deportivo Diriangen",
-    "league": "NİK",
-    "date": "03.12.2026 02:00",
-    "matchCode": "4583859",
-    "odds": 1.24,
-    "patternScore": 67.75,
-    "patternText": "202.961/299.593",
-    "aiScore": 64,
+    "home": "San Jose Earthquakes",
+    "away": "Houston Dynamo",
+    "league": "ABD",
+    "date": "03.12.2026 03:00",
+    "matchCode": "4579804",
+    "odds": 1.16,
+    "patternScore": 70.29,
+    "patternText": "244.128/347.291",
+    "aiScore": 80,
     "picks": 2
   },
   "todayList": [
-    {
-      "home": "Real Esteli FC",
-      "away": "Deportivo Diriangen",
-      "league": "NİK",
-      "date": "03.12.2026 02:00",
-      "matchCode": "4583859",
-      "odds": 1.24,
-      "patternScore": 67.75,
-      "patternText": "202.961/299.593",
-      "aiScore": 64,
-      "picks": 2
-    },
-    {
-      "home": "Deportivo Toluca",
-      "away": "Cruz Azul",
-      "league": "MEK",
-      "date": "03.12.2026 02:00",
-      "matchCode": "4583602",
-      "odds": 1.19,
-      "patternScore": 69.44,
-      "patternText": "198.398/285.701",
-      "aiScore": 77,
-      "picks": 5
-    },
     {
       "home": "San Jose Earthquakes",
       "away": "Houston Dynamo",
@@ -307,6 +283,30 @@
       "patternText": "203.922/299.274",
       "aiScore": 60,
       "picks": 3
+    },
+    {
+      "home": "Bunyodkor",
+      "away": "Qizilqum Zarafs",
+      "league": "ÖZB",
+      "date": "03.12.2026 11:15",
+      "matchCode": "4447674",
+      "odds": 1.24,
+      "patternScore": 68.64,
+      "patternText": "194.920/283.956",
+      "aiScore": 72,
+      "picks": 3
+    },
+    {
+      "home": "Shanghai Shenhua",
+      "away": "Pkr Svay Rieng",
+      "league": "AFCŞL2",
+      "date": "03.12.2026 10:00",
+      "matchCode": "4550049",
+      "odds": 1.21,
+      "patternScore": 68.27,
+      "patternText": "198.291/290.458",
+      "aiScore": 71,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
