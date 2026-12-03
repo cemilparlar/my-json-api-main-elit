@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 10:44",
+  "updatedAt": "03.12.2026 10:55",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 387,
       "rate": 68.7
     },
-    "totalAnalyses": 1094647,
+    "totalAnalyses": 1094862,
     "leagues": 285,
     "pro": {
       "won": 1659,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 33.3
     },
-    "analyses24h": 1261,
-    "analyses30d": 17016
+    "analyses24h": 1301,
+    "analyses30d": 17056
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 3.02,
       "probability": 100.0,
       "patternScore": 55.24,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
@@ -299,12 +299,6 @@
     },
     {
       "type": "updated",
-      "at": "03.12.2026 10:33",
-      "home": "Al Shamal",
-      "away": "Al Arabi"
-    },
-    {
-      "type": "updated",
       "at": "03.12.2026 09:06",
       "home": "Al Taawon",
       "away": "Abha"
@@ -320,31 +314,49 @@
       "at": "03.12.2026 08:18",
       "home": "Gornik Leczna",
       "away": "Wisla Plock"
+    },
+    {
+      "type": "updated",
+      "at": "03.12.2026 10:32",
+      "home": "Jerash",
+      "away": "Amman"
     }
   ],
   "today": {
-    "home": "Dinamo Samarqa",
-    "away": "Termez Surkhon",
-    "league": "ÖZB",
-    "date": "03.12.2026 11:15",
-    "matchCode": "4447676",
-    "odds": 1.36,
-    "patternScore": 68.97,
-    "patternText": "201.932/292.766",
-    "aiScore": 59,
+    "home": "Jerash",
+    "away": "Amman",
+    "league": "ÜRD1",
+    "date": "03.12.2026 12:30",
+    "matchCode": "4561299",
+    "odds": 1.51,
+    "patternScore": 68.05,
+    "patternText": "183.118/269.082",
+    "aiScore": 53,
     "picks": 2
   },
   "todayList": [
     {
-      "home": "Dinamo Samarqa",
-      "away": "Termez Surkhon",
-      "league": "ÖZB",
-      "date": "03.12.2026 11:15",
-      "matchCode": "4447676",
-      "odds": 1.36,
-      "patternScore": 68.97,
-      "patternText": "201.932/292.766",
-      "aiScore": 59,
+      "home": "Jerash",
+      "away": "Amman",
+      "league": "ÜRD1",
+      "date": "03.12.2026 12:30",
+      "matchCode": "4561299",
+      "odds": 1.51,
+      "patternScore": 68.05,
+      "patternText": "183.118/269.082",
+      "aiScore": 53,
+      "picks": 2
+    },
+    {
+      "home": "Entebbe Uppc",
+      "away": "Express FC",
+      "league": "UGA",
+      "date": "03.12.2026 16:00",
+      "matchCode": "4547697",
+      "odds": 1.43,
+      "patternScore": 67.41,
+      "patternText": "155.508/230.686",
+      "aiScore": 58,
       "picks": 2
     },
     {
@@ -372,31 +384,26 @@
       "picks": 2
     },
     {
-      "home": "FC Mosul",
-      "away": "Al Minaa Basra",
-      "league": "IRAK",
-      "date": "03.12.2026 15:30",
-      "matchCode": "4540957",
-      "odds": 1.23,
-      "patternScore": 69.92,
-      "patternText": "142.117/203.244",
-      "aiScore": 75,
-      "picks": 2
-    },
-    {
-      "home": "Kahraba Ismailia",
-      "away": "Haras El Hodood",
-      "league": "MSR2",
-      "date": "03.12.2026 12:30",
-      "matchCode": "4538140",
-      "odds": 1.17,
-      "patternScore": 70.22,
-      "patternText": "272.338/387.857",
-      "aiScore": 74,
-      "picks": 1
+      "home": "Al Wahda",
+      "away": "Al Wasl",
+      "league": "BAE",
+      "date": "03.12.2026 12:45",
+      "matchCode": "4576075",
+      "odds": 1.24,
+      "patternScore": 68.79,
+      "patternText": "212.671/309.178",
+      "aiScore": 68,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Fk Rodina Mosk",
+      "away": "CSKA Moscow",
+      "league": "RUS",
+      "at": "03.12.2026 10:50",
+      "count": 7
+    },
     {
       "home": "FC Akron Togliatti",
       "away": "FC Orenburg",
@@ -459,13 +466,6 @@
       "league": "İTB",
       "at": "03.12.2026 08:02",
       "count": 4
-    },
-    {
-      "home": "Mantova 1911",
-      "away": "Ascoli Calcio",
-      "league": "İTB",
-      "at": "03.12.2026 08:02",
-      "count": 7
     }
   ],
   "paywall": {
