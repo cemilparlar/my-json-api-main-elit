@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 21:25",
+  "updatedAt": "03.12.2026 21:37",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 282,
       "rate": 74.5
     },
-    "totalAnalyses": 1100349,
+    "totalAnalyses": 1100410,
     "leagues": 285,
     "pro": {
       "won": 1644,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2359,
-    "analyses30d": 18155
+    "analyses24h": 2412,
+    "analyses30d": 18206
   },
   "recentWins": [
     {
@@ -372,6 +372,18 @@
       "picks": 1
     },
     {
+      "home": "FC Dila Gori",
+      "away": "FC Spaeri",
+      "league": "GUR",
+      "date": "04.12.2026 09:30",
+      "matchCode": "4435487",
+      "odds": 1.09,
+      "patternScore": 70.38,
+      "patternText": "260.107/369.552",
+      "aiScore": 91,
+      "picks": 1
+    },
+    {
       "home": "Shahaniya SC",
       "away": "Al Gharafa",
       "league": "KAT",
@@ -382,21 +394,23 @@
       "patternText": "240.619/355.458",
       "aiScore": 52,
       "picks": 5
-    },
-    {
-      "home": "Al Nasar",
-      "away": "Al Sulaibikhat",
-      "league": "KUV",
-      "date": "04.12.2026 14:20",
-      "matchCode": "4545755",
-      "odds": 1.55,
-      "patternScore": 68.18,
-      "patternText": "245.928/360.723",
-      "aiScore": 52,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "ADO Den Haag",
+      "away": "Excelsior Rotterdam",
+      "league": "HOL",
+      "at": "03.12.2026 21:32",
+      "count": 5
+    },
+    {
+      "home": "CF Estrela da Amadora",
+      "away": "Gil Vicente FC",
+      "league": "POR",
+      "at": "03.12.2026 21:29",
+      "count": 5
+    },
     {
       "home": "Athletic Bilbao",
       "away": "Real Madrid",
@@ -452,20 +466,6 @@
       "league": "İTA",
       "at": "03.12.2026 20:59",
       "count": 10
-    },
-    {
-      "home": "US Cremonese",
-      "away": "US Catanzaro",
-      "league": "İTB",
-      "at": "03.12.2026 20:57",
-      "count": 6
-    },
-    {
-      "home": "Ajax",
-      "away": "FC Utrecht",
-      "league": "HOL",
-      "at": "03.12.2026 20:51",
-      "count": 2
     }
   ],
   "paywall": {
