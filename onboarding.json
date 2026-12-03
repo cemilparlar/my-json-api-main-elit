@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 16:54",
+  "updatedAt": "03.12.2026 17:03",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 273,
-      "lost": 119,
-      "total": 392,
-      "rate": 69.6
+      "won": 252,
+      "lost": 111,
+      "total": 363,
+      "rate": 69.4
     },
-    "totalAnalyses": 1098495,
+    "totalAnalyses": 1098556,
     "leagues": 285,
     "pro": {
       "won": 1674,
@@ -36,9 +36,9 @@
       "rate": 72.2
     },
     "insights": {
-      "won": 2750,
+      "won": 2749,
       "lost": 1158,
-      "total": 3908,
+      "total": 3907,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 33.3
     },
-    "analyses24h": 1837,
-    "analyses30d": 17611
+    "analyses24h": 1808,
+    "analyses30d": 17602
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 3.02,
       "probability": 100.0,
       "patternScore": 55.24,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "Partizan Tiran",
-    "away": "Egnatia",
-    "league": "ARNV",
-    "date": "03.12.2026 17:30",
-    "matchCode": "4523695",
-    "odds": 1.37,
-    "patternScore": 68.16,
-    "patternText": "210.054/308.164",
-    "aiScore": 56,
-    "picks": 3
+    "home": "Amorebieta",
+    "away": "CA Osasuna",
+    "league": "İSPK",
+    "date": "03.12.2026 20:00",
+    "matchCode": "4582284",
+    "odds": 1.35,
+    "patternScore": 66.36,
+    "patternText": "140.516/211.757",
+    "aiScore": 62,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "Partizan Tiran",
-      "away": "Egnatia",
-      "league": "ARNV",
-      "date": "03.12.2026 17:30",
-      "matchCode": "4523695",
-      "odds": 1.37,
-      "patternScore": 68.16,
-      "patternText": "210.054/308.164",
-      "aiScore": 56,
-      "picks": 3
-    },
     {
       "home": "Amorebieta",
       "away": "CA Osasuna",
@@ -354,22 +342,22 @@
       "date": "03.12.2026 20:00",
       "matchCode": "4582284",
       "odds": 1.35,
-      "patternScore": 66.35,
-      "patternText": "140.502/211.743",
+      "patternScore": 66.36,
+      "patternText": "140.516/211.757",
       "aiScore": 62,
       "picks": 2
     },
     {
-      "home": "Cirbonero",
-      "away": "San Juan",
-      "league": "İSTL",
-      "date": "03.12.2026 18:30",
-      "matchCode": "4532586",
-      "odds": 1.29,
-      "patternScore": 68.23,
-      "patternText": "207.484/304.108",
-      "aiScore": 60,
-      "picks": 2
+      "home": "Liverpool Mont",
+      "away": "Club Atletico Penarol",
+      "league": "URU",
+      "date": "03.12.2026 23:00",
+      "matchCode": "4583572",
+      "odds": 1.33,
+      "patternScore": 68.73,
+      "patternText": "212.822/309.630",
+      "aiScore": 61,
+      "picks": 1
     },
     {
       "home": "Lyngby BK",
@@ -379,21 +367,33 @@
       "matchCode": "4579203",
       "odds": 1.24,
       "patternScore": 67.61,
-      "patternText": "219.974/325.357",
+      "patternText": "219.984/325.367",
       "aiScore": 61,
       "picks": 1
     },
     {
-      "home": "Juventus",
-      "away": "US Sassuolo",
-      "league": "İTK",
+      "home": "FC Emmen",
+      "away": "FC Utrecht",
+      "league": "HOK",
+      "date": "03.12.2026 17:45",
+      "matchCode": "4579602",
+      "odds": 1.22,
+      "patternScore": 67.61,
+      "patternText": "220.135/325.601",
+      "aiScore": 64,
+      "picks": 1
+    },
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "league": "İNP",
       "date": "03.12.2026 20:00",
-      "matchCode": "4550622",
-      "odds": 1.24,
-      "patternScore": 66.28,
-      "patternText": "63.146/95.272",
-      "aiScore": 63,
-      "picks": 4
+      "matchCode": "4481140",
+      "odds": 1.21,
+      "patternScore": 68.58,
+      "patternText": "207.781/302.985",
+      "aiScore": 67,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
