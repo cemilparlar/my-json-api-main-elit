@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 21:37",
+  "updatedAt": "03.12.2026 21:46",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 282,
       "rate": 74.5
     },
-    "totalAnalyses": 1100410,
+    "totalAnalyses": 1100419,
     "leagues": 285,
     "pro": {
       "won": 1644,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2412,
-    "analyses30d": 18206
+    "analyses24h": 2408,
+    "analyses30d": 18202
   },
   "recentWins": [
     {
@@ -305,6 +305,12 @@
     },
     {
       "type": "updated",
+      "at": "03.12.2026 21:26",
+      "home": "Liverpool Mont",
+      "away": "Club Atletico Penarol"
+    },
+    {
+      "type": "updated",
       "at": "03.12.2026 20:46",
       "home": "CSD Aurora",
       "away": "Independiente P"
@@ -314,27 +320,33 @@
       "at": "03.12.2026 18:11",
       "home": "San Antonio Bu",
       "away": "Gualberto Villa"
-    },
-    {
-      "type": "updated",
-      "at": "03.12.2026 16:48",
-      "home": "Partizan Tiran",
-      "away": "Egnatia"
     }
   ],
   "today": {
-    "home": "CSD Aurora",
-    "away": "Independiente P",
-    "league": "BOLİ",
-    "date": "04.12.2026 00:00",
-    "matchCode": "4577041",
-    "odds": 1.29,
-    "patternScore": 68.47,
-    "patternText": "204.628/298.845",
-    "aiScore": 60,
+    "home": "Liverpool Mont",
+    "away": "Club Atletico Penarol",
+    "league": "URU",
+    "date": "03.12.2026 23:00",
+    "matchCode": "4583572",
+    "odds": 1.34,
+    "patternScore": 70.15,
+    "patternText": "131.210/187.044",
+    "aiScore": 63,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Liverpool Mont",
+      "away": "Club Atletico Penarol",
+      "league": "URU",
+      "date": "03.12.2026 23:00",
+      "matchCode": "4583572",
+      "odds": 1.34,
+      "patternScore": 70.15,
+      "patternText": "131.210/187.044",
+      "aiScore": 63,
+      "picks": 1
+    },
     {
       "home": "CSD Aurora",
       "away": "Independiente P",
@@ -382,18 +394,6 @@
       "patternText": "260.107/369.552",
       "aiScore": 91,
       "picks": 1
-    },
-    {
-      "home": "Shahaniya SC",
-      "away": "Al Gharafa",
-      "league": "KAT",
-      "date": "04.12.2026 13:00",
-      "matchCode": "4583508",
-      "odds": 1.65,
-      "patternScore": 67.69,
-      "patternText": "240.619/355.458",
-      "aiScore": 52,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
