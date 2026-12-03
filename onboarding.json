@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "03.12.2026 19:31",
+  "updatedAt": "03.12.2026 19:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 373,
       "rate": 69.4
     },
-    "totalAnalyses": 1099624,
+    "totalAnalyses": 1099726,
     "leagues": 285,
     "pro": {
       "won": 1672,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 33.3
     },
-    "analyses24h": 2106,
-    "analyses30d": 17927
+    "analyses24h": 2159,
+    "analyses30d": 17980
   },
   "recentWins": [
     {
@@ -293,12 +293,6 @@
     },
     {
       "type": "updated",
-      "at": "03.12.2026 13:35",
-      "home": "Al Taawon",
-      "away": "Abha"
-    },
-    {
-      "type": "updated",
       "at": "03.12.2026 15:21",
       "home": "NK Celje",
       "away": "NK Radomlje"
@@ -320,33 +314,27 @@
       "at": "03.12.2026 17:28",
       "home": "Sporting Liest",
       "away": "Targoviste"
+    },
+    {
+      "type": "updated",
+      "at": "03.12.2026 18:11",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham"
     }
   ],
   "today": {
-    "home": "Liverpool Mont",
-    "away": "Club Atletico Penarol",
-    "league": "URU",
-    "date": "03.12.2026 23:00",
-    "matchCode": "4583572",
-    "odds": 1.33,
-    "patternScore": 68.73,
-    "patternText": "212.852/309.674",
-    "aiScore": 61,
-    "picks": 1
+    "home": "Shahaniya SC",
+    "away": "Al Gharafa",
+    "league": "KAT",
+    "date": "04.12.2026 13:00",
+    "matchCode": "4583508",
+    "odds": 1.65,
+    "patternScore": 67.69,
+    "patternText": "240.577/355.400",
+    "aiScore": 52,
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "Liverpool Mont",
-      "away": "Club Atletico Penarol",
-      "league": "URU",
-      "date": "03.12.2026 23:00",
-      "matchCode": "4583572",
-      "odds": 1.33,
-      "patternScore": 68.73,
-      "patternText": "212.852/309.674",
-      "aiScore": 61,
-      "picks": 1
-    },
     {
       "home": "Shahaniya SC",
       "away": "Al Gharafa",
@@ -355,7 +343,7 @@
       "matchCode": "4583508",
       "odds": 1.65,
       "patternScore": 67.69,
-      "patternText": "240.565/355.386",
+      "patternText": "240.577/355.400",
       "aiScore": 52,
       "picks": 5
     },
@@ -367,7 +355,7 @@
       "matchCode": "4522632",
       "odds": 1.39,
       "patternScore": 68.42,
-      "patternText": "229.580/335.536",
+      "patternText": "229.598/335.572",
       "aiScore": 57,
       "picks": 1
     },
@@ -379,7 +367,7 @@
       "matchCode": "4550421",
       "odds": 1.32,
       "patternScore": 69.45,
-      "patternText": "257.102/370.211",
+      "patternText": "257.120/370.229",
       "aiScore": 62,
       "picks": 1
     },
@@ -391,12 +379,31 @@
       "matchCode": "4571250",
       "odds": 1.29,
       "patternScore": 68.76,
-      "patternText": "233.582/339.691",
+      "patternText": "233.594/339.705",
       "aiScore": 63,
+      "picks": 2
+    },
+    {
+      "home": "Smail",
+      "away": "Sur SC",
+      "league": "UMM",
+      "date": "04.12.2026 12:40",
+      "matchCode": "4573364",
+      "odds": 1.25,
+      "patternScore": 69.3,
+      "patternText": "251.607/363.072",
+      "aiScore": 64,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SC Heerenveen",
+      "away": "SC Cambuur",
+      "league": "HOL",
+      "at": "03.12.2026 19:40",
+      "count": 6
+    },
     {
       "home": "Kayserispor",
       "away": "Bodrum FK",
@@ -459,13 +466,6 @@
       "league": "İTA",
       "at": "03.12.2026 18:26",
       "count": 7
-    },
-    {
-      "home": "AS Monaco",
-      "away": "Angers SCO",
-      "league": "FR1",
-      "at": "03.12.2026 18:25",
-      "count": 13
     }
   ],
   "paywall": {
