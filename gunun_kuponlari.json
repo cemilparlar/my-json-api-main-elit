@@ -3,17 +3,17 @@
   "stats7": {
     "multi": {
       "won": 4,
-      "lost": 7
+      "lost": 8
     },
     "cyz_3": {
       "won": 4,
-      "lost": 7
+      "lost": 8
     }
   },
   "stats30": {
     "multi": {
       "won": 72,
-      "lost": 91
+      "lost": 92
     },
     "cyz_5": {
       "won": 33,
@@ -29,12 +29,13 @@
     },
     "cyz_3": {
       "won": 18,
-      "lost": 24
+      "lost": 25
     }
   },
-  "updatedAt": "03.12.2026 02:34",
-  "updatedAtUtc": "2026-12-03T02:34:00Z",
-  "upcoming": [
+  "updatedAt": "03.12.2026 02:43",
+  "updatedAtUtc": "2026-12-03T02:43:00Z",
+  "upcoming": [],
+  "completed": [
     {
       "id": "20261203-02-1",
       "createdAt": "02.12.2026 23:01",
@@ -45,8 +46,8 @@
       "winChance": 53.92,
       "firstKickoff": "03.12.2026 00:30",
       "lastKickoff": "03.12.2026 02:00",
-      "status": "live",
-      "completedAt": null,
+      "status": "lost",
+      "completedAt": "03.12.2026 02:43",
       "kind": "cyz_3",
       "group": "multi",
       "formula": "3",
@@ -71,9 +72,9 @@
           "patternScore": 70.65,
           "patternText": "120.945/171.201",
           "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
+          "firstHalf": "0 - 1",
+          "finalScore": "3 - 2",
+          "status": "lost",
           "aiScore": 99
         },
         {
@@ -94,9 +95,9 @@
           "patternScore": 69.9,
           "patternText": "191.959/274.616",
           "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
+          "firstHalf": "0 - 0",
+          "finalScore": "0 - 3",
+          "status": "won",
           "aiScore": 87
         },
         {
@@ -123,9 +124,7 @@
           "aiScore": 83
         }
       ]
-    }
-  ],
-  "completed": [
+    },
     {
       "id": "20261202-18-1",
       "createdAt": "02.12.2026 15:04",
