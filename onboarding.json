@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 15:02",
+  "updatedAt": "04.12.2026 15:16",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 140,
-      "lost": 62,
-      "total": 202,
-      "rate": 69.3
+      "won": 144,
+      "lost": 66,
+      "total": 210,
+      "rate": 68.6
     },
-    "totalAnalyses": 1103090,
+    "totalAnalyses": 1103220,
     "leagues": 284,
     "pro": {
-      "won": 1617,
-      "lost": 610,
-      "total": 2227,
-      "rate": 72.6
+      "won": 1618,
+      "lost": 613,
+      "total": 2231,
+      "rate": 72.5
     },
     "insights": {
-      "won": 2674,
-      "lost": 1103,
-      "total": 3777,
+      "won": 2678,
+      "lost": 1107,
+      "total": 3785,
       "rate": 70.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2415,
-    "analyses30d": 18309
+    "analyses24h": 2445,
+    "analyses30d": 18339
   },
   "recentWins": [
     {
@@ -293,19 +293,13 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 11:52",
-      "home": "Masar",
-      "away": "Mega Sport"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 14:36",
+      "at": "04.12.2026 15:07",
       "home": "Galatasaray",
       "away": "Rizespor"
     },
     {
       "type": "updated",
-      "at": "04.12.2026 14:39",
+      "at": "04.12.2026 15:08",
       "home": "Energie Cottbus",
       "away": "Osnabruck"
     },
@@ -320,6 +314,12 @@
       "at": "04.12.2026 12:55",
       "home": "MSV Duisburg",
       "away": "Waldhof Mannheim"
+    },
+    {
+      "type": "updated",
+      "at": "04.12.2026 13:23",
+      "home": "Boulogne",
+      "away": "Pau FC"
     }
   ],
   "today": {
@@ -329,8 +329,8 @@
     "date": "04.12.2026 19:00",
     "matchCode": "4476932",
     "odds": 1.73,
-    "patternScore": 68.0,
-    "patternText": "240.033/352.977",
+    "patternScore": 67.99,
+    "patternText": "240.081/353.095",
     "aiScore": 51,
     "picks": 7
   },
@@ -342,8 +342,8 @@
       "date": "04.12.2026 19:00",
       "matchCode": "4476932",
       "odds": 1.73,
-      "patternScore": 68.0,
-      "patternText": "240.033/352.977",
+      "patternScore": 67.99,
+      "patternText": "240.081/353.095",
       "aiScore": 51,
       "picks": 7
     },
@@ -354,8 +354,8 @@
       "date": "04.12.2026 19:00",
       "matchCode": "4554605",
       "odds": 1.45,
-      "patternScore": 68.11,
-      "patternText": "281.588/413.434",
+      "patternScore": 68.1,
+      "patternText": "281.632/413.540",
       "aiScore": 54,
       "picks": 1
     },
@@ -367,8 +367,8 @@
       "matchCode": "4475172",
       "odds": 1.41,
       "patternScore": 68.69,
-      "patternText": "286.056/416.430",
-      "aiScore": 59,
+      "patternText": "286.108/416.540",
+      "aiScore": 58,
       "picks": 6
     },
     {
@@ -379,7 +379,7 @@
       "matchCode": "4481616",
       "odds": 1.36,
       "patternScore": 68.07,
-      "patternText": "160.874/236.321",
+      "patternText": "160.910/236.391",
       "aiScore": 55,
       "picks": 6
     },
@@ -391,7 +391,7 @@
       "matchCode": "4508961",
       "odds": 1.35,
       "patternScore": 67.94,
-      "patternText": "238.390/350.869",
+      "patternText": "238.450/350.991",
       "aiScore": 54,
       "picks": 1
     }
@@ -401,7 +401,21 @@
       "home": "Toulouse FC",
       "away": "Paris Saint-Germain",
       "league": "FR1",
-      "at": "04.12.2026 14:41",
+      "at": "04.12.2026 15:14",
+      "count": 15
+    },
+    {
+      "home": "Energie Cottbus",
+      "away": "Osnabruck",
+      "league": "AL2",
+      "at": "04.12.2026 15:08",
+      "count": 5
+    },
+    {
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "TSL",
+      "at": "04.12.2026 15:07",
       "count": 5
     },
     {
@@ -412,25 +426,11 @@
       "count": 7
     },
     {
-      "home": "Energie Cottbus",
-      "away": "Osnabruck",
-      "league": "AL2",
-      "at": "04.12.2026 14:39",
-      "count": 8
-    },
-    {
       "home": "Arminia Bielef",
       "away": "Dynamo Dresden",
       "league": "AL2",
       "at": "04.12.2026 14:37",
       "count": 8
-    },
-    {
-      "home": "Galatasaray",
-      "away": "Rizespor",
-      "league": "TSL",
-      "at": "04.12.2026 14:36",
-      "count": 6
     },
     {
       "home": "Sheffield United",
