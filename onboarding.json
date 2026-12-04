@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 18:37",
+  "updatedAt": "04.12.2026 18:56",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 153,
-      "lost": 77,
+      "won": 152,
+      "lost": 78,
       "total": 230,
-      "rate": 66.5
+      "rate": 66.1
     },
-    "totalAnalyses": 1103916,
+    "totalAnalyses": 1104068,
     "leagues": 284,
     "pro": {
       "won": 1593,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2439,
-    "analyses30d": 18386
+    "analyses24h": 2502,
+    "analyses30d": 18450
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4475172",
     "odds": 2.07,
     "patternScore": 67.61,
-    "patternText": "158.156/233.918",
+    "patternText": "158.178/233.942",
     "aiScore": 51,
     "picks": 5
   },
@@ -343,7 +343,7 @@
       "matchCode": "4475172",
       "odds": 2.07,
       "patternScore": 67.61,
-      "patternText": "158.156/233.918",
+      "patternText": "158.178/233.942",
       "aiScore": 51,
       "picks": 5
     },
@@ -355,7 +355,7 @@
       "matchCode": "4582859",
       "odds": 1.36,
       "patternScore": 68.39,
-      "patternText": "273.768/400.321",
+      "patternText": "273.778/400.333",
       "aiScore": 63,
       "picks": 1
     },
@@ -367,7 +367,7 @@
       "matchCode": "4508961",
       "odds": 1.35,
       "patternScore": 67.93,
-      "patternText": "238.752/351.455",
+      "patternText": "238.786/351.495",
       "aiScore": 54,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4535600",
       "odds": 1.28,
       "patternScore": 68.26,
-      "patternText": "258.635/378.924",
+      "patternText": "258.677/378.980",
       "aiScore": 60,
       "picks": 3
     },
@@ -391,12 +391,47 @@
       "matchCode": "4534825",
       "odds": 1.25,
       "patternScore": 68.1,
-      "patternText": "260.548/382.578",
+      "patternText": "260.590/382.634",
       "aiScore": 61,
       "picks": 7
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "league": "İNP",
+      "at": "04.12.2026 18:55",
+      "count": 7
+    },
+    {
+      "home": "FK Krasnodar",
+      "away": "Rubin Kazan",
+      "league": "RUS",
+      "at": "04.12.2026 18:51",
+      "count": 7
+    },
+    {
+      "home": "Stade Rennais",
+      "away": "Stade Brest",
+      "league": "FR1",
+      "at": "04.12.2026 18:50",
+      "count": 5
+    },
+    {
+      "home": "Verona",
+      "away": "Palermo FC",
+      "league": "İTB",
+      "at": "04.12.2026 18:50",
+      "count": 5
+    },
+    {
+      "home": "Trabzonspor",
+      "away": "Corum FK",
+      "league": "TSL",
+      "at": "04.12.2026 18:47",
+      "count": 3
+    },
     {
       "home": "Deportivo Alaves",
       "away": "RCD Espanyol",
@@ -431,41 +466,6 @@
       "league": "FR2",
       "at": "04.12.2026 18:07",
       "count": 3
-    },
-    {
-      "home": "Clermont Foot",
-      "away": "FC Metz",
-      "league": "FR2",
-      "at": "04.12.2026 17:04",
-      "count": 4
-    },
-    {
-      "home": "Energie Cottbus",
-      "away": "Osnabruck",
-      "league": "AL2",
-      "at": "04.12.2026 16:42",
-      "count": 5
-    },
-    {
-      "home": "Arminia Bielef",
-      "away": "Dynamo Dresden",
-      "league": "AL2",
-      "at": "04.12.2026 16:41",
-      "count": 8
-    },
-    {
-      "home": "SC Telstar",
-      "away": "FC Groningen",
-      "league": "HOL",
-      "at": "04.12.2026 15:57",
-      "count": 8
-    },
-    {
-      "home": "Annecy",
-      "away": "Stade Lavalois",
-      "league": "FR2",
-      "at": "04.12.2026 15:56",
-      "count": 4
     }
   ],
   "paywall": {
