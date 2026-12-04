@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 15:38",
+  "updatedAt": "04.12.2026 16:05",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 142,
-      "lost": 67,
-      "total": 209,
-      "rate": 67.9
+      "won": 141,
+      "lost": 71,
+      "total": 212,
+      "rate": 66.5
     },
-    "totalAnalyses": 1103298,
+    "totalAnalyses": 1103329,
     "leagues": 284,
     "pro": {
-      "won": 1623,
+      "won": 1629,
       "lost": 614,
-      "total": 2237,
+      "total": 2243,
       "rate": 72.6
     },
     "insights": {
-      "won": 2683,
-      "lost": 1108,
-      "total": 3791,
+      "won": 2689,
+      "lost": 1110,
+      "total": 3799,
       "rate": 70.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 25.0
     },
-    "analyses24h": 2428,
-    "analyses30d": 18329
+    "analyses24h": 2427,
+    "analyses30d": 18333
   },
   "recentWins": [
     {
@@ -276,14 +276,20 @@
     {
       "type": "coupon",
       "size": 3,
-      "odds": 1.52,
-      "at": "04.12.2026 14:12"
+      "odds": 1.51,
+      "at": "04.12.2026 16:05"
     },
     {
       "type": "coupon",
       "size": 3,
       "odds": 1.52,
-      "at": "04.12.2026 10:15"
+      "at": "04.12.2026 16:05"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.52,
+      "at": "04.12.2026 14:12"
     },
     {
       "type": "updated",
@@ -293,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 15:07",
+      "at": "04.12.2026 15:40",
       "home": "Galatasaray",
       "away": "Rizespor"
     },
@@ -305,21 +311,15 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 14:37",
+      "at": "04.12.2026 15:43",
       "home": "Arminia Bielef",
       "away": "Dynamo Dresden"
     },
     {
       "type": "updated",
-      "at": "04.12.2026 12:55",
+      "at": "04.12.2026 15:51",
       "home": "MSV Duisburg",
       "away": "Waldhof Mannheim"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 13:23",
-      "home": "Boulogne",
-      "away": "Pau FC"
     }
   ],
   "today": {
@@ -368,7 +368,7 @@
       "odds": 1.41,
       "patternScore": 68.69,
       "patternText": "286.182/416.632",
-      "aiScore": 59,
+      "aiScore": 58,
       "picks": 6
     },
     {
@@ -398,6 +398,41 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Clermont Foot",
+      "away": "FC Metz",
+      "league": "FR2",
+      "at": "04.12.2026 15:59",
+      "count": 5
+    },
+    {
+      "home": "SC Telstar",
+      "away": "FC Groningen",
+      "league": "HOL",
+      "at": "04.12.2026 15:57",
+      "count": 8
+    },
+    {
+      "home": "Annecy",
+      "away": "Stade Lavalois",
+      "league": "FR2",
+      "at": "04.12.2026 15:56",
+      "count": 4
+    },
+    {
+      "home": "Arminia Bielef",
+      "away": "Dynamo Dresden",
+      "league": "AL2",
+      "at": "04.12.2026 15:43",
+      "count": 8
+    },
+    {
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "TSL",
+      "at": "04.12.2026 15:40",
+      "count": 7
+    },
+    {
       "home": "FC Makhachkala",
       "away": "Krylya Sovietov",
       "league": "RUS",
@@ -419,13 +454,6 @@
       "count": 5
     },
     {
-      "home": "Galatasaray",
-      "away": "Rizespor",
-      "league": "TSL",
-      "at": "04.12.2026 15:07",
-      "count": 5
-    },
-    {
       "home": "Bologna FC",
       "away": "AS Roma",
       "league": "İTA",
@@ -433,39 +461,11 @@
       "count": 7
     },
     {
-      "home": "Arminia Bielef",
-      "away": "Dynamo Dresden",
-      "league": "AL2",
-      "at": "04.12.2026 14:37",
-      "count": 8
-    },
-    {
       "home": "Sheffield United",
       "away": "West Ham United",
       "league": "İNCL",
       "at": "04.12.2026 14:27",
       "count": 8
-    },
-    {
-      "home": "Deportivo Alaves",
-      "away": "RCD Espanyol",
-      "league": "İS1",
-      "at": "04.12.2026 14:26",
-      "count": 6
-    },
-    {
-      "home": "AC Pisa",
-      "away": "UC Sampdoria",
-      "league": "İTB",
-      "at": "04.12.2026 14:20",
-      "count": 9
-    },
-    {
-      "home": "Grenoble Foot",
-      "away": "En Avant Guingamp",
-      "league": "FR2",
-      "at": "04.12.2026 14:05",
-      "count": 7
     }
   ],
   "paywall": {
