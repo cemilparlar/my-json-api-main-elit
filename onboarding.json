@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 17:23",
+  "updatedAt": "04.12.2026 17:39",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 161,
-      "lost": 79,
-      "total": 240,
-      "rate": 67.1
+      "won": 154,
+      "lost": 75,
+      "total": 229,
+      "rate": 67.2
     },
-    "totalAnalyses": 1103607,
+    "totalAnalyses": 1103625,
     "leagues": 284,
     "pro": {
-      "won": 1618,
+      "won": 1602,
       "lost": 612,
-      "total": 2230,
-      "rate": 72.6
+      "total": 2214,
+      "rate": 72.4
     },
     "insights": {
-      "won": 2679,
+      "won": 2658,
       "lost": 1109,
-      "total": 3788,
-      "rate": 70.7
+      "total": 3767,
+      "rate": 70.6
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2396,
-    "analyses30d": 18311
+    "analyses24h": 2383,
+    "analyses30d": 18316
   },
   "recentWins": [
     {
@@ -311,13 +311,13 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 16:48",
+      "at": "04.12.2026 17:23",
       "home": "MSV Duisburg",
       "away": "Waldhof Mannheim"
     },
     {
       "type": "updated",
-      "at": "04.12.2026 13:23",
+      "at": "04.12.2026 17:35",
       "home": "Boulogne",
       "away": "Pau FC"
     }
@@ -330,7 +330,7 @@
     "matchCode": "4481616",
     "odds": 3.16,
     "patternScore": 66.9,
-    "patternText": "175.362/262.128",
+    "patternText": "175.378/262.150",
     "aiScore": 51,
     "picks": 7
   },
@@ -343,7 +343,7 @@
       "matchCode": "4481616",
       "odds": 3.16,
       "patternScore": 66.9,
-      "patternText": "175.362/262.128",
+      "patternText": "175.378/262.150",
       "aiScore": 51,
       "picks": 7
     },
@@ -355,21 +355,9 @@
       "matchCode": "4554605",
       "odds": 1.45,
       "patternScore": 68.11,
-      "patternText": "281.870/413.866",
+      "patternText": "281.898/413.912",
       "aiScore": 54,
       "picks": 1
-    },
-    {
-      "home": "MSV Duisburg",
-      "away": "Waldhof Mannheim",
-      "league": "AL3",
-      "date": "04.12.2026 18:00",
-      "matchCode": "4517740",
-      "odds": 1.41,
-      "patternScore": 67.45,
-      "patternText": "127.047/188.348",
-      "aiScore": 57,
-      "picks": 4
     },
     {
       "home": "Bologna FC",
@@ -379,7 +367,7 @@
       "matchCode": "4475172",
       "odds": 1.4,
       "patternScore": 68.69,
-      "patternText": "286.666/417.346",
+      "patternText": "286.686/417.384",
       "aiScore": 59,
       "picks": 4
     },
@@ -391,12 +379,31 @@
       "matchCode": "4579821",
       "odds": 1.36,
       "patternScore": 67.78,
-      "patternText": "235.264/347.074",
+      "patternText": "235.296/347.132",
       "aiScore": 56,
       "picks": 2
+    },
+    {
+      "home": "Pontypridd Tow",
+      "away": "Baglan Dragons",
+      "league": "GALFAW",
+      "date": "04.12.2026 19:30",
+      "matchCode": "4508961",
+      "odds": 1.35,
+      "patternScore": 67.94,
+      "patternText": "238.700/351.331",
+      "aiScore": 54,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Boulogne",
+      "away": "Pau FC",
+      "league": "FR2",
+      "at": "04.12.2026 17:35",
+      "count": 6
+    },
     {
       "home": "Bologna FC",
       "away": "AS Roma",
@@ -459,13 +466,6 @@
       "league": "RUS",
       "at": "04.12.2026 15:38",
       "count": 5
-    },
-    {
-      "home": "Toulouse FC",
-      "away": "Paris Saint-Germain",
-      "league": "FR1",
-      "at": "04.12.2026 15:14",
-      "count": 15
     }
   ],
   "paywall": {
