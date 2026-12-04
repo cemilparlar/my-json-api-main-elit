@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 20:16",
+  "updatedAt": "04.12.2026 20:38",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 165,
-      "lost": 84,
-      "total": 249,
-      "rate": 66.3
+      "won": 171,
+      "lost": 91,
+      "total": 262,
+      "rate": 65.3
     },
-    "totalAnalyses": 1104437,
+    "totalAnalyses": 1104539,
     "leagues": 284,
     "pro": {
-      "won": 1529,
-      "lost": 594,
-      "total": 2123,
+      "won": 1530,
+      "lost": 596,
+      "total": 2126,
       "rate": 72.0
     },
     "insights": {
-      "won": 2559,
-      "lost": 1076,
-      "total": 3635,
-      "rate": 70.4
+      "won": 2564,
+      "lost": 1081,
+      "total": 3645,
+      "rate": 70.3
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 25.0
     },
-    "analyses24h": 2679,
-    "analyses30d": 18539
+    "analyses24h": 2780,
+    "analyses30d": 18640
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4582859",
     "odds": 1.36,
     "patternScore": 68.39,
-    "patternText": "273.812/400.385",
+    "patternText": "273.818/400.391",
     "aiScore": 63,
     "picks": 1
   },
@@ -343,32 +343,8 @@
       "matchCode": "4582859",
       "odds": 1.36,
       "patternScore": 68.39,
-      "patternText": "273.812/400.385",
+      "patternText": "273.818/400.391",
       "aiScore": 63,
-      "picks": 1
-    },
-    {
-      "home": "Envigado",
-      "away": "Real Cartagena",
-      "league": "KOLPB",
-      "date": "04.12.2026 21:00",
-      "matchCode": "4584218",
-      "odds": 1.18,
-      "patternScore": 69.35,
-      "patternText": "194.308/280.166",
-      "aiScore": 71,
-      "picks": 2
-    },
-    {
-      "home": "Villa Santa Br",
-      "away": "Estrella",
-      "league": "İSTL",
-      "date": "04.12.2026 21:00",
-      "matchCode": "4533191",
-      "odds": 1.13,
-      "patternScore": 70.47,
-      "patternText": "374.958/532.060",
-      "aiScore": 89,
       "picks": 1
     },
     {
@@ -379,7 +355,7 @@
       "matchCode": "4582832",
       "odds": 1.05,
       "patternScore": 70.47,
-      "patternText": "362.185/513.933",
+      "patternText": "362.199/513.947",
       "aiScore": 95,
       "picks": 1
     },
@@ -391,12 +367,78 @@
       "matchCode": "4487296",
       "odds": 3.22,
       "patternScore": 67.45,
-      "patternText": "278.329/412.646",
+      "patternText": "278.335/412.652",
       "aiScore": 50,
       "picks": 7
+    },
+    {
+      "home": "SC Sagamihara",
+      "away": "Thespa Kusatsu Gunma",
+      "league": "JAP3",
+      "date": "05.12.2026 05:00",
+      "matchCode": "4488087",
+      "odds": 1.4,
+      "patternScore": 68.53,
+      "patternText": "273.788/399.533",
+      "aiScore": 54,
+      "picks": 3
+    },
+    {
+      "home": "Japan Women",
+      "away": "Brazil Women",
+      "league": "HAZK",
+      "date": "05.12.2026 06:00",
+      "matchCode": "4567657",
+      "odds": 1.35,
+      "patternScore": 65.79,
+      "patternText": "346.100/526.104",
+      "aiScore": 56,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Rodez AF",
+      "away": "Stade de Reims",
+      "league": "FR2",
+      "at": "04.12.2026 20:38",
+      "count": 8
+    },
+    {
+      "home": "Cordoba CF",
+      "away": "UD Las Palmas",
+      "league": "İS2",
+      "at": "04.12.2026 20:31",
+      "count": 6
+    },
+    {
+      "home": "Unione V.",
+      "away": "US Sassuolo",
+      "league": "İTA",
+      "at": "04.12.2026 20:30",
+      "count": 2
+    },
+    {
+      "home": "Esenler Erokspor",
+      "away": "Pendikspor",
+      "league": "T1L",
+      "at": "04.12.2026 20:28",
+      "count": 1
+    },
+    {
+      "home": "Kasimpasa",
+      "away": "Goztepe",
+      "league": "TSL",
+      "at": "04.12.2026 20:27",
+      "count": 3
+    },
+    {
+      "home": "Burgos CF",
+      "away": "Cadiz CF",
+      "league": "İS2",
+      "at": "04.12.2026 20:24",
+      "count": 6
+    },
     {
       "home": "Mardin 1969",
       "away": "Sariyer",
@@ -424,48 +466,6 @@
       "league": "ABD",
       "at": "04.12.2026 19:38",
       "count": 7
-    },
-    {
-      "home": "FC Famalicao",
-      "away": "Academico FC Viseu",
-      "league": "POR",
-      "at": "04.12.2026 19:37",
-      "count": 9
-    },
-    {
-      "home": "Atletico Madrid",
-      "away": "Real Betis",
-      "league": "İS1",
-      "at": "04.12.2026 19:37",
-      "count": 3
-    },
-    {
-      "home": "Girona FC",
-      "away": "Real Valladolid",
-      "league": "İS2",
-      "at": "04.12.2026 19:35",
-      "count": 5
-    },
-    {
-      "home": "Marseille",
-      "away": "OGC Nice",
-      "league": "FR1",
-      "at": "04.12.2026 19:34",
-      "count": 9
-    },
-    {
-      "home": "Virtus Entella",
-      "away": "Empoli",
-      "league": "İTB",
-      "at": "04.12.2026 19:15",
-      "count": 7
-    },
-    {
-      "home": "Estoril Praia",
-      "away": "Vitoria Guimaraes",
-      "league": "POR",
-      "at": "04.12.2026 19:13",
-      "count": 6
     }
   ],
   "paywall": {
