@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 06:27",
+  "updatedAt": "04.12.2026 06:41",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 174,
       "rate": 71.8
     },
-    "totalAnalyses": 1101157,
+    "totalAnalyses": 1101164,
     "leagues": 285,
     "pro": {
       "won": 1632,
@@ -280,23 +280,47 @@
       "at": "04.12.2026 08:30"
     },
     {
+      "type": "kickoff",
+      "home": "FC Dila Gori",
+      "away": "FC Spaeri",
+      "at": "04.12.2026 09:30"
+    },
+    {
+      "type": "kickoff",
+      "home": "FC Tokyo",
+      "away": "Kawasaki Frontale",
+      "at": "04.12.2026 09:30"
+    },
+    {
       "type": "analysis",
       "count": 2295
     }
   ],
   "today": {
-    "home": "Bhayangkara Presisi Indonesia FC",
-    "away": "Persija Jakarta",
-    "league": "ENDL1",
-    "date": "04.12.2026 12:00",
-    "matchCode": "4550421",
-    "odds": 1.32,
-    "patternScore": 69.45,
-    "patternText": "257.142/370.259",
-    "aiScore": 61,
+    "home": "NEOM SC",
+    "away": "Al Kholood",
+    "league": "SUUD",
+    "date": "04.12.2026 12:40",
+    "matchCode": "4522632",
+    "odds": 1.39,
+    "patternScore": 68.42,
+    "patternText": "229.620/335.602",
+    "aiScore": 56,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "NEOM SC",
+      "away": "Al Kholood",
+      "league": "SUUD",
+      "date": "04.12.2026 12:40",
+      "matchCode": "4522632",
+      "odds": 1.39,
+      "patternScore": 68.42,
+      "patternText": "229.620/335.602",
+      "aiScore": 56,
+      "picks": 1
+    },
     {
       "home": "Bhayangkara Presisi Indonesia FC",
       "away": "Persija Jakarta",
@@ -322,6 +346,18 @@
       "picks": 2
     },
     {
+      "home": "Smail",
+      "away": "Sur SC",
+      "league": "UMM",
+      "date": "04.12.2026 12:40",
+      "matchCode": "4573364",
+      "odds": 1.25,
+      "patternScore": 69.3,
+      "patternText": "251.627/363.100",
+      "aiScore": 63,
+      "picks": 2
+    },
+    {
       "home": "Persik Kediri",
       "away": "Farmel",
       "league": "ENDL1",
@@ -330,31 +366,7 @@
       "odds": 1.24,
       "patternScore": 68.45,
       "patternText": "219.019/319.950",
-      "aiScore": 62,
-      "picks": 1
-    },
-    {
-      "home": "Mladost Dg",
-      "away": "Bokelj Kotor",
-      "league": "KARA",
-      "date": "04.12.2026 12:00",
-      "matchCode": "4485011",
-      "odds": 1.17,
-      "patternScore": 69.83,
-      "patternText": "168.746/241.641",
-      "aiScore": 78,
-      "picks": 2
-    },
-    {
-      "home": "Nakhon Pathom",
-      "away": "Songkhla",
-      "league": "TAY1",
-      "date": "04.12.2026 12:00",
-      "matchCode": "4539402",
-      "odds": 1.12,
-      "patternScore": 71.65,
-      "patternText": "209.356/292.202",
-      "aiScore": 93,
+      "aiScore": 61,
       "picks": 1
     }
   ],
