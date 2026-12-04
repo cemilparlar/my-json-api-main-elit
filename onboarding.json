@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 19:24",
+  "updatedAt": "04.12.2026 19:37",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 247,
       "rate": 66.4
     },
-    "totalAnalyses": 1104224,
+    "totalAnalyses": 1104266,
     "leagues": 284,
     "pro": {
-      "won": 1583,
-      "lost": 607,
-      "total": 2190,
+      "won": 1570,
+      "lost": 603,
+      "total": 2173,
       "rate": 72.3
     },
     "insights": {
-      "won": 2627,
-      "lost": 1098,
-      "total": 3725,
+      "won": 2605,
+      "lost": 1091,
+      "total": 3696,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2598,
-    "analyses30d": 18546
+    "analyses24h": 2633,
+    "analyses30d": 18581
   },
   "recentWins": [
     {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Argentina Women",
-    "away": "Uruguay Women",
-    "league": "HAZK",
-    "date": "04.12.2026 22:00",
-    "matchCode": "4582859",
-    "odds": 1.36,
-    "patternScore": 68.39,
-    "patternText": "273.796/400.355",
-    "aiScore": 63,
-    "picks": 1
+    "home": "Universitario de Deportes",
+    "away": "Sport Huancayo",
+    "league": "PER",
+    "date": "05.12.2026 01:30",
+    "matchCode": "4582832",
+    "odds": 1.42,
+    "patternScore": 68.15,
+    "patternText": "271.275/398.053",
+    "aiScore": 53,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Universitario de Deportes",
+      "away": "Sport Huancayo",
+      "league": "PER",
+      "date": "05.12.2026 01:30",
+      "matchCode": "4582832",
+      "odds": 1.42,
+      "patternScore": 68.15,
+      "patternText": "271.275/398.053",
+      "aiScore": 53,
+      "picks": 2
+    },
     {
       "home": "Argentina Women",
       "away": "Uruguay Women",
@@ -343,33 +355,9 @@
       "matchCode": "4582859",
       "odds": 1.36,
       "patternScore": 68.39,
-      "patternText": "273.796/400.355",
+      "patternText": "273.802/400.369",
       "aiScore": 63,
       "picks": 1
-    },
-    {
-      "home": "Sheffield United",
-      "away": "West Ham United",
-      "league": "İNCL",
-      "date": "04.12.2026 20:00",
-      "matchCode": "4488905",
-      "odds": 1.25,
-      "patternScore": 68.17,
-      "patternText": "236.877/347.456",
-      "aiScore": 59,
-      "picks": 6
-    },
-    {
-      "home": "Deportivo Alaves",
-      "away": "RCD Espanyol",
-      "league": "İS1",
-      "date": "04.12.2026 20:00",
-      "matchCode": "4492399",
-      "odds": 1.2,
-      "patternScore": 68.13,
-      "patternText": "232.034/340.557",
-      "aiScore": 74,
-      "picks": 6
     },
     {
       "home": "Envigado",
@@ -379,24 +367,50 @@
       "matchCode": "4584218",
       "odds": 1.18,
       "patternScore": 69.35,
-      "patternText": "194.294/280.148",
+      "patternText": "194.298/280.154",
       "aiScore": 71,
       "picks": 2
     },
     {
-      "home": "Ad Marco 09",
-      "away": "Varzim SC",
-      "league": "POR3",
-      "date": "04.12.2026 20:00",
-      "matchCode": "4516826",
-      "odds": 1.14,
-      "patternScore": 69.32,
-      "patternText": "242.891/350.372",
-      "aiScore": 80,
+      "home": "Villa Santa Br",
+      "away": "Estrella",
+      "league": "İSTL",
+      "date": "04.12.2026 21:00",
+      "matchCode": "4533191",
+      "odds": 1.13,
+      "patternScore": 70.47,
+      "patternText": "374.936/532.032",
+      "aiScore": 89,
       "picks": 1
+    },
+    {
+      "home": "JEF United Chiba",
+      "away": "Kashima Antlers",
+      "league": "JAP",
+      "date": "05.12.2026 04:00",
+      "matchCode": "4487296",
+      "odds": 3.22,
+      "patternScore": 67.45,
+      "patternText": "278.317/412.624",
+      "aiScore": 50,
+      "picks": 7
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Girona FC",
+      "away": "Real Valladolid",
+      "league": "İS2",
+      "at": "04.12.2026 19:35",
+      "count": 5
+    },
+    {
+      "home": "Marseille",
+      "away": "OGC Nice",
+      "league": "FR1",
+      "at": "04.12.2026 19:34",
+      "count": 9
+    },
     {
       "home": "Virtus Entella",
       "away": "Empoli",
@@ -452,20 +466,6 @@
       "league": "RUS",
       "at": "04.12.2026 18:51",
       "count": 7
-    },
-    {
-      "home": "Stade Rennais",
-      "away": "Stade Brest",
-      "league": "FR1",
-      "at": "04.12.2026 18:50",
-      "count": 5
-    },
-    {
-      "home": "Verona",
-      "away": "Palermo FC",
-      "league": "İTB",
-      "at": "04.12.2026 18:50",
-      "count": 5
     }
   ],
   "paywall": {
