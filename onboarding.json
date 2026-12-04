@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 22:40",
+  "updatedAt": "04.12.2026 22:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 401,
       "rate": 66.3
     },
-    "totalAnalyses": 1104708,
+    "totalAnalyses": 1104719,
     "leagues": 284,
     "pro": {
       "won": 1588,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2798,
-    "analyses30d": 18656
+    "analyses24h": 2797,
+    "analyses30d": 18655
   },
   "recentWins": [
     {
@@ -293,18 +293,6 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 16:42",
-      "home": "Energie Cottbus",
-      "away": "Osnabruck"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 16:41",
-      "home": "Arminia Bielef",
-      "away": "Dynamo Dresden"
-    },
-    {
-      "type": "updated",
       "at": "04.12.2026 17:23",
       "home": "MSV Duisburg",
       "away": "Waldhof Mannheim"
@@ -320,6 +308,18 @@
       "at": "04.12.2026 17:04",
       "home": "Clermont Foot",
       "away": "FC Metz"
+    },
+    {
+      "type": "updated",
+      "at": "04.12.2026 18:09",
+      "home": "Grenoble Foot",
+      "away": "En Avant Guingamp"
+    },
+    {
+      "type": "updated",
+      "at": "04.12.2026 18:12",
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain"
     }
   ],
   "today": {
@@ -348,28 +348,28 @@
       "picks": 7
     },
     {
+      "home": "Universitario de Deportes",
+      "away": "Sport Huancayo",
+      "league": "PER",
+      "date": "05.12.2026 01:30",
+      "matchCode": "4582832",
+      "odds": 1.33,
+      "patternScore": 68.63,
+      "patternText": "430.673/627.532",
+      "aiScore": 57,
+      "picks": 1
+    },
+    {
       "home": "Vonds Ichihara",
       "away": "Verspah Oita",
       "league": "JAPF",
       "date": "05.12.2026 04:00",
       "matchCode": "4536449",
       "odds": 1.22,
-      "patternScore": 68.54,
-      "patternText": "298.520/435.522",
-      "aiScore": 63,
-      "picks": 1
-    },
-    {
-      "home": "Universitario de Deportes",
-      "away": "Sport Huancayo",
-      "league": "PER",
-      "date": "05.12.2026 01:30",
-      "matchCode": "4582832",
-      "odds": 1.05,
-      "patternScore": 70.47,
-      "patternText": "362.437/514.293",
-      "aiScore": 94,
-      "picks": 1
+      "patternScore": 69.17,
+      "patternText": "186.586/269.732",
+      "aiScore": 66,
+      "picks": 2
     },
     {
       "home": "SC Sagamihara",
