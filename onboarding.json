@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 18:56",
+  "updatedAt": "04.12.2026 19:12",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 152,
-      "lost": 78,
-      "total": 230,
-      "rate": 66.1
+      "won": 159,
+      "lost": 77,
+      "total": 236,
+      "rate": 67.4
     },
-    "totalAnalyses": 1104068,
+    "totalAnalyses": 1104168,
     "leagues": 284,
     "pro": {
-      "won": 1593,
-      "lost": 613,
-      "total": 2206,
-      "rate": 72.2
+      "won": 1581,
+      "lost": 605,
+      "total": 2186,
+      "rate": 72.3
     },
     "insights": {
-      "won": 2647,
-      "lost": 1111,
-      "total": 3758,
-      "rate": 70.4
+      "won": 2627,
+      "lost": 1095,
+      "total": 3722,
+      "rate": 70.6
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2502,
-    "analyses30d": 18450
+    "analyses24h": 2575,
+    "analyses30d": 18523
   },
   "recentWins": [
     {
@@ -329,8 +329,8 @@
     "date": "04.12.2026 19:45",
     "matchCode": "4475172",
     "odds": 2.07,
-    "patternScore": 67.61,
-    "patternText": "158.178/233.942",
+    "patternScore": 67.62,
+    "patternText": "158.188/233.954",
     "aiScore": 51,
     "picks": 5
   },
@@ -342,8 +342,8 @@
       "date": "04.12.2026 19:45",
       "matchCode": "4475172",
       "odds": 2.07,
-      "patternScore": 67.61,
-      "patternText": "158.178/233.942",
+      "patternScore": 67.62,
+      "patternText": "158.188/233.954",
       "aiScore": 51,
       "picks": 5
     },
@@ -355,48 +355,76 @@
       "matchCode": "4582859",
       "odds": 1.36,
       "patternScore": 68.39,
-      "patternText": "273.778/400.333",
+      "patternText": "273.782/400.339",
       "aiScore": 63,
       "picks": 1
     },
     {
-      "home": "Pontypridd Tow",
-      "away": "Baglan Dragons",
-      "league": "GALFAW",
-      "date": "04.12.2026 19:30",
-      "matchCode": "4508961",
-      "odds": 1.35,
-      "patternScore": 67.93,
-      "patternText": "238.786/351.495",
-      "aiScore": 54,
-      "picks": 1
-    },
-    {
-      "home": "AS Livorno",
-      "away": "Vis Pesaro",
-      "league": "İTC",
-      "date": "04.12.2026 19:30",
-      "matchCode": "4535600",
-      "odds": 1.28,
-      "patternScore": 68.26,
-      "patternText": "258.677/378.980",
-      "aiScore": 60,
-      "picks": 3
-    },
-    {
-      "home": "AC Pisa",
-      "away": "UC Sampdoria",
-      "league": "İTB",
-      "date": "04.12.2026 19:30",
-      "matchCode": "4534825",
+      "home": "Sheffield United",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "date": "04.12.2026 20:00",
+      "matchCode": "4488905",
       "odds": 1.25,
-      "patternScore": 68.1,
-      "patternText": "260.590/382.634",
-      "aiScore": 61,
-      "picks": 7
+      "patternScore": 68.17,
+      "patternText": "236.841/347.406",
+      "aiScore": 59,
+      "picks": 6
+    },
+    {
+      "home": "Deportivo Alaves",
+      "away": "RCD Espanyol",
+      "league": "İS1",
+      "date": "04.12.2026 20:00",
+      "matchCode": "4492399",
+      "odds": 1.2,
+      "patternScore": 68.13,
+      "patternText": "231.998/340.507",
+      "aiScore": 74,
+      "picks": 6
+    },
+    {
+      "home": "Envigado",
+      "away": "Real Cartagena",
+      "league": "KOLPB",
+      "date": "04.12.2026 21:00",
+      "matchCode": "4584218",
+      "odds": 1.18,
+      "patternScore": 69.35,
+      "patternText": "194.292/280.146",
+      "aiScore": 71,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Sporting Gijon",
+      "away": "Granada CF",
+      "league": "İS2",
+      "at": "04.12.2026 19:07",
+      "count": 6
+    },
+    {
+      "home": "AD Ceuta",
+      "away": "Albacete Balompie",
+      "league": "İS2",
+      "at": "04.12.2026 19:07",
+      "count": 6
+    },
+    {
+      "home": "Juventus",
+      "away": "Udinese",
+      "league": "İTA",
+      "at": "04.12.2026 19:04",
+      "count": 4
+    },
+    {
+      "home": "Charlotte FC",
+      "away": "FC Cincinnati",
+      "league": "ABD",
+      "at": "04.12.2026 19:04",
+      "count": 10
+    },
     {
       "home": "Tottenham Hotspur",
       "away": "Arsenal",
@@ -438,34 +466,6 @@
       "league": "İS1",
       "at": "04.12.2026 18:13",
       "count": 7
-    },
-    {
-      "home": "Toulouse FC",
-      "away": "Paris Saint-Germain",
-      "league": "FR1",
-      "at": "04.12.2026 18:12",
-      "count": 8
-    },
-    {
-      "home": "Bologna FC",
-      "away": "AS Roma",
-      "league": "İTA",
-      "at": "04.12.2026 18:12",
-      "count": 5
-    },
-    {
-      "home": "Grenoble Foot",
-      "away": "En Avant Guingamp",
-      "league": "FR2",
-      "at": "04.12.2026 18:09",
-      "count": 5
-    },
-    {
-      "home": "Boulogne",
-      "away": "Pau FC",
-      "league": "FR2",
-      "at": "04.12.2026 18:07",
-      "count": 3
     }
   ],
   "paywall": {
