@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 19:37",
+  "updatedAt": "04.12.2026 19:52",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 164,
-      "lost": 83,
-      "total": 247,
-      "rate": 66.4
+      "won": 168,
+      "lost": 86,
+      "total": 254,
+      "rate": 66.1
     },
-    "totalAnalyses": 1104266,
+    "totalAnalyses": 1104370,
     "leagues": 284,
     "pro": {
-      "won": 1570,
-      "lost": 603,
-      "total": 2173,
-      "rate": 72.3
+      "won": 1541,
+      "lost": 597,
+      "total": 2138,
+      "rate": 72.1
     },
     "insights": {
-      "won": 2605,
-      "lost": 1091,
-      "total": 3696,
-      "rate": 70.5
+      "won": 2571,
+      "lost": 1084,
+      "total": 3655,
+      "rate": 70.3
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2633,
-    "analyses30d": 18581
+    "analyses24h": 2677,
+    "analyses30d": 18604
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "Universitario de Deportes",
-    "away": "Sport Huancayo",
-    "league": "PER",
-    "date": "05.12.2026 01:30",
-    "matchCode": "4582832",
-    "odds": 1.42,
-    "patternScore": 68.15,
-    "patternText": "271.275/398.053",
-    "aiScore": 53,
-    "picks": 2
+    "home": "Argentina Women",
+    "away": "Uruguay Women",
+    "league": "HAZK",
+    "date": "04.12.2026 22:00",
+    "matchCode": "4582859",
+    "odds": 1.36,
+    "patternScore": 68.39,
+    "patternText": "273.812/400.383",
+    "aiScore": 63,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Universitario de Deportes",
-      "away": "Sport Huancayo",
-      "league": "PER",
-      "date": "05.12.2026 01:30",
-      "matchCode": "4582832",
-      "odds": 1.42,
-      "patternScore": 68.15,
-      "patternText": "271.275/398.053",
-      "aiScore": 53,
-      "picks": 2
-    },
     {
       "home": "Argentina Women",
       "away": "Uruguay Women",
@@ -355,7 +343,7 @@
       "matchCode": "4582859",
       "odds": 1.36,
       "patternScore": 68.39,
-      "patternText": "273.802/400.369",
+      "patternText": "273.812/400.383",
       "aiScore": 63,
       "picks": 1
     },
@@ -367,7 +355,7 @@
       "matchCode": "4584218",
       "odds": 1.18,
       "patternScore": 69.35,
-      "patternText": "194.298/280.154",
+      "patternText": "194.306/280.164",
       "aiScore": 71,
       "picks": 2
     },
@@ -379,8 +367,20 @@
       "matchCode": "4533191",
       "odds": 1.13,
       "patternScore": 70.47,
-      "patternText": "374.936/532.032",
+      "patternText": "374.958/532.058",
       "aiScore": 89,
+      "picks": 1
+    },
+    {
+      "home": "Universitario de Deportes",
+      "away": "Sport Huancayo",
+      "league": "PER",
+      "date": "05.12.2026 01:30",
+      "matchCode": "4582832",
+      "odds": 1.05,
+      "patternScore": 70.47,
+      "patternText": "362.185/513.931",
+      "aiScore": 95,
       "picks": 1
     },
     {
@@ -391,12 +391,40 @@
       "matchCode": "4487296",
       "odds": 3.22,
       "patternScore": 67.45,
-      "patternText": "278.317/412.624",
+      "patternText": "278.325/412.636",
       "aiScore": 50,
       "picks": 7
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Vancouver Whitecaps",
+      "away": "San Jose Earthquakes",
+      "league": "ABD",
+      "at": "04.12.2026 19:45",
+      "count": 6
+    },
+    {
+      "home": "FC Dallas",
+      "away": "St. Louis City SC",
+      "league": "ABD",
+      "at": "04.12.2026 19:38",
+      "count": 7
+    },
+    {
+      "home": "FC Famalicao",
+      "away": "Academico FC Viseu",
+      "league": "POR",
+      "at": "04.12.2026 19:37",
+      "count": 9
+    },
+    {
+      "home": "Atletico Madrid",
+      "away": "Real Betis",
+      "league": "İS1",
+      "at": "04.12.2026 19:37",
+      "count": 3
+    },
     {
       "home": "Girona FC",
       "away": "Real Valladolid",
@@ -438,34 +466,6 @@
       "league": "İS2",
       "at": "04.12.2026 19:07",
       "count": 6
-    },
-    {
-      "home": "Juventus",
-      "away": "Udinese",
-      "league": "İTA",
-      "at": "04.12.2026 19:04",
-      "count": 4
-    },
-    {
-      "home": "Charlotte FC",
-      "away": "FC Cincinnati",
-      "league": "ABD",
-      "at": "04.12.2026 19:04",
-      "count": 10
-    },
-    {
-      "home": "Tottenham Hotspur",
-      "away": "Arsenal",
-      "league": "İNP",
-      "at": "04.12.2026 18:55",
-      "count": 7
-    },
-    {
-      "home": "FK Krasnodar",
-      "away": "Rubin Kazan",
-      "league": "RUS",
-      "at": "04.12.2026 18:51",
-      "count": 7
     }
   ],
   "paywall": {
