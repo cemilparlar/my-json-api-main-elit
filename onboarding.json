@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 13:55",
+  "updatedAt": "04.12.2026 14:12",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 119,
-      "lost": 50,
-      "total": 169,
-      "rate": 70.4
+      "won": 129,
+      "lost": 53,
+      "total": 182,
+      "rate": 70.9
     },
-    "totalAnalyses": 1102722,
+    "totalAnalyses": 1102749,
     "leagues": 285,
     "pro": {
-      "won": 1607,
+      "won": 1612,
       "lost": 608,
-      "total": 2215,
+      "total": 2220,
       "rate": 72.6
     },
     "insights": {
-      "won": 2657,
-      "lost": 1109,
-      "total": 3766,
+      "won": 2663,
+      "lost": 1108,
+      "total": 3771,
       "rate": 70.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2394,
-    "analyses30d": 18276
+    "analyses24h": 2405,
+    "analyses30d": 18287
   },
   "recentWins": [
     {
@@ -277,6 +277,12 @@
       "type": "coupon",
       "size": 3,
       "odds": 1.52,
+      "at": "04.12.2026 14:12"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.52,
       "at": "04.12.2026 10:15"
     },
     {
@@ -290,12 +296,6 @@
       "at": "04.12.2026 11:52",
       "home": "Masar",
       "away": "Mega Sport"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 07:58",
-      "home": "NK Jarun",
-      "away": "Uljanik"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4481616",
     "odds": 3.06,
     "patternScore": 66.88,
-    "patternText": "175.032/261.702",
+    "patternText": "175.044/261.716",
     "aiScore": 50,
     "picks": 7
   },
@@ -343,7 +343,7 @@
       "matchCode": "4481616",
       "odds": 3.06,
       "patternScore": 66.88,
-      "patternText": "175.032/261.702",
+      "patternText": "175.044/261.716",
       "aiScore": 50,
       "picks": 7
     },
@@ -355,7 +355,7 @@
       "matchCode": "4542776",
       "odds": 1.8,
       "patternScore": 66.88,
-      "patternText": "170.153/254.410",
+      "patternText": "170.165/254.424",
       "aiScore": 51,
       "picks": 11
     },
@@ -367,7 +367,7 @@
       "matchCode": "4475172",
       "odds": 1.49,
       "patternScore": 67.34,
-      "patternText": "260.534/386.887",
+      "patternText": "260.554/386.913",
       "aiScore": 53,
       "picks": 7
     },
@@ -379,7 +379,7 @@
       "matchCode": "4508961",
       "odds": 1.35,
       "patternScore": 67.94,
-      "patternText": "238.242/350.681",
+      "patternText": "238.262/350.707",
       "aiScore": 54,
       "picks": 1
     },
@@ -391,12 +391,26 @@
       "matchCode": "4503916",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "246.518/364.146",
+      "patternText": "246.538/364.172",
       "aiScore": 57,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Grenoble Foot",
+      "away": "En Avant Guingamp",
+      "league": "FR2",
+      "at": "04.12.2026 14:05",
+      "count": 7
+    },
+    {
+      "home": "SC Telstar",
+      "away": "FC Groningen",
+      "league": "HOL",
+      "at": "04.12.2026 14:04",
+      "count": 6
+    },
     {
       "home": "Clermont Foot",
       "away": "FC Metz",
@@ -452,20 +466,6 @@
       "league": "HOL",
       "at": "03.12.2026 21:32",
       "count": 5
-    },
-    {
-      "home": "CF Estrela da Amadora",
-      "away": "Gil Vicente FC",
-      "league": "POR",
-      "at": "03.12.2026 21:29",
-      "count": 5
-    },
-    {
-      "home": "Athletic Bilbao",
-      "away": "Real Madrid",
-      "league": "İS1",
-      "at": "03.12.2026 21:12",
-      "count": 10
     }
   ],
   "paywall": {
