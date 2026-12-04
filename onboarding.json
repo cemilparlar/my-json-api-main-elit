@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 17:03",
+  "updatedAt": "04.12.2026 17:14",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 142,
-      "lost": 70,
-      "total": 212,
-      "rate": 67.0
+      "won": 155,
+      "lost": 76,
+      "total": 231,
+      "rate": 67.1
     },
-    "totalAnalyses": 1103551,
+    "totalAnalyses": 1103588,
     "leagues": 284,
     "pro": {
-      "won": 1609,
-      "lost": 609,
-      "total": 2218,
+      "won": 1616,
+      "lost": 612,
+      "total": 2228,
       "rate": 72.5
     },
     "insights": {
-      "won": 2663,
-      "lost": 1104,
-      "total": 3767,
+      "won": 2674,
+      "lost": 1108,
+      "total": 3782,
       "rate": 70.7
     },
     "coupons": {
       "won": 3,
-      "lost": 9,
-      "total": 12,
-      "rate": 25.0
+      "lost": 10,
+      "total": 13,
+      "rate": 23.1
     },
-    "analyses24h": 2412,
-    "analyses30d": 18327
+    "analyses24h": 2396,
+    "analyses30d": 18311
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4481616",
     "odds": 3.16,
     "patternScore": 66.9,
-    "patternText": "175.310/262.054",
+    "patternText": "175.316/262.062",
     "aiScore": 51,
     "picks": 7
   },
@@ -343,19 +343,7 @@
       "matchCode": "4481616",
       "odds": 3.16,
       "patternScore": 66.9,
-      "patternText": "175.310/262.054",
-      "aiScore": 51,
-      "picks": 7
-    },
-    {
-      "home": "Grenoble Foot",
-      "away": "En Avant Guingamp",
-      "league": "FR2",
-      "date": "04.12.2026 19:00",
-      "matchCode": "4476932",
-      "odds": 1.73,
-      "patternScore": 68.0,
-      "patternText": "240.211/353.259",
+      "patternText": "175.316/262.062",
       "aiScore": 51,
       "picks": 7
     },
@@ -367,9 +355,21 @@
       "matchCode": "4554605",
       "odds": 1.45,
       "patternScore": 68.11,
-      "patternText": "281.802/413.760",
+      "patternText": "281.804/413.768",
       "aiScore": 54,
       "picks": 1
+    },
+    {
+      "home": "MSV Duisburg",
+      "away": "Waldhof Mannheim",
+      "league": "AL3",
+      "date": "04.12.2026 18:00",
+      "matchCode": "4517740",
+      "odds": 1.41,
+      "patternScore": 67.45,
+      "patternText": "127.017/188.306",
+      "aiScore": 57,
+      "picks": 4
     },
     {
       "home": "Bologna FC",
@@ -377,26 +377,40 @@
       "league": "İTA",
       "date": "04.12.2026 19:45",
       "matchCode": "4475172",
-      "odds": 1.41,
+      "odds": 1.4,
       "patternScore": 68.69,
-      "patternText": "286.310/416.788",
+      "patternText": "286.312/416.796",
       "aiScore": 59,
-      "picks": 6
+      "picks": 4
     },
     {
-      "home": "Pontypridd Tow",
-      "away": "Baglan Dragons",
-      "league": "GALFAW",
-      "date": "04.12.2026 19:30",
-      "matchCode": "4508961",
-      "odds": 1.35,
-      "patternScore": 67.94,
-      "patternText": "238.596/351.171",
-      "aiScore": 54,
-      "picks": 1
+      "home": "MC Alger",
+      "away": "Zamalek SC",
+      "league": "CAFŞL",
+      "date": "04.12.2026 19:00",
+      "matchCode": "4579821",
+      "odds": 1.36,
+      "patternScore": 67.79,
+      "patternText": "235.198/346.960",
+      "aiScore": 56,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bologna FC",
+      "away": "AS Roma",
+      "league": "İTA",
+      "at": "04.12.2026 17:06",
+      "count": 4
+    },
+    {
+      "home": "Clermont Foot",
+      "away": "FC Metz",
+      "league": "FR2",
+      "at": "04.12.2026 17:04",
+      "count": 4
+    },
     {
       "home": "Grenoble Foot",
       "away": "En Avant Guingamp",
@@ -417,13 +431,6 @@
       "league": "AL2",
       "at": "04.12.2026 16:41",
       "count": 8
-    },
-    {
-      "home": "Clermont Foot",
-      "away": "FC Metz",
-      "league": "FR2",
-      "at": "04.12.2026 15:59",
-      "count": 5
     },
     {
       "home": "SC Telstar",
@@ -459,13 +466,6 @@
       "league": "FR1",
       "at": "04.12.2026 15:14",
       "count": 15
-    },
-    {
-      "home": "Bologna FC",
-      "away": "AS Roma",
-      "league": "İTA",
-      "at": "04.12.2026 14:41",
-      "count": 7
     }
   ],
   "paywall": {
