@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 14:43",
+  "updatedAt": "04.12.2026 15:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 143,
-      "lost": 55,
-      "total": 198,
-      "rate": 72.2
+      "won": 140,
+      "lost": 62,
+      "total": 202,
+      "rate": 69.3
     },
-    "totalAnalyses": 1102991,
+    "totalAnalyses": 1103090,
     "leagues": 284,
     "pro": {
-      "won": 1616,
-      "lost": 608,
-      "total": 2224,
-      "rate": 72.7
+      "won": 1617,
+      "lost": 610,
+      "total": 2227,
+      "rate": 72.6
     },
     "insights": {
       "won": 2674,
-      "lost": 1099,
-      "total": 3773,
-      "rate": 70.9
+      "lost": 1103,
+      "total": 3777,
+      "rate": 70.8
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2436,
-    "analyses30d": 18318
+    "analyses24h": 2415,
+    "analyses30d": 18309
   },
   "recentWins": [
     {
@@ -305,6 +305,12 @@
     },
     {
       "type": "updated",
+      "at": "04.12.2026 14:39",
+      "home": "Energie Cottbus",
+      "away": "Osnabruck"
+    },
+    {
+      "type": "updated",
       "at": "04.12.2026 14:37",
       "home": "Arminia Bielef",
       "away": "Dynamo Dresden"
@@ -314,51 +320,21 @@
       "at": "04.12.2026 12:55",
       "home": "MSV Duisburg",
       "away": "Waldhof Mannheim"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 13:23",
-      "home": "Boulogne",
-      "away": "Pau FC"
     }
   ],
   "today": {
-    "home": "Galatasaray",
-    "away": "Rizespor",
-    "league": "TSL",
-    "date": "04.12.2026 17:00",
-    "matchCode": "4542776",
-    "odds": 1.8,
-    "patternScore": 66.88,
-    "patternText": "170.195/254.462",
+    "home": "Grenoble Foot",
+    "away": "En Avant Guingamp",
+    "league": "FR2",
+    "date": "04.12.2026 19:00",
+    "matchCode": "4476932",
+    "odds": 1.73,
+    "patternScore": 68.0,
+    "patternText": "240.033/352.977",
     "aiScore": 51,
-    "picks": 11
+    "picks": 7
   },
   "todayList": [
-    {
-      "home": "Galatasaray",
-      "away": "Rizespor",
-      "league": "TSL",
-      "date": "04.12.2026 17:00",
-      "matchCode": "4542776",
-      "odds": 1.8,
-      "patternScore": 66.88,
-      "patternText": "170.195/254.462",
-      "aiScore": 51,
-      "picks": 11
-    },
-    {
-      "home": "Bologna FC",
-      "away": "AS Roma",
-      "league": "İTA",
-      "date": "04.12.2026 19:45",
-      "matchCode": "4475172",
-      "odds": 1.78,
-      "patternScore": 67.6,
-      "patternText": "249.626/369.273",
-      "aiScore": 51,
-      "picks": 6
-    },
     {
       "home": "Grenoble Foot",
       "away": "En Avant Guingamp",
@@ -367,7 +343,7 @@
       "matchCode": "4476932",
       "odds": 1.73,
       "patternScore": 68.0,
-      "patternText": "239.995/352.933",
+      "patternText": "240.033/352.977",
       "aiScore": 51,
       "picks": 7
     },
@@ -379,9 +355,21 @@
       "matchCode": "4554605",
       "odds": 1.45,
       "patternScore": 68.11,
-      "patternText": "281.542/413.382",
+      "patternText": "281.588/413.434",
       "aiScore": 54,
       "picks": 1
+    },
+    {
+      "home": "Bologna FC",
+      "away": "AS Roma",
+      "league": "İTA",
+      "date": "04.12.2026 19:45",
+      "matchCode": "4475172",
+      "odds": 1.41,
+      "patternScore": 68.69,
+      "patternText": "286.056/416.430",
+      "aiScore": 59,
+      "picks": 6
     },
     {
       "home": "SC Telstar",
@@ -391,9 +379,21 @@
       "matchCode": "4481616",
       "odds": 1.36,
       "patternScore": 68.07,
-      "patternText": "160.830/236.275",
+      "patternText": "160.874/236.321",
       "aiScore": 55,
       "picks": 6
+    },
+    {
+      "home": "Pontypridd Tow",
+      "away": "Baglan Dragons",
+      "league": "GALFAW",
+      "date": "04.12.2026 19:30",
+      "matchCode": "4508961",
+      "odds": 1.35,
+      "patternScore": 67.94,
+      "patternText": "238.390/350.869",
+      "aiScore": 54,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
