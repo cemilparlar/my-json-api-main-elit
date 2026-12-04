@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 14:29",
+  "updatedAt": "04.12.2026 14:43",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 136,
+      "won": 143,
       "lost": 55,
-      "total": 191,
-      "rate": 71.2
+      "total": 198,
+      "rate": 72.2
     },
-    "totalAnalyses": 1102887,
-    "leagues": 285,
+    "totalAnalyses": 1102991,
+    "leagues": 284,
     "pro": {
-      "won": 1614,
-      "lost": 607,
-      "total": 2221,
+      "won": 1616,
+      "lost": 608,
+      "total": 2224,
       "rate": 72.7
     },
     "insights": {
-      "won": 2667,
-      "lost": 1098,
-      "total": 3765,
-      "rate": 70.8
+      "won": 2674,
+      "lost": 1099,
+      "total": 3773,
+      "rate": 70.9
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2445,
-    "analyses30d": 18325
+    "analyses24h": 2436,
+    "analyses30d": 18318
   },
   "recentWins": [
     {
@@ -299,13 +299,13 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 12:47",
+      "at": "04.12.2026 14:36",
       "home": "Galatasaray",
       "away": "Rizespor"
     },
     {
       "type": "updated",
-      "at": "04.12.2026 12:17",
+      "at": "04.12.2026 14:37",
       "home": "Arminia Bielef",
       "away": "Dynamo Dresden"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4542776",
     "odds": 1.8,
     "patternScore": 66.88,
-    "patternText": "170.193/254.458",
+    "patternText": "170.195/254.462",
     "aiScore": 51,
     "picks": 11
   },
@@ -343,9 +343,21 @@
       "matchCode": "4542776",
       "odds": 1.8,
       "patternScore": 66.88,
-      "patternText": "170.193/254.458",
+      "patternText": "170.195/254.462",
       "aiScore": 51,
       "picks": 11
+    },
+    {
+      "home": "Bologna FC",
+      "away": "AS Roma",
+      "league": "İTA",
+      "date": "04.12.2026 19:45",
+      "matchCode": "4475172",
+      "odds": 1.78,
+      "patternScore": 67.6,
+      "patternText": "249.626/369.273",
+      "aiScore": 51,
+      "picks": 6
     },
     {
       "home": "Grenoble Foot",
@@ -355,20 +367,8 @@
       "matchCode": "4476932",
       "odds": 1.73,
       "patternScore": 68.0,
-      "patternText": "239.969/352.897",
+      "patternText": "239.995/352.933",
       "aiScore": 51,
-      "picks": 7
-    },
-    {
-      "home": "Bologna FC",
-      "away": "AS Roma",
-      "league": "İTA",
-      "date": "04.12.2026 19:45",
-      "matchCode": "4475172",
-      "odds": 1.49,
-      "patternScore": 67.34,
-      "patternText": "260.630/387.015",
-      "aiScore": 53,
       "picks": 7
     },
     {
@@ -379,7 +379,7 @@
       "matchCode": "4554605",
       "odds": 1.45,
       "patternScore": 68.11,
-      "patternText": "281.508/413.338",
+      "patternText": "281.542/413.382",
       "aiScore": 54,
       "picks": 1
     },
@@ -391,12 +391,47 @@
       "matchCode": "4481616",
       "odds": 1.36,
       "patternScore": 68.07,
-      "patternText": "160.820/236.261",
+      "patternText": "160.830/236.275",
       "aiScore": 55,
       "picks": 6
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain",
+      "league": "FR1",
+      "at": "04.12.2026 14:41",
+      "count": 5
+    },
+    {
+      "home": "Bologna FC",
+      "away": "AS Roma",
+      "league": "İTA",
+      "at": "04.12.2026 14:41",
+      "count": 7
+    },
+    {
+      "home": "Energie Cottbus",
+      "away": "Osnabruck",
+      "league": "AL2",
+      "at": "04.12.2026 14:39",
+      "count": 8
+    },
+    {
+      "home": "Arminia Bielef",
+      "away": "Dynamo Dresden",
+      "league": "AL2",
+      "at": "04.12.2026 14:37",
+      "count": 8
+    },
+    {
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "TSL",
+      "at": "04.12.2026 14:36",
+      "count": 6
+    },
     {
       "home": "Sheffield United",
       "away": "West Ham United",
@@ -410,20 +445,6 @@
       "league": "İS1",
       "at": "04.12.2026 14:26",
       "count": 6
-    },
-    {
-      "home": "Toulouse FC",
-      "away": "Paris Saint-Germain",
-      "league": "FR1",
-      "at": "04.12.2026 14:24",
-      "count": 16
-    },
-    {
-      "home": "Bologna FC",
-      "away": "AS Roma",
-      "league": "İTA",
-      "at": "04.12.2026 14:22",
-      "count": 7
     },
     {
       "home": "AC Pisa",
@@ -445,27 +466,6 @@
       "league": "HOL",
       "at": "04.12.2026 14:04",
       "count": 6
-    },
-    {
-      "home": "Clermont Foot",
-      "away": "FC Metz",
-      "league": "FR2",
-      "at": "04.12.2026 13:24",
-      "count": 4
-    },
-    {
-      "home": "Boulogne",
-      "away": "Pau FC",
-      "league": "FR2",
-      "at": "04.12.2026 13:23",
-      "count": 7
-    },
-    {
-      "home": "Dijon FCO",
-      "away": "FC Sochaux",
-      "league": "FR2",
-      "at": "04.12.2026 13:21",
-      "count": 7
     }
   ],
   "paywall": {
