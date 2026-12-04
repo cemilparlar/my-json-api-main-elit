@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 11:23",
+  "updatedAt": "04.12.2026 11:36",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 137,
-      "lost": 53,
-      "total": 190,
-      "rate": 72.1
+      "won": 142,
+      "lost": 57,
+      "total": 199,
+      "rate": 71.4
     },
-    "totalAnalyses": 1101909,
+    "totalAnalyses": 1101952,
     "leagues": 285,
     "pro": {
-      "won": 1632,
-      "lost": 616,
-      "total": 2248,
+      "won": 1627,
+      "lost": 615,
+      "total": 2242,
       "rate": 72.6
     },
     "insights": {
-      "won": 2687,
+      "won": 2683,
       "lost": 1120,
-      "total": 3807,
-      "rate": 70.6
+      "total": 3803,
+      "rate": 70.5
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2379,
-    "analyses30d": 18258
+    "analyses24h": 2378,
+    "analyses30d": 18251
   },
   "recentWins": [
     {
@@ -287,7 +287,7 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 09:52",
+      "at": "04.12.2026 11:25",
       "home": "Masar",
       "away": "Mega Sport"
     },
@@ -296,6 +296,12 @@
       "at": "04.12.2026 07:58",
       "home": "NK Jarun",
       "away": "Uljanik"
+    },
+    {
+      "type": "updated",
+      "at": "04.12.2026 11:35",
+      "home": "Galatasaray",
+      "away": "Rizespor"
     },
     {
       "type": "updated",
@@ -314,12 +320,6 @@
       "at": "04.12.2026 07:57",
       "home": "Odisha FC",
       "away": "Bengaluru FC"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 11:16",
-      "home": "Bhayangkara Presisi Indonesia FC",
-      "away": "Persija Jakarta"
     }
   ],
   "today": {
@@ -348,16 +348,16 @@
       "picks": 3
     },
     {
-      "home": "Bhayangkara Presisi Indonesia FC",
-      "away": "Persija Jakarta",
-      "league": "ENDL1",
-      "date": "04.12.2026 12:00",
-      "matchCode": "4550421",
-      "odds": 1.48,
-      "patternScore": 67.55,
-      "patternText": "243.782/360.917",
-      "aiScore": 52,
-      "picks": 2
+      "home": "FC Liefering",
+      "away": "UFC Amstetten",
+      "league": "AU2",
+      "date": "04.12.2026 17:30",
+      "matchCode": "4496736",
+      "odds": 1.45,
+      "patternScore": 67.86,
+      "patternText": "258.564/381.001",
+      "aiScore": 54,
+      "picks": 4
     },
     {
       "home": "Persepolis",
@@ -384,24 +384,31 @@
       "picks": 2
     },
     {
-      "home": "Mladost Dg",
-      "away": "Bokelj Kotor",
-      "league": "KARA",
-      "date": "04.12.2026 12:00",
-      "matchCode": "4485011",
-      "odds": 1.31,
-      "patternScore": 68.79,
-      "patternText": "244.696/355.729",
-      "aiScore": 61,
+      "home": "MO Bejaia",
+      "away": "Magra",
+      "league": "CZYR2",
+      "date": "04.12.2026 14:00",
+      "matchCode": "4584055",
+      "odds": 1.29,
+      "patternScore": 68.6,
+      "patternText": "247.004/360.069",
+      "aiScore": 65,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "TSL",
+      "at": "04.12.2026 11:35",
+      "count": 11
+    },
+    {
       "home": "FC Makhachkala",
       "away": "Krylya Sovietov",
       "league": "RUS",
-      "at": "04.12.2026 10:56",
+      "at": "04.12.2026 11:34",
       "count": 6
     },
     {
@@ -459,13 +466,6 @@
       "league": "FR1",
       "at": "03.12.2026 21:06",
       "count": 8
-    },
-    {
-      "home": "Spartak Moscow",
-      "away": "Dinamo Moscow",
-      "league": "RUS",
-      "at": "03.12.2026 21:03",
-      "count": 7
     }
   ],
   "paywall": {
