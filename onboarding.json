@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 02:07",
+  "updatedAt": "04.12.2026 02:21",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 180,
       "rate": 71.7
     },
-    "totalAnalyses": 1100955,
+    "totalAnalyses": 1100985,
     "leagues": 285,
     "pro": {
       "won": 1637,
@@ -286,12 +286,6 @@
       "away": "Independiente P"
     },
     {
-      "type": "updated",
-      "at": "03.12.2026 20:20",
-      "home": "Estrella Roja",
-      "away": "Real Espana"
-    },
-    {
       "type": "analysis",
       "count": 2301
     }
@@ -320,6 +314,18 @@
       "patternText": "240.619/355.458",
       "aiScore": 52,
       "picks": 5
+    },
+    {
+      "home": "Al Nasar",
+      "away": "Al Sulaibikhat",
+      "league": "KUV",
+      "date": "04.12.2026 14:20",
+      "matchCode": "4545755",
+      "odds": 1.55,
+      "patternScore": 68.18,
+      "patternText": "245.928/360.723",
+      "aiScore": 52,
+      "picks": 4
     },
     {
       "home": "NEOM SC",
@@ -356,18 +362,6 @@
       "patternText": "257.142/370.259",
       "aiScore": 61,
       "picks": 1
-    },
-    {
-      "home": "Mabarra",
-      "away": "Tadamon Sour",
-      "league": "LUBN",
-      "date": "04.12.2026 12:15",
-      "matchCode": "4571250",
-      "odds": 1.29,
-      "patternScore": 68.76,
-      "patternText": "233.622/339.741",
-      "aiScore": 63,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
