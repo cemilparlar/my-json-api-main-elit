@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 09:55",
+  "updatedAt": "04.12.2026 10:15",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 149,
-      "lost": 61,
-      "total": 210,
-      "rate": 71.0
+      "won": 144,
+      "lost": 60,
+      "total": 204,
+      "rate": 70.6
     },
-    "totalAnalyses": 1101652,
+    "totalAnalyses": 1101752,
     "leagues": 285,
     "pro": {
       "won": 1634,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2361,
-    "analyses30d": 18244
+    "analyses24h": 2387,
+    "analyses30d": 18260
   },
   "recentWins": [
     {
@@ -274,6 +274,12 @@
       "at": "03.12.2026 09:00"
     },
     {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.52,
+      "at": "04.12.2026 10:15"
+    },
+    {
       "type": "updated",
       "at": "04.12.2026 09:52",
       "home": "Masar",
@@ -314,12 +320,6 @@
       "at": "04.12.2026 07:59",
       "home": "Bhayangkara Presisi Indonesia FC",
       "away": "Persija Jakarta"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 08:00",
-      "home": "Rayong FC",
-      "away": "Sukhothai FC"
     }
   ],
   "today": {
@@ -372,6 +372,18 @@
       "picks": 4
     },
     {
+      "home": "FK Pardubice",
+      "away": "SK Slavia Prague",
+      "league": "ÇEK",
+      "date": "04.12.2026 16:00",
+      "matchCode": "4503916",
+      "odds": 1.35,
+      "patternScore": 67.7,
+      "patternText": "246.420/363.998",
+      "aiScore": 57,
+      "picks": 1
+    },
+    {
       "home": "Mladost Dg",
       "away": "Bokelj Kotor",
       "league": "KARA",
@@ -382,21 +394,16 @@
       "patternText": "244.682/355.707",
       "aiScore": 60,
       "picks": 2
-    },
-    {
-      "home": "Odisha FC",
-      "away": "Bengaluru FC",
-      "league": "HİNSL",
-      "date": "04.12.2026 11:30",
-      "matchCode": "4572358",
-      "odds": 1.29,
-      "patternScore": 68.23,
-      "patternText": "145.086/212.637",
-      "aiScore": 62,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Frosinone Calcio",
+      "away": "Inter",
+      "league": "İTA",
+      "at": "04.12.2026 10:12",
+      "count": 14
+    },
     {
       "home": "ADO Den Haag",
       "away": "Excelsior Rotterdam",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "03.12.2026 21:00",
       "count": 4
-    },
-    {
-      "home": "SS Lazio",
-      "away": "Atalanta",
-      "league": "İTA",
-      "at": "03.12.2026 20:59",
-      "count": 10
     }
   ],
   "paywall": {
