@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 00:00",
+  "updatedAt": "04.12.2026 00:09",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 191,
-      "lost": 66,
-      "total": 257,
-      "rate": 74.3
+      "won": 186,
+      "lost": 65,
+      "total": 251,
+      "rate": 74.1
     },
-    "totalAnalyses": 1100718,
+    "totalAnalyses": 1100766,
     "leagues": 285,
     "pro": {
       "won": 1640,
-      "lost": 621,
-      "total": 2261,
-      "rate": 72.5
+      "lost": 619,
+      "total": 2259,
+      "rate": 72.6
     },
     "insights": {
       "won": 2685,
-      "lost": 1123,
-      "total": 3808,
+      "lost": 1121,
+      "total": 3806,
       "rate": 70.5
     },
     "coupons": {
@@ -340,6 +340,18 @@
       "picks": 1
     },
     {
+      "home": "Bhayangkara Presisi Indonesia FC",
+      "away": "Persija Jakarta",
+      "league": "ENDL1",
+      "date": "04.12.2026 12:00",
+      "matchCode": "4550421",
+      "odds": 1.32,
+      "patternScore": 69.45,
+      "patternText": "257.142/370.259",
+      "aiScore": 62,
+      "picks": 1
+    },
+    {
       "home": "Persik Kediri",
       "away": "Farmel",
       "league": "ENDL1",
@@ -352,39 +364,27 @@
       "picks": 1
     },
     {
-      "home": "Ho Chi Minh City FC",
-      "away": "Nam Dinh FC",
-      "league": "VİET",
-      "date": "04.12.2026 11:00",
-      "matchCode": "4551369",
-      "odds": 1.11,
-      "patternScore": 70.56,
-      "patternText": "325.210/460.880",
-      "aiScore": 85,
-      "picks": 1
+      "home": "Mladost Dg",
+      "away": "Bokelj Kotor",
+      "league": "KARA",
+      "date": "04.12.2026 12:00",
+      "matchCode": "4485011",
+      "odds": 1.17,
+      "patternScore": 69.83,
+      "patternText": "168.746/241.641",
+      "aiScore": 78,
+      "picks": 2
     },
     {
-      "home": "Odisha FC",
-      "away": "Bengaluru FC",
-      "league": "HİNSL",
-      "date": "04.12.2026 11:30",
-      "matchCode": "4572358",
-      "odds": 1.1,
-      "patternScore": 71.67,
-      "patternText": "206.974/288.773",
-      "aiScore": 87,
-      "picks": 1
-    },
-    {
-      "home": "FC Dila Gori",
-      "away": "FC Spaeri",
-      "league": "GUR",
-      "date": "04.12.2026 09:30",
-      "matchCode": "4435487",
-      "odds": 1.09,
-      "patternScore": 70.38,
-      "patternText": "260.107/369.552",
-      "aiScore": 91,
+      "home": "Nakhon Pathom",
+      "away": "Songkhla",
+      "league": "TAY1",
+      "date": "04.12.2026 12:00",
+      "matchCode": "4539402",
+      "odds": 1.12,
+      "patternScore": 71.65,
+      "patternText": "209.356/292.202",
+      "aiScore": 93,
       "picks": 1
     }
   ],
