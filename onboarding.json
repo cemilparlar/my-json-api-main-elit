@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 12:58",
+  "updatedAt": "04.12.2026 13:09",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 121,
-      "lost": 56,
-      "total": 177,
-      "rate": 68.4
+      "won": 112,
+      "lost": 49,
+      "total": 161,
+      "rate": 69.6
     },
-    "totalAnalyses": 1102290,
+    "totalAnalyses": 1102343,
     "leagues": 285,
     "pro": {
-      "won": 1609,
-      "lost": 610,
-      "total": 2219,
+      "won": 1606,
+      "lost": 608,
+      "total": 2214,
       "rate": 72.5
     },
     "insights": {
-      "won": 2657,
-      "lost": 1111,
-      "total": 3768,
+      "won": 2654,
+      "lost": 1108,
+      "total": 3762,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2395,
-    "analyses30d": 18274
+    "analyses24h": 2359,
+    "analyses30d": 18243
   },
   "recentWins": [
     {
@@ -64,20 +64,6 @@
       "firstHalf": "1 - 0",
       "finalScore": "3 - 0",
       "pro": true
-    },
-    {
-      "home": "Mashal Muborak",
-      "away": "Neftchi Fargona",
-      "league": "ÖZB",
-      "date": "02.12.2026 11:00",
-      "prediction": "1st Half Result X",
-      "odds": 2.57,
-      "probability": 100.0,
-      "patternScore": 55.56,
-      "aiScore": 50,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 0",
-      "pro": false
     },
     {
       "home": "Entebbe Uppc",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": false
+    },
+    {
+      "home": "Ankaragucu",
+      "away": "Genclerbirligi",
+      "league": "TÜK",
+      "date": "03.12.2026 15:00",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.84,
+      "probability": 75.0,
+      "patternScore": 63.58,
+      "aiScore": 51,
+      "firstHalf": "0 - 1",
+      "finalScore": "1 - 3",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -251,14 +251,6 @@
     },
     {
       "type": "won",
-      "home": "Mashal Muborak",
-      "away": "Neftchi Fargona",
-      "prediction": "1st Half Result X",
-      "odds": 2.57,
-      "at": "02.12.2026 11:00"
-    },
-    {
-      "type": "won",
       "home": "Entebbe Uppc",
       "away": "Express FC",
       "prediction": "1st Half Under 0.5",
@@ -272,6 +264,14 @@
       "prediction": "Handicap (2:0) 2",
       "odds": 1.91,
       "at": "03.12.2026 09:00"
+    },
+    {
+      "type": "won",
+      "home": "Red Bull Bragantino",
+      "away": "Fluminense FC",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.91,
+      "at": "03.12.2026 00:30"
     },
     {
       "type": "coupon",
@@ -323,41 +323,53 @@
     }
   ],
   "today": {
-    "home": "Real Native",
-    "away": "Orbit College",
-    "league": "GAF1",
-    "date": "04.12.2026 13:30",
-    "matchCode": "4547362",
-    "odds": 1.59,
-    "patternScore": 68.03,
-    "patternText": "256.942/377.694",
-    "aiScore": 52,
-    "picks": 1
+    "home": "SC Telstar",
+    "away": "FC Groningen",
+    "league": "HOL",
+    "date": "04.12.2026 19:00",
+    "matchCode": "4481616",
+    "odds": 3.06,
+    "patternScore": 66.88,
+    "patternText": "175.022/261.684",
+    "aiScore": 50,
+    "picks": 7
   },
   "todayList": [
     {
-      "home": "Real Native",
-      "away": "Orbit College",
-      "league": "GAF1",
-      "date": "04.12.2026 13:30",
-      "matchCode": "4547362",
-      "odds": 1.59,
-      "patternScore": 68.03,
-      "patternText": "256.942/377.694",
-      "aiScore": 52,
-      "picks": 1
+      "home": "SC Telstar",
+      "away": "FC Groningen",
+      "league": "HOL",
+      "date": "04.12.2026 19:00",
+      "matchCode": "4481616",
+      "odds": 3.06,
+      "patternScore": 66.88,
+      "patternText": "175.022/261.684",
+      "aiScore": 50,
+      "picks": 7
     },
     {
-      "home": "SC Rheindorf Altach",
-      "away": "Red Bull Salzburg",
-      "league": "AVU",
-      "date": "04.12.2026 18:30",
-      "matchCode": "4496546",
-      "odds": 1.4,
-      "patternScore": 66.86,
-      "patternText": "277.441/414.948",
-      "aiScore": 55,
-      "picks": 5
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "TSL",
+      "date": "04.12.2026 17:00",
+      "matchCode": "4542776",
+      "odds": 1.8,
+      "patternScore": 66.88,
+      "patternText": "170.143/254.392",
+      "aiScore": 51,
+      "picks": 11
+    },
+    {
+      "home": "St Polten",
+      "away": "SK Sturm Graz II",
+      "league": "AU2",
+      "date": "04.12.2026 17:30",
+      "matchCode": "4496734",
+      "odds": 1.42,
+      "patternScore": 67.79,
+      "patternText": "240.508/354.781",
+      "aiScore": 54,
+      "picks": 4
     },
     {
       "home": "FK Pardubice",
@@ -367,7 +379,7 @@
       "matchCode": "4503916",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "246.474/364.094",
+      "patternText": "246.488/364.108",
       "aiScore": 57,
       "picks": 2
     },
@@ -379,21 +391,9 @@
       "matchCode": "4495862",
       "odds": 1.34,
       "patternScore": 68.03,
-      "patternText": "258.273/379.630",
+      "patternText": "258.279/379.636",
       "aiScore": 61,
       "picks": 6
-    },
-    {
-      "home": "FC Makhachkala",
-      "away": "Krylya Sovietov",
-      "league": "RUS",
-      "date": "04.12.2026 16:30",
-      "matchCode": "4485937",
-      "odds": 1.3,
-      "patternScore": 69.07,
-      "patternText": "156.435/226.478",
-      "aiScore": 64,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
