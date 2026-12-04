@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "04.12.2026 11:54",
+  "updatedAt": "04.12.2026 12:21",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 142,
-      "lost": 57,
-      "total": 199,
-      "rate": 71.4
+      "won": 135,
+      "lost": 55,
+      "total": 190,
+      "rate": 71.1
     },
-    "totalAnalyses": 1102006,
+    "totalAnalyses": 1102104,
     "leagues": 285,
     "pro": {
-      "won": 1627,
-      "lost": 615,
-      "total": 2242,
-      "rate": 72.6
+      "won": 1617,
+      "lost": 612,
+      "total": 2229,
+      "rate": 72.5
     },
     "insights": {
-      "won": 2682,
-      "lost": 1119,
-      "total": 3801,
-      "rate": 70.6
+      "won": 2670,
+      "lost": 1115,
+      "total": 3785,
+      "rate": 70.5
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 27.3
     },
-    "analyses24h": 2376,
-    "analyses30d": 18249
+    "analyses24h": 2390,
+    "analyses30d": 18253
   },
   "recentWins": [
     {
@@ -299,9 +299,15 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 11:35",
+      "at": "04.12.2026 12:15",
       "home": "Galatasaray",
       "away": "Rizespor"
+    },
+    {
+      "type": "updated",
+      "at": "04.12.2026 12:17",
+      "home": "Arminia Bielef",
+      "away": "Dynamo Dresden"
     },
     {
       "type": "updated",
@@ -314,12 +320,6 @@
       "at": "04.12.2026 07:57",
       "home": "Odisha FC",
       "away": "Bengaluru FC"
-    },
-    {
-      "type": "updated",
-      "at": "04.12.2026 11:16",
-      "home": "Bhayangkara Presisi Indonesia FC",
-      "away": "Persija Jakarta"
     }
   ],
   "today": {
@@ -346,18 +346,6 @@
       "patternText": "170.135/254.382",
       "aiScore": 51,
       "picks": 11
-    },
-    {
-      "home": "Shahaniya SC",
-      "away": "Al Gharafa",
-      "league": "KAT",
-      "date": "04.12.2026 13:00",
-      "matchCode": "4583508",
-      "odds": 1.54,
-      "patternScore": 67.98,
-      "patternText": "150.418/221.270",
-      "aiScore": 53,
-      "picks": 3
     },
     {
       "home": "FC Liefering",
@@ -394,15 +382,34 @@
       "patternText": "156.429/226.470",
       "aiScore": 64,
       "picks": 5
+    },
+    {
+      "home": "MO Bejaia",
+      "away": "Magra",
+      "league": "CZYR2",
+      "date": "04.12.2026 14:00",
+      "matchCode": "4584055",
+      "odds": 1.29,
+      "patternScore": 68.6,
+      "patternText": "247.026/360.107",
+      "aiScore": 65,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "Arminia Bielef",
+      "away": "Dynamo Dresden",
+      "league": "AL2",
+      "at": "04.12.2026 12:17",
+      "count": 8
+    },
+    {
       "home": "Galatasaray",
       "away": "Rizespor",
       "league": "TSL",
-      "at": "04.12.2026 11:35",
-      "count": 11
+      "at": "04.12.2026 12:15",
+      "count": 7
     },
     {
       "home": "FC Makhachkala",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "03.12.2026 21:06",
       "count": 5
-    },
-    {
-      "home": "ESTAC Troyes",
-      "away": "Olympique Lyonnais",
-      "league": "FR1",
-      "at": "03.12.2026 21:06",
-      "count": 8
     }
   ],
   "paywall": {
