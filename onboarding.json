@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 09:26",
+  "updatedAt": "05.12.2026 09:42",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 362,
-      "lost": 206,
-      "total": 568,
-      "rate": 63.7
+      "won": 359,
+      "lost": 203,
+      "total": 562,
+      "rate": 63.9
     },
-    "totalAnalyses": 1106185,
+    "totalAnalyses": 1106222,
     "leagues": 284,
     "pro": {
       "won": 1588,
@@ -36,9 +36,9 @@
       "rate": 71.9
     },
     "insights": {
-      "won": 2645,
-      "lost": 1145,
-      "total": 3790,
+      "won": 2646,
+      "lost": 1146,
+      "total": 3792,
       "rate": 69.8
     },
     "coupons": {
@@ -47,7 +47,7 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2901,
+    "analyses24h": 2892,
     "analyses30d": 18751
   },
   "recentWins": [
@@ -360,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Willem",
+      "away": "Feyenoord",
+      "league": "HOL",
+      "date": "05.12.2026 15:30",
+      "matchCode": "4481617",
+      "odds": 1.68,
+      "patternScore": 67.29,
+      "patternText": "335.324/498.343",
+      "aiScore": 52,
+      "picks": 4
+    },
+    {
       "home": "Leeds United",
       "away": "Ipswich Town",
       "league": "İNP",
@@ -382,18 +394,6 @@
       "patternText": "311.396/456.176",
       "aiScore": 53,
       "picks": 1
-    },
-    {
-      "home": "Rouen",
-      "away": "La Roche Sur Yo",
-      "league": "FR3",
-      "date": "05.12.2026 13:45",
-      "matchCode": "4496262",
-      "odds": 1.54,
-      "patternScore": 68.04,
-      "patternText": "295.383/434.156",
-      "aiScore": 53,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
