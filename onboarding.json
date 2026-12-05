@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 17:41",
+  "updatedAt": "05.12.2026 18:03",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 713,
-      "lost": 355,
-      "total": 1068,
-      "rate": 66.8
+      "won": 691,
+      "lost": 348,
+      "total": 1039,
+      "rate": 66.5
     },
-    "totalAnalyses": 1109126,
+    "totalAnalyses": 1109292,
     "leagues": 284,
     "pro": {
-      "won": 1464,
-      "lost": 563,
-      "total": 2027,
-      "rate": 72.2
+      "won": 1439,
+      "lost": 556,
+      "total": 1995,
+      "rate": 72.1
     },
     "insights": {
-      "won": 2355,
-      "lost": 1010,
-      "total": 3365,
-      "rate": 70.0
+      "won": 2318,
+      "lost": 999,
+      "total": 3317,
+      "rate": 69.9
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2792,
-    "analyses30d": 18842
+    "analyses24h": 2776,
+    "analyses30d": 18754
   },
   "recentWins": [
     {
@@ -63,20 +63,6 @@
       "aiScore": 50,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 1",
-      "pro": true
-    },
-    {
-      "home": "Entebbe Uppc",
-      "away": "Express FC",
-      "league": "UGA",
-      "date": "03.12.2026 16:00",
-      "prediction": "1st Half Under 0.5",
-      "odds": 2.15,
-      "probability": 83.33,
-      "patternScore": 66.55,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 1",
       "pro": true
     },
     {
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": true
+    },
+    {
+      "home": "Nesebar",
+      "away": "FC Montana",
+      "league": "BULB",
+      "date": "05.12.2026 12:00",
+      "prediction": "Over 2.5 Goals",
+      "odds": 1.79,
+      "probability": 76.92,
+      "patternScore": 68.17,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "1 - 2",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -251,14 +251,6 @@
     },
     {
       "type": "won",
-      "home": "Entebbe Uppc",
-      "away": "Express FC",
-      "prediction": "1st Half Under 0.5",
-      "odds": 2.15,
-      "at": "03.12.2026 16:00"
-    },
-    {
-      "type": "won",
       "home": "AC Monza",
       "away": "Como 1907",
       "prediction": "Both Teams to Score - No",
@@ -272,6 +264,14 @@
       "prediction": "Over 2.5 Goals",
       "odds": 1.9,
       "at": "05.12.2026 15:00"
+    },
+    {
+      "type": "won",
+      "home": "Bhayangkara Presisi Indonesia FC",
+      "away": "Persija Jakarta",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.83,
+      "at": "04.12.2026 12:00"
     },
     {
       "type": "updated",
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Fortuna Sittar",
-    "away": "Zwolle",
-    "league": "HOL",
-    "date": "05.12.2026 20:00",
-    "matchCode": "4481612",
-    "odds": 1.4,
-    "patternScore": 67.77,
-    "patternText": "286.479/422.699",
-    "aiScore": 55,
+    "home": "SSC Napoli",
+    "away": "US Lecce",
+    "league": "İTA",
+    "date": "05.12.2026 19:45",
+    "matchCode": "4475180",
+    "odds": 1.63,
+    "patternScore": 67.22,
+    "patternText": "235.152/349.843",
+    "aiScore": 53,
     "picks": 5
   },
   "todayList": [
+    {
+      "home": "SSC Napoli",
+      "away": "US Lecce",
+      "league": "İTA",
+      "date": "05.12.2026 19:45",
+      "matchCode": "4475180",
+      "odds": 1.63,
+      "patternScore": 67.22,
+      "patternText": "235.152/349.843",
+      "aiScore": 53,
+      "picks": 5
+    },
     {
       "home": "Fortuna Sittar",
       "away": "Zwolle",
@@ -343,33 +355,33 @@
       "matchCode": "4481612",
       "odds": 1.4,
       "patternScore": 67.77,
-      "patternText": "286.479/422.699",
-      "aiScore": 55,
+      "patternText": "286.605/422.939",
+      "aiScore": 54,
       "picks": 5
     },
     {
-      "home": "SK Rapid Wien",
-      "away": "LASK Linz",
-      "league": "AVU",
-      "date": "05.12.2026 18:30",
-      "matchCode": "4496542",
-      "odds": 1.35,
-      "patternScore": 68.25,
-      "patternText": "355.143/520.326",
-      "aiScore": 63,
-      "picks": 8
+      "home": "FC Zurich",
+      "away": "FC Lugano",
+      "league": "İSV",
+      "date": "05.12.2026 19:30",
+      "matchCode": "4482366",
+      "odds": 1.29,
+      "patternScore": 66.49,
+      "patternText": "240.823/362.198",
+      "aiScore": 64,
+      "picks": 4
     },
     {
-      "home": "Paris FC",
-      "away": "Le Mans FC",
-      "league": "FR1",
-      "date": "05.12.2026 19:45",
-      "matchCode": "4476616",
-      "odds": 1.29,
-      "patternScore": 66.85,
-      "patternText": "235.747/352.650",
-      "aiScore": 62,
-      "picks": 2
+      "home": "Hannover 96",
+      "away": "Hertha BSC",
+      "league": "AL2",
+      "date": "05.12.2026 19:30",
+      "matchCode": "4495857",
+      "odds": 1.28,
+      "patternScore": 68.85,
+      "patternText": "244.647/355.353",
+      "aiScore": 64,
+      "picks": 3
     },
     {
       "home": "CD Tenerife",
@@ -378,25 +390,55 @@
       "date": "05.12.2026 20:00",
       "matchCode": "4492865",
       "odds": 1.26,
-      "patternScore": 68.91,
-      "patternText": "309.166/448.669",
+      "patternScore": 68.9,
+      "patternText": "309.296/448.901",
       "aiScore": 68,
-      "picks": 3
-    },
-    {
-      "home": "RC Lens",
-      "away": "Le Havre AC",
-      "league": "FR1",
-      "date": "05.12.2026 19:45",
-      "matchCode": "4476612",
-      "odds": 1.23,
-      "patternScore": 66.96,
-      "patternText": "239.419/357.557",
-      "aiScore": 64,
       "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SC Braga",
+      "away": "FC Arouca",
+      "league": "POR",
+      "at": "05.12.2026 17:55",
+      "count": 6
+    },
+    {
+      "home": "Fortuna Sittar",
+      "away": "Zwolle",
+      "league": "HOL",
+      "at": "05.12.2026 17:52",
+      "count": 5
+    },
+    {
+      "home": "AS Saint-Etienne",
+      "away": "AS Nancy",
+      "league": "FR2",
+      "at": "05.12.2026 17:44",
+      "count": 4
+    },
+    {
+      "home": "Paris FC",
+      "away": "Le Mans FC",
+      "league": "FR1",
+      "at": "05.12.2026 17:42",
+      "count": 1
+    },
+    {
+      "home": "AS Monaco",
+      "away": "Angers SCO",
+      "league": "FR1",
+      "at": "05.12.2026 17:42",
+      "count": 5
+    },
+    {
+      "home": "SSC Napoli",
+      "away": "US Lecce",
+      "league": "İTA",
+      "at": "05.12.2026 17:42",
+      "count": 5
+    },
     {
       "home": "SS Juve Stabia",
       "away": "Benevento",
@@ -424,48 +466,6 @@
       "league": "HOL",
       "at": "05.12.2026 16:59",
       "count": 11
-    },
-    {
-      "home": "Nottingham Forest",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "05.12.2026 16:57",
-      "count": 6
-    },
-    {
-      "home": "FC Andorra",
-      "away": "Real Oviedo",
-      "league": "İS2",
-      "at": "05.12.2026 16:56",
-      "count": 7
-    },
-    {
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
-      "league": "AL1",
-      "at": "05.12.2026 16:55",
-      "count": 8
-    },
-    {
-      "home": "Calcio Padova",
-      "away": "LR Vicenza",
-      "league": "İTB",
-      "at": "05.12.2026 15:31",
-      "count": 5
-    },
-    {
-      "home": "LOSC Lille",
-      "away": "AJ Auxerre",
-      "league": "FR1",
-      "at": "05.12.2026 15:30",
-      "count": 2
-    },
-    {
-      "home": "Istanbulspor",
-      "away": "Umraniyespor",
-      "league": "T1L",
-      "at": "05.12.2026 15:28",
-      "count": 4
     }
   ],
   "paywall": {
