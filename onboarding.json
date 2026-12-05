@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 15:53",
+  "updatedAt": "05.12.2026 16:04",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 505,
-      "lost": 250,
-      "total": 755,
-      "rate": 66.9
+      "won": 496,
+      "lost": 244,
+      "total": 740,
+      "rate": 67.0
     },
-    "totalAnalyses": 1108296,
+    "totalAnalyses": 1108470,
     "leagues": 284,
     "pro": {
-      "won": 1405,
-      "lost": 547,
-      "total": 1952,
-      "rate": 72.0
+      "won": 1373,
+      "lost": 530,
+      "total": 1903,
+      "rate": 72.1
     },
     "insights": {
-      "won": 2302,
-      "lost": 982,
-      "total": 3284,
+      "won": 2251,
+      "lost": 958,
+      "total": 3209,
       "rate": 70.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2830,
-    "analyses30d": 18817
+    "analyses24h": 2811,
+    "analyses30d": 18812
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 09:54",
-      "home": "Konyaspor",
-      "away": "Gaziantep FK"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 11:20",
       "home": "Nuremberg",
       "away": "Bochum"
@@ -320,45 +314,27 @@
       "at": "05.12.2026 10:16",
       "home": "Gateshead",
       "away": "Hornchurch"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 12:04",
+      "home": "Wurzburger Kic",
+      "away": "Viktoria Koln"
     }
   ],
   "today": {
-    "home": "Blau-Weiss Lin",
-    "away": "Bregenz",
-    "league": "AU2",
-    "date": "05.12.2026 16:30",
-    "matchCode": "4496733",
-    "odds": 2.2,
-    "patternScore": 68.03,
-    "patternText": "198.242/291.408",
-    "aiScore": 50,
-    "picks": 6
+    "home": "CD Santa Clara",
+    "away": "FC Porto",
+    "league": "POR",
+    "date": "05.12.2026 18:00",
+    "matchCode": "4517070",
+    "odds": 1.59,
+    "patternScore": 68.15,
+    "patternText": "366.126/537.225",
+    "aiScore": 52,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Blau-Weiss Lin",
-      "away": "Bregenz",
-      "league": "AU2",
-      "date": "05.12.2026 16:30",
-      "matchCode": "4496733",
-      "odds": 2.2,
-      "patternScore": 68.03,
-      "patternText": "198.242/291.408",
-      "aiScore": 50,
-      "picks": 6
-    },
-    {
-      "home": "South Africa (",
-      "away": "Uzbekistan Women",
-      "league": "DKKE",
-      "date": "05.12.2026 17:00",
-      "matchCode": "4582761",
-      "odds": 1.72,
-      "patternScore": 67.72,
-      "patternText": "314.078/463.802",
-      "aiScore": 51,
-      "picks": 1
-    },
     {
       "home": "CD Santa Clara",
       "away": "FC Porto",
@@ -367,7 +343,7 @@
       "matchCode": "4517070",
       "odds": 1.59,
       "patternScore": 68.15,
-      "patternText": "365.880/536.901",
+      "patternText": "366.126/537.225",
       "aiScore": 52,
       "picks": 4
     },
@@ -379,7 +355,7 @@
       "matchCode": "4508502",
       "odds": 1.48,
       "patternScore": 67.58,
-      "patternText": "313.338/463.671",
+      "patternText": "313.544/463.943",
       "aiScore": 54,
       "picks": 1
     },
@@ -391,8 +367,32 @@
       "matchCode": "4493668",
       "odds": 1.46,
       "patternScore": 68.2,
-      "patternText": "301.288/441.800",
+      "patternText": "301.502/442.080",
       "aiScore": 54,
+      "picks": 2
+    },
+    {
+      "home": "Fortuna Sittar",
+      "away": "Zwolle",
+      "league": "HOL",
+      "date": "05.12.2026 20:00",
+      "matchCode": "4481612",
+      "odds": 1.4,
+      "patternScore": 67.77,
+      "patternText": "285.143/420.775",
+      "aiScore": 54,
+      "picks": 5
+    },
+    {
+      "home": "SK Rapid Wien",
+      "away": "LASK Linz",
+      "league": "AVU",
+      "date": "05.12.2026 18:30",
+      "matchCode": "4496542",
+      "odds": 1.31,
+      "patternScore": 67.55,
+      "patternText": "332.293/491.894",
+      "aiScore": 60,
       "picks": 2
     }
   ],
