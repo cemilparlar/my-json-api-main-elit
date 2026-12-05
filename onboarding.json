@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 19:53",
+  "updatedAt": "05.12.2026 20:02",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 713,
-      "lost": 332,
-      "total": 1045,
-      "rate": 68.2
+      "won": 702,
+      "lost": 330,
+      "total": 1032,
+      "rate": 68.0
     },
-    "totalAnalyses": 1109749,
+    "totalAnalyses": 1109773,
     "leagues": 284,
     "pro": {
-      "won": 1484,
-      "lost": 578,
-      "total": 2062,
-      "rate": 72.0
+      "won": 1479,
+      "lost": 577,
+      "total": 2056,
+      "rate": 71.9
     },
     "insights": {
-      "won": 2377,
-      "lost": 1024,
-      "total": 3401,
+      "won": 2364,
+      "lost": 1019,
+      "total": 3383,
       "rate": 69.9
     },
     "coupons": {
@@ -47,10 +47,24 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2617,
-    "analyses30d": 18808
+    "analyses24h": 2597,
+    "analyses30d": 18661
   },
   "recentWins": [
+    {
+      "home": "Sparta Rotterdam",
+      "away": "NEC Nijmegen",
+      "league": "HOL",
+      "date": "05.12.2026 17:45",
+      "prediction": "Handicap (1:0) 2",
+      "odds": 3.15,
+      "probability": 75.0,
+      "patternScore": 64.45,
+      "aiScore": 50,
+      "firstHalf": "0 - 3",
+      "finalScore": "0 - 3",
+      "pro": false
+    },
     {
       "home": "Villarreal CF",
       "away": "Real Sociedad",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 0",
-      "pro": true
-    },
-    {
-      "home": "FK Crvena zvezda",
-      "away": "FK Zeleznicar Pancevo",
-      "league": "SIRP",
-      "date": "05.12.2026 15:00",
-      "prediction": "Over 2.5 Goals",
-      "odds": 1.9,
-      "probability": 72.22,
-      "patternScore": 68.06,
-      "aiScore": 51,
-      "firstHalf": "2 - 0",
-      "finalScore": "3 - 0",
       "pro": true
     }
   ],
@@ -243,6 +243,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Sparta Rotterdam",
+      "away": "NEC Nijmegen",
+      "prediction": "Handicap (1:0) 2",
+      "odds": 3.15,
+      "at": "05.12.2026 17:45"
+    },
+    {
+      "type": "won",
       "home": "Villarreal CF",
       "away": "Real Sociedad",
       "prediction": "1st Half Result X",
@@ -264,14 +272,6 @@
       "prediction": "Double Chance 1X",
       "odds": 2.25,
       "at": "05.12.2026 17:00"
-    },
-    {
-      "type": "won",
-      "home": "AC Monza",
-      "away": "Como 1907",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.91,
-      "at": "05.12.2026 14:00"
     },
     {
       "type": "coupon",
@@ -299,27 +299,27 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:54",
-      "home": "Spennymoor",
-      "away": "Telford"
+      "at": "05.12.2026 14:24",
+      "home": "AFC Bournemouth",
+      "away": "Hull City"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:55",
-      "home": "Hereford Fc",
-      "away": "Hebburn Town"
+      "at": "05.12.2026 14:28",
+      "home": "Manama",
+      "away": "East Riffa"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:57",
-      "home": "Manchester United",
-      "away": "Coventry City"
+      "at": "05.12.2026 14:20",
+      "home": "Grimsby Town",
+      "away": "Oldham Athletic"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:58",
-      "home": "Aston Villa",
-      "away": "Crystal Palace"
+      "at": "05.12.2026 14:22",
+      "home": "Tonbridge Ange",
+      "away": "Dorking Wand."
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4583875",
     "odds": 1.53,
     "patternScore": 68.28,
-    "patternText": "231.614/339.205",
+    "patternText": "231.662/339.267",
     "aiScore": 53,
     "picks": 1
   },
@@ -343,7 +343,7 @@
       "matchCode": "4583875",
       "odds": 1.53,
       "patternScore": 68.28,
-      "patternText": "231.614/339.205",
+      "patternText": "231.662/339.267",
       "aiScore": 53,
       "picks": 1
     },
@@ -355,9 +355,21 @@
       "matchCode": "4436030",
       "odds": 1.3,
       "patternScore": 68.19,
-      "patternText": "256.915/376.784",
+      "patternText": "256.951/376.840",
       "aiScore": 56,
       "picks": 2
+    },
+    {
+      "home": "Inter Fa",
+      "away": "Club Deportivo Firpo",
+      "league": "ELSAL",
+      "date": "06.12.2026 00:00",
+      "matchCode": "4584333",
+      "odds": 1.22,
+      "patternScore": 68.21,
+      "patternText": "253.803/372.097",
+      "aiScore": 64,
+      "picks": 3
     },
     {
       "home": "Club Deportivo Palestino",
@@ -367,7 +379,7 @@
       "matchCode": "4436032",
       "odds": 1.2,
       "patternScore": 69.6,
-      "patternText": "174.436/250.616",
+      "patternText": "174.444/250.624",
       "aiScore": 91,
       "picks": 1
     },
@@ -379,20 +391,8 @@
       "matchCode": "4436034",
       "odds": 1.2,
       "patternScore": 70.26,
-      "patternText": "176.360/251.006",
+      "patternText": "176.374/251.028",
       "aiScore": 83,
-      "picks": 2
-    },
-    {
-      "home": "Deportivo Cali",
-      "away": "America de Cali",
-      "league": "KOL",
-      "date": "06.12.2026 00:00",
-      "matchCode": "4584215",
-      "odds": 1.17,
-      "patternScore": 70.05,
-      "patternText": "320.757/457.913",
-      "aiScore": 81,
       "picks": 2
     }
   ],
