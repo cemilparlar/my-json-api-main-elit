@@ -32,8 +32,8 @@
       "lost": 29
     }
   },
-  "updatedAt": "05.12.2026 20:52",
-  "updatedAtUtc": "2026-12-05T20:52:00Z",
+  "updatedAt": "05.12.2026 21:03",
+  "updatedAtUtc": "2026-12-05T21:03:00Z",
   "upcoming": [
     {
       "id": "20261205-22-1",
@@ -96,7 +96,7 @@
           "mbs": 1,
           "firstHalf": null,
           "finalScore": null,
-          "status": "pending",
+          "status": "live",
           "aiScore": 91
         },
         {
@@ -119,7 +119,7 @@
           "mbs": 1,
           "firstHalf": null,
           "finalScore": null,
-          "status": "pending",
+          "status": "live",
           "aiScore": 83
         }
       ]
@@ -208,7 +208,7 @@
           "mbs": 1,
           "firstHalf": null,
           "finalScore": null,
-          "status": "pending",
+          "status": "live",
           "aiScore": 84
         }
       ]
@@ -301,95 +301,6 @@
           "finalScore": "1 - 2",
           "status": "won",
           "aiScore": 90
-        }
-      ]
-    },
-    {
-      "id": "20261204-19-2",
-      "createdAt": "04.12.2026 16:05",
-      "createdAtUtc": "2026-12-04T16:05:00Z",
-      "size": 3,
-      "mbs": 1,
-      "totalOdds": 1.52,
-      "winChance": 51.63,
-      "firstKickoff": "04.12.2026 18:30",
-      "lastKickoff": "04.12.2026 19:00",
-      "status": "lost",
-      "completedAt": "04.12.2026 20:59",
-      "kind": "cyz_3",
-      "group": "multi",
-      "formula": "3",
-      "multiScore": 82,
-      "effectiveOdds": 1.52,
-      "legs": [
-        {
-          "matchCode": "4507361",
-          "nesine": null,
-          "date": "04.12.2026 18:30",
-          "kickoffUtc": "2026-12-04T18:30:00Z",
-          "league": "ALMBÖL",
-          "home": "FC Schalke 04 Amat.",
-          "away": "Fc Bocholt",
-          "league_tr": "ALMBÖL",
-          "home_tr": "Schalke 04 (Am",
-          "away_tr": "Fc Bocholt",
-          "prediction": "1st Half Double Chance X2",
-          "prediction_tr": "1. Yarı Çifte Şans X-2",
-          "odds": 1.11,
-          "probability": 81.82,
-          "patternScore": 69.78,
-          "patternText": "181.634/260.290",
-          "mbs": 1,
-          "firstHalf": "0 - 1",
-          "finalScore": "2 - 2",
-          "status": "won",
-          "aiScore": 89
-        },
-        {
-          "matchCode": "4476927",
-          "nesine": null,
-          "date": "04.12.2026 19:00",
-          "kickoffUtc": "2026-12-04T19:00:00Z",
-          "league": "FR2",
-          "home": "Annecy",
-          "away": "Stade Lavalois",
-          "league_tr": "FR2",
-          "home_tr": "Annecy",
-          "away_tr": "Stade Lavallois",
-          "prediction": "Double Chance 12",
-          "prediction_tr": "Çifte Şans 1-2",
-          "odds": 1.17,
-          "probability": 71.01,
-          "patternScore": 70.04,
-          "patternText": "326.797/466.619",
-          "mbs": 1,
-          "firstHalf": "1 - 1",
-          "finalScore": "3 - 3",
-          "status": "lost",
-          "aiScore": 84
-        },
-        {
-          "matchCode": "4476933",
-          "nesine": null,
-          "date": "04.12.2026 19:00",
-          "kickoffUtc": "2026-12-04T19:00:00Z",
-          "league": "FR2",
-          "home": "Montpellier HSC",
-          "away": "FC Nantes",
-          "league_tr": "FR2",
-          "home_tr": "Montpellier",
-          "away_tr": "Nantes",
-          "prediction": "1st Half Double Chance 1X",
-          "prediction_tr": "1. Yarı Çifte Şans 1-X",
-          "odds": 1.17,
-          "probability": 78.79,
-          "patternScore": 69.37,
-          "patternText": "279.016/402.217",
-          "mbs": 1,
-          "firstHalf": "0 - 1",
-          "finalScore": "1 - 1",
-          "status": "lost",
-          "aiScore": 81
         }
       ]
     }
