@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 21:37",
+  "updatedAt": "05.12.2026 21:52",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 749,
-      "lost": 361,
-      "total": 1110,
-      "rate": 67.5
+      "won": 766,
+      "lost": 375,
+      "total": 1141,
+      "rate": 67.1
     },
-    "totalAnalyses": 1110095,
+    "totalAnalyses": 1110113,
     "leagues": 284,
     "pro": {
-      "won": 1493,
-      "lost": 591,
-      "total": 2084,
-      "rate": 71.6
+      "won": 1501,
+      "lost": 601,
+      "total": 2102,
+      "rate": 71.4
     },
     "insights": {
-      "won": 2389,
-      "lost": 1042,
-      "total": 3431,
-      "rate": 69.6
+      "won": 2404,
+      "lost": 1054,
+      "total": 3458,
+      "rate": 69.5
     },
     "coupons": {
       "won": 2,
@@ -287,12 +287,6 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 15:45",
-      "home": "MFK Zilina",
-      "away": "FC Spartak Trnava"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 16:26",
       "home": "Stade Ouchy",
       "away": "FC Winterthur"
@@ -320,45 +314,27 @@
       "at": "05.12.2026 16:31",
       "home": "Airbus Uk",
       "away": "Briton Ferry"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 16:55",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen"
     }
   ],
   "today": {
-    "home": "Club Nacional de Football",
-    "away": "Juventud Dl Pie",
-    "league": "URUK",
+    "home": "Deportivo Cali",
+    "away": "America de Cali",
+    "league": "KOL",
     "date": "06.12.2026 00:00",
-    "matchCode": "4583875",
-    "odds": 1.53,
-    "patternScore": 68.28,
-    "patternText": "231.742/339.399",
-    "aiScore": 53,
-    "picks": 1
+    "matchCode": "4584215",
+    "odds": 1.17,
+    "patternScore": 70.04,
+    "patternText": "320.949/458.217",
+    "aiScore": 81,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "Club Nacional de Football",
-      "away": "Juventud Dl Pie",
-      "league": "URUK",
-      "date": "06.12.2026 00:00",
-      "matchCode": "4583875",
-      "odds": 1.53,
-      "patternScore": 68.28,
-      "patternText": "231.742/339.399",
-      "aiScore": 53,
-      "picks": 1
-    },
-    {
-      "home": "Inter Fa",
-      "away": "Club Deportivo Firpo",
-      "league": "ELSAL",
-      "date": "06.12.2026 00:00",
-      "matchCode": "4584333",
-      "odds": 1.22,
-      "patternScore": 68.21,
-      "patternText": "253.895/372.241",
-      "aiScore": 64,
-      "picks": 3
-    },
     {
       "home": "Deportivo Cali",
       "away": "America de Cali",
@@ -366,8 +342,8 @@
       "date": "06.12.2026 00:00",
       "matchCode": "4584215",
       "odds": 1.17,
-      "patternScore": 70.05,
-      "patternText": "320.933/458.181",
+      "patternScore": 70.04,
+      "patternText": "320.949/458.217",
       "aiScore": 81,
       "picks": 2
     },
@@ -379,9 +355,21 @@
       "matchCode": "4546765",
       "odds": 1.14,
       "patternScore": 69.47,
-      "patternText": "191.623/275.817",
+      "patternText": "191.631/275.843",
       "aiScore": 87,
       "picks": 3
+    },
+    {
+      "home": "Inter Fa",
+      "away": "Club Deportivo Firpo",
+      "league": "ELSAL",
+      "date": "06.12.2026 00:00",
+      "matchCode": "4584333",
+      "odds": 1.1,
+      "patternScore": 70.47,
+      "patternText": "189.497/268.889",
+      "aiScore": 91,
+      "picks": 1
     },
     {
       "home": "Atletico Bucaramanga",
@@ -391,8 +379,20 @@
       "matchCode": "4584214",
       "odds": 1.08,
       "patternScore": 69.89,
-      "patternText": "283.393/405.503",
+      "patternText": "283.397/405.517",
       "aiScore": 93,
+      "picks": 1
+    },
+    {
+      "home": "Cruz Azul",
+      "away": "Deportivo Toluca",
+      "league": "MEK",
+      "date": "06.12.2026 03:00",
+      "matchCode": "4583604",
+      "odds": 1.06,
+      "patternScore": 71.73,
+      "patternText": "230.628/321.504",
+      "aiScore": 98,
       "picks": 1
     }
   ],
