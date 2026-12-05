@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 10:48",
+  "updatedAt": "05.12.2026 11:08",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 359,
-      "lost": 208,
-      "total": 567,
-      "rate": 63.3
+      "won": 354,
+      "lost": 206,
+      "total": 560,
+      "rate": 63.2
     },
-    "totalAnalyses": 1106484,
+    "totalAnalyses": 1106578,
     "leagues": 284,
     "pro": {
-      "won": 1580,
-      "lost": 622,
-      "total": 2202,
-      "rate": 71.8
+      "won": 1572,
+      "lost": 613,
+      "total": 2185,
+      "rate": 71.9
     },
     "insights": {
-      "won": 2620,
-      "lost": 1145,
-      "total": 3765,
-      "rate": 69.6
+      "won": 2606,
+      "lost": 1134,
+      "total": 3740,
+      "rate": 69.7
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2910,
-    "analyses30d": 18769
+    "analyses24h": 2925,
+    "analyses30d": 18791
   },
   "recentWins": [
     {
@@ -64,20 +64,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
-    },
-    {
-      "home": "I.S.P.E",
-      "away": "Shan United FC",
-      "league": "MYN",
-      "date": "03.12.2026 09:00",
-      "prediction": "Handicap (2:0) 2",
-      "odds": 1.91,
-      "probability": 100.0,
-      "patternScore": 55.26,
-      "aiScore": 50,
-      "firstHalf": "0 - 5",
-      "finalScore": "3 - 6",
-      "pro": false
     },
     {
       "home": "Ankaragucu",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": true
+    },
+    {
+      "home": "Al Faisaly Amman",
+      "away": "Al Wehdat",
+      "league": "ÜRD",
+      "date": "04.12.2026 16:00",
+      "prediction": "1st Half Result X",
+      "odds": 1.72,
+      "probability": 100.0,
+      "patternScore": 56.62,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "2 - 1",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -251,14 +251,6 @@
     },
     {
       "type": "won",
-      "home": "I.S.P.E",
-      "away": "Shan United FC",
-      "prediction": "Handicap (2:0) 2",
-      "odds": 1.91,
-      "at": "03.12.2026 09:00"
-    },
-    {
-      "type": "won",
       "home": "Ankaragucu",
       "away": "Genclerbirligi",
       "prediction": "Both Teams to Score - Yes",
@@ -272,6 +264,14 @@
       "prediction": "Under 2.5 Goals",
       "odds": 1.83,
       "at": "04.12.2026 12:00"
+    },
+    {
+      "type": "won",
+      "home": "Bezana",
+      "away": "Solares",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.74,
+      "at": "04.12.2026 19:00"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4478117",
     "odds": 1.9,
     "patternScore": 68.05,
-    "patternText": "328.644/482.937",
+    "patternText": "328.644/482.949",
     "aiScore": 51,
     "picks": 1
   },
@@ -343,8 +343,20 @@
       "matchCode": "4478117",
       "odds": 1.9,
       "patternScore": 68.05,
-      "patternText": "328.644/482.937",
+      "patternText": "328.644/482.949",
       "aiScore": 51,
+      "picks": 1
+    },
+    {
+      "home": "South Africa (",
+      "away": "Uzbekistan Women",
+      "league": "DKKE",
+      "date": "05.12.2026 17:00",
+      "matchCode": "4582761",
+      "odds": 1.72,
+      "patternScore": 67.71,
+      "patternText": "312.968/462.212",
+      "aiScore": 52,
       "picks": 1
     },
     {
@@ -354,8 +366,8 @@
       "date": "05.12.2026 15:30",
       "matchCode": "4481617",
       "odds": 1.68,
-      "patternScore": 67.29,
-      "patternText": "335.340/498.369",
+      "patternScore": 67.28,
+      "patternText": "335.340/498.401",
       "aiScore": 52,
       "picks": 4
     },
@@ -367,7 +379,7 @@
       "matchCode": "4481146",
       "odds": 1.59,
       "patternScore": 68.0,
-      "patternText": "362.666/533.299",
+      "patternText": "362.666/533.323",
       "aiScore": 53,
       "picks": 1
     },
@@ -379,24 +391,33 @@
       "matchCode": "4476613",
       "odds": 1.58,
       "patternScore": 67.4,
-      "patternText": "314.623/466.801",
+      "patternText": "314.623/466.809",
       "aiScore": 52,
       "picks": 4
-    },
-    {
-      "home": "Rouen",
-      "away": "La Roche Sur Yo",
-      "league": "FR3",
-      "date": "05.12.2026 13:45",
-      "matchCode": "4496262",
-      "odds": 1.54,
-      "patternScore": 68.04,
-      "patternText": "295.399/434.182",
-      "aiScore": 53,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Cesena FC",
+      "away": "Carrarese Calcio",
+      "league": "İTB",
+      "at": "05.12.2026 11:06",
+      "count": 8
+    },
+    {
+      "home": "Mantova 1911",
+      "away": "Ascoli Calcio",
+      "league": "İTB",
+      "at": "05.12.2026 11:00",
+      "count": 6
+    },
+    {
+      "home": "Amed SK",
+      "away": "Alanyaspor",
+      "league": "TSL",
+      "at": "05.12.2026 10:49",
+      "count": 5
+    },
     {
       "home": "Chelsea",
       "away": "Liverpool",
@@ -433,13 +454,6 @@
       "count": 7
     },
     {
-      "home": "Amed SK",
-      "away": "Alanyaspor",
-      "league": "TSL",
-      "at": "05.12.2026 08:23",
-      "count": 4
-    },
-    {
       "home": "Manisa FK",
       "away": "Bandirmaspor",
       "league": "T1L",
@@ -452,20 +466,6 @@
       "league": "İNCL",
       "at": "05.12.2026 08:08",
       "count": 5
-    },
-    {
-      "home": "Fk Rodina Mosk",
-      "away": "CSKA Moscow",
-      "league": "RUS",
-      "at": "05.12.2026 08:07",
-      "count": 14
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "CD Leganes",
-      "league": "İS2",
-      "at": "05.12.2026 07:22",
-      "count": 6
     }
   ],
   "paywall": {
