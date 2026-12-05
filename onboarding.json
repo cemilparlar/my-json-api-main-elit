@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 12:17",
+  "updatedAt": "05.12.2026 12:36",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 351,
-      "lost": 208,
-      "total": 559,
-      "rate": 62.8
+      "won": 355,
+      "lost": 215,
+      "total": 570,
+      "rate": 62.3
     },
-    "totalAnalyses": 1106848,
+    "totalAnalyses": 1106904,
     "leagues": 284,
     "pro": {
-      "won": 1556,
-      "lost": 610,
-      "total": 2166,
-      "rate": 71.8
+      "won": 1529,
+      "lost": 608,
+      "total": 2137,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2567,
-      "lost": 1122,
-      "total": 3689,
-      "rate": 69.6
+      "won": 2529,
+      "lost": 1108,
+      "total": 3637,
+      "rate": 69.5
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2900,
-    "analyses30d": 18786
+    "analyses24h": 2884,
+    "analyses30d": 18792
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "HSC Hannover",
-    "away": "Vfb Oldenburg",
-    "league": "ALMBÖL",
-    "date": "05.12.2026 13:00",
-    "matchCode": "4506766",
-    "odds": 2.01,
-    "patternScore": 66.54,
-    "patternText": "230.836/346.916",
+    "home": "FK Crvena zvezda",
+    "away": "FK Zeleznicar Pancevo",
+    "league": "SIRP",
+    "date": "05.12.2026 15:00",
+    "matchCode": "4478117",
+    "odds": 1.9,
+    "patternScore": 68.05,
+    "patternText": "328.722/483.067",
     "aiScore": 51,
-    "picks": 3
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "HSC Hannover",
-      "away": "Vfb Oldenburg",
-      "league": "ALMBÖL",
-      "date": "05.12.2026 13:00",
-      "matchCode": "4506766",
-      "odds": 2.01,
-      "patternScore": 66.54,
-      "patternText": "230.836/346.916",
-      "aiScore": 51,
-      "picks": 3
-    },
     {
       "home": "FK Crvena zvezda",
       "away": "FK Zeleznicar Pancevo",
@@ -355,9 +343,21 @@
       "matchCode": "4478117",
       "odds": 1.9,
       "patternScore": 68.05,
-      "patternText": "328.644/482.949",
+      "patternText": "328.722/483.067",
       "aiScore": 51,
       "picks": 1
+    },
+    {
+      "home": "AC Monza",
+      "away": "Como 1907",
+      "league": "İTA",
+      "date": "05.12.2026 14:00",
+      "matchCode": "4475179",
+      "odds": 1.88,
+      "patternScore": 67.28,
+      "patternText": "239.578/356.100",
+      "aiScore": 51,
+      "picks": 6
     },
     {
       "home": "South Africa (",
@@ -367,7 +367,7 @@
       "matchCode": "4582761",
       "odds": 1.72,
       "patternScore": 67.71,
-      "patternText": "312.968/462.212",
+      "patternText": "313.046/462.330",
       "aiScore": 52,
       "picks": 1
     },
@@ -378,8 +378,8 @@
       "date": "05.12.2026 14:00",
       "matchCode": "4534823",
       "odds": 1.71,
-      "patternScore": 67.23,
-      "patternText": "240.402/357.602",
+      "patternScore": 67.22,
+      "patternText": "240.456/357.700",
       "aiScore": 51,
       "picks": 4
     },
@@ -391,12 +391,33 @@
       "matchCode": "4510620",
       "odds": 1.69,
       "patternScore": 67.53,
-      "patternText": "314.829/466.187",
+      "patternText": "314.903/466.293",
       "aiScore": 51,
       "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Charlton Athletic",
+      "away": "Birmingham City",
+      "league": "İNCL",
+      "at": "05.12.2026 12:31",
+      "count": 6
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "league": "AL1",
+      "at": "05.12.2026 12:18",
+      "count": 5
+    },
+    {
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "at": "05.12.2026 12:18",
+      "count": 2
+    },
     {
       "home": "FC Augsburg",
       "away": "FC Koln",
@@ -445,27 +466,6 @@
       "league": "AL1",
       "at": "05.12.2026 11:42",
       "count": 8
-    },
-    {
-      "home": "Modena FC",
-      "away": "SS Arezzo",
-      "league": "İTB",
-      "at": "05.12.2026 11:40",
-      "count": 6
-    },
-    {
-      "home": "Manisa FK",
-      "away": "Bandirmaspor",
-      "league": "T1L",
-      "at": "05.12.2026 11:36",
-      "count": 6
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "CD Leganes",
-      "league": "İS2",
-      "at": "05.12.2026 11:34",
-      "count": 5
     }
   ],
   "paywall": {
