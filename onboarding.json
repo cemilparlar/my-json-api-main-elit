@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 09:53",
+  "updatedAt": "05.12.2026 10:06",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 359,
-      "lost": 203,
-      "total": 562,
-      "rate": 63.9
+      "won": 360,
+      "lost": 204,
+      "total": 564,
+      "rate": 63.8
     },
-    "totalAnalyses": 1106244,
+    "totalAnalyses": 1106282,
     "leagues": 284,
     "pro": {
-      "won": 1588,
+      "won": 1585,
       "lost": 620,
-      "total": 2208,
+      "total": 2205,
       "rate": 71.9
     },
     "insights": {
-      "won": 2646,
-      "lost": 1146,
-      "total": 3792,
-      "rate": 69.8
+      "won": 2632,
+      "lost": 1144,
+      "total": 3776,
+      "rate": 69.7
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2892,
-    "analyses30d": 18751
+    "analyses24h": 2904,
+    "analyses30d": 18760
   },
   "recentWins": [
     {
@@ -275,7 +275,7 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 04:42",
+      "at": "05.12.2026 09:54",
       "home": "Konyaspor",
       "away": "Gaziantep FK"
     },
@@ -348,18 +348,6 @@
       "picks": 1
     },
     {
-      "home": "FC Dinamo Tbilisi",
-      "away": "FC Samgurali",
-      "league": "GUR",
-      "date": "05.12.2026 10:30",
-      "matchCode": "4435488",
-      "odds": 1.69,
-      "patternScore": 69.04,
-      "patternText": "201.189/291.395",
-      "aiScore": 53,
-      "picks": 2
-    },
-    {
       "home": "Willem",
       "away": "Feyenoord",
       "league": "HOL",
@@ -394,9 +382,28 @@
       "patternText": "311.408/456.190",
       "aiScore": 53,
       "picks": 1
+    },
+    {
+      "home": "Rouen",
+      "away": "La Roche Sur Yo",
+      "league": "FR3",
+      "date": "05.12.2026 13:45",
+      "matchCode": "4496262",
+      "odds": 1.54,
+      "patternScore": 68.04,
+      "patternText": "295.395/434.170",
+      "aiScore": 53,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Konyaspor",
+      "away": "Gaziantep FK",
+      "league": "TSL",
+      "at": "05.12.2026 09:54",
+      "count": 7
+    },
     {
       "home": "Amed SK",
       "away": "Alanyaspor",
@@ -459,13 +466,6 @@
       "league": "İTA",
       "at": "05.12.2026 06:28",
       "count": 10
-    },
-    {
-      "home": "Kaiserslautern",
-      "away": "SpVgg Greuther Furth",
-      "league": "AL2",
-      "at": "05.12.2026 06:26",
-      "count": 6
     }
   ],
   "paywall": {
