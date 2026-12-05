@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 14:12",
+  "updatedAt": "05.12.2026 14:23",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 368,
-      "lost": 216,
-      "total": 584,
-      "rate": 63.0
+      "won": 373,
+      "lost": 218,
+      "total": 591,
+      "rate": 63.1
     },
-    "totalAnalyses": 1107714,
+    "totalAnalyses": 1107761,
     "leagues": 284,
     "pro": {
       "won": 1479,
@@ -36,9 +36,9 @@
       "rate": 71.7
     },
     "insights": {
-      "won": 2446,
+      "won": 2444,
       "lost": 1057,
-      "total": 3503,
+      "total": 3501,
       "rate": 69.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2819,
-    "analyses30d": 18770
+    "analyses24h": 2811,
+    "analyses30d": 18767
   },
   "recentWins": [
     {
@@ -94,6 +94,20 @@
       "pro": true
     },
     {
+      "home": "Nesebar",
+      "away": "FC Montana",
+      "league": "BULB",
+      "date": "05.12.2026 12:00",
+      "prediction": "Over 2.5 Goals",
+      "odds": 1.79,
+      "probability": 76.92,
+      "patternScore": 68.17,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "1 - 2",
+      "pro": false
+    },
+    {
       "home": "Bezana",
       "away": "Solares",
       "league": "İSTL",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": true
-    },
-    {
-      "home": "Al Faisaly Amman",
-      "away": "Al Wehdat",
-      "league": "ÜRD",
-      "date": "04.12.2026 16:00",
-      "prediction": "1st Half Result X",
-      "odds": 1.72,
-      "probability": 100.0,
-      "patternScore": 56.62,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 1",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Bezana",
-      "away": "Solares",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.74,
-      "at": "04.12.2026 19:00"
+      "home": "Nesebar",
+      "away": "FC Montana",
+      "prediction": "Over 2.5 Goals",
+      "odds": 1.79,
+      "at": "05.12.2026 12:00"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4478117",
     "odds": 1.9,
     "patternScore": 68.05,
-    "patternText": "329.008/483.511",
+    "patternText": "329.100/483.639",
     "aiScore": 51,
     "picks": 1
   },
@@ -343,7 +343,7 @@
       "matchCode": "4478117",
       "odds": 1.9,
       "patternScore": 68.05,
-      "patternText": "329.008/483.511",
+      "patternText": "329.100/483.639",
       "aiScore": 51,
       "picks": 1
     },
@@ -355,7 +355,7 @@
       "matchCode": "4582761",
       "odds": 1.72,
       "patternScore": 67.71,
-      "patternText": "313.332/462.774",
+      "patternText": "313.424/462.902",
       "aiScore": 52,
       "picks": 1
     },
@@ -367,7 +367,7 @@
       "matchCode": "4481617",
       "odds": 1.68,
       "patternScore": 67.28,
-      "patternText": "335.712/498.959",
+      "patternText": "335.796/499.079",
       "aiScore": 52,
       "picks": 4
     },
@@ -379,7 +379,7 @@
       "matchCode": "4517070",
       "odds": 1.59,
       "patternScore": 68.14,
-      "patternText": "365.038/535.751",
+      "patternText": "365.142/535.895",
       "aiScore": 52,
       "picks": 4
     },
@@ -391,12 +391,19 @@
       "matchCode": "4476613",
       "odds": 1.58,
       "patternScore": 67.4,
-      "patternText": "315.003/467.355",
+      "patternText": "315.087/467.475",
       "aiScore": 51,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "league": "İNP",
+      "at": "05.12.2026 14:20",
+      "count": 4
+    },
     {
       "home": "Aston Villa",
       "away": "Crystal Palace",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "05.12.2026 13:17",
       "count": 5
-    },
-    {
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "league": "İNP",
-      "at": "05.12.2026 13:00",
-      "count": 3
     }
   ],
   "paywall": {
