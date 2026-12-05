@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 10:19",
+  "updatedAt": "05.12.2026 10:34",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 360,
+      "won": 359,
       "lost": 204,
-      "total": 564,
+      "total": 563,
       "rate": 63.8
     },
-    "totalAnalyses": 1106327,
+    "totalAnalyses": 1106455,
     "leagues": 284,
     "pro": {
-      "won": 1585,
-      "lost": 620,
-      "total": 2205,
+      "won": 1580,
+      "lost": 618,
+      "total": 2198,
       "rate": 71.9
     },
     "insights": {
-      "won": 2632,
-      "lost": 1144,
-      "total": 3776,
+      "won": 2621,
+      "lost": 1141,
+      "total": 3762,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2914,
-    "analyses30d": 18770
+    "analyses24h": 2903,
+    "analyses30d": 18762
   },
   "recentWins": [
     {
@@ -360,18 +360,6 @@
       "picks": 4
     },
     {
-      "home": "Barcelona U19",
-      "away": "Damm U18",
-      "league": "ISPU18",
-      "date": "05.12.2026 11:00",
-      "matchCode": "4553583",
-      "odds": 1.61,
-      "patternScore": 67.39,
-      "patternText": "241.845/358.885",
-      "aiScore": 53,
-      "picks": 2
-    },
-    {
       "home": "Leeds United",
       "away": "Ipswich Town",
       "league": "İNP",
@@ -394,9 +382,28 @@
       "patternText": "314.621/466.793",
       "aiScore": 52,
       "picks": 4
+    },
+    {
+      "home": "Rouen",
+      "away": "La Roche Sur Yo",
+      "league": "FR3",
+      "date": "05.12.2026 13:45",
+      "matchCode": "4496262",
+      "odds": 1.54,
+      "patternScore": 68.04,
+      "patternText": "295.397/434.174",
+      "aiScore": 53,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Racing Santander",
+      "away": "Deportivo La Coruna",
+      "league": "İS1",
+      "at": "05.12.2026 10:20",
+      "count": 8
+    },
     {
       "home": "Bolton Wanderers",
       "away": "Blackburn",
@@ -459,13 +466,6 @@
       "league": "İS2",
       "at": "05.12.2026 07:22",
       "count": 6
-    },
-    {
-      "home": "Racing Santander",
-      "away": "Deportivo La Coruna",
-      "league": "İS1",
-      "at": "05.12.2026 07:18",
-      "count": 9
     }
   ],
   "paywall": {
