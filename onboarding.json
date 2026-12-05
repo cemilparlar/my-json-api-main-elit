@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 19:35",
+  "updatedAt": "05.12.2026 19:53",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 699,
-      "lost": 338,
-      "total": 1037,
-      "rate": 67.4
+      "won": 713,
+      "lost": 332,
+      "total": 1045,
+      "rate": 68.2
     },
-    "totalAnalyses": 1109713,
+    "totalAnalyses": 1109749,
     "leagues": 284,
     "pro": {
-      "won": 1471,
-      "lost": 575,
-      "total": 2046,
-      "rate": 71.9
+      "won": 1484,
+      "lost": 578,
+      "total": 2062,
+      "rate": 72.0
     },
     "insights": {
-      "won": 2358,
-      "lost": 1020,
-      "total": 3378,
-      "rate": 69.8
+      "won": 2377,
+      "lost": 1024,
+      "total": 3401,
+      "rate": 69.9
     },
     "coupons": {
       "won": 2,
@@ -47,10 +47,24 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2638,
-    "analyses30d": 18787
+    "analyses24h": 2617,
+    "analyses30d": 18808
   },
   "recentWins": [
+    {
+      "home": "Villarreal CF",
+      "away": "Real Sociedad",
+      "league": "İS1",
+      "date": "05.12.2026 17:30",
+      "prediction": "1st Half Result X",
+      "odds": 2.38,
+      "probability": 80.0,
+      "patternScore": 66.59,
+      "aiScore": 50,
+      "firstHalf": "0 - 0",
+      "finalScore": "3 - 1",
+      "pro": false
+    },
     {
       "home": "Verl 1924",
       "away": "FC Ingolstadt",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 0",
-      "pro": true
-    },
-    {
-      "home": "Bhayangkara Presisi Indonesia FC",
-      "away": "Persija Jakarta",
-      "league": "ENDL1",
-      "date": "04.12.2026 12:00",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.83,
-      "probability": 70.59,
-      "patternScore": 68.26,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 0",
       "pro": true
     }
   ],
@@ -243,6 +243,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Villarreal CF",
+      "away": "Real Sociedad",
+      "prediction": "1st Half Result X",
+      "odds": 2.38,
+      "at": "05.12.2026 17:30"
+    },
+    {
+      "type": "won",
       "home": "Verl 1924",
       "away": "FC Ingolstadt",
       "prediction": "1st Half Result X",
@@ -266,14 +274,6 @@
       "at": "05.12.2026 14:00"
     },
     {
-      "type": "won",
-      "home": "FK Crvena zvezda",
-      "away": "FK Zeleznicar Pancevo",
-      "prediction": "Over 2.5 Goals",
-      "odds": 1.9,
-      "at": "05.12.2026 15:00"
-    },
-    {
       "type": "coupon",
       "size": 3,
       "odds": 1.54,
@@ -287,39 +287,39 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:38",
-      "home": "Charlton Athletic",
-      "away": "Birmingham City"
+      "at": "05.12.2026 14:28",
+      "home": "Wolverhampton Wanderers",
+      "away": "Southam"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:38",
-      "home": "Alloa Athletic",
-      "away": "Cove Rangers"
+      "at": "05.12.2026 14:29",
+      "home": "Portsmouth",
+      "away": "West Bromwich Albion"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:39",
-      "home": "Morton FC",
-      "away": "Inverness CT"
+      "at": "05.12.2026 13:54",
+      "home": "Spennymoor",
+      "away": "Telford"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:39",
-      "home": "Csikszereda",
-      "away": "FC Arges Pitesti"
+      "at": "05.12.2026 13:55",
+      "home": "Hereford Fc",
+      "away": "Hebburn Town"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:43",
-      "home": "Port Vale",
-      "away": "Leyton Orient"
+      "at": "05.12.2026 13:57",
+      "home": "Manchester United",
+      "away": "Coventry City"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 13:46",
-      "home": "Dagenham & Red",
-      "away": "Folkestone Invi"
+      "at": "05.12.2026 13:58",
+      "home": "Aston Villa",
+      "away": "Crystal Palace"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4583875",
     "odds": 1.53,
     "patternScore": 68.28,
-    "patternText": "231.596/339.185",
+    "patternText": "231.614/339.205",
     "aiScore": 53,
     "picks": 1
   },
@@ -343,7 +343,7 @@
       "matchCode": "4583875",
       "odds": 1.53,
       "patternScore": 68.28,
-      "patternText": "231.596/339.185",
+      "patternText": "231.614/339.205",
       "aiScore": 53,
       "picks": 1
     },
@@ -354,8 +354,8 @@
       "date": "05.12.2026 21:00",
       "matchCode": "4436030",
       "odds": 1.3,
-      "patternScore": 68.18,
-      "patternText": "256.891/376.758",
+      "patternScore": 68.19,
+      "patternText": "256.915/376.784",
       "aiScore": 56,
       "picks": 2
     },
@@ -367,7 +367,7 @@
       "matchCode": "4436032",
       "odds": 1.2,
       "patternScore": 69.6,
-      "patternText": "174.414/250.590",
+      "patternText": "174.436/250.616",
       "aiScore": 91,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4436034",
       "odds": 1.2,
       "patternScore": 70.26,
-      "patternText": "176.314/250.952",
+      "patternText": "176.360/251.006",
       "aiScore": 83,
       "picks": 2
     },
@@ -391,7 +391,7 @@
       "matchCode": "4584215",
       "odds": 1.17,
       "patternScore": 70.05,
-      "patternText": "320.725/457.867",
+      "patternText": "320.757/457.913",
       "aiScore": 81,
       "picks": 2
     }
