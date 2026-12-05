@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 08:17",
+  "updatedAt": "05.12.2026 08:35",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 364,
-      "lost": 208,
-      "total": 572,
-      "rate": 63.6
+      "won": 362,
+      "lost": 206,
+      "total": 568,
+      "rate": 63.7
     },
-    "totalAnalyses": 1105641,
+    "totalAnalyses": 1105704,
     "leagues": 284,
     "pro": {
-      "won": 1602,
-      "lost": 625,
-      "total": 2227,
+      "won": 1597,
+      "lost": 624,
+      "total": 2221,
       "rate": 71.9
     },
     "insights": {
-      "won": 2669,
-      "lost": 1153,
-      "total": 3822,
+      "won": 2661,
+      "lost": 1151,
+      "total": 3812,
       "rate": 69.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2910,
-    "analyses30d": 18764
+    "analyses24h": 2908,
+    "analyses30d": 18762
   },
   "recentWins": [
     {
@@ -317,9 +317,9 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 07:18",
-      "home": "Racing Santander",
-      "away": "Deportivo La Coruna"
+      "at": "05.12.2026 08:23",
+      "home": "Wurzburger Kic",
+      "away": "Viktoria Koln"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4435488",
     "odds": 1.69,
     "patternScore": 69.04,
-    "patternText": "201.159/291.349",
+    "patternText": "201.185/291.385",
     "aiScore": 53,
     "picks": 2
   },
@@ -343,7 +343,7 @@
       "matchCode": "4435488",
       "odds": 1.69,
       "patternScore": 69.04,
-      "patternText": "201.159/291.349",
+      "patternText": "201.185/291.385",
       "aiScore": 53,
       "picks": 2
     },
@@ -355,7 +355,7 @@
       "matchCode": "4584066",
       "odds": 1.56,
       "patternScore": 68.26,
-      "patternText": "311.366/456.132",
+      "patternText": "311.396/456.176",
       "aiScore": 53,
       "picks": 1
     },
@@ -367,36 +367,50 @@
       "matchCode": "4496262",
       "odds": 1.54,
       "patternScore": 68.04,
-      "patternText": "295.345/434.104",
+      "patternText": "295.383/434.156",
       "aiScore": 53,
       "picks": 5
     },
     {
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "league": "İNP",
-      "date": "05.12.2026 12:30",
-      "matchCode": "4481144",
-      "odds": 1.5,
-      "patternScore": 68.17,
-      "patternText": "318.807/467.646",
-      "aiScore": 54,
-      "picks": 2
+      "home": "FC Augsburg",
+      "away": "FC Koln",
+      "league": "AL1",
+      "date": "05.12.2026 14:30",
+      "matchCode": "4495535",
+      "odds": 1.52,
+      "patternScore": 68.5,
+      "patternText": "251.143/366.644",
+      "aiScore": 53,
+      "picks": 8
     },
     {
-      "home": "Ramnicu Valcea",
-      "away": "Viitorul Selimb",
-      "league": "ROM2",
-      "date": "05.12.2026 09:00",
-      "matchCode": "4513362",
-      "odds": 1.45,
-      "patternScore": 68.17,
-      "patternText": "267.405/392.288",
-      "aiScore": 53,
-      "picks": 3
+      "home": "Zenit St. Petersburg",
+      "away": "Baltika Kaliningrad",
+      "league": "RUS",
+      "date": "05.12.2026 14:30",
+      "matchCode": "4485942",
+      "odds": 1.52,
+      "patternScore": 67.11,
+      "patternText": "244.233/363.938",
+      "aiScore": 54,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Amed SK",
+      "away": "Alanyaspor",
+      "league": "TSL",
+      "at": "05.12.2026 08:23",
+      "count": 4
+    },
+    {
+      "home": "Manisa FK",
+      "away": "Bandirmaspor",
+      "league": "T1L",
+      "at": "05.12.2026 08:22",
+      "count": 4
+    },
     {
       "home": "Chelsea",
       "away": "Liverpool",
@@ -452,20 +466,6 @@
       "league": "AL2",
       "at": "05.12.2026 06:26",
       "count": 6
-    },
-    {
-      "home": "Nuremberg",
-      "away": "Bochum",
-      "league": "AL2",
-      "at": "05.12.2026 06:19",
-      "count": 4
-    },
-    {
-      "home": "Konyaspor",
-      "away": "Gaziantep FK",
-      "league": "TSL",
-      "at": "05.12.2026 04:42",
-      "count": 8
     }
   ],
   "paywall": {
