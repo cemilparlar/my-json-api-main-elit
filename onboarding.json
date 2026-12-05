@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 13:26",
+  "updatedAt": "05.12.2026 13:39",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 359,
-      "lost": 216,
-      "total": 575,
-      "rate": 62.4
+      "won": 358,
+      "lost": 212,
+      "total": 570,
+      "rate": 62.8
     },
-    "totalAnalyses": 1107330,
+    "totalAnalyses": 1107425,
     "leagues": 284,
     "pro": {
-      "won": 1506,
-      "lost": 592,
-      "total": 2098,
+      "won": 1492,
+      "lost": 586,
+      "total": 2078,
       "rate": 71.8
     },
     "insights": {
-      "won": 2502,
-      "lost": 1077,
-      "total": 3579,
+      "won": 2482,
+      "lost": 1067,
+      "total": 3549,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2853,
-    "analyses30d": 18777
+    "analyses24h": 2842,
+    "analyses30d": 18771
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 1.74,
       "probability": 88.89,
       "patternScore": 67.92,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": true
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "AC Monza",
-    "away": "Como 1907",
-    "league": "İTA",
-    "date": "05.12.2026 14:00",
-    "matchCode": "4475179",
-    "odds": 1.91,
-    "patternScore": 66.89,
-    "patternText": "245.432/366.914",
+    "home": "FK Crvena zvezda",
+    "away": "FK Zeleznicar Pancevo",
+    "league": "SIRP",
+    "date": "05.12.2026 15:00",
+    "matchCode": "4478117",
+    "odds": 1.9,
+    "patternScore": 68.04,
+    "patternText": "328.960/483.455",
     "aiScore": 51,
-    "picks": 3
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "AC Monza",
-      "away": "Como 1907",
-      "league": "İTA",
-      "date": "05.12.2026 14:00",
-      "matchCode": "4475179",
-      "odds": 1.91,
-      "patternScore": 66.89,
-      "patternText": "245.432/366.914",
-      "aiScore": 51,
-      "picks": 3
-    },
     {
       "home": "FK Crvena zvezda",
       "away": "FK Zeleznicar Pancevo",
@@ -355,7 +343,7 @@
       "matchCode": "4478117",
       "odds": 1.9,
       "patternScore": 68.04,
-      "patternText": "328.948/483.431",
+      "patternText": "328.960/483.455",
       "aiScore": 51,
       "picks": 1
     },
@@ -367,21 +355,9 @@
       "matchCode": "4582761",
       "odds": 1.72,
       "patternScore": 67.71,
-      "patternText": "313.272/462.694",
+      "patternText": "313.284/462.718",
       "aiScore": 52,
       "picks": 1
-    },
-    {
-      "home": "Modena FC",
-      "away": "SS Arezzo",
-      "league": "İTB",
-      "date": "05.12.2026 14:00",
-      "matchCode": "4534823",
-      "odds": 1.71,
-      "patternScore": 67.22,
-      "patternText": "240.558/357.866",
-      "aiScore": 51,
-      "picks": 4
     },
     {
       "home": "Willem",
@@ -391,12 +367,57 @@
       "matchCode": "4481617",
       "odds": 1.68,
       "patternScore": 67.28,
-      "patternText": "335.648/498.863",
+      "patternText": "335.660/498.899",
       "aiScore": 52,
+      "picks": 4
+    },
+    {
+      "home": "CD Santa Clara",
+      "away": "FC Porto",
+      "league": "POR",
+      "date": "05.12.2026 18:00",
+      "matchCode": "4517070",
+      "odds": 1.59,
+      "patternScore": 68.13,
+      "patternText": "364.966/535.671",
+      "aiScore": 52,
+      "picks": 4
+    },
+    {
+      "home": "LOSC Lille",
+      "away": "AJ Auxerre",
+      "league": "FR1",
+      "date": "05.12.2026 16:15",
+      "matchCode": "4476613",
+      "odds": 1.58,
+      "patternScore": 67.4,
+      "patternText": "314.955/467.299",
+      "aiScore": 51,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Charlton Athletic",
+      "away": "Birmingham City",
+      "league": "İNCL",
+      "at": "05.12.2026 13:38",
+      "count": 6
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "FSV Mainz 05",
+      "league": "AL1",
+      "at": "05.12.2026 13:34",
+      "count": 3
+    },
+    {
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "at": "05.12.2026 13:33",
+      "count": 4
+    },
     {
       "home": "AFC Bournemouth",
       "away": "Hull City",
@@ -433,32 +454,11 @@
       "count": 5
     },
     {
-      "home": "RB Leipzig",
-      "away": "FSV Mainz 05",
-      "league": "AL1",
-      "at": "05.12.2026 12:53",
-      "count": 5
-    },
-    {
       "home": "AC Monza",
       "away": "Como 1907",
       "league": "İTA",
       "at": "05.12.2026 12:50",
       "count": 3
-    },
-    {
-      "home": "Charlton Athletic",
-      "away": "Birmingham City",
-      "league": "İNCL",
-      "at": "05.12.2026 12:31",
-      "count": 6
-    },
-    {
-      "home": "Bayer Leverkusen",
-      "away": "Borussia Monchengladbach",
-      "league": "AL1",
-      "at": "05.12.2026 12:18",
-      "count": 2
     },
     {
       "home": "Mantova 1911",
