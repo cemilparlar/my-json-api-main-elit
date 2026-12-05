@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 02:28",
+  "updatedAt": "05.12.2026 02:42",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 291,
-      "lost": 161,
-      "total": 452,
-      "rate": 64.4
+      "won": 294,
+      "lost": 165,
+      "total": 459,
+      "rate": 64.1
     },
-    "totalAnalyses": 1105059,
+    "totalAnalyses": 1105081,
     "leagues": 284,
     "pro": {
       "won": 1590,
@@ -37,8 +37,8 @@
     },
     "insights": {
       "won": 2656,
-      "lost": 1132,
-      "total": 3788,
+      "lost": 1133,
+      "total": 3789,
       "rate": 70.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2804,
-    "analyses30d": 18653
+    "analyses24h": 2806,
+    "analyses30d": 18655
   },
   "recentWins": [
     {
@@ -80,20 +80,6 @@
       "pro": false
     },
     {
-      "home": "Red Bull Bragantino",
-      "away": "Fluminense FC",
-      "league": "BR1",
-      "date": "03.12.2026 00:30",
-      "prediction": "Total Goals 2-3",
-      "odds": 1.91,
-      "probability": 72.72727272727273,
-      "patternScore": 67.62,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 1",
-      "pro": false
-    },
-    {
       "home": "Ankaragucu",
       "away": "Genclerbirligi",
       "league": "TÜK",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
+      "pro": true
+    },
+    {
+      "home": "Bezana",
+      "away": "Solares",
+      "league": "İSTL",
+      "date": "04.12.2026 19:00",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.74,
+      "probability": 88.89,
+      "patternScore": 67.92,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 1",
       "pro": true
     }
   ],
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
-      "home": "Red Bull Bragantino",
-      "away": "Fluminense FC",
-      "prediction": "Total Goals 2-3",
-      "odds": 1.91,
-      "at": "03.12.2026 00:30"
-    },
-    {
-      "type": "won",
       "home": "Ankaragucu",
       "away": "Genclerbirligi",
       "prediction": "Both Teams to Score - Yes",
       "odds": 1.84,
       "at": "03.12.2026 15:00"
+    },
+    {
+      "type": "won",
+      "home": "Bhayangkara Presisi Indonesia FC",
+      "away": "Persija Jakarta",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.83,
+      "at": "04.12.2026 12:00"
     },
     {
       "type": "coupon",
@@ -293,7 +293,7 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 02:12",
+      "at": "05.12.2026 02:34",
       "home": "JEF United Chiba",
       "away": "Kashima Antlers"
     },
