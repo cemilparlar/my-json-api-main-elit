@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 03:27",
+  "updatedAt": "05.12.2026 03:39",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 309,
+      "won": 314,
       "lost": 168,
-      "total": 477,
-      "rate": 64.8
+      "total": 482,
+      "rate": 65.1
     },
-    "totalAnalyses": 1105103,
+    "totalAnalyses": 1105117,
     "leagues": 284,
     "pro": {
-      "won": 1593,
+      "won": 1595,
       "lost": 617,
-      "total": 2210,
+      "total": 2212,
       "rate": 72.1
     },
     "insights": {
-      "won": 2664,
+      "won": 2668,
       "lost": 1132,
-      "total": 3796,
+      "total": 3800,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2815,
-    "analyses30d": 18670
+    "analyses24h": 2808,
+    "analyses30d": 18663
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.74,
       "probability": 88.89,
       "patternScore": 67.92,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": true
@@ -293,59 +293,83 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 02:53",
+      "at": "05.12.2026 03:29",
       "home": "JEF United Chiba",
       "away": "Kashima Antlers"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 01:33",
+      "at": "05.12.2026 03:34",
       "home": "SC Sagamihara",
       "away": "Thespa Kusatsu Gunma"
     },
     {
       "type": "updated",
-      "at": "04.12.2026 23:16",
+      "at": "05.12.2026 03:32",
       "home": "Tokyo Verdy",
       "away": "Kyoto Sanga FC"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 03:33",
+      "home": "Urawa Red Diamonds",
+      "away": "Nagoya Grampus"
     },
     {
       "type": "updated",
       "at": "05.12.2026 03:16",
       "home": "FC Anyang",
       "away": "Gwangju FC"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 01:34",
-      "home": "Matsumoto Yama",
-      "away": "Kochi United"
     }
   ],
   "today": {
-    "home": "JEF United Chiba",
-    "away": "Kashima Antlers",
-    "league": "JAP",
-    "date": "05.12.2026 04:00",
-    "matchCode": "4487296",
-    "odds": 3.27,
-    "patternScore": 67.46,
-    "patternText": "278.545/412.934",
-    "aiScore": 50,
-    "picks": 7
+    "home": "Ramnicu Valcea",
+    "away": "Viitorul Selimb",
+    "league": "ROM2",
+    "date": "05.12.2026 09:00",
+    "matchCode": "4513362",
+    "odds": 1.45,
+    "patternScore": 68.17,
+    "patternText": "267.205/391.962",
+    "aiScore": 52,
+    "picks": 3
   },
   "todayList": [
     {
-      "home": "JEF United Chiba",
-      "away": "Kashima Antlers",
-      "league": "JAP",
-      "date": "05.12.2026 04:00",
-      "matchCode": "4487296",
-      "odds": 3.27,
-      "patternScore": 67.46,
-      "patternText": "278.545/412.934",
-      "aiScore": 50,
-      "picks": 7
+      "home": "Ramnicu Valcea",
+      "away": "Viitorul Selimb",
+      "league": "ROM2",
+      "date": "05.12.2026 09:00",
+      "matchCode": "4513362",
+      "odds": 1.45,
+      "patternScore": 68.17,
+      "patternText": "267.205/391.962",
+      "aiScore": 52,
+      "picks": 3
+    },
+    {
+      "home": "FK Sabah",
+      "away": "Melaka United FC",
+      "league": "MALES",
+      "date": "05.12.2026 09:00",
+      "matchCode": "4537661",
+      "odds": 1.35,
+      "patternScore": 68.61,
+      "patternText": "293.913/428.368",
+      "aiScore": 57,
+      "picks": 2
+    },
+    {
+      "home": "UTA Dumbravita",
+      "away": "Metalul Buzau",
+      "league": "ROM2",
+      "date": "05.12.2026 09:00",
+      "matchCode": "4513363",
+      "odds": 1.32,
+      "patternScore": 67.05,
+      "patternText": "201.953/301.209",
+      "aiScore": 58,
+      "picks": 1
     },
     {
       "home": "Aguilas",
@@ -370,30 +394,6 @@
       "patternText": "181.316/265.226",
       "aiScore": 62,
       "picks": 2
-    },
-    {
-      "home": "SC Sagamihara",
-      "away": "Thespa Kusatsu Gunma",
-      "league": "JAP3",
-      "date": "05.12.2026 05:00",
-      "matchCode": "4488087",
-      "odds": 1.27,
-      "patternScore": 68.88,
-      "patternText": "184.017/267.144",
-      "aiScore": 67,
-      "picks": 1
-    },
-    {
-      "home": "Gimcheon Sangmu",
-      "away": "Pohang Steelers",
-      "league": "GKOR",
-      "date": "05.12.2026 05:00",
-      "matchCode": "4580577",
-      "odds": 1.26,
-      "patternScore": 68.74,
-      "patternText": "294.488/428.432",
-      "aiScore": 61,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
