@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 08:52",
+  "updatedAt": "05.12.2026 09:01",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 568,
       "rate": 63.7
     },
-    "totalAnalyses": 1106142,
+    "totalAnalyses": 1106167,
     "leagues": 284,
     "pro": {
-      "won": 1595,
-      "lost": 622,
-      "total": 2217,
+      "won": 1588,
+      "lost": 620,
+      "total": 2208,
       "rate": 71.9
     },
     "insights": {
-      "won": 2656,
-      "lost": 1149,
-      "total": 3805,
+      "won": 2645,
+      "lost": 1145,
+      "total": 3790,
       "rate": 69.8
     },
     "coupons": {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "FC Dinamo Tbilisi",
-    "away": "FC Samgurali",
-    "league": "GUR",
-    "date": "05.12.2026 10:30",
-    "matchCode": "4435488",
-    "odds": 1.69,
-    "patternScore": 69.04,
-    "patternText": "201.185/291.385",
-    "aiScore": 53,
-    "picks": 2
+    "home": "FK Crvena zvezda",
+    "away": "FK Zeleznicar Pancevo",
+    "league": "SIRP",
+    "date": "05.12.2026 15:00",
+    "matchCode": "4478117",
+    "odds": 1.9,
+    "patternScore": 68.05,
+    "patternText": "328.628/482.911",
+    "aiScore": 51,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "FK Crvena zvezda",
+      "away": "FK Zeleznicar Pancevo",
+      "league": "SIRP",
+      "date": "05.12.2026 15:00",
+      "matchCode": "4478117",
+      "odds": 1.9,
+      "patternScore": 68.05,
+      "patternText": "328.628/482.911",
+      "aiScore": 51,
+      "picks": 1
+    },
     {
       "home": "FC Dinamo Tbilisi",
       "away": "FC Samgurali",
@@ -346,6 +358,18 @@
       "patternText": "201.185/291.385",
       "aiScore": 53,
       "picks": 2
+    },
+    {
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "league": "İNP",
+      "date": "05.12.2026 15:00",
+      "matchCode": "4481146",
+      "odds": 1.59,
+      "patternScore": 68.0,
+      "patternText": "362.650/533.273",
+      "aiScore": 53,
+      "picks": 1
     },
     {
       "home": "RC Kouba",
@@ -370,30 +394,6 @@
       "patternText": "295.383/434.156",
       "aiScore": 53,
       "picks": 5
-    },
-    {
-      "home": "FC Augsburg",
-      "away": "FC Koln",
-      "league": "AL1",
-      "date": "05.12.2026 14:30",
-      "matchCode": "4495535",
-      "odds": 1.52,
-      "patternScore": 68.5,
-      "patternText": "251.143/366.644",
-      "aiScore": 53,
-      "picks": 8
-    },
-    {
-      "home": "Zenit St. Petersburg",
-      "away": "Baltika Kaliningrad",
-      "league": "RUS",
-      "date": "05.12.2026 14:30",
-      "matchCode": "4485942",
-      "odds": 1.52,
-      "patternScore": 67.11,
-      "patternText": "244.233/363.938",
-      "aiScore": 54,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
