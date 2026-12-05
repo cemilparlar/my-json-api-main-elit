@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 07:00",
+  "updatedAt": "05.12.2026 07:16",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 333,
-      "lost": 195,
-      "total": 528,
-      "rate": 63.1
+      "won": 354,
+      "lost": 203,
+      "total": 557,
+      "rate": 63.6
     },
-    "totalAnalyses": 1105425,
+    "totalAnalyses": 1105463,
     "leagues": 284,
     "pro": {
-      "won": 1597,
-      "lost": 623,
-      "total": 2220,
-      "rate": 71.9
+      "won": 1606,
+      "lost": 624,
+      "total": 2230,
+      "rate": 72.0
     },
     "insights": {
-      "won": 2657,
-      "lost": 1147,
-      "total": 3804,
-      "rate": 69.8
+      "won": 2673,
+      "lost": 1152,
+      "total": 3825,
+      "rate": 69.9
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2873,
-    "analyses30d": 18727
+    "analyses24h": 2890,
+    "analyses30d": 18744
   },
   "recentWins": [
     {
@@ -323,29 +323,41 @@
     }
   ],
   "today": {
-    "home": "FC Dinamo Tbilisi",
-    "away": "FC Samgurali",
-    "league": "GUR",
-    "date": "05.12.2026 10:30",
-    "matchCode": "4435488",
-    "odds": 1.64,
-    "patternScore": 67.5,
-    "patternText": "291.488/431.809",
+    "home": "Western Sydney Wanderers",
+    "away": "Perth Glory",
+    "league": "AVUS",
+    "date": "05.12.2026 08:40",
+    "matchCode": "4546766",
+    "odds": 1.84,
+    "patternScore": 66.83,
+    "patternText": "194.690/291.302",
     "aiScore": 51,
-    "picks": 3
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Western Sydney Wanderers",
+      "away": "Perth Glory",
+      "league": "AVUS",
+      "date": "05.12.2026 08:40",
+      "matchCode": "4546766",
+      "odds": 1.84,
+      "patternScore": 66.83,
+      "patternText": "194.690/291.302",
+      "aiScore": 51,
+      "picks": 4
+    },
     {
       "home": "FC Dinamo Tbilisi",
       "away": "FC Samgurali",
       "league": "GUR",
       "date": "05.12.2026 10:30",
       "matchCode": "4435488",
-      "odds": 1.64,
-      "patternScore": 67.5,
-      "patternText": "291.488/431.809",
-      "aiScore": 51,
-      "picks": 3
+      "odds": 1.69,
+      "patternScore": 69.04,
+      "patternText": "201.077/291.237",
+      "aiScore": 53,
+      "picks": 2
     },
     {
       "home": "Ramnicu Valcea",
@@ -355,9 +367,21 @@
       "matchCode": "4513362",
       "odds": 1.45,
       "patternScore": 68.17,
-      "patternText": "267.253/392.036",
+      "patternText": "267.293/392.124",
       "aiScore": 53,
       "picks": 3
+    },
+    {
+      "home": "JSM Tiaret",
+      "away": "US El Bayadh",
+      "league": "CZYR2",
+      "date": "05.12.2026 13:00",
+      "matchCode": "4584064",
+      "odds": 1.42,
+      "patternScore": 67.24,
+      "patternText": "337.201/501.467",
+      "aiScore": 54,
+      "picks": 1
     },
     {
       "home": "Alcorcon U19",
@@ -366,33 +390,9 @@
       "date": "05.12.2026 11:00",
       "matchCode": "4554127",
       "odds": 1.39,
-      "patternScore": 68.44,
-      "patternText": "299.474/437.586",
+      "patternScore": 68.43,
+      "patternText": "299.514/437.674",
       "aiScore": 57,
-      "picks": 1
-    },
-    {
-      "home": "Arucas U18",
-      "away": "San Jose U18",
-      "league": "ISPU18",
-      "date": "05.12.2026 11:00",
-      "matchCode": "4554371",
-      "odds": 1.39,
-      "patternScore": 68.8,
-      "patternText": "210.952/306.602",
-      "aiScore": 58,
-      "picks": 1
-    },
-    {
-      "home": "FC Torpedo Kutaisi",
-      "away": "FC Dinamo Batumi",
-      "league": "GUR",
-      "date": "05.12.2026 10:30",
-      "matchCode": "4435490",
-      "odds": 1.36,
-      "patternScore": 67.06,
-      "patternText": "125.858/187.680",
-      "aiScore": 56,
       "picks": 1
     }
   ],
