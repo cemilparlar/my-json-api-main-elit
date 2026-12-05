@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 14:23",
+  "updatedAt": "05.12.2026 14:51",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 373,
-      "lost": 218,
-      "total": 591,
-      "rate": 63.1
+      "won": 407,
+      "lost": 227,
+      "total": 634,
+      "rate": 64.2
     },
-    "totalAnalyses": 1107761,
+    "totalAnalyses": 1107835,
     "leagues": 284,
     "pro": {
-      "won": 1479,
-      "lost": 584,
-      "total": 2063,
+      "won": 1476,
+      "lost": 582,
+      "total": 2058,
       "rate": 71.7
     },
     "insights": {
-      "won": 2444,
-      "lost": 1057,
-      "total": 3501,
-      "rate": 69.8
+      "won": 2438,
+      "lost": 1050,
+      "total": 3488,
+      "rate": 69.9
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2811,
-    "analyses30d": 18767
+    "analyses24h": 2807,
+    "analyses30d": 18766
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "FK Crvena zvezda",
-    "away": "FK Zeleznicar Pancevo",
-    "league": "SIRP",
-    "date": "05.12.2026 15:00",
-    "matchCode": "4478117",
-    "odds": 1.9,
-    "patternScore": 68.05,
-    "patternText": "329.100/483.639",
-    "aiScore": 51,
+    "home": "South Africa (",
+    "away": "Uzbekistan Women",
+    "league": "DKKE",
+    "date": "05.12.2026 17:00",
+    "matchCode": "4582761",
+    "odds": 1.72,
+    "patternScore": 67.71,
+    "patternText": "313.460/462.952",
+    "aiScore": 52,
     "picks": 1
   },
   "todayList": [
-    {
-      "home": "FK Crvena zvezda",
-      "away": "FK Zeleznicar Pancevo",
-      "league": "SIRP",
-      "date": "05.12.2026 15:00",
-      "matchCode": "4478117",
-      "odds": 1.9,
-      "patternScore": 68.05,
-      "patternText": "329.100/483.639",
-      "aiScore": 51,
-      "picks": 1
-    },
     {
       "home": "South Africa (",
       "away": "Uzbekistan Women",
@@ -355,7 +343,7 @@
       "matchCode": "4582761",
       "odds": 1.72,
       "patternScore": 67.71,
-      "patternText": "313.424/462.902",
+      "patternText": "313.460/462.952",
       "aiScore": 52,
       "picks": 1
     },
@@ -367,7 +355,7 @@
       "matchCode": "4481617",
       "odds": 1.68,
       "patternScore": 67.28,
-      "patternText": "335.796/499.079",
+      "patternText": "335.840/499.137",
       "aiScore": 52,
       "picks": 4
     },
@@ -379,7 +367,7 @@
       "matchCode": "4517070",
       "odds": 1.59,
       "patternScore": 68.14,
-      "patternText": "365.142/535.895",
+      "patternText": "365.190/535.957",
       "aiScore": 52,
       "picks": 4
     },
@@ -391,12 +379,59 @@
       "matchCode": "4476613",
       "odds": 1.58,
       "patternScore": 67.4,
-      "patternText": "315.087/467.475",
+      "patternText": "315.127/467.529",
       "aiScore": 51,
       "picks": 4
+    },
+    {
+      "home": "The New Saints",
+      "away": "Penybont FC",
+      "league": "GAL",
+      "date": "05.12.2026 17:15",
+      "matchCode": "4508502",
+      "odds": 1.48,
+      "patternScore": 67.57,
+      "patternText": "312.764/462.863",
+      "aiScore": 54,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Rayo Vallecano",
+      "away": "Levante UD",
+      "league": "İS1",
+      "at": "05.12.2026 14:34",
+      "count": 5
+    },
+    {
+      "home": "CE Sabadell",
+      "away": "Eibar",
+      "league": "İS2",
+      "at": "05.12.2026 14:32",
+      "count": 4
+    },
+    {
+      "home": "Portsmouth",
+      "away": "West Bromwich Albion",
+      "league": "İNCL",
+      "at": "05.12.2026 14:29",
+      "count": 5
+    },
+    {
+      "home": "Wolverhampton Wanderers",
+      "away": "Southam",
+      "league": "İNCL",
+      "at": "05.12.2026 14:28",
+      "count": 4
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "05.12.2026 14:24",
+      "count": 4
+    },
     {
       "home": "Leeds United",
       "away": "Ipswich Town",
@@ -419,20 +454,6 @@
       "count": 2
     },
     {
-      "home": "Portsmouth",
-      "away": "West Bromwich Albion",
-      "league": "İNCL",
-      "at": "05.12.2026 13:47",
-      "count": 8
-    },
-    {
-      "home": "Wolverhampton Wanderers",
-      "away": "Southam",
-      "league": "İNCL",
-      "at": "05.12.2026 13:46",
-      "count": 7
-    },
-    {
       "home": "Norwich City",
       "away": "Wrexham AFC",
       "league": "İNCL",
@@ -445,27 +466,6 @@
       "league": "İNCL",
       "at": "05.12.2026 13:38",
       "count": 6
-    },
-    {
-      "home": "RB Leipzig",
-      "away": "FSV Mainz 05",
-      "league": "AL1",
-      "at": "05.12.2026 13:34",
-      "count": 3
-    },
-    {
-      "home": "Bayer Leverkusen",
-      "away": "Borussia Monchengladbach",
-      "league": "AL1",
-      "at": "05.12.2026 13:33",
-      "count": 4
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "05.12.2026 13:17",
-      "count": 5
     }
   ],
   "paywall": {
