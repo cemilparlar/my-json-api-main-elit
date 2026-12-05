@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 12:44",
+  "updatedAt": "05.12.2026 13:01",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 352,
+      "won": 361,
       "lost": 213,
-      "total": 565,
-      "rate": 62.3
+      "total": 574,
+      "rate": 62.9
     },
-    "totalAnalyses": 1107107,
+    "totalAnalyses": 1107188,
     "leagues": 284,
     "pro": {
-      "won": 1529,
-      "lost": 608,
-      "total": 2137,
-      "rate": 71.5
+      "won": 1505,
+      "lost": 590,
+      "total": 2095,
+      "rate": 71.8
     },
     "insights": {
-      "won": 2529,
-      "lost": 1108,
-      "total": 3637,
-      "rate": 69.5
+      "won": 2501,
+      "lost": 1074,
+      "total": 3575,
+      "rate": 70.0
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2873,
-    "analyses30d": 18786
+    "analyses24h": 2842,
+    "analyses30d": 18761
   },
   "recentWins": [
     {
@@ -384,19 +384,61 @@
       "picks": 4
     },
     {
-      "home": "Milford",
-      "away": "Kaizer Chiefs",
-      "league": "GAFPSL",
-      "date": "05.12.2026 13:30",
-      "matchCode": "4510620",
-      "odds": 1.69,
-      "patternScore": 67.53,
-      "patternText": "314.987/466.433",
-      "aiScore": 51,
-      "picks": 5
+      "home": "Willem",
+      "away": "Feyenoord",
+      "league": "HOL",
+      "date": "05.12.2026 15:30",
+      "matchCode": "4481617",
+      "odds": 1.68,
+      "patternScore": 67.28,
+      "patternText": "335.494/498.647",
+      "aiScore": 52,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "league": "İNP",
+      "at": "05.12.2026 13:00",
+      "count": 3
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "league": "AL1",
+      "at": "05.12.2026 12:54",
+      "count": 5
+    },
+    {
+      "home": "Union Berlin",
+      "away": "Hamburger SV",
+      "league": "AL1",
+      "at": "05.12.2026 12:54",
+      "count": 6
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "FC Koln",
+      "league": "AL1",
+      "at": "05.12.2026 12:53",
+      "count": 5
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "FSV Mainz 05",
+      "league": "AL1",
+      "at": "05.12.2026 12:53",
+      "count": 5
+    },
+    {
+      "home": "AC Monza",
+      "away": "Como 1907",
+      "league": "İTA",
+      "at": "05.12.2026 12:50",
+      "count": 3
+    },
     {
       "home": "Charlton Athletic",
       "away": "Birmingham City",
@@ -405,32 +447,11 @@
       "count": 6
     },
     {
-      "home": "SC Freiburg",
-      "away": "TSG Hoffenheim",
-      "league": "AL1",
-      "at": "05.12.2026 12:18",
-      "count": 5
-    },
-    {
       "home": "Bayer Leverkusen",
       "away": "Borussia Monchengladbach",
       "league": "AL1",
       "at": "05.12.2026 12:18",
       "count": 2
-    },
-    {
-      "home": "FC Augsburg",
-      "away": "FC Koln",
-      "league": "AL1",
-      "at": "05.12.2026 12:17",
-      "count": 10
-    },
-    {
-      "home": "AC Monza",
-      "away": "Como 1907",
-      "league": "İTA",
-      "at": "05.12.2026 12:13",
-      "count": 10
     },
     {
       "home": "Mantova 1911",
@@ -444,27 +465,6 @@
       "away": "Deportivo La Coruna",
       "league": "İS1",
       "at": "05.12.2026 12:06",
-      "count": 8
-    },
-    {
-      "home": "Zenit St. Petersburg",
-      "away": "Baltika Kaliningrad",
-      "league": "RUS",
-      "at": "05.12.2026 11:46",
-      "count": 7
-    },
-    {
-      "home": "Union Berlin",
-      "away": "Hamburger SV",
-      "league": "AL1",
-      "at": "05.12.2026 11:45",
-      "count": 7
-    },
-    {
-      "home": "RB Leipzig",
-      "away": "FSV Mainz 05",
-      "league": "AL1",
-      "at": "05.12.2026 11:42",
       "count": 8
     }
   ],
