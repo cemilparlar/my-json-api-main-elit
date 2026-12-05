@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 13:01",
+  "updatedAt": "05.12.2026 13:26",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 361,
-      "lost": 213,
-      "total": 574,
-      "rate": 62.9
+      "won": 359,
+      "lost": 216,
+      "total": 575,
+      "rate": 62.4
     },
-    "totalAnalyses": 1107188,
+    "totalAnalyses": 1107330,
     "leagues": 284,
     "pro": {
-      "won": 1505,
-      "lost": 590,
-      "total": 2095,
+      "won": 1506,
+      "lost": 592,
+      "total": 2098,
       "rate": 71.8
     },
     "insights": {
-      "won": 2501,
-      "lost": 1074,
-      "total": 3575,
-      "rate": 70.0
+      "won": 2502,
+      "lost": 1077,
+      "total": 3579,
+      "rate": 69.9
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2842,
-    "analyses30d": 18761
+    "analyses24h": 2853,
+    "analyses30d": 18777
   },
   "recentWins": [
     {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "FK Crvena zvezda",
-    "away": "FK Zeleznicar Pancevo",
-    "league": "SIRP",
-    "date": "05.12.2026 15:00",
-    "matchCode": "4478117",
-    "odds": 1.9,
-    "patternScore": 68.04,
-    "patternText": "328.794/483.215",
+    "home": "AC Monza",
+    "away": "Como 1907",
+    "league": "İTA",
+    "date": "05.12.2026 14:00",
+    "matchCode": "4475179",
+    "odds": 1.91,
+    "patternScore": 66.89,
+    "patternText": "245.432/366.914",
     "aiScore": 51,
-    "picks": 1
+    "picks": 3
   },
   "todayList": [
+    {
+      "home": "AC Monza",
+      "away": "Como 1907",
+      "league": "İTA",
+      "date": "05.12.2026 14:00",
+      "matchCode": "4475179",
+      "odds": 1.91,
+      "patternScore": 66.89,
+      "patternText": "245.432/366.914",
+      "aiScore": 51,
+      "picks": 3
+    },
     {
       "home": "FK Crvena zvezda",
       "away": "FK Zeleznicar Pancevo",
@@ -343,21 +355,9 @@
       "matchCode": "4478117",
       "odds": 1.9,
       "patternScore": 68.04,
-      "patternText": "328.794/483.215",
+      "patternText": "328.948/483.431",
       "aiScore": 51,
       "picks": 1
-    },
-    {
-      "home": "AC Monza",
-      "away": "Como 1907",
-      "league": "İTA",
-      "date": "05.12.2026 14:00",
-      "matchCode": "4475179",
-      "odds": 1.88,
-      "patternScore": 67.27,
-      "patternText": "239.610/356.170",
-      "aiScore": 51,
-      "picks": 6
     },
     {
       "home": "South Africa (",
@@ -366,8 +366,8 @@
       "date": "05.12.2026 17:00",
       "matchCode": "4582761",
       "odds": 1.72,
-      "patternScore": 67.7,
-      "patternText": "313.118/462.478",
+      "patternScore": 67.71,
+      "patternText": "313.272/462.694",
       "aiScore": 52,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4534823",
       "odds": 1.71,
       "patternScore": 67.22,
-      "patternText": "240.488/357.770",
+      "patternText": "240.558/357.866",
       "aiScore": 51,
       "picks": 4
     },
@@ -391,12 +391,19 @@
       "matchCode": "4481617",
       "odds": 1.68,
       "patternScore": 67.28,
-      "patternText": "335.494/498.647",
+      "patternText": "335.648/498.863",
       "aiScore": 52,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AFC Bournemouth",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "05.12.2026 13:17",
+      "count": 5
+    },
     {
       "home": "Leeds United",
       "away": "Ipswich Town",
@@ -459,13 +466,6 @@
       "league": "İTB",
       "at": "05.12.2026 12:13",
       "count": 7
-    },
-    {
-      "home": "Racing Santander",
-      "away": "Deportivo La Coruna",
-      "league": "İS1",
-      "at": "05.12.2026 12:06",
-      "count": 8
     }
   ],
   "paywall": {
