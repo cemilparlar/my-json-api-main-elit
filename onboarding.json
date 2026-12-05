@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 17:08",
+  "updatedAt": "05.12.2026 17:21",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 663,
-      "lost": 319,
-      "total": 982,
-      "rate": 67.5
+      "won": 711,
+      "lost": 351,
+      "total": 1062,
+      "rate": 66.9
     },
-    "totalAnalyses": 1108867,
+    "totalAnalyses": 1108915,
     "leagues": 284,
     "pro": {
-      "won": 1446,
-      "lost": 548,
-      "total": 1994,
+      "won": 1471,
+      "lost": 557,
+      "total": 2028,
       "rate": 72.5
     },
     "insights": {
-      "won": 2332,
-      "lost": 987,
-      "total": 3319,
-      "rate": 70.3
+      "won": 2366,
+      "lost": 1008,
+      "total": 3374,
+      "rate": 70.1
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2811,
-    "analyses30d": 18831
+    "analyses24h": 2809,
+    "analyses30d": 18829
   },
   "recentWins": [
     {
@@ -94,6 +94,20 @@
       "pro": true
     },
     {
+      "home": "FK Crvena zvezda",
+      "away": "FK Zeleznicar Pancevo",
+      "league": "SIRP",
+      "date": "05.12.2026 15:00",
+      "prediction": "Over 2.5 Goals",
+      "odds": 1.9,
+      "probability": 72.22,
+      "patternScore": 68.06,
+      "aiScore": 51,
+      "firstHalf": "2 - 0",
+      "finalScore": "3 - 0",
+      "pro": true
+    },
+    {
       "home": "Bhayangkara Presisi Indonesia FC",
       "away": "Persija Jakarta",
       "league": "ENDL1",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": true
-    },
-    {
-      "home": "Nesebar",
-      "away": "FC Montana",
-      "league": "BULB",
-      "date": "05.12.2026 12:00",
-      "prediction": "Over 2.5 Goals",
-      "odds": 1.79,
-      "probability": 76.92,
-      "patternScore": 68.17,
-      "aiScore": 51,
-      "firstHalf": "1 - 1",
-      "finalScore": "1 - 2",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -267,23 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Bhayangkara Presisi Indonesia FC",
-      "away": "Persija Jakarta",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.83,
-      "at": "04.12.2026 12:00"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 11:20",
-      "home": "Nuremberg",
-      "away": "Bochum"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 11:19",
-      "home": "Karlsruher SC",
-      "away": "Holstein Kiel"
+      "home": "FK Crvena zvezda",
+      "away": "FK Zeleznicar Pancevo",
+      "prediction": "Over 2.5 Goals",
+      "odds": 1.9,
+      "at": "05.12.2026 15:00"
     },
     {
       "type": "updated",
@@ -320,6 +308,18 @@
       "at": "05.12.2026 11:36",
       "home": "Manisa FK",
       "away": "Bandirmaspor"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 11:34",
+      "home": "Real Sociedad",
+      "away": "CD Leganes"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 12:11",
+      "home": "Sassari Torres",
+      "away": "AS Gubbio"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4517070",
     "odds": 1.59,
     "patternScore": 68.15,
-    "patternText": "366.574/537.891",
+    "patternText": "367.222/538.805",
     "aiScore": 52,
     "picks": 4
   },
@@ -343,21 +343,9 @@
       "matchCode": "4517070",
       "odds": 1.59,
       "patternScore": 68.15,
-      "patternText": "366.574/537.891",
+      "patternText": "367.222/538.805",
       "aiScore": 52,
       "picks": 4
-    },
-    {
-      "home": "Sant Andreu",
-      "away": "Algeciras CF",
-      "league": "İS3",
-      "date": "05.12.2026 17:45",
-      "matchCode": "4493668",
-      "odds": 1.46,
-      "patternScore": 68.2,
-      "patternText": "301.830/442.570",
-      "aiScore": 54,
-      "picks": 2
     },
     {
       "home": "Fortuna Sittar",
@@ -366,9 +354,9 @@
       "date": "05.12.2026 20:00",
       "matchCode": "4481612",
       "odds": 1.4,
-      "patternScore": 67.76,
-      "patternText": "285.499/421.329",
-      "aiScore": 54,
+      "patternScore": 67.77,
+      "patternText": "286.127/422.223",
+      "aiScore": 55,
       "picks": 5
     },
     {
@@ -379,7 +367,7 @@
       "matchCode": "4496542",
       "odds": 1.31,
       "patternScore": 67.55,
-      "patternText": "332.653/492.440",
+      "patternText": "333.293/493.378",
       "aiScore": 60,
       "picks": 2
     },
@@ -391,9 +379,21 @@
       "matchCode": "4476616",
       "odds": 1.29,
       "patternScore": 66.86,
-      "patternText": "235.151/351.704",
+      "patternText": "235.571/352.334",
       "aiScore": 62,
       "picks": 2
+    },
+    {
+      "home": "CD Tenerife",
+      "away": "CD Eldense",
+      "league": "İS2",
+      "date": "05.12.2026 20:00",
+      "matchCode": "4492865",
+      "odds": 1.26,
+      "patternScore": 68.91,
+      "patternText": "308.894/448.249",
+      "aiScore": 69,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
