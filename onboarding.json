@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 04:30",
+  "updatedAt": "05.12.2026 04:52",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 315,
-      "lost": 170,
-      "total": 485,
-      "rate": 64.9
+      "lost": 171,
+      "total": 486,
+      "rate": 64.8
     },
-    "totalAnalyses": 1105149,
+    "totalAnalyses": 1105169,
     "leagues": 284,
     "pro": {
       "won": 1596,
@@ -37,9 +37,9 @@
     },
     "insights": {
       "won": 2665,
-      "lost": 1134,
-      "total": 3799,
-      "rate": 70.2
+      "lost": 1135,
+      "total": 3800,
+      "rate": 70.1
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2817,
-    "analyses30d": 18673
+    "analyses24h": 2833,
+    "analyses30d": 18689
   },
   "recentWins": [
     {
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "05.12.2026 04:42",
+      "home": "Konyaspor",
+      "away": "Gaziantep FK"
+    },
+    {
+      "type": "updated",
       "at": "04.12.2026 22:58",
       "home": "Universitario de Deportes",
       "away": "Sport Huancayo"
@@ -314,27 +320,33 @@
       "at": "04.12.2026 23:17",
       "home": "Gimcheon Sangmu",
       "away": "Pohang Steelers"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 03:30",
-      "home": "Consadole Sapporo",
-      "away": "Albirex Niigata"
     }
   ],
   "today": {
-    "home": "Ramnicu Valcea",
-    "away": "Viitorul Selimb",
-    "league": "ROM2",
-    "date": "05.12.2026 09:00",
-    "matchCode": "4513362",
-    "odds": 1.45,
-    "patternScore": 68.17,
-    "patternText": "267.217/391.978",
-    "aiScore": 53,
+    "home": "FC Dinamo Tbilisi",
+    "away": "FC Samgurali",
+    "league": "GUR",
+    "date": "05.12.2026 10:30",
+    "matchCode": "4435488",
+    "odds": 1.64,
+    "patternScore": 67.5,
+    "patternText": "291.452/431.751",
+    "aiScore": 51,
     "picks": 3
   },
   "todayList": [
+    {
+      "home": "FC Dinamo Tbilisi",
+      "away": "FC Samgurali",
+      "league": "GUR",
+      "date": "05.12.2026 10:30",
+      "matchCode": "4435488",
+      "odds": 1.64,
+      "patternScore": 67.5,
+      "patternText": "291.452/431.751",
+      "aiScore": 51,
+      "picks": 3
+    },
     {
       "home": "Ramnicu Valcea",
       "away": "Viitorul Selimb",
@@ -382,21 +394,23 @@
       "patternText": "364.139/531.002",
       "aiScore": 58,
       "picks": 2
-    },
-    {
-      "home": "Aguilas",
-      "away": "Dynamic Herb Ce",
-      "league": "FLP",
-      "date": "05.12.2026 08:00",
-      "matchCode": "4564541",
-      "odds": 1.29,
-      "patternScore": 68.12,
-      "patternText": "183.022/268.666",
-      "aiScore": 63,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Konyaspor",
+      "away": "Gaziantep FK",
+      "league": "TSL",
+      "at": "05.12.2026 04:42",
+      "count": 8
+    },
+    {
+      "home": "FC Akron Togliatti",
+      "away": "FC Orenburg",
+      "league": "RUS",
+      "at": "05.12.2026 04:35",
+      "count": 5
+    },
     {
       "home": "Willem",
       "away": "Feyenoord",
@@ -451,20 +465,6 @@
       "away": "Goztepe",
       "league": "TSL",
       "at": "04.12.2026 20:27",
-      "count": 3
-    },
-    {
-      "home": "Burgos CF",
-      "away": "Cadiz CF",
-      "league": "İS2",
-      "at": "04.12.2026 20:24",
-      "count": 6
-    },
-    {
-      "home": "Mardin 1969",
-      "away": "Sariyer",
-      "league": "T1L",
-      "at": "04.12.2026 19:57",
       "count": 3
     }
   ],
