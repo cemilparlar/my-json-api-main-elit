@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 15:00",
+  "updatedAt": "05.12.2026 15:11",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 428,
-      "lost": 233,
-      "total": 661,
-      "rate": 64.8
+      "won": 460,
+      "lost": 238,
+      "total": 698,
+      "rate": 65.9
     },
-    "totalAnalyses": 1107967,
+    "totalAnalyses": 1108058,
     "leagues": 284,
     "pro": {
-      "won": 1490,
-      "lost": 586,
-      "total": 2076,
+      "won": 1402,
+      "lost": 550,
+      "total": 1952,
       "rate": 71.8
     },
     "insights": {
-      "won": 2458,
-      "lost": 1055,
-      "total": 3513,
+      "won": 2296,
+      "lost": 983,
+      "total": 3279,
       "rate": 70.0
     },
     "coupons": {
@@ -47,10 +47,24 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2790,
+    "analyses24h": 2786,
     "analyses30d": 18762
   },
   "recentWins": [
+    {
+      "home": "Verl 1924",
+      "away": "FC Ingolstadt",
+      "league": "AL3",
+      "date": "05.12.2026 13:00",
+      "prediction": "1st Half Result X",
+      "odds": 2.26,
+      "probability": 75.0,
+      "patternScore": 64.33,
+      "aiScore": 50,
+      "firstHalf": "1 - 1",
+      "finalScore": "2 - 1",
+      "pro": true
+    },
     {
       "home": "Entebbe Uppc",
       "away": "Express FC",
@@ -106,20 +120,6 @@
       "firstHalf": "1 - 1",
       "finalScore": "1 - 2",
       "pro": false
-    },
-    {
-      "home": "Bezana",
-      "away": "Solares",
-      "league": "İSTL",
-      "date": "04.12.2026 19:00",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.74,
-      "probability": 88.89,
-      "patternScore": 67.92,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 1",
-      "pro": true
     }
   ],
   "recentCoupons": [
@@ -243,6 +243,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Verl 1924",
+      "away": "FC Ingolstadt",
+      "prediction": "1st Half Result X",
+      "odds": 2.26,
+      "at": "05.12.2026 13:00"
+    },
+    {
+      "type": "won",
       "home": "Entebbe Uppc",
       "away": "Express FC",
       "prediction": "1st Half Under 0.5",
@@ -264,14 +272,6 @@
       "prediction": "Under 2.5 Goals",
       "odds": 1.83,
       "at": "04.12.2026 12:00"
-    },
-    {
-      "type": "won",
-      "home": "Nesebar",
-      "away": "FC Montana",
-      "prediction": "Over 2.5 Goals",
-      "odds": 1.79,
-      "at": "05.12.2026 12:00"
     },
     {
       "type": "updated",
@@ -330,8 +330,8 @@
     "matchCode": "4582761",
     "odds": 1.72,
     "patternScore": 67.72,
-    "patternText": "313.668/463.212",
-    "aiScore": 52,
+    "patternText": "313.980/463.668",
+    "aiScore": 51,
     "picks": 1
   },
   "todayList": [
@@ -343,8 +343,8 @@
       "matchCode": "4582761",
       "odds": 1.72,
       "patternScore": 67.72,
-      "patternText": "313.668/463.212",
-      "aiScore": 52,
+      "patternText": "313.980/463.668",
+      "aiScore": 51,
       "picks": 1
     },
     {
@@ -355,7 +355,7 @@
       "matchCode": "4517070",
       "odds": 1.59,
       "patternScore": 68.14,
-      "patternText": "365.378/536.201",
+      "patternText": "365.782/536.771",
       "aiScore": 52,
       "picks": 4
     },
@@ -367,7 +367,7 @@
       "matchCode": "4476613",
       "odds": 1.58,
       "patternScore": 67.41,
-      "patternText": "315.299/467.749",
+      "patternText": "315.595/468.159",
       "aiScore": 51,
       "picks": 4
     },
@@ -379,7 +379,7 @@
       "matchCode": "4508502",
       "odds": 1.48,
       "patternScore": 67.58,
-      "patternText": "312.960/463.127",
+      "patternText": "313.248/463.521",
       "aiScore": 54,
       "picks": 1
     },
@@ -390,8 +390,8 @@
       "date": "05.12.2026 17:45",
       "matchCode": "4493668",
       "odds": 1.46,
-      "patternScore": 68.19,
-      "patternText": "300.858/441.208",
+      "patternScore": 68.2,
+      "patternText": "301.206/441.678",
       "aiScore": 54,
       "picks": 2
     }
