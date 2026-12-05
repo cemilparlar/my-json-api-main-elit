@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 06:41",
+  "updatedAt": "05.12.2026 07:00",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 325,
-      "lost": 181,
-      "total": 506,
-      "rate": 64.2
+      "won": 333,
+      "lost": 195,
+      "total": 528,
+      "rate": 63.1
     },
-    "totalAnalyses": 1105363,
+    "totalAnalyses": 1105425,
     "leagues": 284,
     "pro": {
-      "won": 1590,
-      "lost": 612,
-      "total": 2202,
-      "rate": 72.2
+      "won": 1597,
+      "lost": 623,
+      "total": 2220,
+      "rate": 71.9
     },
     "insights": {
-      "won": 2649,
-      "lost": 1134,
-      "total": 3783,
-      "rate": 70.0
+      "won": 2657,
+      "lost": 1147,
+      "total": 3804,
+      "rate": 69.8
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2856,
-    "analyses30d": 18712
+    "analyses24h": 2873,
+    "analyses30d": 18727
   },
   "recentWins": [
     {
@@ -293,6 +293,24 @@
     },
     {
       "type": "updated",
+      "at": "05.12.2026 06:42",
+      "home": "Bristol City",
+      "away": "Swansea"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 06:42",
+      "home": "Chelsea",
+      "away": "Liverpool"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 06:42",
+      "home": "Bolton Wanderers",
+      "away": "Blackburn"
+    },
+    {
+      "type": "updated",
       "at": "05.12.2026 06:40",
       "home": "Gateshead",
       "away": "Hornchurch"
@@ -302,24 +320,6 @@
       "at": "05.12.2026 03:29",
       "home": "JEF United Chiba",
       "away": "Kashima Antlers"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 03:32",
-      "home": "Tokyo Verdy",
-      "away": "Kyoto Sanga FC"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 04:12",
-      "home": "FC Anyang",
-      "away": "Gwangju FC"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 03:30",
-      "home": "Matsumoto Yama",
-      "away": "Kochi United"
     }
   ],
   "today": {
@@ -348,30 +348,6 @@
       "picks": 3
     },
     {
-      "home": "Bolton Wanderers",
-      "away": "Blackburn",
-      "league": "İNCL",
-      "date": "05.12.2026 12:30",
-      "matchCode": "4488897",
-      "odds": 1.47,
-      "patternScore": 67.97,
-      "patternText": "311.650/458.510",
-      "aiScore": 53,
-      "picks": 7
-    },
-    {
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "league": "İNP",
-      "date": "05.12.2026 12:30",
-      "matchCode": "4481144",
-      "odds": 1.45,
-      "patternScore": 68.45,
-      "patternText": "232.421/339.553",
-      "aiScore": 54,
-      "picks": 4
-    },
-    {
       "home": "Ramnicu Valcea",
       "away": "Viitorul Selimb",
       "league": "ROM2",
@@ -394,9 +370,54 @@
       "patternText": "299.474/437.586",
       "aiScore": 57,
       "picks": 1
+    },
+    {
+      "home": "Arucas U18",
+      "away": "San Jose U18",
+      "league": "ISPU18",
+      "date": "05.12.2026 11:00",
+      "matchCode": "4554371",
+      "odds": 1.39,
+      "patternScore": 68.8,
+      "patternText": "210.952/306.602",
+      "aiScore": 58,
+      "picks": 1
+    },
+    {
+      "home": "FC Torpedo Kutaisi",
+      "away": "FC Dinamo Batumi",
+      "league": "GUR",
+      "date": "05.12.2026 10:30",
+      "matchCode": "4435490",
+      "odds": 1.36,
+      "patternScore": 67.06,
+      "patternText": "125.858/187.680",
+      "aiScore": 56,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bristol City",
+      "away": "Swansea",
+      "league": "İNCL",
+      "at": "05.12.2026 06:42",
+      "count": 5
+    },
+    {
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "league": "İNP",
+      "at": "05.12.2026 06:42",
+      "count": 10
+    },
+    {
+      "home": "Bolton Wanderers",
+      "away": "Blackburn",
+      "league": "İNCL",
+      "at": "05.12.2026 06:42",
+      "count": 4
+    },
     {
       "home": "Fk Rodina Mosk",
       "away": "CSKA Moscow",
@@ -445,27 +466,6 @@
       "league": "HOL",
       "at": "05.12.2026 00:39",
       "count": 9
-    },
-    {
-      "home": "FC Alverca",
-      "away": "Moreirense FC",
-      "league": "POR",
-      "at": "04.12.2026 20:40",
-      "count": 7
-    },
-    {
-      "home": "ACF Fiorentina",
-      "away": "Cagliari Calcio",
-      "league": "İTA",
-      "at": "04.12.2026 20:38",
-      "count": 5
-    },
-    {
-      "home": "Rodez AF",
-      "away": "Stade de Reims",
-      "league": "FR2",
-      "at": "04.12.2026 20:38",
-      "count": 8
     }
   ],
   "paywall": {
