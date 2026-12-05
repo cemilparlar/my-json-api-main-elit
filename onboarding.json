@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 06:16",
+  "updatedAt": "05.12.2026 06:31",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 321,
-      "lost": 176,
-      "total": 497,
-      "rate": 64.6
+      "won": 325,
+      "lost": 181,
+      "total": 506,
+      "rate": 64.2
     },
-    "totalAnalyses": 1105280,
+    "totalAnalyses": 1105328,
     "leagues": 284,
     "pro": {
-      "won": 1586,
-      "lost": 610,
-      "total": 2196,
+      "won": 1590,
+      "lost": 612,
+      "total": 2202,
       "rate": 72.2
     },
     "insights": {
-      "won": 2645,
-      "lost": 1129,
-      "total": 3774,
-      "rate": 70.1
+      "won": 2649,
+      "lost": 1134,
+      "total": 3783,
+      "rate": 70.0
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2834,
-    "analyses30d": 18690
+    "analyses24h": 2861,
+    "analyses30d": 18717
   },
   "recentWins": [
     {
@@ -281,6 +281,18 @@
     },
     {
       "type": "updated",
+      "at": "05.12.2026 06:19",
+      "home": "Nuremberg",
+      "away": "Bochum"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 06:26",
+      "home": "Kaiserslautern",
+      "away": "SpVgg Greuther Furth"
+    },
+    {
+      "type": "updated",
       "at": "05.12.2026 03:29",
       "home": "JEF United Chiba",
       "away": "Kashima Antlers"
@@ -308,18 +320,6 @@
       "at": "05.12.2026 04:12",
       "home": "Jeju United",
       "away": "Bucheon FC"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 03:30",
-      "home": "Consadole Sapporo",
-      "away": "Albirex Niigata"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 01:34",
-      "home": "Yokohama FC",
-      "away": "Vanraure Hachinohe"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4435488",
     "odds": 1.64,
     "patternScore": 67.5,
-    "patternText": "291.452/431.751",
+    "patternText": "291.486/431.805",
     "aiScore": 51,
     "picks": 3
   },
@@ -343,21 +343,33 @@
       "matchCode": "4435488",
       "odds": 1.64,
       "patternScore": 67.5,
-      "patternText": "291.452/431.751",
+      "patternText": "291.486/431.805",
       "aiScore": 51,
       "picks": 3
     },
     {
-      "home": "Chonburi FC",
-      "away": "Rasi Salai Unit",
-      "league": "TAY",
-      "date": "05.12.2026 11:00",
-      "matchCode": "4539126",
-      "odds": 1.48,
-      "patternScore": 67.22,
-      "patternText": "310.961/462.613",
+      "home": "Bolton Wanderers",
+      "away": "Blackburn",
+      "league": "İNCL",
+      "date": "05.12.2026 12:30",
+      "matchCode": "4488897",
+      "odds": 1.47,
+      "patternScore": 67.97,
+      "patternText": "311.644/458.502",
+      "aiScore": 53,
+      "picks": 7
+    },
+    {
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "league": "İNP",
+      "date": "05.12.2026 12:30",
+      "matchCode": "4481144",
+      "odds": 1.45,
+      "patternScore": 68.45,
+      "patternText": "232.419/339.551",
       "aiScore": 54,
-      "picks": 3
+      "picks": 4
     },
     {
       "home": "Ramnicu Valcea",
@@ -367,36 +379,52 @@
       "matchCode": "4513362",
       "odds": 1.45,
       "patternScore": 68.17,
-      "patternText": "267.217/391.978",
+      "patternText": "267.251/392.032",
       "aiScore": 53,
       "picks": 3
     },
     {
-      "home": "FC Torpedo Kutaisi",
-      "away": "FC Dinamo Batumi",
-      "league": "GUR",
-      "date": "05.12.2026 10:30",
-      "matchCode": "4435490",
-      "odds": 1.36,
-      "patternScore": 67.06,
-      "patternText": "125.824/187.632",
-      "aiScore": 56,
-      "picks": 1
-    },
-    {
-      "home": "FK Sabah",
-      "away": "Melaka United FC",
-      "league": "MALES",
-      "date": "05.12.2026 09:00",
-      "matchCode": "4537661",
-      "odds": 1.35,
-      "patternScore": 68.61,
-      "patternText": "293.929/428.390",
+      "home": "Alcorcon U19",
+      "away": "Rayo Majadahond",
+      "league": "ISPU18",
+      "date": "05.12.2026 11:00",
+      "matchCode": "4554127",
+      "odds": 1.39,
+      "patternScore": 68.44,
+      "patternText": "299.472/437.582",
       "aiScore": 57,
-      "picks": 2
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AC Milan",
+      "away": "Parma Calcio",
+      "league": "İTA",
+      "at": "05.12.2026 06:28",
+      "count": 10
+    },
+    {
+      "home": "Fk Rodina Mosk",
+      "away": "CSKA Moscow",
+      "league": "RUS",
+      "at": "05.12.2026 06:28",
+      "count": 9
+    },
+    {
+      "home": "Kaiserslautern",
+      "away": "SpVgg Greuther Furth",
+      "league": "AL2",
+      "at": "05.12.2026 06:26",
+      "count": 6
+    },
+    {
+      "home": "Nuremberg",
+      "away": "Bochum",
+      "league": "AL2",
+      "at": "05.12.2026 06:19",
+      "count": 4
+    },
     {
       "home": "Konyaspor",
       "away": "Gaziantep FK",
@@ -438,34 +466,6 @@
       "league": "FR2",
       "at": "04.12.2026 20:38",
       "count": 8
-    },
-    {
-      "home": "Cordoba CF",
-      "away": "UD Las Palmas",
-      "league": "İS2",
-      "at": "04.12.2026 20:31",
-      "count": 6
-    },
-    {
-      "home": "Unione V.",
-      "away": "US Sassuolo",
-      "league": "İTA",
-      "at": "04.12.2026 20:30",
-      "count": 2
-    },
-    {
-      "home": "Esenler Erokspor",
-      "away": "Pendikspor",
-      "league": "T1L",
-      "at": "04.12.2026 20:28",
-      "count": 1
-    },
-    {
-      "home": "Kasimpasa",
-      "away": "Goztepe",
-      "league": "TSL",
-      "at": "04.12.2026 20:27",
-      "count": 3
     }
   ],
   "paywall": {
