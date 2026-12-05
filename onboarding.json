@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 16:04",
+  "updatedAt": "05.12.2026 16:17",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 496,
-      "lost": 244,
-      "total": 740,
-      "rate": 67.0
+      "won": 530,
+      "lost": 256,
+      "total": 786,
+      "rate": 67.4
     },
-    "totalAnalyses": 1108470,
+    "totalAnalyses": 1108483,
     "leagues": 284,
     "pro": {
-      "won": 1373,
-      "lost": 530,
-      "total": 1903,
-      "rate": 72.1
+      "won": 1393,
+      "lost": 536,
+      "total": 1929,
+      "rate": 72.2
     },
     "insights": {
-      "won": 2251,
-      "lost": 958,
-      "total": 3209,
-      "rate": 70.1
+      "won": 2278,
+      "lost": 967,
+      "total": 3245,
+      "rate": 70.2
     },
     "coupons": {
       "won": 2,
@@ -80,6 +80,20 @@
       "pro": true
     },
     {
+      "home": "AC Monza",
+      "away": "Como 1907",
+      "league": "İTA",
+      "date": "05.12.2026 14:00",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.91,
+      "probability": 80.0,
+      "patternScore": 66.9,
+      "aiScore": 51,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 0",
+      "pro": true
+    },
+    {
       "home": "Ankaragucu",
       "away": "Genclerbirligi",
       "league": "TÜK",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": true
-    },
-    {
-      "home": "Nesebar",
-      "away": "FC Montana",
-      "league": "BULB",
-      "date": "05.12.2026 12:00",
-      "prediction": "Over 2.5 Goals",
-      "odds": 1.79,
-      "probability": 76.92,
-      "patternScore": 68.17,
-      "aiScore": 51,
-      "firstHalf": "1 - 1",
-      "finalScore": "1 - 2",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
+      "home": "AC Monza",
+      "away": "Como 1907",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.91,
+      "at": "05.12.2026 14:00"
+    },
+    {
+      "type": "won",
       "home": "Ankaragucu",
       "away": "Genclerbirligi",
       "prediction": "Both Teams to Score - Yes",
       "odds": 1.84,
       "at": "03.12.2026 15:00"
-    },
-    {
-      "type": "won",
-      "home": "Bhayangkara Presisi Indonesia FC",
-      "away": "Persija Jakarta",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.83,
-      "at": "04.12.2026 12:00"
     },
     {
       "type": "updated",
@@ -311,15 +311,15 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 10:16",
-      "home": "Gateshead",
-      "away": "Hornchurch"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 12:04",
       "home": "Wurzburger Kic",
       "away": "Viktoria Koln"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 10:20",
+      "home": "VfB Stuttgart Amat.",
+      "away": "Sonnenhof Gross"
     }
   ],
   "today": {
