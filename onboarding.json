@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 18:48",
+  "updatedAt": "05.12.2026 19:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 746,
-      "lost": 358,
-      "total": 1104,
-      "rate": 67.6
+      "won": 704,
+      "lost": 336,
+      "total": 1040,
+      "rate": 67.7
     },
-    "totalAnalyses": 1109563,
+    "totalAnalyses": 1109591,
     "leagues": 284,
     "pro": {
-      "won": 1474,
-      "lost": 569,
-      "total": 2043,
-      "rate": 72.1
+      "won": 1472,
+      "lost": 572,
+      "total": 2044,
+      "rate": 72.0
     },
     "insights": {
-      "won": 2360,
-      "lost": 1010,
-      "total": 3370,
-      "rate": 70.0
+      "won": 2358,
+      "lost": 1016,
+      "total": 3374,
+      "rate": 69.9
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2755,
-    "analyses30d": 18758
+    "analyses24h": 2675,
+    "analyses30d": 18769
   },
   "recentWins": [
     {
@@ -274,22 +274,16 @@
       "at": "04.12.2026 12:00"
     },
     {
-      "type": "updated",
-      "at": "05.12.2026 12:49",
-      "home": "Dolomiti Belluno",
-      "away": "AS Cittadella"
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.54,
+      "at": "05.12.2026 19:02"
     },
     {
-      "type": "updated",
-      "at": "05.12.2026 12:50",
-      "home": "AC Monza",
-      "away": "Como 1907"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 12:54",
-      "home": "SC Freiburg",
-      "away": "TSG Hoffenheim"
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.52,
+      "at": "05.12.2026 19:02"
     },
     {
       "type": "updated",
@@ -299,27 +293,33 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 12:53",
-      "home": "FC Augsburg",
-      "away": "FC Koln"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 13:34",
       "home": "RB Leipzig",
       "away": "FSV Mainz 05"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 12:54",
-      "home": "Union Berlin",
-      "away": "Hamburger SV"
+      "at": "05.12.2026 13:34",
+      "home": "Wacker Innsbru",
+      "away": "Wspg Wels"
     },
     {
       "type": "updated",
-      "at": "05.12.2026 12:59",
-      "home": "Peterborough United",
-      "away": "Oxford United"
+      "at": "05.12.2026 13:38",
+      "home": "Charlton Athletic",
+      "away": "Birmingham City"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 13:38",
+      "home": "Alloa Athletic",
+      "away": "Cove Rangers"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 13:39",
+      "home": "Morton FC",
+      "away": "Inverness CT"
     }
   ],
   "today": {
@@ -328,11 +328,11 @@
     "league": "İTA",
     "date": "05.12.2026 19:45",
     "matchCode": "4475180",
-    "odds": 1.63,
-    "patternScore": 67.22,
-    "patternText": "235.368/350.133",
-    "aiScore": 53,
-    "picks": 5
+    "odds": 1.65,
+    "patternScore": 66.86,
+    "patternText": "227.115/339.670",
+    "aiScore": 52,
+    "picks": 8
   },
   "todayList": [
     {
@@ -341,11 +341,11 @@
       "league": "İTA",
       "date": "05.12.2026 19:45",
       "matchCode": "4475180",
-      "odds": 1.63,
-      "patternScore": 67.22,
-      "patternText": "235.368/350.133",
-      "aiScore": 53,
-      "picks": 5
+      "odds": 1.65,
+      "patternScore": 66.86,
+      "patternText": "227.115/339.670",
+      "aiScore": 52,
+      "picks": 8
     },
     {
       "home": "Xelaju MC",
@@ -355,7 +355,7 @@
       "matchCode": "4583866",
       "odds": 1.53,
       "patternScore": 68.04,
-      "patternText": "240.546/353.557",
+      "patternText": "240.554/353.567",
       "aiScore": 54,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4575357",
       "odds": 1.38,
       "patternScore": 67.98,
-      "patternText": "323.421/475.762",
+      "patternText": "323.469/475.816",
       "aiScore": 54,
       "picks": 1
     },
@@ -378,22 +378,22 @@
       "date": "05.12.2026 21:00",
       "matchCode": "4436030",
       "odds": 1.3,
-      "patternScore": 68.18,
-      "patternText": "256.851/376.698",
+      "patternScore": 68.19,
+      "patternText": "256.865/376.714",
       "aiScore": 56,
       "picks": 2
     },
     {
-      "home": "FC Zurich",
-      "away": "FC Lugano",
-      "league": "İSV",
-      "date": "05.12.2026 19:30",
-      "matchCode": "4482366",
-      "odds": 1.29,
-      "patternScore": 66.5,
-      "patternText": "241.051/362.500",
-      "aiScore": 64,
-      "picks": 4
+      "home": "CD Tenerife",
+      "away": "CD Eldense",
+      "league": "İS2",
+      "date": "05.12.2026 20:00",
+      "matchCode": "4492865",
+      "odds": 1.26,
+      "patternScore": 68.9,
+      "patternText": "309.660/449.453",
+      "aiScore": 68,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
