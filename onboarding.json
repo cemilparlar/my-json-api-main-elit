@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 07:16",
+  "updatedAt": "05.12.2026 07:29",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 354,
-      "lost": 203,
-      "total": 557,
-      "rate": 63.6
+      "won": 357,
+      "lost": 205,
+      "total": 562,
+      "rate": 63.5
     },
-    "totalAnalyses": 1105463,
+    "totalAnalyses": 1105527,
     "leagues": 284,
     "pro": {
-      "won": 1606,
-      "lost": 624,
-      "total": 2230,
+      "won": 1607,
+      "lost": 625,
+      "total": 2232,
       "rate": 72.0
     },
     "insights": {
-      "won": 2673,
-      "lost": 1152,
-      "total": 3825,
+      "won": 2675,
+      "lost": 1153,
+      "total": 3828,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2890,
-    "analyses30d": 18744
+    "analyses24h": 2901,
+    "analyses30d": 18755
   },
   "recentWins": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 06:42",
+      "at": "05.12.2026 07:16",
       "home": "Chelsea",
       "away": "Liverpool"
     },
@@ -317,9 +317,9 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 03:29",
-      "home": "JEF United Chiba",
-      "away": "Kashima Antlers"
+      "at": "05.12.2026 07:18",
+      "home": "Racing Santander",
+      "away": "Deportivo La Coruna"
     }
   ],
   "today": {
@@ -329,8 +329,8 @@
     "date": "05.12.2026 08:40",
     "matchCode": "4546766",
     "odds": 1.84,
-    "patternScore": 66.83,
-    "patternText": "194.690/291.302",
+    "patternScore": 66.84,
+    "patternText": "194.760/291.400",
     "aiScore": 51,
     "picks": 4
   },
@@ -342,8 +342,8 @@
       "date": "05.12.2026 08:40",
       "matchCode": "4546766",
       "odds": 1.84,
-      "patternScore": 66.83,
-      "patternText": "194.690/291.302",
+      "patternScore": 66.84,
+      "patternText": "194.760/291.400",
       "aiScore": 51,
       "picks": 4
     },
@@ -355,8 +355,20 @@
       "matchCode": "4435488",
       "odds": 1.69,
       "patternScore": 69.04,
-      "patternText": "201.077/291.237",
+      "patternText": "201.159/291.347",
       "aiScore": 53,
+      "picks": 2
+    },
+    {
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "league": "İNP",
+      "date": "05.12.2026 12:30",
+      "matchCode": "4481144",
+      "odds": 1.5,
+      "patternScore": 68.17,
+      "patternText": "318.801/467.636",
+      "aiScore": 54,
       "picks": 2
     },
     {
@@ -367,7 +379,7 @@
       "matchCode": "4513362",
       "odds": 1.45,
       "patternScore": 68.17,
-      "patternText": "267.293/392.124",
+      "patternText": "267.399/392.278",
       "aiScore": 53,
       "picks": 3
     },
@@ -378,38 +390,40 @@
       "date": "05.12.2026 13:00",
       "matchCode": "4584064",
       "odds": 1.42,
-      "patternScore": 67.24,
-      "patternText": "337.201/501.467",
+      "patternScore": 67.25,
+      "patternText": "337.307/501.609",
       "aiScore": 54,
-      "picks": 1
-    },
-    {
-      "home": "Alcorcon U19",
-      "away": "Rayo Majadahond",
-      "league": "ISPU18",
-      "date": "05.12.2026 11:00",
-      "matchCode": "4554127",
-      "odds": 1.39,
-      "patternScore": 68.43,
-      "patternText": "299.514/437.674",
-      "aiScore": 57,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Real Sociedad",
+      "away": "CD Leganes",
+      "league": "İS2",
+      "at": "05.12.2026 07:22",
+      "count": 6
+    },
+    {
+      "home": "Racing Santander",
+      "away": "Deportivo La Coruna",
+      "league": "İS1",
+      "at": "05.12.2026 07:18",
+      "count": 9
+    },
+    {
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "league": "İNP",
+      "at": "05.12.2026 07:16",
+      "count": 7
+    },
     {
       "home": "Bristol City",
       "away": "Swansea",
       "league": "İNCL",
       "at": "05.12.2026 06:42",
       "count": 5
-    },
-    {
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "league": "İNP",
-      "at": "05.12.2026 06:42",
-      "count": 10
     },
     {
       "home": "Bolton Wanderers",
@@ -452,20 +466,6 @@
       "league": "TSL",
       "at": "05.12.2026 04:42",
       "count": 8
-    },
-    {
-      "home": "FC Akron Togliatti",
-      "away": "FC Orenburg",
-      "league": "RUS",
-      "at": "05.12.2026 04:35",
-      "count": 5
-    },
-    {
-      "home": "Willem",
-      "away": "Feyenoord",
-      "league": "HOL",
-      "at": "05.12.2026 00:39",
-      "count": 9
     }
   ],
   "paywall": {
