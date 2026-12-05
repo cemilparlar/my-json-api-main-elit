@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 04:52",
+  "updatedAt": "05.12.2026 05:02",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 486,
       "rate": 64.8
     },
-    "totalAnalyses": 1105169,
+    "totalAnalyses": 1105187,
     "leagues": 284,
     "pro": {
-      "won": 1596,
-      "lost": 617,
-      "total": 2213,
-      "rate": 72.1
+      "won": 1584,
+      "lost": 609,
+      "total": 2193,
+      "rate": 72.2
     },
     "insights": {
-      "won": 2665,
-      "lost": 1135,
-      "total": 3800,
+      "won": 2642,
+      "lost": 1126,
+      "total": 3768,
       "rate": 70.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2833,
-    "analyses30d": 18689
+    "analyses24h": 2832,
+    "analyses30d": 18688
   },
   "recentWins": [
     {
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "04.12.2026 22:58",
-      "home": "Universitario de Deportes",
-      "away": "Sport Huancayo"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 03:29",
       "home": "JEF United Chiba",
       "away": "Kashima Antlers"
@@ -320,6 +314,12 @@
       "at": "04.12.2026 23:17",
       "home": "Gimcheon Sangmu",
       "away": "Pohang Steelers"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 03:30",
+      "home": "Consadole Sapporo",
+      "away": "Albirex Niigata"
     }
   ],
   "today": {
@@ -348,6 +348,18 @@
       "picks": 3
     },
     {
+      "home": "Chonburi FC",
+      "away": "Rasi Salai Unit",
+      "league": "TAY",
+      "date": "05.12.2026 11:00",
+      "matchCode": "4539126",
+      "odds": 1.48,
+      "patternScore": 67.22,
+      "patternText": "310.961/462.613",
+      "aiScore": 54,
+      "picks": 3
+    },
+    {
       "home": "Ramnicu Valcea",
       "away": "Viitorul Selimb",
       "league": "ROM2",
@@ -360,6 +372,18 @@
       "picks": 3
     },
     {
+      "home": "FC Torpedo Kutaisi",
+      "away": "FC Dinamo Batumi",
+      "league": "GUR",
+      "date": "05.12.2026 10:30",
+      "matchCode": "4435490",
+      "odds": 1.36,
+      "patternScore": 67.06,
+      "patternText": "125.824/187.632",
+      "aiScore": 56,
+      "picks": 1
+    },
+    {
       "home": "FK Sabah",
       "away": "Melaka United FC",
       "league": "MALES",
@@ -369,30 +393,6 @@
       "patternScore": 68.61,
       "patternText": "293.929/428.388",
       "aiScore": 57,
-      "picks": 2
-    },
-    {
-      "home": "UTA Dumbravita",
-      "away": "Metalul Buzau",
-      "league": "ROM2",
-      "date": "05.12.2026 09:00",
-      "matchCode": "4513363",
-      "odds": 1.32,
-      "patternScore": 67.05,
-      "patternText": "201.969/301.225",
-      "aiScore": 58,
-      "picks": 1
-    },
-    {
-      "home": "Elche B",
-      "away": "Real Murcia Ii",
-      "league": "İS4",
-      "date": "05.12.2026 10:00",
-      "matchCode": "4551965",
-      "odds": 1.3,
-      "patternScore": 68.58,
-      "patternText": "364.139/531.002",
-      "aiScore": 58,
       "picks": 2
     }
   ],
