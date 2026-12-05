@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 11:49",
+  "updatedAt": "05.12.2026 11:59",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 553,
       "rate": 62.9
     },
-    "totalAnalyses": 1106766,
+    "totalAnalyses": 1106787,
     "leagues": 284,
     "pro": {
       "won": 1570,
@@ -37,8 +37,8 @@
     },
     "insights": {
       "won": 2603,
-      "lost": 1130,
-      "total": 3733,
+      "lost": 1129,
+      "total": 3732,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2920,
-    "analyses30d": 18793
+    "analyses24h": 2909,
+    "analyses30d": 18783
   },
   "recentWins": [
     {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "FK Crvena zvezda",
-    "away": "FK Zeleznicar Pancevo",
-    "league": "SIRP",
-    "date": "05.12.2026 15:00",
-    "matchCode": "4478117",
-    "odds": 1.9,
-    "patternScore": 68.05,
-    "patternText": "328.644/482.949",
+    "home": "HSC Hannover",
+    "away": "Vfb Oldenburg",
+    "league": "ALMBÖL",
+    "date": "05.12.2026 13:00",
+    "matchCode": "4506766",
+    "odds": 2.01,
+    "patternScore": 66.54,
+    "patternText": "230.836/346.916",
     "aiScore": 51,
-    "picks": 1
+    "picks": 3
   },
   "todayList": [
+    {
+      "home": "HSC Hannover",
+      "away": "Vfb Oldenburg",
+      "league": "ALMBÖL",
+      "date": "05.12.2026 13:00",
+      "matchCode": "4506766",
+      "odds": 2.01,
+      "patternScore": 66.54,
+      "patternText": "230.836/346.916",
+      "aiScore": 51,
+      "picks": 3
+    },
     {
       "home": "FK Crvena zvezda",
       "away": "FK Zeleznicar Pancevo",
@@ -360,6 +372,18 @@
       "picks": 1
     },
     {
+      "home": "Modena FC",
+      "away": "SS Arezzo",
+      "league": "İTB",
+      "date": "05.12.2026 14:00",
+      "matchCode": "4534823",
+      "odds": 1.71,
+      "patternScore": 67.23,
+      "patternText": "240.402/357.602",
+      "aiScore": 51,
+      "picks": 4
+    },
+    {
       "home": "Milford",
       "away": "Kaizer Chiefs",
       "league": "GAFPSL",
@@ -370,30 +394,6 @@
       "patternText": "314.829/466.187",
       "aiScore": 51,
       "picks": 5
-    },
-    {
-      "home": "Willem",
-      "away": "Feyenoord",
-      "league": "HOL",
-      "date": "05.12.2026 15:30",
-      "matchCode": "4481617",
-      "odds": 1.68,
-      "patternScore": 67.28,
-      "patternText": "335.340/498.401",
-      "aiScore": 52,
-      "picks": 4
-    },
-    {
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "league": "İNP",
-      "date": "05.12.2026 15:00",
-      "matchCode": "4481146",
-      "odds": 1.59,
-      "patternScore": 68.0,
-      "patternText": "362.666/533.323",
-      "aiScore": 53,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
