@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 13:56",
+  "updatedAt": "05.12.2026 14:12",
   "config": {
     "pages": [
       "engine",
@@ -23,32 +23,32 @@
     "days": 7,
     "last24h": {
       "won": 368,
-      "lost": 214,
-      "total": 582,
-      "rate": 63.2
+      "lost": 216,
+      "total": 584,
+      "rate": 63.0
     },
-    "totalAnalyses": 1107528,
+    "totalAnalyses": 1107714,
     "leagues": 284,
     "pro": {
-      "won": 1497,
-      "lost": 585,
-      "total": 2082,
-      "rate": 71.9
+      "won": 1479,
+      "lost": 584,
+      "total": 2063,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2487,
-      "lost": 1066,
-      "total": 3553,
-      "rate": 70.0
+      "won": 2446,
+      "lost": 1057,
+      "total": 3503,
+      "rate": 69.8
     },
     "coupons": {
-      "won": 3,
+      "won": 2,
       "lost": 10,
-      "total": 13,
-      "rate": 23.1
+      "total": 12,
+      "rate": 16.7
     },
-    "analyses24h": 2850,
-    "analyses30d": 18779
+    "analyses24h": 2819,
+    "analyses30d": 18770
   },
   "recentWins": [
     {
@@ -299,12 +299,6 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 08:08",
-      "home": "Bristol City",
-      "away": "Swansea"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 11:30",
       "home": "Chelsea",
       "away": "Liverpool"
@@ -320,6 +314,12 @@
       "at": "05.12.2026 10:18",
       "home": "Bolton Wanderers",
       "away": "Blackburn"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 10:16",
+      "home": "Gateshead",
+      "away": "Hornchurch"
     }
   ],
   "today": {
@@ -329,8 +329,8 @@
     "date": "05.12.2026 15:00",
     "matchCode": "4478117",
     "odds": 1.9,
-    "patternScore": 68.04,
-    "patternText": "328.978/483.481",
+    "patternScore": 68.05,
+    "patternText": "329.008/483.511",
     "aiScore": 51,
     "picks": 1
   },
@@ -342,8 +342,8 @@
       "date": "05.12.2026 15:00",
       "matchCode": "4478117",
       "odds": 1.9,
-      "patternScore": 68.04,
-      "patternText": "328.978/483.481",
+      "patternScore": 68.05,
+      "patternText": "329.008/483.511",
       "aiScore": 51,
       "picks": 1
     },
@@ -355,7 +355,7 @@
       "matchCode": "4582761",
       "odds": 1.72,
       "patternScore": 67.71,
-      "patternText": "313.302/462.744",
+      "patternText": "313.332/462.774",
       "aiScore": 52,
       "picks": 1
     },
@@ -367,7 +367,7 @@
       "matchCode": "4481617",
       "odds": 1.68,
       "patternScore": 67.28,
-      "patternText": "335.678/498.925",
+      "patternText": "335.712/498.959",
       "aiScore": 52,
       "picks": 4
     },
@@ -378,8 +378,8 @@
       "date": "05.12.2026 18:00",
       "matchCode": "4517070",
       "odds": 1.59,
-      "patternScore": 68.13,
-      "patternText": "364.988/535.701",
+      "patternScore": 68.14,
+      "patternText": "365.038/535.751",
       "aiScore": 52,
       "picks": 4
     },
@@ -391,12 +391,26 @@
       "matchCode": "4476613",
       "odds": 1.58,
       "patternScore": 67.4,
-      "patternText": "314.973/467.325",
+      "patternText": "315.003/467.355",
       "aiScore": 51,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "league": "İNP",
+      "at": "05.12.2026 13:58",
+      "count": 5
+    },
+    {
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "league": "İNP",
+      "at": "05.12.2026 13:57",
+      "count": 2
+    },
     {
       "home": "Portsmouth",
       "away": "West Bromwich Albion",
@@ -452,20 +466,6 @@
       "league": "İNP",
       "at": "05.12.2026 13:00",
       "count": 3
-    },
-    {
-      "home": "SC Freiburg",
-      "away": "TSG Hoffenheim",
-      "league": "AL1",
-      "at": "05.12.2026 12:54",
-      "count": 5
-    },
-    {
-      "home": "Union Berlin",
-      "away": "Hamburger SV",
-      "league": "AL1",
-      "at": "05.12.2026 12:54",
-      "count": 6
     }
   ],
   "paywall": {
