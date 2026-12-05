@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 00:52",
+  "updatedAt": "05.12.2026 01:04",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 286,
-      "lost": 147,
-      "total": 433,
-      "rate": 66.1
+      "won": 284,
+      "lost": 146,
+      "total": 430,
+      "rate": 66.0
     },
     "totalAnalyses": 1104962,
     "leagues": 284,
     "pro": {
-      "won": 1592,
-      "lost": 621,
-      "total": 2213,
+      "won": 1588,
+      "lost": 620,
+      "total": 2208,
       "rate": 71.9
     },
     "insights": {
-      "won": 2661,
-      "lost": 1125,
-      "total": 3786,
+      "won": 2653,
+      "lost": 1123,
+      "total": 3776,
       "rate": 70.3
     },
     "coupons": {
@@ -47,24 +47,10 @@
       "total": 13,
       "rate": 23.1
     },
-    "analyses24h": 2805,
+    "analyses24h": 2802,
     "analyses30d": 18652
   },
   "recentWins": [
-    {
-      "home": "Boca Juniors",
-      "away": "Club Deportivo Platense",
-      "league": "ARJK",
-      "date": "02.12.2026 23:00",
-      "prediction": "Handicap (0:2) 1",
-      "odds": 4.48,
-      "probability": 100.0,
-      "patternScore": 55.25,
-      "aiScore": 50,
-      "firstHalf": "1 - 0",
-      "finalScore": "3 - 0",
-      "pro": true
-    },
     {
       "home": "Entebbe Uppc",
       "away": "Express FC",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "0 - 1",
       "finalScore": "1 - 3",
+      "pro": true
+    },
+    {
+      "home": "Bhayangkara Presisi Indonesia FC",
+      "away": "Persija Jakarta",
+      "league": "ENDL1",
+      "date": "04.12.2026 12:00",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.83,
+      "probability": 70.59,
+      "patternScore": 68.26,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 0",
       "pro": true
     }
   ],
@@ -243,14 +243,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "Boca Juniors",
-      "away": "Club Deportivo Platense",
-      "prediction": "Handicap (0:2) 1",
-      "odds": 4.48,
-      "at": "02.12.2026 23:00"
-    },
-    {
-      "type": "won",
       "home": "Entebbe Uppc",
       "away": "Express FC",
       "prediction": "1st Half Under 0.5",
@@ -272,6 +264,14 @@
       "prediction": "Total Goals 2-3",
       "odds": 1.91,
       "at": "03.12.2026 00:30"
+    },
+    {
+      "type": "won",
+      "home": "Ankaragucu",
+      "away": "Genclerbirligi",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.84,
+      "at": "03.12.2026 15:00"
     },
     {
       "type": "coupon",
@@ -360,18 +360,6 @@
       "picks": 3
     },
     {
-      "home": "Universitario de Deportes",
-      "away": "Sport Huancayo",
-      "league": "PER",
-      "date": "05.12.2026 01:30",
-      "matchCode": "4582832",
-      "odds": 1.3,
-      "patternScore": 68.56,
-      "patternText": "183.512/267.677",
-      "aiScore": 62,
-      "picks": 1
-    },
-    {
       "home": "Gimcheon Sangmu",
       "away": "Pohang Steelers",
       "league": "GKOR",
@@ -394,6 +382,18 @@
       "patternText": "299.511/436.138",
       "aiScore": 62,
       "picks": 4
+    },
+    {
+      "home": "Jeju United",
+      "away": "Bucheon FC",
+      "league": "GKOR",
+      "date": "05.12.2026 05:00",
+      "matchCode": "4580575",
+      "odds": 1.23,
+      "patternScore": 68.8,
+      "patternText": "305.297/443.760",
+      "aiScore": 64,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
