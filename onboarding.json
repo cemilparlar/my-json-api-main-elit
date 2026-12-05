@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "05.12.2026 18:34",
+  "updatedAt": "05.12.2026 18:48",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 736,
+      "won": 746,
       "lost": 358,
-      "total": 1094,
-      "rate": 67.3
+      "total": 1104,
+      "rate": 67.6
     },
-    "totalAnalyses": 1109541,
+    "totalAnalyses": 1109563,
     "leagues": 284,
     "pro": {
-      "won": 1468,
-      "lost": 568,
-      "total": 2036,
+      "won": 1474,
+      "lost": 569,
+      "total": 2043,
       "rate": 72.1
     },
     "insights": {
-      "won": 2353,
-      "lost": 1009,
-      "total": 3362,
+      "won": 2360,
+      "lost": 1010,
+      "total": 3370,
       "rate": 70.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2753,
-    "analyses30d": 18755
+    "analyses24h": 2755,
+    "analyses30d": 18758
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4475180",
     "odds": 1.63,
     "patternScore": 67.22,
-    "patternText": "235.290/350.029",
+    "patternText": "235.368/350.133",
     "aiScore": 53,
     "picks": 5
   },
@@ -343,7 +343,7 @@
       "matchCode": "4475180",
       "odds": 1.63,
       "patternScore": 67.22,
-      "patternText": "235.290/350.029",
+      "patternText": "235.368/350.133",
       "aiScore": 53,
       "picks": 5
     },
@@ -355,9 +355,21 @@
       "matchCode": "4583866",
       "odds": 1.53,
       "patternScore": 68.04,
-      "patternText": "240.498/353.487",
+      "patternText": "240.546/353.557",
       "aiScore": 54,
       "picks": 3
+    },
+    {
+      "home": "Beerschot",
+      "away": "KRC Genk",
+      "league": "BEK",
+      "date": "05.12.2026 19:45",
+      "matchCode": "4575357",
+      "odds": 1.38,
+      "patternScore": 67.98,
+      "patternText": "323.421/475.762",
+      "aiScore": 54,
+      "picks": 1
     },
     {
       "home": "Club Deportivo La Serena",
@@ -367,7 +379,7 @@
       "matchCode": "4436030",
       "odds": 1.3,
       "patternScore": 68.18,
-      "patternText": "256.779/376.600",
+      "patternText": "256.851/376.698",
       "aiScore": 56,
       "picks": 2
     },
@@ -378,25 +390,41 @@
       "date": "05.12.2026 19:30",
       "matchCode": "4482366",
       "odds": 1.29,
-      "patternScore": 66.49,
-      "patternText": "240.973/362.396",
+      "patternScore": 66.5,
+      "patternText": "241.051/362.500",
       "aiScore": 64,
       "picks": 4
-    },
-    {
-      "home": "Hannover 96",
-      "away": "Hertha BSC",
-      "league": "AL2",
-      "date": "05.12.2026 19:30",
-      "matchCode": "4495857",
-      "odds": 1.28,
-      "patternScore": 68.85,
-      "patternText": "244.817/355.603",
-      "aiScore": 64,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Paris FC",
+      "away": "Le Mans FC",
+      "league": "FR1",
+      "at": "05.12.2026 18:43",
+      "count": 2
+    },
+    {
+      "home": "AS Monaco",
+      "away": "Angers SCO",
+      "league": "FR1",
+      "at": "05.12.2026 18:43",
+      "count": 2
+    },
+    {
+      "home": "RC Strasbourg",
+      "away": "FC Lorient",
+      "league": "FR1",
+      "at": "05.12.2026 18:42",
+      "count": 6
+    },
+    {
+      "home": "SSC Napoli",
+      "away": "US Lecce",
+      "league": "İTA",
+      "at": "05.12.2026 18:41",
+      "count": 8
+    },
     {
       "home": "SC Braga",
       "away": "FC Arouca",
@@ -419,27 +447,6 @@
       "count": 4
     },
     {
-      "home": "Paris FC",
-      "away": "Le Mans FC",
-      "league": "FR1",
-      "at": "05.12.2026 17:42",
-      "count": 1
-    },
-    {
-      "home": "AS Monaco",
-      "away": "Angers SCO",
-      "league": "FR1",
-      "at": "05.12.2026 17:42",
-      "count": 5
-    },
-    {
-      "home": "SSC Napoli",
-      "away": "US Lecce",
-      "league": "İTA",
-      "at": "05.12.2026 17:42",
-      "count": 5
-    },
-    {
       "home": "SS Juve Stabia",
       "away": "Benevento",
       "league": "İTB",
@@ -459,13 +466,6 @@
       "league": "HOL",
       "at": "05.12.2026 17:25",
       "count": 3
-    },
-    {
-      "home": "Sparta Rotterdam",
-      "away": "NEC Nijmegen",
-      "league": "HOL",
-      "at": "05.12.2026 16:59",
-      "count": 11
     }
   ],
   "paywall": {
