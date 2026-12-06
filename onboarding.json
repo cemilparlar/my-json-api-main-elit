@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 18:34",
+  "updatedAt": "06.12.2026 18:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1006,
       "rate": 66.2
     },
-    "totalAnalyses": 1113995,
+    "totalAnalyses": 1114020,
     "leagues": 283,
     "pro": {
       "won": 1470,
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 29.4
     },
-    "analyses24h": 1452,
-    "analyses30d": 18685
+    "analyses24h": 1461,
+    "analyses30d": 18694
   },
   "recentWins": [
     {
@@ -270,12 +270,6 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 12:38",
-      "home": "FC Fredericia",
-      "away": "Hvidovre IF"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 13:05",
       "home": "FK Sumgayit",
       "away": "Turan"
@@ -291,6 +285,12 @@
       "at": "06.12.2026 13:04",
       "home": "Everton",
       "away": "Fulham"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 13:10",
+      "home": "FK Mladost Lucani",
+      "away": "FK Zemun"
     }
   ],
   "today": {
@@ -301,7 +301,7 @@
     "matchCode": "4583609",
     "odds": 2.36,
     "patternScore": 67.12,
-    "patternText": "191.257/284.951",
+    "patternText": "191.349/285.079",
     "aiScore": 50,
     "picks": 3
   },
@@ -314,21 +314,9 @@
       "matchCode": "4583609",
       "odds": 2.36,
       "patternScore": 67.12,
-      "patternText": "191.257/284.951",
+      "patternText": "191.349/285.079",
       "aiScore": 50,
       "picks": 3
-    },
-    {
-      "home": "AC Milan",
-      "away": "Parma Calcio",
-      "league": "İTA",
-      "date": "06.12.2026 19:45",
-      "matchCode": "4475178",
-      "odds": 1.57,
-      "patternScore": 67.07,
-      "patternText": "288.319/429.874",
-      "aiScore": 51,
-      "picks": 8
     },
     {
       "home": "Vancouver Whitecaps",
@@ -337,8 +325,8 @@
       "date": "06.12.2026 23:30",
       "matchCode": "4584263",
       "odds": 1.47,
-      "patternScore": 67.62,
-      "patternText": "215.563/318.802",
+      "patternScore": 67.61,
+      "patternText": "215.631/318.914",
       "aiScore": 53,
       "picks": 6
     },
@@ -350,24 +338,50 @@
       "matchCode": "4436033",
       "odds": 1.33,
       "patternScore": 65.41,
-      "patternText": "245.347/375.110",
+      "patternText": "245.431/375.222",
       "aiScore": 56,
       "picks": 1
     },
     {
-      "home": "Atletico Madrid",
-      "away": "Real Betis",
-      "league": "İS1",
+      "home": "Club Atletico Penarol",
+      "away": "Liverpool Monte",
+      "league": "URU",
+      "date": "06.12.2026 22:00",
+      "matchCode": "4583573",
+      "odds": 1.29,
+      "patternScore": 70.13,
+      "patternText": "110.742/157.914",
+      "aiScore": 66,
+      "picks": 1
+    },
+    {
+      "home": "Guabira",
+      "away": "Academia Del Ba",
+      "league": "BOLİ",
       "date": "06.12.2026 20:00",
-      "matchCode": "4492401",
-      "odds": 1.3,
-      "patternScore": 66.51,
-      "patternText": "107.656/161.872",
-      "aiScore": 58,
-      "picks": 3
+      "matchCode": "4584462",
+      "odds": 1.27,
+      "patternScore": 67.13,
+      "patternText": "195.349/291.018",
+      "aiScore": 67,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AC Milan",
+      "away": "Parma Calcio",
+      "league": "İTA",
+      "at": "06.12.2026 18:39",
+      "count": 13
+    },
+    {
+      "home": "Girona FC",
+      "away": "Real Valladolid",
+      "league": "İS2",
+      "at": "06.12.2026 18:35",
+      "count": 4
+    },
     {
       "home": "Atletico Madrid",
       "away": "Real Betis",
@@ -381,13 +395,6 @@
       "league": "FR1",
       "at": "06.12.2026 18:25",
       "count": 3
-    },
-    {
-      "home": "AC Milan",
-      "away": "Parma Calcio",
-      "league": "İTA",
-      "at": "06.12.2026 18:25",
-      "count": 4
     },
     {
       "home": "Vancouver Whitecaps",
@@ -430,13 +437,6 @@
       "league": "ABD",
       "at": "06.12.2026 15:52",
       "count": 7
-    },
-    {
-      "home": "Girona FC",
-      "away": "Real Valladolid",
-      "league": "İS2",
-      "at": "06.12.2026 15:49",
-      "count": 3
     }
   ],
   "paywall": {
