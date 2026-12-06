@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 09:09",
+  "updatedAt": "06.12.2026 09:19",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 885,
+      "won": 890,
       "lost": 412,
-      "total": 1297,
-      "rate": 68.2
+      "total": 1302,
+      "rate": 68.4
     },
-    "totalAnalyses": 1111702,
+    "totalAnalyses": 1111796,
     "leagues": 283,
     "pro": {
-      "won": 1512,
+      "won": 1514,
       "lost": 606,
-      "total": 2118,
+      "total": 2120,
       "rate": 71.4
     },
     "insights": {
-      "won": 2423,
+      "won": 2425,
       "lost": 1061,
-      "total": 3484,
-      "rate": 69.5
+      "total": 3486,
+      "rate": 69.6
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2654,
-    "analyses30d": 18791
+    "analyses24h": 2647,
+    "analyses30d": 18784
   },
   "recentWins": [
     {
@@ -235,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 03:10",
-      "home": "AC Parceiro Nagano",
-      "away": "Zweigen Kanazaw"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 04:26",
       "home": "Kataller Toyama",
       "away": "Omiya Ardija"
@@ -253,15 +247,21 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 03:14",
-      "home": "Daejeon Citizen",
-      "away": "Ulsan Hyundai"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 04:25",
       "home": "Gangwon FC",
       "away": "Not FC Seoul - check data"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 04:24",
+      "home": "Jeonbuk Hm",
+      "away": "Incheon United"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 04:05",
+      "home": "Gainare Tottor",
+      "away": "Kagoshima United"
     }
   ],
   "today": {
@@ -271,8 +271,8 @@
     "date": "06.12.2026 14:30",
     "matchCode": "4484245",
     "odds": 1.71,
-    "patternScore": 68.81,
-    "patternText": "206.526/300.139",
+    "patternScore": 68.8,
+    "patternText": "206.534/300.175",
     "aiScore": 53,
     "picks": 5
   },
@@ -284,8 +284,8 @@
       "date": "06.12.2026 14:30",
       "matchCode": "4484245",
       "odds": 1.71,
-      "patternScore": 68.81,
-      "patternText": "206.526/300.139",
+      "patternScore": 68.8,
+      "patternText": "206.534/300.175",
       "aiScore": 53,
       "picks": 5
     },
@@ -296,8 +296,8 @@
       "date": "06.12.2026 14:00",
       "matchCode": "4476620",
       "odds": 1.63,
-      "patternScore": 67.96,
-      "patternText": "291.239/428.570",
+      "patternScore": 67.95,
+      "patternText": "291.271/428.646",
       "aiScore": 52,
       "picks": 6
     },
@@ -308,8 +308,8 @@
       "date": "06.12.2026 15:00",
       "matchCode": "4474536",
       "odds": 1.53,
-      "patternScore": 68.3,
-      "patternText": "279.792/409.679",
+      "patternScore": 68.29,
+      "patternText": "279.812/409.719",
       "aiScore": 52,
       "picks": 4
     },
@@ -321,24 +321,31 @@
       "matchCode": "4539131",
       "odds": 1.51,
       "patternScore": 67.72,
-      "patternText": "268.209/396.034",
+      "patternText": "268.229/396.070",
       "aiScore": 52,
       "picks": 1
     },
     {
-      "home": "FK Macva Sabac",
-      "away": "FK Radnik Surdulica",
-      "league": "SIRP",
+      "home": "SS Lazio",
+      "away": "Atalanta",
+      "league": "İTA",
       "date": "06.12.2026 14:00",
-      "matchCode": "4478115",
-      "odds": 1.45,
-      "patternScore": 68.43,
-      "patternText": "282.361/412.638",
-      "aiScore": 54,
-      "picks": 3
+      "matchCode": "4475177",
+      "odds": 1.5,
+      "patternScore": 67.88,
+      "patternText": "311.936/459.544",
+      "aiScore": 53,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Erzurumspor FK",
+      "away": "Kocaelispor",
+      "league": "TSL",
+      "at": "06.12.2026 09:16",
+      "count": 3
+    },
     {
       "home": "US Cremonese",
       "away": "US Catanzaro",
@@ -401,13 +408,6 @@
       "league": "TSL",
       "at": "06.12.2026 08:40",
       "count": 5
-    },
-    {
-      "home": "Muglaspor",
-      "away": "Antalyaspor",
-      "league": "T1L",
-      "at": "06.12.2026 08:40",
-      "count": 4
     }
   ],
   "paywall": {
