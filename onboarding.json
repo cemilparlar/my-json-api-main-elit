@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 03:57",
+  "updatedAt": "06.12.2026 04:14",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 844,
-      "lost": 406,
-      "total": 1250,
-      "rate": 67.5
+      "won": 840,
+      "lost": 402,
+      "total": 1242,
+      "rate": 67.6
     },
-    "totalAnalyses": 1110632,
+    "totalAnalyses": 1110645,
     "leagues": 283,
     "pro": {
-      "won": 1508,
-      "lost": 596,
-      "total": 2104,
+      "won": 1505,
+      "lost": 594,
+      "total": 2099,
       "rate": 71.7
     },
     "insights": {
-      "won": 2426,
-      "lost": 1059,
-      "total": 3485,
+      "won": 2419,
+      "lost": 1057,
+      "total": 3476,
       "rate": 69.6
     },
     "coupons": {
-      "won": 3,
+      "won": 4,
       "lost": 10,
-      "total": 13,
-      "rate": 23.1
+      "total": 14,
+      "rate": 28.6
     },
-    "analyses24h": 2615,
-    "analyses30d": 18669
+    "analyses24h": 2611,
+    "analyses30d": 18678
   },
   "recentWins": [
     {
@@ -125,6 +125,35 @@
   "recentCoupons": [
     {
       "size": 3,
+      "totalOdds": 1.52,
+      "winChance": 51.97,
+      "completedAt": "06.12.2026 04:14",
+      "legs": [
+        {
+          "home": "",
+          "away": "Kidderminster",
+          "prediction": "Double Chance 12",
+          "odds": 1.09,
+          "finalScore": null
+        },
+        {
+          "home": "Talleres de Cordoba",
+          "away": "Camioneros Luja",
+          "prediction": "1st Half Double Chance X2",
+          "odds": 1.21,
+          "finalScore": null
+        },
+        {
+          "home": "Xelaju MC",
+          "away": "Deportivo Guastatoya",
+          "prediction": "Match Result 1",
+          "odds": 1.15,
+          "finalScore": "1 - 0"
+        }
+      ]
+    },
+    {
+      "size": 3,
       "totalOdds": 1.54,
       "winChance": 54.45,
       "completedAt": "06.12.2026 01:00",
@@ -189,6 +218,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.53,
+      "at": "06.12.2026 04:14"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.54,
       "at": "05.12.2026 19:02"
     },
@@ -212,7 +247,7 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 03:14",
+      "at": "06.12.2026 04:05",
       "home": "Kataller Toyama",
       "away": "Omiya Ardija"
     },
@@ -224,15 +259,9 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 00:49",
-      "home": "Ehime FC",
-      "away": "FC Ryukyu"
-    },
-    {
-      "type": "updated",
-      "at": "06.12.2026 00:12",
-      "home": "Kamatamare Sanuki",
-      "away": "Fukushima United FC"
+      "at": "06.12.2026 04:07",
+      "home": "Sanfrecce Hiroshima",
+      "away": "Vissel Kobe"
     }
   ],
   "today": {
@@ -273,6 +302,18 @@
       "picks": 3
     },
     {
+      "home": "Gzira United",
+      "away": "Birkirkara",
+      "league": "MLTP",
+      "date": "06.12.2026 10:00",
+      "matchCode": "4580994",
+      "odds": 1.33,
+      "patternScore": 67.15,
+      "patternText": "185.651/276.474",
+      "aiScore": 58,
+      "picks": 3
+    },
+    {
       "home": "Kataller Toyama",
       "away": "Omiya Ardija",
       "league": "JAP2",
@@ -295,18 +336,6 @@
       "patternText": "278.521/411.026",
       "aiScore": 63,
       "picks": 2
-    },
-    {
-      "home": "Jeonbuk Hm",
-      "away": "Incheon United",
-      "league": "GKOR",
-      "date": "06.12.2026 05:00",
-      "matchCode": "4580562",
-      "odds": 1.23,
-      "patternScore": 68.9,
-      "patternText": "271.983/394.728",
-      "aiScore": 65,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
