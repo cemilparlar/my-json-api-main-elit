@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 11:50",
+  "updatedAt": "06.12.2026 12:10",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 866,
-      "lost": 394,
-      "total": 1260,
-      "rate": 68.7
+      "won": 843,
+      "lost": 390,
+      "total": 1233,
+      "rate": 68.4
     },
-    "totalAnalyses": 1112287,
+    "totalAnalyses": 1112425,
     "leagues": 283,
     "pro": {
-      "won": 1482,
-      "lost": 589,
-      "total": 2071,
+      "won": 1472,
+      "lost": 583,
+      "total": 2055,
       "rate": 71.6
     },
     "insights": {
-      "won": 2357,
-      "lost": 1021,
-      "total": 3378,
-      "rate": 69.8
+      "won": 2339,
+      "lost": 1008,
+      "total": 3347,
+      "rate": 69.9
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2534,
-    "analyses30d": 18772
+    "analyses24h": 2496,
+    "analyses30d": 18776
   },
   "recentWins": [
     {
@@ -314,31 +314,66 @@
       "picks": 4
     },
     {
-      "home": "Wolfsberger AC",
-      "away": "Austria Luste",
-      "league": "AVU",
-      "date": "06.12.2026 13:30",
-      "matchCode": "4496545",
-      "odds": 1.41,
-      "patternScore": 67.92,
-      "patternText": "275.010/404.879",
-      "aiScore": 57,
+      "home": "Petrolul Ploiesti",
+      "away": "Universitatea Craiova",
+      "league": "ROM",
+      "date": "06.12.2026 18:00",
+      "matchCode": "4501678",
+      "odds": 1.57,
+      "patternScore": 67.51,
+      "patternText": "285.860/423.416",
+      "aiScore": 52,
       "picks": 5
     },
     {
-      "home": "Negele Arsi Ke",
-      "away": "Hawassa City FC",
-      "league": "ETH",
-      "date": "06.12.2026 15:00",
-      "matchCode": "4571967",
-      "odds": 1.39,
-      "patternScore": 67.08,
-      "patternText": "213.672/318.535",
-      "aiScore": 57,
-      "picks": 3
+      "home": "Estoril Praia",
+      "away": "Vitoria Guimaraes",
+      "league": "POR",
+      "date": "06.12.2026 18:00",
+      "matchCode": "4517066",
+      "odds": 1.51,
+      "patternScore": 67.64,
+      "patternText": "285.529/422.100",
+      "aiScore": 53,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "ADO Den Haag",
+      "away": "Excelsior Rotterdam",
+      "league": "HOL",
+      "at": "06.12.2026 12:03",
+      "count": 3
+    },
+    {
+      "home": "CF Estrela da Amadora",
+      "away": "Gil Vicente FC",
+      "league": "POR",
+      "at": "06.12.2026 12:00",
+      "count": 8
+    },
+    {
+      "home": "Athletic Bilbao",
+      "away": "Real Madrid",
+      "league": "İS1",
+      "at": "06.12.2026 11:59",
+      "count": 12
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "league": "AL1",
+      "at": "06.12.2026 11:56",
+      "count": 3
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "league": "İNP",
+      "at": "06.12.2026 11:52",
+      "count": 5
+    },
     {
       "home": "Genclerbirligi",
       "away": "Eyupspor",
@@ -373,41 +408,6 @@
       "league": "İS2",
       "at": "06.12.2026 11:20",
       "count": 8
-    },
-    {
-      "home": "Athletic Bilbao",
-      "away": "Real Madrid",
-      "league": "İS1",
-      "at": "06.12.2026 11:20",
-      "count": 6
-    },
-    {
-      "home": "ESTAC Troyes",
-      "away": "Olympique Lyonnais",
-      "league": "FR1",
-      "at": "06.12.2026 11:03",
-      "count": 6
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Sunderland",
-      "league": "İNP",
-      "at": "06.12.2026 11:02",
-      "count": 3
-    },
-    {
-      "home": "Ajax",
-      "away": "FC Utrecht",
-      "league": "HOL",
-      "at": "06.12.2026 11:00",
-      "count": 6
-    },
-    {
-      "home": "Celta Vigo B",
-      "away": "RCD Mallorca",
-      "league": "İS2",
-      "at": "06.12.2026 10:58",
-      "count": 6
     }
   ],
   "paywall": {
