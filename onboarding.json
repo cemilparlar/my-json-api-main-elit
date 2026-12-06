@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 11:37",
+  "updatedAt": "06.12.2026 11:50",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 866,
-      "lost": 395,
-      "total": 1261,
+      "lost": 394,
+      "total": 1260,
       "rate": 68.7
     },
-    "totalAnalyses": 1112243,
+    "totalAnalyses": 1112287,
     "leagues": 283,
     "pro": {
       "won": 1482,
@@ -37,8 +37,8 @@
     },
     "insights": {
       "won": 2357,
-      "lost": 1022,
-      "total": 3379,
+      "lost": 1021,
+      "total": 3378,
       "rate": 69.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2535,
-    "analyses30d": 18771
+    "analyses24h": 2534,
+    "analyses30d": 18772
   },
   "recentWins": [
     {
@@ -272,7 +272,7 @@
     "matchCode": "4583574",
     "odds": 1.91,
     "patternScore": 67.67,
-    "patternText": "289.971/428.534",
+    "patternText": "289.979/428.548",
     "aiScore": 51,
     "picks": 5
   },
@@ -285,7 +285,7 @@
       "matchCode": "4583574",
       "odds": 1.91,
       "patternScore": 67.67,
-      "patternText": "289.971/428.534",
+      "patternText": "289.979/428.548",
       "aiScore": 51,
       "picks": 5
     },
@@ -297,7 +297,7 @@
       "matchCode": "4481150",
       "odds": 1.71,
       "patternScore": 67.61,
-      "patternText": "281.641/416.573",
+      "patternText": "281.649/416.587",
       "aiScore": 51,
       "picks": 3
     },
@@ -309,21 +309,9 @@
       "matchCode": "4582800",
       "odds": 1.7,
       "patternScore": 67.91,
-      "patternText": "269.924/397.450",
+      "patternText": "269.932/397.464",
       "aiScore": 51,
       "picks": 4
-    },
-    {
-      "home": "SV Darmstadt 98",
-      "away": "Eintracht Braunschweig",
-      "league": "AL2",
-      "date": "06.12.2026 12:30",
-      "matchCode": "4495858",
-      "odds": 1.42,
-      "patternScore": 68.16,
-      "patternText": "171.342/251.369",
-      "aiScore": 54,
-      "picks": 5
     },
     {
       "home": "Wolfsberger AC",
@@ -333,12 +321,45 @@
       "matchCode": "4496545",
       "odds": 1.41,
       "patternScore": 67.92,
-      "patternText": "274.990/404.845",
+      "patternText": "275.010/404.879",
       "aiScore": 57,
       "picks": 5
+    },
+    {
+      "home": "Negele Arsi Ke",
+      "away": "Hawassa City FC",
+      "league": "ETH",
+      "date": "06.12.2026 15:00",
+      "matchCode": "4571967",
+      "odds": 1.39,
+      "patternScore": 67.08,
+      "patternText": "213.672/318.535",
+      "aiScore": 57,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Genclerbirligi",
+      "away": "Eyupspor",
+      "league": "TSL",
+      "at": "06.12.2026 11:43",
+      "count": 5
+    },
+    {
+      "home": "CA Osasuna",
+      "away": "Elche CF",
+      "league": "İS1",
+      "at": "06.12.2026 11:42",
+      "count": 6
+    },
+    {
+      "home": "SV Darmstadt 98",
+      "away": "Eintracht Braunschweig",
+      "league": "AL2",
+      "at": "06.12.2026 11:38",
+      "count": 2
+    },
     {
       "home": "Rio Ave FC",
       "away": "Casa Pia AC",
@@ -387,27 +408,6 @@
       "league": "İS2",
       "at": "06.12.2026 10:58",
       "count": 6
-    },
-    {
-      "home": "CA Osasuna",
-      "away": "Elche CF",
-      "league": "İS1",
-      "at": "06.12.2026 10:57",
-      "count": 6
-    },
-    {
-      "home": "Genoa CFC",
-      "away": "Torino FC",
-      "league": "İTA",
-      "at": "06.12.2026 10:55",
-      "count": 3
-    },
-    {
-      "home": "Burnley",
-      "away": "Preston North End",
-      "league": "İNCL",
-      "at": "06.12.2026 10:55",
-      "count": 11
     }
   ],
   "paywall": {
