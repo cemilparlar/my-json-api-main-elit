@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 06:13",
+  "updatedAt": "06.12.2026 06:31",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1235,
       "rate": 68.2
     },
-    "totalAnalyses": 1110928,
+    "totalAnalyses": 1110972,
     "leagues": 283,
     "pro": {
       "won": 1486,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2559,
-    "analyses30d": 18687
+    "analyses24h": 2570,
+    "analyses30d": 18698
   },
   "recentWins": [
     {
@@ -253,42 +253,30 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 00:18",
-      "home": "Renofa Yamaguchi",
-      "away": "Roasso Kumamoto"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 04:07",
       "home": "Sanfrecce Hiroshima",
       "away": "Vissel Kobe"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 00:49",
+      "home": "Ehime FC",
+      "away": "FC Ryukyu"
     }
   ],
   "today": {
-    "home": "FC Machida Zelvia",
-    "away": "Fagiano Okayama",
-    "league": "JAP",
-    "date": "06.12.2026 07:00",
-    "matchCode": "4487299",
-    "odds": 1.72,
-    "patternScore": 68.41,
-    "patternText": "154.876/226.404",
-    "aiScore": 51,
-    "picks": 7
+    "home": "Esperanca Dand",
+    "away": "Descaldes",
+    "league": "AND",
+    "date": "06.12.2026 10:00",
+    "matchCode": "4551762",
+    "odds": 1.41,
+    "patternScore": 69.04,
+    "patternText": "277.062/401.293",
+    "aiScore": 57,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "FC Machida Zelvia",
-      "away": "Fagiano Okayama",
-      "league": "JAP",
-      "date": "06.12.2026 07:00",
-      "matchCode": "4487299",
-      "odds": 1.72,
-      "patternScore": 68.41,
-      "patternText": "154.876/226.404",
-      "aiScore": 51,
-      "picks": 7
-    },
     {
       "home": "Esperanca Dand",
       "away": "Descaldes",
@@ -326,19 +314,52 @@
       "picks": 1
     },
     {
-      "home": "FK Sloga Doboj",
-      "away": "FK Sarajevo",
-      "league": "BOSN",
-      "date": "06.12.2026 12:00",
-      "matchCode": "4550909",
+      "home": "St Pauli",
+      "away": "FC Heidenheim",
+      "league": "AL2",
+      "date": "06.12.2026 12:30",
+      "matchCode": "4495856",
+      "odds": 1.38,
+      "patternScore": 68.42,
+      "patternText": "302.640/442.346",
+      "aiScore": 55,
+      "picks": 7
+    },
+    {
+      "home": "SV Darmstadt 98",
+      "away": "Eintracht Braunschweig",
+      "league": "AL2",
+      "date": "06.12.2026 12:30",
+      "matchCode": "4495858",
       "odds": 1.37,
-      "patternScore": 66.66,
-      "patternText": "199.446/299.207",
-      "aiScore": 54,
+      "patternScore": 67.76,
+      "patternText": "276.085/407.430",
+      "aiScore": 55,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Burnley",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "at": "06.12.2026 06:30",
+      "count": 4
+    },
+    {
+      "home": "Genoa CFC",
+      "away": "Torino FC",
+      "league": "İTA",
+      "at": "06.12.2026 06:25",
+      "count": 7
+    },
+    {
+      "home": "FK Fakel Voronezh",
+      "away": "FC Rostov",
+      "league": "RUS",
+      "at": "06.12.2026 06:24",
+      "count": 4
+    },
     {
       "home": "SC Heerenveen",
       "away": "SC Cambuur",
@@ -387,27 +408,6 @@
       "league": "FR1",
       "at": "05.12.2026 18:42",
       "count": 6
-    },
-    {
-      "home": "SSC Napoli",
-      "away": "US Lecce",
-      "league": "İTA",
-      "at": "05.12.2026 18:41",
-      "count": 8
-    },
-    {
-      "home": "SC Braga",
-      "away": "FC Arouca",
-      "league": "POR",
-      "at": "05.12.2026 17:55",
-      "count": 6
-    },
-    {
-      "home": "Fortuna Sittar",
-      "away": "Zwolle",
-      "league": "HOL",
-      "at": "05.12.2026 17:52",
-      "count": 5
     }
   ],
   "paywall": {
