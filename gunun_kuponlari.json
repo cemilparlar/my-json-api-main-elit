@@ -2,17 +2,17 @@
   "version": 1,
   "stats7": {
     "multi": {
-      "won": 4,
+      "won": 5,
       "lost": 12
     },
     "cyz_3": {
-      "won": 4,
+      "won": 5,
       "lost": 12
     }
   },
   "stats30": {
     "multi": {
-      "won": 59,
+      "won": 60,
       "lost": 70
     },
     "cyz_5": {
@@ -28,13 +28,14 @@
       "lost": 13
     },
     "cyz_3": {
-      "won": 20,
+      "won": 21,
       "lost": 33
     }
   },
-  "updatedAt": "06.12.2026 18:21",
-  "updatedAtUtc": "2026-12-06T18:21:00Z",
-  "upcoming": [
+  "updatedAt": "06.12.2026 18:34",
+  "updatedAtUtc": "2026-12-06T18:34:00Z",
+  "upcoming": [],
+  "completed": [
     {
       "id": "20261206-12-1",
       "createdAt": "06.12.2026 09:09",
@@ -45,13 +46,13 @@
       "winChance": 55.56,
       "firstKickoff": "06.12.2026 10:30",
       "lastKickoff": "06.12.2026 12:00",
-      "status": "live",
-      "completedAt": null,
+      "status": "won",
+      "completedAt": "06.12.2026 18:34",
       "kind": "cyz_3",
       "group": "multi",
       "formula": "3",
       "multiScore": 92,
-      "effectiveOdds": 1.5,
+      "effectiveOdds": 1.38,
       "legs": [
         {
           "matchCode": "4564447",
@@ -73,7 +74,7 @@
           "mbs": 1,
           "firstHalf": null,
           "finalScore": null,
-          "status": "live",
+          "status": "void",
           "aiScore": 96
         },
         {
@@ -123,9 +124,7 @@
           "aiScore": 96
         }
       ]
-    }
-  ],
-  "completed": [
+    },
     {
       "id": "20261206-17-1",
       "createdAt": "06.12.2026 14:15",
