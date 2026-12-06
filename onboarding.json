@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 08:51",
+  "updatedAt": "06.12.2026 09:09",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 888,
-      "lost": 408,
-      "total": 1296,
-      "rate": 68.5
+      "won": 885,
+      "lost": 412,
+      "total": 1297,
+      "rate": 68.2
     },
-    "totalAnalyses": 1111640,
+    "totalAnalyses": 1111702,
     "leagues": 283,
     "pro": {
-      "won": 1510,
-      "lost": 600,
-      "total": 2110,
-      "rate": 71.6
+      "won": 1512,
+      "lost": 606,
+      "total": 2118,
+      "rate": 71.4
     },
     "insights": {
-      "won": 2421,
-      "lost": 1054,
-      "total": 3475,
-      "rate": 69.7
+      "won": 2423,
+      "lost": 1061,
+      "total": 3484,
+      "rate": 69.5
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2668,
-    "analyses30d": 18792
+    "analyses24h": 2654,
+    "analyses30d": 18791
   },
   "recentWins": [
     {
@@ -218,6 +218,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.5,
+      "at": "06.12.2026 09:09"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.52,
       "at": "06.12.2026 08:08"
     },
@@ -247,12 +253,6 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 04:26",
-      "home": "Kamatamare Sanuki",
-      "away": "Fukushima United FC"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 03:14",
       "home": "Daejeon Citizen",
       "away": "Ulsan Hyundai"
@@ -265,30 +265,18 @@
     }
   ],
   "today": {
-    "home": "Black Bulls Ma",
-    "away": "USM Alger",
-    "league": "CAFKK",
-    "date": "06.12.2026 13:00",
-    "matchCode": "4579887",
-    "odds": 2.53,
-    "patternScore": 67.67,
-    "patternText": "276.310/408.322",
-    "aiScore": 50,
-    "picks": 4
+    "home": "FC DAC 1904 Dunajska Streda",
+    "away": "FK Skalica",
+    "league": "SLVK",
+    "date": "06.12.2026 14:30",
+    "matchCode": "4484245",
+    "odds": 1.71,
+    "patternScore": 68.81,
+    "patternText": "206.526/300.139",
+    "aiScore": 53,
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "Black Bulls Ma",
-      "away": "USM Alger",
-      "league": "CAFKK",
-      "date": "06.12.2026 13:00",
-      "matchCode": "4579887",
-      "odds": 2.53,
-      "patternScore": 67.67,
-      "patternText": "276.310/408.322",
-      "aiScore": 50,
-      "picks": 4
-    },
     {
       "home": "FC DAC 1904 Dunajska Streda",
       "away": "FK Skalica",
@@ -297,7 +285,7 @@
       "matchCode": "4484245",
       "odds": 1.71,
       "patternScore": 68.81,
-      "patternText": "206.510/300.115",
+      "patternText": "206.526/300.139",
       "aiScore": 53,
       "picks": 5
     },
@@ -309,9 +297,21 @@
       "matchCode": "4476620",
       "odds": 1.63,
       "patternScore": 67.96,
-      "patternText": "291.223/428.538",
+      "patternText": "291.239/428.570",
       "aiScore": 52,
       "picks": 6
+    },
+    {
+      "home": "Brondby IF",
+      "away": "OB Odense",
+      "league": "DAN",
+      "date": "06.12.2026 15:00",
+      "matchCode": "4474536",
+      "odds": 1.53,
+      "patternScore": 68.3,
+      "patternText": "279.792/409.679",
+      "aiScore": 52,
+      "picks": 4
     },
     {
       "home": "Ratchaburi Mitr Phol FC",
@@ -321,24 +321,59 @@
       "matchCode": "4539131",
       "odds": 1.51,
       "patternScore": 67.72,
-      "patternText": "268.197/396.016",
+      "patternText": "268.209/396.034",
       "aiScore": 52,
       "picks": 1
+    },
+    {
+      "home": "FK Macva Sabac",
+      "away": "FK Radnik Surdulica",
+      "league": "SIRP",
+      "date": "06.12.2026 14:00",
+      "matchCode": "4478115",
+      "odds": 1.45,
+      "patternScore": 68.43,
+      "patternText": "282.361/412.638",
+      "aiScore": 54,
+      "picks": 3
+    }
+  ],
+  "recentAnalyzed": [
+    {
+      "home": "US Cremonese",
+      "away": "US Catanzaro",
+      "league": "İTB",
+      "at": "06.12.2026 08:59",
+      "count": 6
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "league": "İNP",
+      "at": "06.12.2026 08:58",
+      "count": 4
+    },
+    {
+      "home": "US Avellino",
+      "away": "FC Sudtirol",
+      "league": "İTB",
+      "at": "06.12.2026 08:56",
+      "count": 3
     },
     {
       "home": "SS Lazio",
       "away": "Atalanta",
       "league": "İTA",
-      "date": "06.12.2026 14:00",
-      "matchCode": "4475177",
-      "odds": 1.48,
-      "patternScore": 68.16,
-      "patternText": "325.146/477.026",
-      "aiScore": 55,
-      "picks": 4
-    }
-  ],
-  "recentAnalyzed": [
+      "at": "06.12.2026 08:56",
+      "count": 8
+    },
+    {
+      "home": "Everton",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "06.12.2026 08:55",
+      "count": 6
+    },
     {
       "home": "Go Ahead Eagles",
       "away": "FC Twente",
@@ -373,41 +408,6 @@
       "league": "T1L",
       "at": "06.12.2026 08:40",
       "count": 4
-    },
-    {
-      "home": "Burnley",
-      "away": "Preston North End",
-      "league": "İNCL",
-      "at": "06.12.2026 08:36",
-      "count": 4
-    },
-    {
-      "home": "VfL Wolfsburg",
-      "away": "FC Magdeburg",
-      "league": "AL2",
-      "at": "06.12.2026 08:36",
-      "count": 5
-    },
-    {
-      "home": "SC Heerenveen",
-      "away": "SC Cambuur",
-      "league": "HOL",
-      "at": "06.12.2026 08:34",
-      "count": 8
-    },
-    {
-      "home": "Genoa CFC",
-      "away": "Torino FC",
-      "league": "İTA",
-      "at": "06.12.2026 08:34",
-      "count": 7
-    },
-    {
-      "home": "FK Fakel Voronezh",
-      "away": "FC Rostov",
-      "league": "RUS",
-      "at": "06.12.2026 08:14",
-      "count": 8
     }
   ],
   "paywall": {
