@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 14:25",
+  "updatedAt": "06.12.2026 14:33",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 717,
-      "lost": 366,
-      "total": 1083,
-      "rate": 66.2
+      "won": 700,
+      "lost": 361,
+      "total": 1061,
+      "rate": 66.0
     },
-    "totalAnalyses": 1113159,
+    "totalAnalyses": 1113200,
     "leagues": 283,
     "pro": {
-      "won": 1406,
-      "lost": 553,
-      "total": 1959,
-      "rate": 71.8
+      "won": 1401,
+      "lost": 554,
+      "total": 1955,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2238,
-      "lost": 960,
-      "total": 3198,
-      "rate": 70.0
+      "won": 2232,
+      "lost": 961,
+      "total": 3193,
+      "rate": 69.9
     },
     "coupons": {
       "won": 4,
@@ -47,7 +47,7 @@
       "total": 15,
       "rate": 26.7
     },
-    "analyses24h": 2139,
+    "analyses24h": 2079,
     "analyses30d": 18757
   },
   "recentWins": [
@@ -247,12 +247,6 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 08:32",
-      "home": "Arenas De Getx",
-      "away": "CD Lugo"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 09:19",
       "home": "Real Madrid Castilla",
       "away": "Real Jaen"
@@ -262,6 +256,12 @@
       "at": "06.12.2026 10:23",
       "home": "Atletico Paso",
       "away": "G.Segoviana"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 09:22",
+      "home": "Albacete Ii",
+      "away": "Rsd Alcala"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4481150",
     "odds": 1.71,
     "patternScore": 67.6,
-    "patternText": "282.193/417.451",
+    "patternText": "282.225/417.489",
     "aiScore": 51,
     "picks": 3
   },
@@ -285,7 +285,7 @@
       "matchCode": "4481150",
       "odds": 1.71,
       "patternScore": 67.6,
-      "patternText": "282.193/417.451",
+      "patternText": "282.225/417.489",
       "aiScore": 51,
       "picks": 3
     },
@@ -297,7 +297,7 @@
       "matchCode": "4582836",
       "odds": 1.63,
       "patternScore": 67.34,
-      "patternText": "279.070/414.438",
+      "patternText": "279.090/414.460",
       "aiScore": 52,
       "picks": 1
     },
@@ -309,9 +309,21 @@
       "matchCode": "4501678",
       "odds": 1.57,
       "patternScore": 67.5,
-      "patternText": "286.484/424.400",
+      "patternText": "286.504/424.426",
       "aiScore": 52,
       "picks": 5
+    },
+    {
+      "home": "FC Famalicao",
+      "away": "Academico FC Viseu",
+      "league": "POR",
+      "date": "06.12.2026 20:30",
+      "matchCode": "4517067",
+      "odds": 1.53,
+      "patternScore": 68.06,
+      "patternText": "247.171/363.183",
+      "aiScore": 52,
+      "picks": 4
     },
     {
       "home": "Estoril Praia",
@@ -321,21 +333,9 @@
       "matchCode": "4517066",
       "odds": 1.51,
       "patternScore": 67.63,
-      "patternText": "286.141/423.092",
+      "patternText": "286.161/423.114",
       "aiScore": 53,
       "picks": 5
-    },
-    {
-      "home": "Real Bamako",
-      "away": "CS Sfaxien",
-      "league": "CAFKK",
-      "date": "06.12.2026 16:00",
-      "matchCode": "4579888",
-      "odds": 1.47,
-      "patternScore": 67.57,
-      "patternText": "270.966/401.000",
-      "aiScore": 52,
-      "picks": 6
     }
   ],
   "recentAnalyzed": [
