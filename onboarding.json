@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 14:15",
+  "updatedAt": "06.12.2026 14:25",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 716,
-      "lost": 367,
+      "won": 717,
+      "lost": 366,
       "total": 1083,
-      "rate": 66.1
+      "rate": 66.2
     },
-    "totalAnalyses": 1112993,
+    "totalAnalyses": 1113159,
     "leagues": 283,
     "pro": {
-      "won": 1404,
-      "lost": 552,
-      "total": 1956,
+      "won": 1406,
+      "lost": 553,
+      "total": 1959,
       "rate": 71.8
     },
     "insights": {
-      "won": 2234,
-      "lost": 959,
-      "total": 3193,
+      "won": 2238,
+      "lost": 960,
+      "total": 3198,
       "rate": 70.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 26.7
     },
-    "analyses24h": 2153,
-    "analyses30d": 18773
+    "analyses24h": 2139,
+    "analyses30d": 18757
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 2.2,
       "probability": 73.33,
       "patternScore": 68.1,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 2",
       "finalScore": "0 - 3",
       "pro": false
@@ -241,12 +241,6 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 09:22",
-      "home": "Deportivo Alaves",
-      "away": "Bergantinos"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 09:19",
       "home": "Pena Deportiva",
       "away": "La Nucia"
@@ -262,33 +256,27 @@
       "at": "06.12.2026 09:19",
       "home": "Real Madrid Castilla",
       "away": "Real Jaen"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 10:23",
+      "home": "Atletico Paso",
+      "away": "G.Segoviana"
     }
   ],
   "today": {
-    "home": "Charlotte FC",
-    "away": "FC Cincinnati",
-    "league": "ABD",
-    "date": "06.12.2026 17:00",
-    "matchCode": "4583574",
-    "odds": 1.91,
-    "patternScore": 67.66,
-    "patternText": "290.353/429.130",
+    "home": "Tottenham Hotspur",
+    "away": "Arsenal",
+    "league": "İNP",
+    "date": "06.12.2026 16:30",
+    "matchCode": "4481150",
+    "odds": 1.71,
+    "patternScore": 67.6,
+    "patternText": "282.193/417.451",
     "aiScore": 51,
-    "picks": 5
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "Charlotte FC",
-      "away": "FC Cincinnati",
-      "league": "ABD",
-      "date": "06.12.2026 17:00",
-      "matchCode": "4583574",
-      "odds": 1.91,
-      "patternScore": 67.66,
-      "patternText": "290.353/429.130",
-      "aiScore": 51,
-      "picks": 5
-    },
     {
       "home": "Tottenham Hotspur",
       "away": "Arsenal",
@@ -296,22 +284,10 @@
       "date": "06.12.2026 16:30",
       "matchCode": "4481150",
       "odds": 1.71,
-      "patternScore": 67.61,
-      "patternText": "282.035/417.173",
+      "patternScore": 67.6,
+      "patternText": "282.193/417.451",
       "aiScore": 51,
       "picks": 3
-    },
-    {
-      "home": "CR Khemis Zemamra",
-      "away": "Wydad AC",
-      "league": "FAS",
-      "date": "06.12.2026 16:00",
-      "matchCode": "4582800",
-      "odds": 1.7,
-      "patternScore": 67.91,
-      "patternText": "270.334/398.106",
-      "aiScore": 51,
-      "picks": 4
     },
     {
       "home": "Arsenal Sarand",
@@ -320,8 +296,8 @@
       "date": "06.12.2026 20:00",
       "matchCode": "4582836",
       "odds": 1.63,
-      "patternScore": 67.35,
-      "patternText": "278.932/414.164",
+      "patternScore": 67.34,
+      "patternText": "279.070/414.438",
       "aiScore": 52,
       "picks": 1
     },
@@ -333,9 +309,33 @@
       "matchCode": "4501678",
       "odds": 1.57,
       "patternScore": 67.5,
-      "patternText": "286.270/424.074",
+      "patternText": "286.484/424.400",
       "aiScore": 52,
       "picks": 5
+    },
+    {
+      "home": "Estoril Praia",
+      "away": "Vitoria Guimaraes",
+      "league": "POR",
+      "date": "06.12.2026 18:00",
+      "matchCode": "4517066",
+      "odds": 1.51,
+      "patternScore": 67.63,
+      "patternText": "286.141/423.092",
+      "aiScore": 53,
+      "picks": 5
+    },
+    {
+      "home": "Real Bamako",
+      "away": "CS Sfaxien",
+      "league": "CAFKK",
+      "date": "06.12.2026 16:00",
+      "matchCode": "4579888",
+      "odds": 1.47,
+      "patternScore": 67.57,
+      "patternText": "270.966/401.000",
+      "aiScore": 52,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
