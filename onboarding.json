@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 10:44",
+  "updatedAt": "06.12.2026 10:56",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 896,
+      "won": 893,
       "lost": 406,
-      "total": 1302,
-      "rate": 68.8
+      "total": 1299,
+      "rate": 68.7
     },
-    "totalAnalyses": 1112037,
+    "totalAnalyses": 1112134,
     "leagues": 283,
     "pro": {
-      "won": 1506,
+      "won": 1504,
       "lost": 602,
-      "total": 2108,
+      "total": 2106,
       "rate": 71.4
     },
     "insights": {
-      "won": 2406,
-      "lost": 1053,
-      "total": 3459,
+      "won": 2404,
+      "lost": 1052,
+      "total": 3456,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2606,
-    "analyses30d": 18782
+    "analyses24h": 2601,
+    "analyses30d": 18780
   },
   "recentWins": [
     {
@@ -235,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 04:44",
-      "home": "FC Imabari",
-      "away": "Oita Trinita"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 06:20",
       "home": "Kashiwa Reysol",
       "away": "Avispa Fukuoka"
@@ -262,6 +256,12 @@
       "at": "06.12.2026 07:24",
       "home": "Fc Bacau",
       "away": "Targoviste"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 08:07",
+      "home": "Getafe B",
+      "away": "Real Madrid C"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4481150",
     "odds": 1.71,
     "patternScore": 67.61,
-    "patternText": "281.585/416.497",
+    "patternText": "281.611/416.525",
     "aiScore": 51,
     "picks": 3
   },
@@ -285,7 +285,7 @@
       "matchCode": "4481150",
       "odds": 1.71,
       "patternScore": 67.61,
-      "patternText": "281.585/416.497",
+      "patternText": "281.611/416.525",
       "aiScore": 51,
       "picks": 3
     },
@@ -296,22 +296,10 @@
       "date": "06.12.2026 16:00",
       "matchCode": "4582800",
       "odds": 1.7,
-      "patternScore": 67.91,
-      "patternText": "269.840/397.322",
+      "patternScore": 67.92,
+      "patternText": "269.866/397.350",
       "aiScore": 51,
       "picks": 4
-    },
-    {
-      "home": "ESTAC Troyes",
-      "away": "Olympique Lyonnais",
-      "league": "FR1",
-      "date": "06.12.2026 14:00",
-      "matchCode": "4476620",
-      "odds": 1.65,
-      "patternScore": 67.96,
-      "patternText": "286.445/421.476",
-      "aiScore": 51,
-      "picks": 7
     },
     {
       "home": "Brondby IF",
@@ -321,7 +309,7 @@
       "matchCode": "4474536",
       "odds": 1.53,
       "patternScore": 68.3,
-      "patternText": "279.914/409.833",
+      "patternText": "279.940/409.861",
       "aiScore": 52,
       "picks": 4
     },
@@ -333,12 +321,38 @@
       "matchCode": "4539131",
       "odds": 1.51,
       "patternScore": 67.73,
-      "patternText": "268.335/396.196",
+      "patternText": "268.361/396.224",
       "aiScore": 52,
       "picks": 1
+    },
+    {
+      "home": "SV Darmstadt 98",
+      "away": "Eintracht Braunschweig",
+      "league": "AL2",
+      "date": "06.12.2026 12:30",
+      "matchCode": "4495858",
+      "odds": 1.42,
+      "patternScore": 68.17,
+      "patternText": "171.324/251.331",
+      "aiScore": 54,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Genoa CFC",
+      "away": "Torino FC",
+      "league": "İTA",
+      "at": "06.12.2026 10:55",
+      "count": 3
+    },
+    {
+      "home": "Burnley",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "at": "06.12.2026 10:55",
+      "count": 11
+    },
     {
       "home": "Newcastle United",
       "away": "Sunderland",
@@ -394,20 +408,6 @@
       "league": "İTB",
       "at": "06.12.2026 09:30",
       "count": 7
-    },
-    {
-      "home": "Erzurumspor FK",
-      "away": "Kocaelispor",
-      "league": "TSL",
-      "at": "06.12.2026 09:16",
-      "count": 3
-    },
-    {
-      "home": "US Cremonese",
-      "away": "US Catanzaro",
-      "league": "İTB",
-      "at": "06.12.2026 08:59",
-      "count": 6
     }
   ],
   "paywall": {
