@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 15:23",
+  "updatedAt": "06.12.2026 15:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 553,
-      "lost": 287,
-      "total": 840,
-      "rate": 65.8
+      "won": 568,
+      "lost": 281,
+      "total": 849,
+      "rate": 66.9
     },
-    "totalAnalyses": 1113413,
+    "totalAnalyses": 1113534,
     "leagues": 283,
     "pro": {
-      "won": 1395,
-      "lost": 559,
-      "total": 1954,
-      "rate": 71.4
+      "won": 1406,
+      "lost": 560,
+      "total": 1966,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2229,
-      "lost": 968,
-      "total": 3197,
-      "rate": 69.7
+      "won": 2245,
+      "lost": 967,
+      "total": 3212,
+      "rate": 69.9
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1742,
-    "analyses30d": 18790
+    "analyses24h": 1692,
+    "analyses30d": 18779
   },
   "recentWins": [
     {
@@ -247,21 +247,21 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 09:24",
-      "home": "SD Gernika",
-      "away": "Portugalete"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 10:23",
       "home": "Chiangrai United",
       "away": "Ayutthaya United"
     },
     {
       "type": "updated",
-      "at": "06.12.2026 09:25",
-      "home": "Radomiak Radom",
-      "away": "Rakow Czestochowa"
+      "at": "06.12.2026 10:55",
+      "home": "Genoa CFC",
+      "away": "Torino FC"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 10:55",
+      "home": "Burnley",
+      "away": "Preston North End"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4582836",
     "odds": 1.63,
     "patternScore": 67.34,
-    "patternText": "279.360/414.846",
+    "patternText": "279.416/414.960",
     "aiScore": 52,
     "picks": 1
   },
@@ -285,21 +285,9 @@
       "matchCode": "4582836",
       "odds": 1.63,
       "patternScore": 67.34,
-      "patternText": "279.360/414.846",
+      "patternText": "279.416/414.960",
       "aiScore": 52,
       "picks": 1
-    },
-    {
-      "home": "Petrolul Ploiesti",
-      "away": "Universitatea Craiova",
-      "league": "ROM",
-      "date": "06.12.2026 18:00",
-      "matchCode": "4501678",
-      "odds": 1.57,
-      "patternScore": 67.5,
-      "patternText": "286.782/424.836",
-      "aiScore": 51,
-      "picks": 5
     },
     {
       "home": "FC Famalicao",
@@ -308,37 +296,56 @@
       "date": "06.12.2026 20:30",
       "matchCode": "4517067",
       "odds": 1.53,
-      "patternScore": 68.06,
-      "patternText": "247.409/363.525",
+      "patternScore": 68.05,
+      "patternText": "247.461/363.635",
       "aiScore": 52,
       "picks": 4
     },
     {
-      "home": "Estoril Praia",
-      "away": "Vitoria Guimaraes",
-      "league": "POR",
+      "home": "Budapest Honve",
+      "away": "Ferencvaros",
+      "league": "MAC",
       "date": "06.12.2026 18:00",
-      "matchCode": "4517066",
-      "odds": 1.51,
-      "patternScore": 67.63,
-      "patternText": "286.427/423.504",
+      "matchCode": "4484695",
+      "odds": 1.49,
+      "patternScore": 66.51,
+      "patternText": "211.936/318.659",
       "aiScore": 53,
-      "picks": 5
+      "picks": 1
     },
     {
-      "home": "Real Bamako",
-      "away": "CS Sfaxien",
-      "league": "CAFKK",
-      "date": "06.12.2026 16:00",
-      "matchCode": "4579888",
-      "odds": 1.47,
-      "patternScore": 67.57,
-      "patternText": "271.236/401.396",
-      "aiScore": 52,
-      "picks": 6
+      "home": "Grosseto",
+      "away": "Atalanta U23",
+      "league": "İTC",
+      "date": "06.12.2026 16:30",
+      "matchCode": "4535599",
+      "odds": 1.42,
+      "patternScore": 68.01,
+      "patternText": "295.691/434.795",
+      "aiScore": 54,
+      "picks": 1
+    },
+    {
+      "home": "Marseille",
+      "away": "OGC Nice",
+      "league": "FR1",
+      "date": "06.12.2026 19:45",
+      "matchCode": "4476614",
+      "odds": 1.33,
+      "patternScore": 67.66,
+      "patternText": "287.165/424.452",
+      "aiScore": 59,
+      "picks": 7
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Stade Rennais",
+      "away": "Stade Brest",
+      "league": "FR1",
+      "at": "06.12.2026 15:32",
+      "count": 7
+    },
     {
       "home": "Estoril Praia",
       "away": "Vitoria Guimaraes",
@@ -401,13 +408,6 @@
       "league": "POR",
       "at": "06.12.2026 14:53",
       "count": 6
-    },
-    {
-      "home": "Rio Ave FC",
-      "away": "Casa Pia AC",
-      "league": "POR",
-      "at": "06.12.2026 14:52",
-      "count": 7
     }
   ],
   "paywall": {
