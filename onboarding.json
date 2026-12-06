@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 04:36",
+  "updatedAt": "06.12.2026 04:55",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 844,
-      "lost": 406,
-      "total": 1250,
-      "rate": 67.5
+      "won": 857,
+      "lost": 409,
+      "total": 1266,
+      "rate": 67.7
     },
-    "totalAnalyses": 1110675,
+    "totalAnalyses": 1110687,
     "leagues": 283,
     "pro": {
-      "won": 1507,
-      "lost": 596,
-      "total": 2103,
+      "won": 1516,
+      "lost": 597,
+      "total": 2113,
       "rate": 71.7
     },
     "insights": {
-      "won": 2423,
-      "lost": 1061,
-      "total": 3484,
-      "rate": 69.5
+      "won": 2434,
+      "lost": 1063,
+      "total": 3497,
+      "rate": 69.6
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2606,
-    "analyses30d": 18673
+    "analyses24h": 2613,
+    "analyses30d": 18680
   },
   "recentWins": [
     {
@@ -272,7 +272,7 @@
     "matchCode": "4487299",
     "odds": 1.72,
     "patternScore": 68.41,
-    "patternText": "154.780/226.246",
+    "patternText": "154.780/226.248",
     "aiScore": 51,
     "picks": 7
   },
@@ -285,7 +285,7 @@
       "matchCode": "4487299",
       "odds": 1.72,
       "patternScore": 68.41,
-      "patternText": "154.780/226.246",
+      "patternText": "154.780/226.248",
       "aiScore": 51,
       "picks": 7
     },
@@ -297,7 +297,7 @@
       "matchCode": "4551762",
       "odds": 1.41,
       "patternScore": 69.04,
-      "patternText": "276.932/401.113",
+      "patternText": "276.932/401.115",
       "aiScore": 57,
       "picks": 2
     },
@@ -309,9 +309,21 @@
       "matchCode": "4580994",
       "odds": 1.33,
       "patternScore": 67.15,
-      "patternText": "185.677/276.502",
+      "patternText": "185.677/276.504",
       "aiScore": 58,
       "picks": 3
+    },
+    {
+      "home": "Arda Kardzhali",
+      "away": "Dunav 2010",
+      "league": "BUL1",
+      "date": "06.12.2026 10:45",
+      "matchCode": "4476070",
+      "odds": 1.3,
+      "patternScore": 68.06,
+      "patternText": "258.261/379.446",
+      "aiScore": 62,
+      "picks": 2
     },
     {
       "home": "Kashiwa Reysol",
@@ -324,21 +336,23 @@
       "patternText": "175.601/258.402",
       "aiScore": 65,
       "picks": 2
-    },
-    {
-      "home": "Sydney FC",
-      "away": "Melbourne Victory",
-      "league": "AVUS",
-      "date": "06.12.2026 06:00",
-      "matchCode": "4546767",
-      "odds": 1.18,
-      "patternScore": 68.7,
-      "patternText": "254.528/370.470",
-      "aiScore": 73,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Kayserispor",
+      "away": "Bodrum FK",
+      "league": "T1L",
+      "at": "06.12.2026 04:46",
+      "count": 1
+    },
+    {
+      "home": "Erzurumspor FK",
+      "away": "Kocaelispor",
+      "league": "TSL",
+      "at": "06.12.2026 04:44",
+      "count": 4
+    },
     {
       "home": "Brentford",
       "away": "Manchester City",
@@ -394,20 +408,6 @@
       "league": "FR2",
       "at": "05.12.2026 17:44",
       "count": 4
-    },
-    {
-      "home": "SS Juve Stabia",
-      "away": "Benevento",
-      "league": "İTB",
-      "at": "05.12.2026 17:39",
-      "count": 6
-    },
-    {
-      "home": "Hannover 96",
-      "away": "Hertha BSC",
-      "league": "AL2",
-      "at": "05.12.2026 17:39",
-      "count": 6
     }
   ],
   "paywall": {
