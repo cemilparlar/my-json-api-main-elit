@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 00:39",
+  "updatedAt": "06.12.2026 00:51",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 804,
-      "lost": 390,
-      "total": 1194,
+      "won": 805,
+      "lost": 391,
+      "total": 1196,
       "rate": 67.3
     },
-    "totalAnalyses": 1110456,
+    "totalAnalyses": 1110466,
     "leagues": 283,
     "pro": {
       "won": 1513,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2605,
-    "analyses30d": 18663
+    "analyses24h": 2615,
+    "analyses30d": 18673
   },
   "recentWins": [
     {
@@ -287,27 +287,9 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 18:41",
-      "home": "SSC Napoli",
-      "away": "US Lecce"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 18:42",
-      "home": "RC Strasbourg",
-      "away": "FC Lorient"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 19:27",
       "home": "Brentford",
       "away": "Manchester City"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 18:50",
-      "home": "Italy Women",
-      "away": "Finland Women"
     },
     {
       "type": "updated",
@@ -320,6 +302,24 @@
       "at": "05.12.2026 18:58",
       "home": "Sociedad Deportiva Aucas",
       "away": "Universidad Catolica"
+    },
+    {
+      "type": "updated",
+      "at": "05.12.2026 20:12",
+      "home": "Wellington Phoenix",
+      "away": "Adelaide United"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 00:46",
+      "home": "Cruz Azul",
+      "away": "Deportivo Toluca"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 00:48",
+      "home": "AC Parceiro Nagano",
+      "away": "Zweigen Kanazaw"
     }
   ],
   "today": {
@@ -346,6 +346,18 @@
       "patternText": "278.850/405.960",
       "aiScore": 56,
       "picks": 3
+    },
+    {
+      "home": "Tiamo Hirakata",
+      "away": "Honda Lock",
+      "league": "JAPF",
+      "date": "06.12.2026 04:00",
+      "matchCode": "4536450",
+      "odds": 1.36,
+      "patternScore": 68.74,
+      "patternText": "260.751/379.337",
+      "aiScore": 56,
+      "picks": 2
     },
     {
       "home": "Kamatamare Sanuki",
@@ -380,18 +392,6 @@
       "odds": 1.23,
       "patternScore": 68.9,
       "patternText": "269.933/391.776",
-      "aiScore": 65,
-      "picks": 2
-    },
-    {
-      "home": "Veertien Kuwan",
-      "away": "Reinmeer Aomori",
-      "league": "JAPF",
-      "date": "06.12.2026 04:00",
-      "matchCode": "4536451",
-      "odds": 1.22,
-      "patternScore": 68.25,
-      "patternText": "253.857/371.949",
       "aiScore": 65,
       "picks": 2
     }
