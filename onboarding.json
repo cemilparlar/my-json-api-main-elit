@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 00:09",
+  "updatedAt": "06.12.2026 00:26",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 799,
+      "won": 803,
       "lost": 390,
-      "total": 1189,
-      "rate": 67.2
+      "total": 1193,
+      "rate": 67.3
     },
-    "totalAnalyses": 1110374,
+    "totalAnalyses": 1110409,
     "leagues": 283,
     "pro": {
-      "won": 1509,
+      "won": 1513,
       "lost": 604,
-      "total": 2113,
-      "rate": 71.4
+      "total": 2117,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2417,
+      "won": 2421,
       "lost": 1062,
-      "total": 3479,
+      "total": 3483,
       "rate": 69.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 16.7
     },
-    "analyses24h": 2597,
-    "analyses30d": 18661
+    "analyses24h": 2614,
+    "analyses30d": 18678
   },
   "recentWins": [
     {
@@ -348,6 +348,18 @@
       "picks": 5
     },
     {
+      "home": "Kataller Toyama",
+      "away": "Omiya Ardija",
+      "league": "JAP2",
+      "date": "06.12.2026 05:00",
+      "matchCode": "4487713",
+      "odds": 1.46,
+      "patternScore": 69.26,
+      "patternText": "177.530/256.322",
+      "aiScore": 56,
+      "picks": 3
+    },
+    {
       "home": "Sydney FC",
       "away": "Melbourne Victory",
       "league": "AVUS",
@@ -382,18 +394,6 @@
       "patternText": "157.664/226.738",
       "aiScore": 69,
       "picks": 4
-    },
-    {
-      "home": "Veertien Kuwan",
-      "away": "Reinmeer Aomori",
-      "league": "JAPF",
-      "date": "06.12.2026 04:00",
-      "matchCode": "4536451",
-      "odds": 1.22,
-      "patternScore": 68.25,
-      "patternText": "253.849/371.941",
-      "aiScore": 65,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
