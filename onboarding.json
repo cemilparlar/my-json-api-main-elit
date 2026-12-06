@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 08:33",
+  "updatedAt": "06.12.2026 08:51",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 885,
-      "lost": 411,
+      "won": 888,
+      "lost": 408,
       "total": 1296,
-      "rate": 68.3
+      "rate": 68.5
     },
-    "totalAnalyses": 1111519,
+    "totalAnalyses": 1111640,
     "leagues": 283,
     "pro": {
-      "won": 1507,
-      "lost": 599,
-      "total": 2106,
+      "won": 1510,
+      "lost": 600,
+      "total": 2110,
       "rate": 71.6
     },
     "insights": {
-      "won": 2418,
-      "lost": 1053,
-      "total": 3471,
+      "won": 2421,
+      "lost": 1054,
+      "total": 3475,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2601,
-    "analyses30d": 18730
+    "analyses24h": 2668,
+    "analyses30d": 18792
   },
   "recentWins": [
     {
@@ -314,18 +314,6 @@
       "picks": 6
     },
     {
-      "home": "Arenas De Getx",
-      "away": "CD Lugo",
-      "league": "İS3",
-      "date": "06.12.2026 11:00",
-      "matchCode": "4493281",
-      "odds": 1.57,
-      "patternScore": 68.44,
-      "patternText": "260.799/381.035",
-      "aiScore": 53,
-      "picks": 2
-    },
-    {
       "home": "Ratchaburi Mitr Phol FC",
       "away": "Uthai Thani FC",
       "league": "TAY",
@@ -336,78 +324,90 @@
       "patternText": "268.197/396.016",
       "aiScore": 52,
       "picks": 1
+    },
+    {
+      "home": "SS Lazio",
+      "away": "Atalanta",
+      "league": "İTA",
+      "date": "06.12.2026 14:00",
+      "matchCode": "4475177",
+      "odds": 1.48,
+      "patternScore": 68.16,
+      "patternText": "325.146/477.026",
+      "aiScore": 55,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "FK Fakel Voronezh",
-      "away": "FC Rostov",
-      "league": "RUS",
-      "at": "06.12.2026 08:14",
-      "count": 8
+      "home": "Go Ahead Eagles",
+      "away": "FC Twente",
+      "league": "HOL",
+      "at": "06.12.2026 08:49",
+      "count": 11
     },
     {
-      "home": "CA Osasuna",
-      "away": "Elche CF",
-      "league": "İS1",
-      "at": "06.12.2026 07:50",
-      "count": 6
+      "home": "Ajax",
+      "away": "FC Utrecht",
+      "league": "HOL",
+      "at": "06.12.2026 08:46",
+      "count": 11
     },
     {
-      "home": "Celta Vigo B",
-      "away": "RCD Mallorca",
-      "league": "İS2",
-      "at": "06.12.2026 07:50",
-      "count": 4
+      "home": "Besiktas",
+      "away": "Samsunspor",
+      "league": "TSL",
+      "at": "06.12.2026 08:42",
+      "count": 5
     },
     {
-      "home": "SV Darmstadt 98",
-      "away": "Eintracht Braunschweig",
-      "league": "AL2",
-      "at": "06.12.2026 07:46",
-      "count": 7
+      "home": "Genclerbirligi",
+      "away": "Eyupspor",
+      "league": "TSL",
+      "at": "06.12.2026 08:40",
+      "count": 5
     },
     {
-      "home": "St Pauli",
-      "away": "FC Heidenheim",
-      "league": "AL2",
-      "at": "06.12.2026 07:44",
-      "count": 7
-    },
-    {
-      "home": "VfL Wolfsburg",
-      "away": "FC Magdeburg",
-      "league": "AL2",
-      "at": "06.12.2026 07:42",
+      "home": "Muglaspor",
+      "away": "Antalyaspor",
+      "league": "T1L",
+      "at": "06.12.2026 08:40",
       "count": 4
     },
     {
       "home": "Burnley",
       "away": "Preston North End",
       "league": "İNCL",
-      "at": "06.12.2026 07:40",
+      "at": "06.12.2026 08:36",
       "count": 4
     },
     {
-      "home": "Genoa CFC",
-      "away": "Torino FC",
-      "league": "İTA",
-      "at": "06.12.2026 06:25",
-      "count": 7
+      "home": "VfL Wolfsburg",
+      "away": "FC Magdeburg",
+      "league": "AL2",
+      "at": "06.12.2026 08:36",
+      "count": 5
     },
     {
       "home": "SC Heerenveen",
       "away": "SC Cambuur",
       "league": "HOL",
-      "at": "06.12.2026 05:44",
-      "count": 5
+      "at": "06.12.2026 08:34",
+      "count": 8
     },
     {
-      "home": "Kayserispor",
-      "away": "Bodrum FK",
-      "league": "T1L",
-      "at": "06.12.2026 04:46",
-      "count": 1
+      "home": "Genoa CFC",
+      "away": "Torino FC",
+      "league": "İTA",
+      "at": "06.12.2026 08:34",
+      "count": 7
+    },
+    {
+      "home": "FK Fakel Voronezh",
+      "away": "FC Rostov",
+      "league": "RUS",
+      "at": "06.12.2026 08:14",
+      "count": 8
     }
   ],
   "paywall": {
