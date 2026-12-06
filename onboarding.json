@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 09:35",
+  "updatedAt": "06.12.2026 09:51",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 895,
+      "won": 898,
       "lost": 413,
-      "total": 1308,
-      "rate": 68.4
+      "total": 1311,
+      "rate": 68.5
     },
-    "totalAnalyses": 1111825,
+    "totalAnalyses": 1111856,
     "leagues": 283,
     "pro": {
-      "won": 1515,
+      "won": 1518,
       "lost": 605,
-      "total": 2120,
+      "total": 2123,
       "rate": 71.5
     },
     "insights": {
-      "won": 2424,
+      "won": 2427,
       "lost": 1060,
-      "total": 3484,
+      "total": 3487,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2660,
-    "analyses30d": 18798
+    "analyses24h": 2662,
+    "analyses30d": 18800
   },
   "recentWins": [
     {
@@ -272,7 +272,7 @@
     "matchCode": "4484245",
     "odds": 1.71,
     "patternScore": 68.81,
-    "patternText": "206.550/300.193",
+    "patternText": "206.564/300.207",
     "aiScore": 53,
     "picks": 5
   },
@@ -285,7 +285,7 @@
       "matchCode": "4484245",
       "odds": 1.71,
       "patternScore": 68.81,
-      "patternText": "206.550/300.193",
+      "patternText": "206.564/300.207",
       "aiScore": 53,
       "picks": 5
     },
@@ -297,7 +297,7 @@
       "matchCode": "4476620",
       "odds": 1.63,
       "patternScore": 67.95,
-      "patternText": "291.299/428.676",
+      "patternText": "291.315/428.692",
       "aiScore": 52,
       "picks": 6
     },
@@ -309,7 +309,7 @@
       "matchCode": "4474536",
       "odds": 1.53,
       "patternScore": 68.3,
-      "patternText": "279.842/409.751",
+      "patternText": "279.882/409.791",
       "aiScore": 52,
       "picks": 4
     },
@@ -320,25 +320,53 @@
       "date": "06.12.2026 11:30",
       "matchCode": "4539131",
       "odds": 1.51,
-      "patternScore": 67.72,
-      "patternText": "268.265/396.112",
+      "patternScore": 67.73,
+      "patternText": "268.301/396.148",
       "aiScore": 52,
       "picks": 1
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "league": "AL1",
+      "date": "06.12.2026 14:30",
+      "matchCode": "4495537",
+      "odds": 1.42,
+      "patternScore": 68.36,
+      "patternText": "203.895/298.245",
+      "aiScore": 56,
+      "picks": 2
+    }
+  ],
+  "recentAnalyzed": [
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "league": "AL1",
+      "at": "06.12.2026 09:43",
+      "count": 2
+    },
+    {
+      "home": "ESTAC Troyes",
+      "away": "Olympique Lyonnais",
+      "league": "FR1",
+      "at": "06.12.2026 09:40",
+      "count": 8
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "league": "İNP",
+      "at": "06.12.2026 09:40",
+      "count": 4
     },
     {
       "home": "SS Lazio",
       "away": "Atalanta",
       "league": "İTA",
-      "date": "06.12.2026 14:00",
-      "matchCode": "4475177",
-      "odds": 1.5,
-      "patternScore": 67.88,
-      "patternText": "311.976/459.586",
-      "aiScore": 53,
-      "picks": 5
-    }
-  ],
-  "recentAnalyzed": [
+      "at": "06.12.2026 09:39",
+      "count": 7
+    },
     {
       "home": "US Avellino",
       "away": "FC Sudtirol",
@@ -361,20 +389,6 @@
       "count": 6
     },
     {
-      "home": "Newcastle United",
-      "away": "Sunderland",
-      "league": "İNP",
-      "at": "06.12.2026 08:58",
-      "count": 4
-    },
-    {
-      "home": "SS Lazio",
-      "away": "Atalanta",
-      "league": "İTA",
-      "at": "06.12.2026 08:56",
-      "count": 8
-    },
-    {
       "home": "Everton",
       "away": "Fulham",
       "league": "İNP",
@@ -394,20 +408,6 @@
       "league": "HOL",
       "at": "06.12.2026 08:46",
       "count": 11
-    },
-    {
-      "home": "Besiktas",
-      "away": "Samsunspor",
-      "league": "TSL",
-      "at": "06.12.2026 08:42",
-      "count": 5
-    },
-    {
-      "home": "Genclerbirligi",
-      "away": "Eyupspor",
-      "league": "TSL",
-      "at": "06.12.2026 08:40",
-      "count": 5
     }
   ],
   "paywall": {
