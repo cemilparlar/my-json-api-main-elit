@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 19:25",
+  "updatedAt": "06.12.2026 19:33",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 694,
-      "lost": 351,
-      "total": 1045,
-      "rate": 66.4
+      "won": 697,
+      "lost": 347,
+      "total": 1044,
+      "rate": 66.8
     },
-    "totalAnalyses": 1114059,
+    "totalAnalyses": 1114071,
     "leagues": 283,
     "pro": {
-      "won": 1476,
-      "lost": 581,
-      "total": 2057,
+      "won": 1484,
+      "lost": 582,
+      "total": 2066,
       "rate": 71.8
     },
     "insights": {
-      "won": 2344,
-      "lost": 997,
-      "total": 3341,
+      "won": 2354,
+      "lost": 998,
+      "total": 3352,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1442,
-    "analyses30d": 18605
+    "analyses24h": 1426,
+    "analyses30d": 18559
   },
   "recentWins": [
     {
@@ -282,15 +282,15 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 13:26",
-      "home": "Athletic Bilbao",
-      "away": "Real Madrid"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 13:44",
       "home": "Panathinaikos",
       "away": "Aris"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 14:52",
+      "home": "Rio Ave FC",
+      "away": "Casa Pia AC"
     }
   ],
   "today": {
@@ -301,7 +301,7 @@
     "matchCode": "4583609",
     "odds": 2.36,
     "patternScore": 67.12,
-    "patternText": "191.389/285.129",
+    "patternText": "191.413/285.161",
     "aiScore": 50,
     "picks": 3
   },
@@ -314,7 +314,7 @@
       "matchCode": "4583609",
       "odds": 2.36,
       "patternScore": 67.12,
-      "patternText": "191.389/285.129",
+      "patternText": "191.413/285.161",
       "aiScore": 50,
       "picks": 3
     },
@@ -325,22 +325,10 @@
       "date": "06.12.2026 23:30",
       "matchCode": "4584263",
       "odds": 1.47,
-      "patternScore": 67.61,
-      "patternText": "215.655/318.946",
+      "patternScore": 67.62,
+      "patternText": "215.691/318.988",
       "aiScore": 53,
       "picks": 6
-    },
-    {
-      "home": "Atletico Madrid",
-      "away": "Real Betis",
-      "league": "İS1",
-      "date": "06.12.2026 20:00",
-      "matchCode": "4492401",
-      "odds": 1.36,
-      "patternScore": 68.38,
-      "patternText": "168.942/247.057",
-      "aiScore": 60,
-      "picks": 2
     },
     {
       "home": "O'Higgins FC",
@@ -350,7 +338,7 @@
       "matchCode": "4436033",
       "odds": 1.33,
       "patternScore": 65.41,
-      "patternText": "245.459/375.276",
+      "patternText": "245.495/375.326",
       "aiScore": 55,
       "picks": 1
     },
@@ -362,9 +350,21 @@
       "matchCode": "4583573",
       "odds": 1.29,
       "patternScore": 70.13,
-      "patternText": "110.766/157.944",
+      "patternText": "110.776/157.958",
       "aiScore": 66,
       "picks": 1
+    },
+    {
+      "home": "Independiente del Valle",
+      "away": "Atletico Nacional",
+      "league": "KOL",
+      "date": "06.12.2026 23:30",
+      "matchCode": "4584211",
+      "odds": 1.23,
+      "patternScore": 69.71,
+      "patternText": "208.487/299.093",
+      "aiScore": 75,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
