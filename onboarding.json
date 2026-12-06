@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 00:51",
+  "updatedAt": "06.12.2026 01:00",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 805,
-      "lost": 391,
-      "total": 1196,
-      "rate": 67.3
+      "won": 812,
+      "lost": 393,
+      "total": 1205,
+      "rate": 67.4
     },
-    "totalAnalyses": 1110466,
+    "totalAnalyses": 1110474,
     "leagues": 283,
     "pro": {
-      "won": 1513,
-      "lost": 603,
-      "total": 2116,
+      "won": 1516,
+      "lost": 604,
+      "total": 2120,
       "rate": 71.5
     },
     "insights": {
-      "won": 2420,
-      "lost": 1061,
-      "total": 3481,
+      "won": 2423,
+      "lost": 1063,
+      "total": 3486,
       "rate": 69.5
     },
     "coupons": {
-      "won": 2,
+      "won": 3,
       "lost": 10,
-      "total": 12,
-      "rate": 16.7
+      "total": 13,
+      "rate": 23.1
     },
-    "analyses24h": 2615,
-    "analyses30d": 18673
+    "analyses24h": 2611,
+    "analyses30d": 18669
   },
   "recentWins": [
     {
@@ -125,117 +125,30 @@
   "recentCoupons": [
     {
       "size": 3,
-      "totalOdds": 1.51,
-      "winChance": 51.24,
-      "completedAt": "01.12.2026 03:06",
+      "totalOdds": 1.54,
+      "winChance": 54.45,
+      "completedAt": "06.12.2026 01:00",
       "legs": [
         {
-          "home": "OB Odense",
-          "away": "FC Nordsjaelland",
-          "prediction": "Double Chance 12",
-          "odds": 1.1,
-          "finalScore": "2 - 1"
+          "home": "SSC Napoli",
+          "away": "US Lecce",
+          "prediction": "1st Half Over 0.5",
+          "odds": 1.07,
+          "finalScore": "0 - 1"
         },
         {
-          "home": "Blackburn Rovers",
-          "away": "Arsenal U21",
-          "prediction": "Double Chance X2",
-          "odds": 1.15,
-          "finalScore": null
-        },
-        {
-          "home": "US Catanzaro",
-          "away": "US Avellino",
-          "prediction": "Under 3.5 Goals",
-          "odds": 1.19,
-          "finalScore": "2 - 1"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.5,
-      "winChance": 53.25,
-      "completedAt": "29.11.2026 19:01",
-      "legs": [
-        {
-          "home": "FC Orenburg",
-          "away": "Fk Rodina Moskv",
-          "prediction": "Over 1.5 Goals",
-          "odds": 1.14,
-          "finalScore": "1 - 2"
-        },
-        {
-          "home": "Sokol Kleczew",
-          "away": "Zawisza Bydgosz",
-          "prediction": "Under 4.5 Goals",
-          "odds": 1.1,
-          "finalScore": null
-        },
-        {
-          "home": "Udinese",
-          "away": "ACF Fiorentina",
-          "prediction": "Under 3.5 Goals",
+          "home": "Club Deportivo Palestino",
+          "away": "Everton de Vina del Mar",
+          "prediction": "1st Half Double Chance X2",
           "odds": 1.2,
-          "finalScore": "1 - 0"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.53,
-      "winChance": 51.31,
-      "completedAt": "28.11.2026 14:06",
-      "legs": [
-        {
-          "home": "Sivasspor",
-          "away": "Bodrum FK",
-          "prediction": "Double Chance 12",
-          "odds": 1.13,
-          "finalScore": "0 - 4"
+          "finalScore": "0 - 3"
         },
         {
-          "home": "Dynamo Dresden",
-          "away": "St Pauli",
-          "prediction": "Double Chance 12",
-          "odds": 1.15,
-          "finalScore": "2 - 1"
-        },
-        {
-          "home": "Varbergs BoIS",
-          "away": "Ostersunds FK",
-          "prediction": "Double Chance 12",
-          "odds": 1.18,
-          "finalScore": "4 - 1"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.51,
-      "winChance": 51.92,
-      "completedAt": "26.11.2026 19:56",
-      "legs": [
-        {
-          "home": "Olympiakos",
-          "away": "AC Milan",
-          "prediction": "Over 1.5 Goals",
-          "odds": 1.13,
-          "finalScore": "2 - 4"
-        },
-        {
-          "home": "Kauno Zalgiris",
-          "away": "Riga Fc",
-          "prediction": "Double Chance 12",
-          "odds": 1.17,
-          "finalScore": "2 - 0"
-        },
-        {
-          "home": "SK Brann",
-          "away": "AGF Aarhus",
-          "prediction": "Double Chance 12",
-          "odds": 1.14,
-          "finalScore": "1 - 4"
+          "home": "Huachipato",
+          "away": "Atletico Nublense",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.2,
+          "finalScore": "1 - 1"
         }
       ]
     }
@@ -293,18 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "05.12.2026 18:58",
-      "home": "Huachipato",
-      "away": "Atletico Nublense"
-    },
-    {
-      "type": "updated",
-      "at": "05.12.2026 18:58",
-      "home": "Sociedad Deportiva Aucas",
-      "away": "Universidad Catolica"
-    },
-    {
-      "type": "updated",
       "at": "05.12.2026 20:12",
       "home": "Wellington Phoenix",
       "away": "Adelaide United"
@@ -320,21 +221,45 @@
       "at": "06.12.2026 00:48",
       "home": "AC Parceiro Nagano",
       "away": "Zweigen Kanazaw"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 00:14",
+      "home": "Kataller Toyama",
+      "away": "Omiya Ardija"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 00:18",
+      "home": "Renofa Yamaguchi",
+      "away": "Roasso Kumamoto"
     }
   ],
   "today": {
-    "home": "Kataller Toyama",
-    "away": "Omiya Ardija",
-    "league": "JAP2",
-    "date": "06.12.2026 05:00",
-    "matchCode": "4487713",
-    "odds": 1.46,
+    "home": "Cruz Azul",
+    "away": "Deportivo Toluca",
+    "league": "MEK",
+    "date": "06.12.2026 03:00",
+    "matchCode": "4583604",
+    "odds": 1.51,
     "patternScore": 68.69,
-    "patternText": "278.850/405.960",
-    "aiScore": 56,
-    "picks": 3
+    "patternText": "257.637/375.061",
+    "aiScore": 54,
+    "picks": 5
   },
   "todayList": [
+    {
+      "home": "Cruz Azul",
+      "away": "Deportivo Toluca",
+      "league": "MEK",
+      "date": "06.12.2026 03:00",
+      "matchCode": "4583604",
+      "odds": 1.51,
+      "patternScore": 68.69,
+      "patternText": "257.637/375.061",
+      "aiScore": 54,
+      "picks": 5
+    },
     {
       "home": "Kataller Toyama",
       "away": "Omiya Ardija",
@@ -343,20 +268,20 @@
       "matchCode": "4487713",
       "odds": 1.46,
       "patternScore": 68.69,
-      "patternText": "278.850/405.960",
+      "patternText": "278.856/405.966",
       "aiScore": 56,
       "picks": 3
     },
     {
-      "home": "Tiamo Hirakata",
-      "away": "Honda Lock",
-      "league": "JAPF",
-      "date": "06.12.2026 04:00",
-      "matchCode": "4536450",
-      "odds": 1.36,
-      "patternScore": 68.74,
-      "patternText": "260.751/379.337",
-      "aiScore": 56,
+      "home": "Gainare Tottor",
+      "away": "Kagoshima United",
+      "league": "JAP3",
+      "date": "06.12.2026 05:00",
+      "matchCode": "4488092",
+      "odds": 1.39,
+      "patternScore": 69.98,
+      "patternText": "182.992/261.483",
+      "aiScore": 66,
       "picks": 2
     },
     {
@@ -367,7 +292,7 @@
       "matchCode": "4488094",
       "odds": 1.35,
       "patternScore": 68.32,
-      "patternText": "256.053/374.803",
+      "patternText": "256.055/374.807",
       "aiScore": 55,
       "picks": 3
     },
@@ -379,21 +304,9 @@
       "matchCode": "4546767",
       "odds": 1.35,
       "patternScore": 68.24,
-      "patternText": "229.957/336.966",
+      "patternText": "229.959/336.968",
       "aiScore": 54,
       "picks": 6
-    },
-    {
-      "home": "Jeonbuk Hm",
-      "away": "Incheon United",
-      "league": "GKOR",
-      "date": "06.12.2026 05:00",
-      "matchCode": "4580562",
-      "odds": 1.23,
-      "patternScore": 68.9,
-      "patternText": "269.933/391.776",
-      "aiScore": 65,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [

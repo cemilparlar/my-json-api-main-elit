@@ -2,17 +2,17 @@
   "version": 1,
   "stats7": {
     "multi": {
-      "won": 2,
+      "won": 3,
       "lost": 10
     },
     "cyz_3": {
-      "won": 2,
+      "won": 3,
       "lost": 10
     }
   },
   "stats30": {
     "multi": {
-      "won": 61,
+      "won": 62,
       "lost": 82
     },
     "cyz_6": {
@@ -28,102 +28,13 @@
       "lost": 18
     },
     "cyz_3": {
-      "won": 18,
+      "won": 19,
       "lost": 29
     }
   },
-  "updatedAt": "06.12.2026 00:51",
-  "updatedAtUtc": "2026-12-06T00:51:00Z",
+  "updatedAt": "06.12.2026 01:00",
+  "updatedAtUtc": "2026-12-06T01:00:00Z",
   "upcoming": [
-    {
-      "id": "20261205-22-1",
-      "createdAt": "05.12.2026 19:02",
-      "createdAtUtc": "2026-12-05T19:02:00Z",
-      "size": 3,
-      "mbs": 1,
-      "totalOdds": 1.54,
-      "winChance": 54.45,
-      "firstKickoff": "05.12.2026 19:45",
-      "lastKickoff": "05.12.2026 21:00",
-      "status": "live",
-      "completedAt": null,
-      "kind": "cyz_3",
-      "group": "multi",
-      "formula": "3",
-      "multiScore": 88,
-      "effectiveOdds": 1.54,
-      "legs": [
-        {
-          "matchCode": "4475180",
-          "nesine": null,
-          "date": "05.12.2026 19:45",
-          "kickoffUtc": "2026-12-05T19:45:00Z",
-          "league": "İTA",
-          "home": "SSC Napoli",
-          "away": "US Lecce",
-          "league_tr": "İTA",
-          "home_tr": "Napoli",
-          "away_tr": "Lecce",
-          "prediction": "1st Half Over 0.5",
-          "prediction_tr": "1. Yarı 0,5 Alt/Üst Üst",
-          "odds": 1.07,
-          "probability": 85.71,
-          "patternScore": 68.15,
-          "patternText": "274.597/402.944",
-          "mbs": 1,
-          "firstHalf": "0 - 1",
-          "finalScore": "0 - 1",
-          "status": "won",
-          "aiScore": 97
-        },
-        {
-          "matchCode": "4436032",
-          "nesine": null,
-          "date": "05.12.2026 21:00",
-          "kickoffUtc": "2026-12-05T21:00:00Z",
-          "league": "ŞİL",
-          "home": "Club Deportivo Palestino",
-          "away": "Everton de Vina del Mar",
-          "league_tr": "ŞİL",
-          "home_tr": "Palestino",
-          "away_tr": "Everton De Vina",
-          "prediction": "1st Half Double Chance X2",
-          "prediction_tr": "1. Yarı Çifte Şans X-2",
-          "odds": 1.2,
-          "probability": 87.5,
-          "patternScore": 69.6,
-          "patternText": "174.378/250.530",
-          "mbs": 1,
-          "firstHalf": "0 - 1",
-          "finalScore": "0 - 3",
-          "status": "won",
-          "aiScore": 91
-        },
-        {
-          "matchCode": "4436034",
-          "nesine": null,
-          "date": "05.12.2026 21:00",
-          "kickoffUtc": "2026-12-05T21:00:00Z",
-          "league": "ŞİL",
-          "home": "Huachipato",
-          "away": "Atletico Nublense",
-          "league_tr": "ŞİL",
-          "home_tr": "Huachipato",
-          "away_tr": "Atletico Nublen",
-          "prediction": "1st Half Double Chance 1X",
-          "prediction_tr": "1. Yarı Çifte Şans 1-X",
-          "odds": 1.2,
-          "probability": 88.46,
-          "patternScore": 69.43,
-          "patternText": "272.861/393.010",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 83
-        }
-      ]
-    },
     {
       "id": "20261205-22-2",
       "createdAt": "05.12.2026 19:02",
@@ -206,13 +117,103 @@
           "patternScore": 68.71,
           "patternText": "275.652/401.179",
           "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
+          "firstHalf": "1 - 0",
+          "finalScore": "1 - 0",
+          "status": "won",
           "aiScore": 84
         }
       ]
     }
   ],
-  "completed": []
+  "completed": [
+    {
+      "id": "20261205-22-1",
+      "createdAt": "05.12.2026 19:02",
+      "createdAtUtc": "2026-12-05T19:02:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.54,
+      "winChance": 54.45,
+      "firstKickoff": "05.12.2026 19:45",
+      "lastKickoff": "05.12.2026 21:00",
+      "status": "won",
+      "completedAt": "06.12.2026 01:00",
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 88,
+      "effectiveOdds": 1.54,
+      "legs": [
+        {
+          "matchCode": "4475180",
+          "nesine": null,
+          "date": "05.12.2026 19:45",
+          "kickoffUtc": "2026-12-05T19:45:00Z",
+          "league": "İTA",
+          "home": "SSC Napoli",
+          "away": "US Lecce",
+          "league_tr": "İTA",
+          "home_tr": "Napoli",
+          "away_tr": "Lecce",
+          "prediction": "1st Half Over 0.5",
+          "prediction_tr": "1. Yarı 0,5 Alt/Üst Üst",
+          "odds": 1.07,
+          "probability": 85.71,
+          "patternScore": 68.15,
+          "patternText": "274.597/402.944",
+          "mbs": 1,
+          "firstHalf": "0 - 1",
+          "finalScore": "0 - 1",
+          "status": "won",
+          "aiScore": 97
+        },
+        {
+          "matchCode": "4436032",
+          "nesine": null,
+          "date": "05.12.2026 21:00",
+          "kickoffUtc": "2026-12-05T21:00:00Z",
+          "league": "ŞİL",
+          "home": "Club Deportivo Palestino",
+          "away": "Everton de Vina del Mar",
+          "league_tr": "ŞİL",
+          "home_tr": "Palestino",
+          "away_tr": "Everton De Vina",
+          "prediction": "1st Half Double Chance X2",
+          "prediction_tr": "1. Yarı Çifte Şans X-2",
+          "odds": 1.2,
+          "probability": 87.5,
+          "patternScore": 69.6,
+          "patternText": "174.378/250.530",
+          "mbs": 1,
+          "firstHalf": "0 - 1",
+          "finalScore": "0 - 3",
+          "status": "won",
+          "aiScore": 91
+        },
+        {
+          "matchCode": "4436034",
+          "nesine": null,
+          "date": "05.12.2026 21:00",
+          "kickoffUtc": "2026-12-05T21:00:00Z",
+          "league": "ŞİL",
+          "home": "Huachipato",
+          "away": "Atletico Nublense",
+          "league_tr": "ŞİL",
+          "home_tr": "Huachipato",
+          "away_tr": "Atletico Nublen",
+          "prediction": "1st Half Double Chance 1X",
+          "prediction_tr": "1. Yarı Çifte Şans 1-X",
+          "odds": 1.2,
+          "probability": 88.46,
+          "patternScore": 69.43,
+          "patternText": "272.861/393.010",
+          "mbs": 1,
+          "firstHalf": "0 - 0",
+          "finalScore": "1 - 1",
+          "status": "won",
+          "aiScore": 83
+        }
+      ]
+    }
+  ]
 }
