@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 18:43",
+  "updatedAt": "06.12.2026 19:02",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 666,
-      "lost": 340,
-      "total": 1006,
-      "rate": 66.2
+      "won": 684,
+      "lost": 347,
+      "total": 1031,
+      "rate": 66.3
     },
-    "totalAnalyses": 1114020,
+    "totalAnalyses": 1114041,
     "leagues": 283,
     "pro": {
-      "won": 1470,
-      "lost": 582,
-      "total": 2052,
-      "rate": 71.6
+      "won": 1471,
+      "lost": 580,
+      "total": 2051,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2329,
-      "lost": 998,
-      "total": 3327,
-      "rate": 70.0
+      "won": 2335,
+      "lost": 994,
+      "total": 3329,
+      "rate": 70.1
     },
     "coupons": {
-      "won": 5,
+      "won": 4,
       "lost": 12,
-      "total": 17,
-      "rate": 29.4
+      "total": 16,
+      "rate": 25.0
     },
-    "analyses24h": 1461,
-    "analyses30d": 18694
+    "analyses24h": 1449,
+    "analyses30d": 18611
   },
   "recentWins": [
     {
@@ -247,6 +247,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.52,
+      "at": "06.12.2026 19:02"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.51,
       "at": "06.12.2026 14:15"
     },
@@ -255,12 +261,6 @@
       "size": 3,
       "odds": 1.51,
       "at": "06.12.2026 11:27"
-    },
-    {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.5,
-      "at": "06.12.2026 09:09"
     },
     {
       "type": "updated",
@@ -339,7 +339,7 @@
       "odds": 1.33,
       "patternScore": 65.41,
       "patternText": "245.431/375.222",
-      "aiScore": 56,
+      "aiScore": 55,
       "picks": 1
     },
     {
@@ -363,17 +363,31 @@
       "odds": 1.27,
       "patternScore": 67.13,
       "patternText": "195.349/291.018",
-      "aiScore": 67,
+      "aiScore": 66,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "Marseille",
+      "away": "OGC Nice",
+      "league": "FR1",
+      "at": "06.12.2026 18:59",
+      "count": 4
+    },
+    {
+      "home": "Atletico Madrid",
+      "away": "Real Betis",
+      "league": "İS1",
+      "at": "06.12.2026 18:59",
+      "count": 4
+    },
+    {
       "home": "AC Milan",
       "away": "Parma Calcio",
       "league": "İTA",
-      "at": "06.12.2026 18:39",
-      "count": 13
+      "at": "06.12.2026 18:59",
+      "count": 7
     },
     {
       "home": "Girona FC",
@@ -381,20 +395,6 @@
       "league": "İS2",
       "at": "06.12.2026 18:35",
       "count": 4
-    },
-    {
-      "home": "Atletico Madrid",
-      "away": "Real Betis",
-      "league": "İS1",
-      "at": "06.12.2026 18:34",
-      "count": 4
-    },
-    {
-      "home": "Marseille",
-      "away": "OGC Nice",
-      "league": "FR1",
-      "at": "06.12.2026 18:25",
-      "count": 3
     },
     {
       "home": "Vancouver Whitecaps",
