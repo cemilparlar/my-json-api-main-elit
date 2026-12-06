@@ -3,25 +3,25 @@
   "stats7": {
     "multi": {
       "won": 4,
-      "lost": 11
+      "lost": 12
     },
     "cyz_3": {
       "won": 4,
-      "lost": 11
+      "lost": 12
     }
   },
   "stats30": {
     "multi": {
       "won": 63,
-      "lost": 82
+      "lost": 80
     },
     "cyz_5": {
       "won": 25,
-      "lost": 30
+      "lost": 28
     },
     "cyz_6": {
       "won": 2,
-      "lost": 3
+      "lost": 2
     },
     "cyz_4": {
       "won": 16,
@@ -29,11 +29,11 @@
     },
     "cyz_3": {
       "won": 20,
-      "lost": 31
+      "lost": 32
     }
   },
-  "updatedAt": "06.12.2026 14:49",
-  "updatedAtUtc": "2026-12-06T14:49:00Z",
+  "updatedAt": "06.12.2026 15:04",
+  "updatedAtUtc": "2026-12-06T15:04:00Z",
   "upcoming": [
     {
       "id": "20261206-12-1",
@@ -121,95 +121,6 @@
           "finalScore": "2 - 1",
           "status": "won",
           "aiScore": 96
-        }
-      ]
-    },
-    {
-      "id": "20261206-14-1",
-      "createdAt": "06.12.2026 11:27",
-      "createdAtUtc": "2026-12-06T11:27:00Z",
-      "size": 3,
-      "mbs": 1,
-      "totalOdds": 1.51,
-      "winChance": 61.01,
-      "firstKickoff": "06.12.2026 12:00",
-      "lastKickoff": "06.12.2026 13:00",
-      "status": "live",
-      "completedAt": null,
-      "kind": "cyz_3",
-      "group": "multi",
-      "formula": "3",
-      "multiScore": 97,
-      "effectiveOdds": 1.51,
-      "legs": [
-        {
-          "matchCode": "4505932",
-          "nesine": null,
-          "date": "06.12.2026 12:00",
-          "kickoffUtc": "2026-12-06T12:00:00Z",
-          "league": "BULB",
-          "home": "Rilski Sportis",
-          "away": "Fratria",
-          "league_tr": "BULB",
-          "home_tr": "Rilski Sportis",
-          "away_tr": "Fratria",
-          "prediction": "1st Half Double Chance 1X",
-          "prediction_tr": "1. Yarı Çifte Şans 1-X",
-          "odds": 1.15,
-          "probability": 88.24,
-          "patternScore": 70.05,
-          "patternText": "220.142/314.268",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 90
-        },
-        {
-          "matchCode": "4492858",
-          "nesine": null,
-          "date": "06.12.2026 13:00",
-          "kickoffUtc": "2026-12-06T13:00:00Z",
-          "league": "İS2",
-          "home": "Celta Vigo B",
-          "away": "RCD Mallorca",
-          "league_tr": "İS2",
-          "home_tr": "Celta Vigo Ii",
-          "away_tr": "Mallorca",
-          "prediction": "1st Half Over 0.5",
-          "prediction_tr": "1. Yarı 0,5 Alt/Üst Üst",
-          "odds": 1.18,
-          "probability": 95.65,
-          "patternScore": 0.0,
-          "patternText": null,
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 100
-        },
-        {
-          "matchCode": "4506764",
-          "nesine": null,
-          "date": "06.12.2026 13:00",
-          "kickoffUtc": "2026-12-06T13:00:00Z",
-          "league": "ALMBÖL",
-          "home": "FC Norderstedt",
-          "away": "Sankt Pauli Ii",
-          "league_tr": "ALMBÖL",
-          "home_tr": "Norderstedt",
-          "away_tr": "Sankt Pauli Ii",
-          "prediction": "Double Chance X2",
-          "prediction_tr": "Çifte Şans X-2",
-          "odds": 1.11,
-          "probability": 75.86,
-          "patternScore": 0.0,
-          "patternText": null,
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 98
         }
       ]
     },
@@ -304,6 +215,95 @@
     }
   ],
   "completed": [
+    {
+      "id": "20261206-14-1",
+      "createdAt": "06.12.2026 11:27",
+      "createdAtUtc": "2026-12-06T11:27:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.51,
+      "winChance": 61.01,
+      "firstKickoff": "06.12.2026 12:00",
+      "lastKickoff": "06.12.2026 13:00",
+      "status": "lost",
+      "completedAt": "06.12.2026 15:04",
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 97,
+      "effectiveOdds": 1.51,
+      "legs": [
+        {
+          "matchCode": "4505932",
+          "nesine": null,
+          "date": "06.12.2026 12:00",
+          "kickoffUtc": "2026-12-06T12:00:00Z",
+          "league": "BULB",
+          "home": "Rilski Sportis",
+          "away": "Fratria",
+          "league_tr": "BULB",
+          "home_tr": "Rilski Sportis",
+          "away_tr": "Fratria",
+          "prediction": "1st Half Double Chance 1X",
+          "prediction_tr": "1. Yarı Çifte Şans 1-X",
+          "odds": 1.15,
+          "probability": 88.24,
+          "patternScore": 70.05,
+          "patternText": "220.142/314.268",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "live",
+          "aiScore": 90
+        },
+        {
+          "matchCode": "4492858",
+          "nesine": null,
+          "date": "06.12.2026 13:00",
+          "kickoffUtc": "2026-12-06T13:00:00Z",
+          "league": "İS2",
+          "home": "Celta Vigo B",
+          "away": "RCD Mallorca",
+          "league_tr": "İS2",
+          "home_tr": "Celta Vigo Ii",
+          "away_tr": "Mallorca",
+          "prediction": "1st Half Over 0.5",
+          "prediction_tr": "1. Yarı 0,5 Alt/Üst Üst",
+          "odds": 1.18,
+          "probability": 95.65,
+          "patternScore": 0.0,
+          "patternText": null,
+          "mbs": 1,
+          "firstHalf": "0 - 0",
+          "finalScore": "0 - 1",
+          "status": "lost",
+          "aiScore": 100
+        },
+        {
+          "matchCode": "4506764",
+          "nesine": null,
+          "date": "06.12.2026 13:00",
+          "kickoffUtc": "2026-12-06T13:00:00Z",
+          "league": "ALMBÖL",
+          "home": "FC Norderstedt",
+          "away": "Sankt Pauli Ii",
+          "league_tr": "ALMBÖL",
+          "home_tr": "Norderstedt",
+          "away_tr": "Sankt Pauli Ii",
+          "prediction": "Double Chance X2",
+          "prediction_tr": "Çifte Şans X-2",
+          "odds": 1.11,
+          "probability": 75.86,
+          "patternScore": 0.0,
+          "patternText": null,
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "live",
+          "aiScore": 98
+        }
+      ]
+    },
     {
       "id": "20261206-11-1",
       "createdAt": "06.12.2026 08:08",
