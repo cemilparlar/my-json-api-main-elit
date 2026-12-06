@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "06.12.2026 15:04",
+  "updatedAt": "06.12.2026 15:23",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 548,
-      "lost": 276,
-      "total": 824,
-      "rate": 66.5
+      "won": 553,
+      "lost": 287,
+      "total": 840,
+      "rate": 65.8
     },
-    "totalAnalyses": 1113288,
+    "totalAnalyses": 1113413,
     "leagues": 283,
     "pro": {
-      "won": 1391,
-      "lost": 553,
-      "total": 1944,
-      "rate": 71.6
+      "won": 1395,
+      "lost": 559,
+      "total": 1954,
+      "rate": 71.4
     },
     "insights": {
-      "won": 2223,
-      "lost": 962,
-      "total": 3185,
-      "rate": 69.8
+      "won": 2229,
+      "lost": 968,
+      "total": 3197,
+      "rate": 69.7
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1735,
-    "analyses30d": 18769
+    "analyses24h": 1742,
+    "analyses30d": 18790
   },
   "recentWins": [
     {
@@ -64,6 +64,20 @@
       "firstHalf": "0 - 3",
       "finalScore": "0 - 3",
       "pro": false
+    },
+    {
+      "home": "FC Nordsjaelland",
+      "away": "Lyngby BK",
+      "league": "DAN",
+      "date": "06.12.2026 13:00",
+      "prediction": "Handicap (0:1) 2",
+      "odds": 2.92,
+      "probability": 100.0,
+      "patternScore": 57.53,
+      "aiScore": 50,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 0",
+      "pro": true
     },
     {
       "home": "Villarreal CF",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "4 - 1",
       "finalScore": "4 - 4",
-      "pro": false
-    },
-    {
-      "home": "Myawady",
-      "away": "Ayeyawady Unite",
-      "league": "MYN",
-      "date": "06.12.2026 09:00",
-      "prediction": "Match Result 2",
-      "odds": 2.2,
-      "probability": 73.33,
-      "patternScore": 68.1,
-      "aiScore": 50,
-      "firstHalf": "0 - 2",
-      "finalScore": "0 - 3",
       "pro": false
     }
   ],
@@ -193,6 +193,14 @@
     },
     {
       "type": "won",
+      "home": "FC Nordsjaelland",
+      "away": "Lyngby BK",
+      "prediction": "Handicap (0:1) 2",
+      "odds": 2.92,
+      "at": "06.12.2026 13:00"
+    },
+    {
+      "type": "won",
       "home": "Villarreal CF",
       "away": "Real Sociedad",
       "prediction": "1st Half Result X",
@@ -206,14 +214,6 @@
       "prediction": "1st Half Result X",
       "odds": 2.26,
       "at": "05.12.2026 13:00"
-    },
-    {
-      "type": "won",
-      "home": "Frosinone Calcio",
-      "away": "Inter",
-      "prediction": "Double Chance 1X",
-      "odds": 2.25,
-      "at": "05.12.2026 17:00"
     },
     {
       "type": "coupon",
@@ -241,54 +241,42 @@
     },
     {
       "type": "updated",
-      "at": "06.12.2026 09:19",
-      "home": "Pena Deportiva",
-      "away": "La Nucia"
-    },
-    {
-      "type": "updated",
-      "at": "06.12.2026 09:19",
-      "home": "Real Madrid Castilla",
-      "away": "Real Jaen"
-    },
-    {
-      "type": "updated",
       "at": "06.12.2026 10:23",
       "home": "Atletico Paso",
       "away": "G.Segoviana"
     },
     {
       "type": "updated",
-      "at": "06.12.2026 09:22",
-      "home": "Albacete Ii",
-      "away": "Rsd Alcala"
+      "at": "06.12.2026 09:24",
+      "home": "SD Gernika",
+      "away": "Portugalete"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 10:23",
+      "home": "Chiangrai United",
+      "away": "Ayutthaya United"
+    },
+    {
+      "type": "updated",
+      "at": "06.12.2026 09:25",
+      "home": "Radomiak Radom",
+      "away": "Rakow Czestochowa"
     }
   ],
   "today": {
-    "home": "Tottenham Hotspur",
-    "away": "Arsenal",
-    "league": "İNP",
-    "date": "06.12.2026 16:30",
-    "matchCode": "4481150",
-    "odds": 1.71,
-    "patternScore": 67.6,
-    "patternText": "282.281/417.583",
-    "aiScore": 51,
-    "picks": 3
+    "home": "Arsenal Sarand",
+    "away": "Armenio",
+    "league": "ARJPBM",
+    "date": "06.12.2026 20:00",
+    "matchCode": "4582836",
+    "odds": 1.63,
+    "patternScore": 67.34,
+    "patternText": "279.360/414.846",
+    "aiScore": 52,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Tottenham Hotspur",
-      "away": "Arsenal",
-      "league": "İNP",
-      "date": "06.12.2026 16:30",
-      "matchCode": "4481150",
-      "odds": 1.71,
-      "patternScore": 67.6,
-      "patternText": "282.281/417.583",
-      "aiScore": 51,
-      "picks": 3
-    },
     {
       "home": "Arsenal Sarand",
       "away": "Armenio",
@@ -297,7 +285,7 @@
       "matchCode": "4582836",
       "odds": 1.63,
       "patternScore": 67.34,
-      "patternText": "279.154/414.562",
+      "patternText": "279.360/414.846",
       "aiScore": 52,
       "picks": 1
     },
@@ -309,8 +297,8 @@
       "matchCode": "4501678",
       "odds": 1.57,
       "patternScore": 67.5,
-      "patternText": "286.596/424.580",
-      "aiScore": 52,
+      "patternText": "286.782/424.836",
+      "aiScore": 51,
       "picks": 5
     },
     {
@@ -321,7 +309,7 @@
       "matchCode": "4517067",
       "odds": 1.53,
       "patternScore": 68.06,
-      "patternText": "247.227/363.273",
+      "patternText": "247.409/363.525",
       "aiScore": 52,
       "picks": 4
     },
@@ -333,12 +321,80 @@
       "matchCode": "4517066",
       "odds": 1.51,
       "patternScore": 67.63,
-      "patternText": "286.249/423.256",
+      "patternText": "286.427/423.504",
       "aiScore": 53,
       "picks": 5
+    },
+    {
+      "home": "Real Bamako",
+      "away": "CS Sfaxien",
+      "league": "CAFKK",
+      "date": "06.12.2026 16:00",
+      "matchCode": "4579888",
+      "odds": 1.47,
+      "patternScore": 67.57,
+      "patternText": "271.236/401.396",
+      "aiScore": 52,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Estoril Praia",
+      "away": "Vitoria Guimaraes",
+      "league": "POR",
+      "at": "06.12.2026 15:20",
+      "count": 5
+    },
+    {
+      "home": "Sporting Gijon",
+      "away": "Granada CF",
+      "league": "İS2",
+      "at": "06.12.2026 15:17",
+      "count": 6
+    },
+    {
+      "home": "AD Ceuta",
+      "away": "Albacete Balompie",
+      "league": "İS2",
+      "at": "06.12.2026 15:15",
+      "count": 5
+    },
+    {
+      "home": "Getafe CF",
+      "away": "Valencia CF",
+      "league": "İS1",
+      "at": "06.12.2026 15:14",
+      "count": 3
+    },
+    {
+      "home": "Charlotte FC",
+      "away": "FC Cincinnati",
+      "league": "ABD",
+      "at": "06.12.2026 15:08",
+      "count": 3
+    },
+    {
+      "home": "Juventus",
+      "away": "Udinese",
+      "league": "İTA",
+      "at": "06.12.2026 15:07",
+      "count": 9
+    },
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "league": "İNP",
+      "at": "06.12.2026 15:04",
+      "count": 9
+    },
+    {
+      "home": "SV Elversberg",
+      "away": "VfB Stuttgart",
+      "league": "AL1",
+      "at": "06.12.2026 15:04",
+      "count": 9
+    },
     {
       "home": "CF Estrela da Amadora",
       "away": "Gil Vicente FC",
@@ -352,62 +408,6 @@
       "league": "POR",
       "at": "06.12.2026 14:52",
       "count": 7
-    },
-    {
-      "home": "Charlotte FC",
-      "away": "FC Cincinnati",
-      "league": "ABD",
-      "at": "06.12.2026 14:11",
-      "count": 7
-    },
-    {
-      "home": "FK Krasnodar",
-      "away": "Rubin Kazan",
-      "league": "RUS",
-      "at": "06.12.2026 14:06",
-      "count": 5
-    },
-    {
-      "home": "SV Elversberg",
-      "away": "VfB Stuttgart",
-      "league": "AL1",
-      "at": "06.12.2026 14:02",
-      "count": 6
-    },
-    {
-      "home": "Verona",
-      "away": "Palermo FC",
-      "league": "İTB",
-      "at": "06.12.2026 14:02",
-      "count": 5
-    },
-    {
-      "home": "Stade Rennais",
-      "away": "Stade Brest",
-      "league": "FR1",
-      "at": "06.12.2026 14:02",
-      "count": 7
-    },
-    {
-      "home": "Trabzonspor",
-      "away": "Corum FK",
-      "league": "TSL",
-      "at": "06.12.2026 13:47",
-      "count": 16
-    },
-    {
-      "home": "Castellon",
-      "away": "UD Almeria",
-      "league": "İS2",
-      "at": "06.12.2026 13:44",
-      "count": 7
-    },
-    {
-      "home": "FC Schalke 04",
-      "away": "Borussia Dortmund",
-      "league": "AL1",
-      "at": "06.12.2026 13:42",
-      "count": 2
     }
   ],
   "paywall": {
