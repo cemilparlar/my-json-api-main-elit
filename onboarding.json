@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 16:11",
+  "updatedAt": "08.12.2026 16:21",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 128,
-      "lost": 76,
-      "total": 204,
-      "rate": 62.7
+      "won": 131,
+      "lost": 82,
+      "total": 213,
+      "rate": 61.5
     },
-    "totalAnalyses": 1117916,
+    "totalAnalyses": 1117956,
     "leagues": 275,
     "pro": {
       "won": 1485,
-      "lost": 588,
-      "total": 2073,
+      "lost": 589,
+      "total": 2074,
       "rate": 71.6
     },
     "insights": {
       "won": 2393,
-      "lost": 1012,
-      "total": 3405,
+      "lost": 1013,
+      "total": 3406,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 516,
-    "analyses30d": 16524
+    "analyses24h": 522,
+    "analyses30d": 16501
   },
   "recentWins": [
     {
@@ -108,18 +108,18 @@
       "pro": false
     },
     {
-      "home": "Viking U19",
-      "away": "Feyenoord U19",
-      "league": "UEGL",
-      "date": "08.12.2026 11:00",
-      "prediction": "Under 3.5 Goals",
+      "home": "Al Sadd",
+      "away": "Al Jawiya",
+      "league": "AŞMP",
+      "date": "07.12.2026 18:15",
+      "prediction": "Over 3.5 Goals",
       "odds": 1.72,
-      "probability": 100.0,
-      "patternScore": 57.26,
+      "probability": 75.0,
+      "patternScore": 67.52,
       "aiScore": 52,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 0",
-      "pro": true
+      "firstHalf": "5 - 1",
+      "finalScore": "6 - 1",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -229,12 +229,6 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 16:09",
-      "home": "Siwelele FC",
-      "away": "Durban City"
-    },
-    {
-      "type": "updated",
       "at": "08.12.2026 10:26",
       "home": "Benevento",
       "away": "Calcio Padova"
@@ -262,21 +256,39 @@
       "at": "08.12.2026 14:11",
       "home": "SS Campobasso",
       "away": "Spezia Calcio"
+    },
+    {
+      "type": "updated",
+      "at": "08.12.2026 14:07",
+      "home": "El Geish",
+      "away": "Wadi Degla"
     }
   ],
   "today": {
-    "home": "Aldershot",
-    "away": "Altrincham",
-    "league": "İBSL",
-    "date": "08.12.2026 19:45",
-    "matchCode": "4515085",
-    "odds": 1.38,
-    "patternScore": 68.07,
-    "patternText": "236.797/347.874",
-    "aiScore": 56,
+    "home": "SSC Napoli",
+    "away": "Club Brugge",
+    "league": "ŞMP",
+    "date": "08.12.2026 20:00",
+    "matchCode": "4549535",
+    "odds": 1.55,
+    "patternScore": 66.18,
+    "patternText": "131.212/198.252",
+    "aiScore": 52,
     "picks": 5
   },
   "todayList": [
+    {
+      "home": "SSC Napoli",
+      "away": "Club Brugge",
+      "league": "ŞMP",
+      "date": "08.12.2026 20:00",
+      "matchCode": "4549535",
+      "odds": 1.55,
+      "patternScore": 66.18,
+      "patternText": "131.212/198.252",
+      "aiScore": 52,
+      "picks": 5
+    },
     {
       "home": "Aldershot",
       "away": "Altrincham",
@@ -284,8 +296,8 @@
       "date": "08.12.2026 19:45",
       "matchCode": "4515085",
       "odds": 1.38,
-      "patternScore": 68.07,
-      "patternText": "236.797/347.874",
+      "patternScore": 68.06,
+      "patternText": "236.881/348.054",
       "aiScore": 56,
       "picks": 5
     },
@@ -297,8 +309,8 @@
       "matchCode": "4531057",
       "odds": 1.37,
       "patternScore": 67.95,
-      "patternText": "220.100/323.892",
-      "aiScore": 55,
+      "patternText": "220.216/324.108",
+      "aiScore": 54,
       "picks": 1
     },
     {
@@ -308,8 +320,8 @@
       "date": "08.12.2026 19:45",
       "matchCode": "4515092",
       "odds": 1.35,
-      "patternScore": 67.71,
-      "patternText": "231.262/341.536",
+      "patternScore": 67.7,
+      "patternText": "231.338/341.688",
       "aiScore": 58,
       "picks": 1
     },
@@ -320,22 +332,10 @@
       "date": "08.12.2026 19:45",
       "matchCode": "4488913",
       "odds": 1.28,
-      "patternScore": 67.25,
-      "patternText": "91.794/136.488",
+      "patternScore": 67.24,
+      "patternText": "91.826/136.560",
       "aiScore": 68,
       "picks": 2
-    },
-    {
-      "home": "Maidenhead Utd",
-      "away": "Truro City",
-      "league": "İCON",
-      "date": "08.12.2026 19:45",
-      "matchCode": "4516185",
-      "odds": 1.28,
-      "patternScore": 68.35,
-      "patternText": "226.103/330.789",
-      "aiScore": 66,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
