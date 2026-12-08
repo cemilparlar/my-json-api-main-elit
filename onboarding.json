@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 11:00",
+  "updatedAt": "08.12.2026 11:13",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 104,
-      "lost": 64,
-      "total": 168,
-      "rate": 61.9
+      "won": 98,
+      "lost": 61,
+      "total": 159,
+      "rate": 61.6
     },
-    "totalAnalyses": 1116988,
-    "leagues": 276,
+    "totalAnalyses": 1117013,
+    "leagues": 277,
     "pro": {
-      "won": 1479,
+      "won": 1475,
       "lost": 583,
-      "total": 2062,
+      "total": 2058,
       "rate": 71.7
     },
     "insights": {
-      "won": 2375,
-      "lost": 997,
-      "total": 3372,
+      "won": 2371,
+      "lost": 996,
+      "total": 3367,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 344,
-    "analyses30d": 16913
+    "analyses24h": 352,
+    "analyses30d": 16921
   },
   "recentWins": [
     {
@@ -64,20 +64,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": true
-    },
-    {
-      "home": "Myawady",
-      "away": "Ayeyawady Unite",
-      "league": "MYN",
-      "date": "06.12.2026 09:00",
-      "prediction": "Match Result 2",
-      "odds": 2.2,
-      "probability": 73.33,
-      "patternScore": 68.1,
-      "aiScore": 52,
-      "firstHalf": "0 - 2",
-      "finalScore": "0 - 3",
-      "pro": false
     },
     {
       "home": "Kongsvinger",
@@ -119,6 +105,20 @@
       "aiScore": 52,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 0",
+      "pro": false
+    },
+    {
+      "home": "FK Sumgayit",
+      "away": "Turan",
+      "league": "AZERPL",
+      "date": "06.12.2026 14:00",
+      "prediction": "1st Half Result 2",
+      "odds": 1.92,
+      "probability": 83.33,
+      "patternScore": 67.12,
+      "aiScore": 52,
+      "firstHalf": "0 - 2",
+      "finalScore": "1 - 2",
       "pro": false
     }
   ],
@@ -193,14 +193,6 @@
     },
     {
       "type": "won",
-      "home": "Myawady",
-      "away": "Ayeyawady Unite",
-      "prediction": "Match Result 2",
-      "odds": 2.2,
-      "at": "06.12.2026 09:00"
-    },
-    {
-      "type": "won",
       "home": "Kongsvinger",
       "away": "Stabaek",
       "prediction": "Total Goals 2-3",
@@ -214,6 +206,14 @@
       "prediction": "Handicap (1:0) 1",
       "odds": 2.1,
       "at": "06.12.2026 13:30"
+    },
+    {
+      "type": "won",
+      "home": "Muang Thong United",
+      "away": "Khonkaen Utd",
+      "prediction": "Both Teams to Score - No",
+      "odds": 2.05,
+      "at": "06.12.2026 11:00"
     },
     {
       "type": "updated",
@@ -241,13 +241,13 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 10:46",
+      "at": "08.12.2026 11:06",
       "home": "Farmel",
       "away": "Persija Jakarta"
     },
     {
       "type": "updated",
-      "at": "08.12.2026 10:46",
+      "at": "08.12.2026 11:06",
       "home": "Madura United",
       "away": "Bali United"
     },
@@ -272,7 +272,7 @@
     "matchCode": "4547700",
     "odds": 1.89,
     "patternScore": 67.64,
-    "patternText": "219.440/324.437",
+    "patternText": "219.452/324.449",
     "aiScore": 53,
     "picks": 2
   },
@@ -285,7 +285,7 @@
       "matchCode": "4547700",
       "odds": 1.89,
       "patternScore": 67.64,
-      "patternText": "219.440/324.437",
+      "patternText": "219.452/324.449",
       "aiScore": 53,
       "picks": 2
     },
@@ -297,7 +297,7 @@
       "matchCode": "4534830",
       "odds": 1.29,
       "patternScore": 68.52,
-      "patternText": "240.935/351.610",
+      "patternText": "240.947/351.622",
       "aiScore": 63,
       "picks": 3
     },
@@ -309,7 +309,7 @@
       "matchCode": "4550428",
       "odds": 1.28,
       "patternScore": 68.49,
-      "patternText": "201.457/294.156",
+      "patternText": "201.477/294.176",
       "aiScore": 66,
       "picks": 1
     },
@@ -321,7 +321,7 @@
       "matchCode": "4560814",
       "odds": 1.28,
       "patternScore": 69.68,
-      "patternText": "166.332/238.724",
+      "patternText": "166.340/238.732",
       "aiScore": 69,
       "picks": 1
     },
@@ -333,32 +333,32 @@
       "matchCode": "4534828",
       "odds": 1.23,
       "patternScore": 68.76,
-      "patternText": "235.947/343.168",
+      "patternText": "235.959/343.180",
       "aiScore": 71,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "LR Vicenza",
-      "away": "Mantova 1911",
-      "league": "İTB",
-      "at": "08.12.2026 10:47",
-      "count": 9
-    },
-    {
       "home": "Ascoli Calcio",
       "away": "SS Juve Stabia",
       "league": "İTB",
-      "at": "08.12.2026 10:31",
-      "count": 6
+      "at": "08.12.2026 11:08",
+      "count": 9
     },
     {
       "home": "Carrarese Calcio",
       "away": "AC Pisa",
       "league": "İTB",
-      "at": "08.12.2026 10:29",
-      "count": 5
+      "at": "08.12.2026 11:07",
+      "count": 6
+    },
+    {
+      "home": "LR Vicenza",
+      "away": "Mantova 1911",
+      "league": "İTB",
+      "at": "08.12.2026 10:47",
+      "count": 9
     },
     {
       "home": "Benevento",
