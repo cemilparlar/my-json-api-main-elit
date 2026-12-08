@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 11:13",
+  "updatedAt": "08.12.2026 11:21",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 159,
       "rate": 61.6
     },
-    "totalAnalyses": 1117013,
+    "totalAnalyses": 1117051,
     "leagues": 277,
     "pro": {
       "won": 1475,
-      "lost": 583,
-      "total": 2058,
-      "rate": 71.7
+      "lost": 584,
+      "total": 2059,
+      "rate": 71.6
     },
     "insights": {
-      "won": 2371,
-      "lost": 996,
-      "total": 3367,
+      "won": 2375,
+      "lost": 997,
+      "total": 3372,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 352,
-    "analyses30d": 16921
+    "analyses24h": 348,
+    "analyses30d": 16899
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 2.14,
       "probability": 100.0,
       "patternScore": 57.0,
-      "aiScore": 53,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": true
@@ -102,7 +102,7 @@
       "odds": 2.05,
       "probability": 71.43,
       "patternScore": 67.93,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 0",
       "pro": false
@@ -242,12 +242,6 @@
     {
       "type": "updated",
       "at": "08.12.2026 11:06",
-      "home": "Farmel",
-      "away": "Persija Jakarta"
-    },
-    {
-      "type": "updated",
-      "at": "08.12.2026 11:06",
       "home": "Madura United",
       "away": "Bali United"
     },
@@ -262,6 +256,12 @@
       "at": "08.12.2026 10:02",
       "home": "Amarante Fc",
       "away": "AVS"
+    },
+    {
+      "type": "updated",
+      "at": "08.12.2026 11:07",
+      "home": "Carrarese Calcio",
+      "away": "AC Pisa"
     }
   ],
   "today": {
@@ -273,7 +273,7 @@
     "odds": 1.89,
     "patternScore": 67.64,
     "patternText": "219.452/324.449",
-    "aiScore": 53,
+    "aiScore": 52,
     "picks": 2
   },
   "todayList": [
@@ -286,32 +286,20 @@
       "odds": 1.89,
       "patternScore": 67.64,
       "patternText": "219.452/324.449",
-      "aiScore": 53,
+      "aiScore": 52,
       "picks": 2
     },
     {
-      "home": "Carrarese Calcio",
-      "away": "AC Pisa",
-      "league": "İTB",
-      "date": "08.12.2026 14:00",
-      "matchCode": "4534830",
-      "odds": 1.29,
-      "patternScore": 68.52,
-      "patternText": "240.947/351.622",
-      "aiScore": 63,
-      "picks": 3
-    },
-    {
-      "home": "Madura United",
-      "away": "Bali United",
-      "league": "ENDL1",
-      "date": "08.12.2026 12:00",
-      "matchCode": "4550428",
-      "odds": 1.28,
-      "patternScore": 68.49,
-      "patternText": "201.477/294.176",
-      "aiScore": 66,
-      "picks": 1
+      "home": "Motril",
+      "away": "Arenas De Armil",
+      "league": "İSTL",
+      "date": "08.12.2026 17:00",
+      "matchCode": "4530752",
+      "odds": 1.47,
+      "patternScore": 67.93,
+      "patternText": "128.100/188.580",
+      "aiScore": 57,
+      "picks": 2
     },
     {
       "home": "Aston Villa U1",
@@ -322,20 +310,32 @@
       "odds": 1.28,
       "patternScore": 69.68,
       "patternText": "166.340/238.732",
-      "aiScore": 69,
+      "aiScore": 68,
       "picks": 1
     },
     {
-      "home": "Ascoli Calcio",
-      "away": "SS Juve Stabia",
+      "home": "Carrarese Calcio",
+      "away": "AC Pisa",
       "league": "İTB",
-      "date": "08.12.2026 16:15",
-      "matchCode": "4534828",
+      "date": "08.12.2026 14:00",
+      "matchCode": "4534830",
+      "odds": 1.28,
+      "patternScore": 68.79,
+      "patternText": "235.859/342.863",
+      "aiScore": 65,
+      "picks": 2
+    },
+    {
+      "home": "AZ U19",
+      "away": "Rangers U19",
+      "league": "UEGL",
+      "date": "08.12.2026 17:00",
+      "matchCode": "4581729",
       "odds": 1.23,
-      "patternScore": 68.76,
-      "patternText": "235.959/343.180",
+      "patternScore": 67.92,
+      "patternText": "239.156/352.106",
       "aiScore": 71,
-      "picks": 4
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
