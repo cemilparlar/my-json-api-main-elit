@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 17:58",
+  "updatedAt": "08.12.2026 18:10",
   "config": {
     "pages": [
       "engine",
@@ -22,22 +22,22 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 145,
-      "lost": 84,
-      "total": 229,
-      "rate": 63.3
+      "won": 139,
+      "lost": 81,
+      "total": 220,
+      "rate": 63.2
     },
-    "totalAnalyses": 1118160,
+    "totalAnalyses": 1118190,
     "leagues": 275,
     "pro": {
-      "won": 1494,
+      "won": 1491,
       "lost": 594,
-      "total": 2088,
-      "rate": 71.6
+      "total": 2085,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2405,
-      "lost": 1017,
+      "won": 2404,
+      "lost": 1018,
       "total": 3422,
       "rate": 70.3
     },
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 588,
-    "analyses30d": 16476
+    "analyses24h": 563,
+    "analyses30d": 16430
   },
   "recentWins": [
     {
@@ -64,20 +64,6 @@
       "firstHalf": "1 - 1",
       "finalScore": "1 - 1",
       "pro": false
-    },
-    {
-      "home": "Kongsvinger",
-      "away": "Stabaek",
-      "league": "NOR",
-      "date": "06.12.2026 16:00",
-      "prediction": "Total Goals 2-3",
-      "odds": 2.14,
-      "probability": 100.0,
-      "patternScore": 57.0,
-      "aiScore": 52,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 1",
-      "pro": true
     },
     {
       "home": "Viborg FF",
@@ -119,6 +105,20 @@
       "aiScore": 52,
       "firstHalf": "2 - 0",
       "finalScore": "2 - 0",
+      "pro": false
+    },
+    {
+      "home": "Al Sadd",
+      "away": "Al Jawiya",
+      "league": "AŞMP",
+      "date": "07.12.2026 18:15",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.72,
+      "probability": 75.0,
+      "patternScore": 67.52,
+      "aiScore": 52,
+      "firstHalf": "5 - 1",
+      "finalScore": "6 - 1",
       "pro": false
     }
   ],
@@ -193,14 +193,6 @@
     },
     {
       "type": "won",
-      "home": "Kongsvinger",
-      "away": "Stabaek",
-      "prediction": "Total Goals 2-3",
-      "odds": 2.14,
-      "at": "06.12.2026 16:00"
-    },
-    {
-      "type": "won",
       "home": "Viborg FF",
       "away": "SonderjyskE",
       "prediction": "1st Half Over 1.5",
@@ -214,6 +206,20 @@
       "prediction": "Both Teams to Score - Yes",
       "odds": 1.82,
       "at": "08.12.2026 12:15"
+    },
+    {
+      "type": "won",
+      "home": "Guabira",
+      "away": "Academia Del Ba",
+      "prediction": "Handicap (0:1) 1",
+      "odds": 1.8,
+      "at": "06.12.2026 20:00"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.53,
+      "at": "08.12.2026 18:10"
     },
     {
       "type": "coupon",
@@ -256,12 +262,6 @@
       "at": "08.12.2026 15:29",
       "home": "Al Shorta",
       "away": "East Bengal FC"
-    },
-    {
-      "type": "updated",
-      "at": "08.12.2026 14:12",
-      "home": "Al Hussein",
-      "away": "Al Seeb"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4488914",
     "odds": 1.92,
     "patternScore": 67.61,
-    "patternText": "229.581/339.553",
+    "patternText": "229.627/339.615",
     "aiScore": 52,
     "picks": 7
   },
@@ -285,7 +285,7 @@
       "matchCode": "4488914",
       "odds": 1.92,
       "patternScore": 67.61,
-      "patternText": "229.581/339.553",
+      "patternText": "229.627/339.615",
       "aiScore": 52,
       "picks": 7
     },
@@ -297,8 +297,8 @@
       "matchCode": "4515085",
       "odds": 1.38,
       "patternScore": 68.05,
-      "patternText": "236.989/348.252",
-      "aiScore": 56,
+      "patternText": "237.047/348.324",
+      "aiScore": 57,
       "picks": 5
     },
     {
@@ -309,7 +309,7 @@
       "matchCode": "4515092",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "231.440/341.864",
+      "patternText": "231.494/341.944",
       "aiScore": 59,
       "picks": 1
     },
@@ -321,8 +321,8 @@
       "matchCode": "4488913",
       "odds": 1.28,
       "patternScore": 67.24,
-      "patternText": "91.874/136.636",
-      "aiScore": 68,
+      "patternText": "91.884/136.652",
+      "aiScore": 69,
       "picks": 2
     },
     {
@@ -333,12 +333,19 @@
       "matchCode": "4519167",
       "odds": 1.25,
       "patternScore": 68.51,
-      "patternText": "223.270/325.890",
-      "aiScore": 61,
+      "patternText": "223.316/325.962",
+      "aiScore": 62,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "West Bromwich Albion",
+      "away": "Cardiff City",
+      "league": "İNCL",
+      "at": "08.12.2026 18:03",
+      "count": 4
+    },
     {
       "home": "UC Sampdoria",
       "away": "Modena FC",
@@ -359,13 +366,6 @@
       "league": "İNCL",
       "at": "08.12.2026 17:23",
       "count": 3
-    },
-    {
-      "home": "West Bromwich Albion",
-      "away": "Cardiff City",
-      "league": "İNCL",
-      "at": "08.12.2026 17:08",
-      "count": 7
     },
     {
       "home": "Queens Park Rangers",
