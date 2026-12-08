@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 07:21",
+  "updatedAt": "08.12.2026 07:32",
   "config": {
     "pages": [
       "engine",
@@ -27,8 +27,8 @@
       "total": 163,
       "rate": 63.2
     },
-    "totalAnalyses": 1116596,
-    "leagues": 278,
+    "totalAnalyses": 1116599,
+    "leagues": 277,
     "pro": {
       "won": 1469,
       "lost": 578,
@@ -36,9 +36,9 @@
       "rate": 71.8
     },
     "insights": {
-      "won": 2346,
+      "won": 2349,
       "lost": 986,
-      "total": 3332,
+      "total": 3335,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 212,
-    "analyses30d": 16930
+    "analyses24h": 210,
+    "analyses30d": 16877
   },
   "recentWins": [
     {
@@ -217,9 +217,9 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 07:18",
-      "home": "Madura United",
-      "away": "Bali United"
+      "at": "08.12.2026 07:17",
+      "home": "PSM Makassar",
+      "away": "Persik Kediri"
     },
     {
       "type": "updated",
@@ -228,8 +228,14 @@
       "away": "Real Betis Iii"
     },
     {
+      "type": "kickoff",
+      "home": "PSM Makassar",
+      "away": "Persik Kediri",
+      "at": "08.12.2026 08:30"
+    },
+    {
       "type": "analysis",
-      "count": 212
+      "count": 210
     }
   ],
   "today": {
@@ -241,7 +247,7 @@
     "odds": 1.37,
     "patternScore": 68.3,
     "patternText": "198.588/290.768",
-    "aiScore": 54,
+    "aiScore": 53,
     "picks": 3
   },
   "todayList": [
@@ -254,20 +260,8 @@
       "odds": 1.37,
       "patternScore": 68.3,
       "patternText": "198.588/290.768",
-      "aiScore": 54,
+      "aiScore": 53,
       "picks": 3
-    },
-    {
-      "home": "Madura United",
-      "away": "Bali United",
-      "league": "ENDL1",
-      "date": "08.12.2026 12:00",
-      "matchCode": "4550428",
-      "odds": 1.28,
-      "patternScore": 68.6,
-      "patternText": "200.037/291.620",
-      "aiScore": 59,
-      "picks": 1
     },
     {
       "home": "Benevento",
@@ -303,6 +297,18 @@
       "patternScore": 70.84,
       "patternText": "294.126/415.176",
       "aiScore": 96,
+      "picks": 1
+    },
+    {
+      "home": "PSM Makassar",
+      "away": "Persik Kediri",
+      "league": "ENDL1",
+      "date": "08.12.2026 08:30",
+      "matchCode": "4550427",
+      "odds": 1.11,
+      "patternScore": 70.35,
+      "patternText": "218.984/311.256",
+      "aiScore": 93,
       "picks": 1
     }
   ],
