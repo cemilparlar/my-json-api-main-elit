@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 18:10",
+  "updatedAt": "08.12.2026 18:24",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 139,
-      "lost": 81,
-      "total": 220,
-      "rate": 63.2
+      "won": 133,
+      "lost": 83,
+      "total": 216,
+      "rate": 61.6
     },
-    "totalAnalyses": 1118190,
+    "totalAnalyses": 1118213,
     "leagues": 275,
     "pro": {
-      "won": 1491,
-      "lost": 594,
-      "total": 2085,
+      "won": 1496,
+      "lost": 595,
+      "total": 2091,
       "rate": 71.5
     },
     "insights": {
-      "won": 2404,
-      "lost": 1018,
-      "total": 3422,
-      "rate": 70.3
+      "won": 2409,
+      "lost": 1022,
+      "total": 3431,
+      "rate": 70.2
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 563,
-    "analyses30d": 16430
+    "analyses24h": 567,
+    "analyses30d": 16433
   },
   "recentWins": [
     {
@@ -74,10 +74,24 @@
       "odds": 1.85,
       "probability": 100.0,
       "patternScore": 55.93,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "2 - 0",
       "pro": false
+    },
+    {
+      "home": "Al Gharafa",
+      "away": "Al Nassr",
+      "league": "AŞMP",
+      "date": "08.12.2026 16:00",
+      "prediction": "1st Half Double Chance 1X",
+      "odds": 1.84,
+      "probability": 100.0,
+      "patternScore": 57.69,
+      "aiScore": 52,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 3",
+      "pro": true
     },
     {
       "home": "Al Safa",
@@ -105,20 +119,6 @@
       "aiScore": 52,
       "firstHalf": "2 - 0",
       "finalScore": "2 - 0",
-      "pro": false
-    },
-    {
-      "home": "Al Sadd",
-      "away": "Al Jawiya",
-      "league": "AŞMP",
-      "date": "07.12.2026 18:15",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.72,
-      "probability": 75.0,
-      "patternScore": 67.52,
-      "aiScore": 52,
-      "firstHalf": "5 - 1",
-      "finalScore": "6 - 1",
       "pro": false
     }
   ],
@@ -201,19 +201,19 @@
     },
     {
       "type": "won",
+      "home": "Al Gharafa",
+      "away": "Al Nassr",
+      "prediction": "1st Half Double Chance 1X",
+      "odds": 1.84,
+      "at": "08.12.2026 16:00"
+    },
+    {
+      "type": "won",
       "home": "Al Safa",
       "away": "Mabarra",
       "prediction": "Both Teams to Score - Yes",
       "odds": 1.82,
       "at": "08.12.2026 12:15"
-    },
-    {
-      "type": "won",
-      "home": "Guabira",
-      "away": "Academia Del Ba",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 1.8,
-      "at": "06.12.2026 20:00"
     },
     {
       "type": "coupon",
@@ -270,11 +270,11 @@
     "league": "İNCL",
     "date": "08.12.2026 19:45",
     "matchCode": "4488914",
-    "odds": 1.92,
-    "patternScore": 67.61,
-    "patternText": "229.627/339.615",
-    "aiScore": 52,
-    "picks": 7
+    "odds": 1.47,
+    "patternScore": 67.6,
+    "patternText": "234.500/346.916",
+    "aiScore": 55,
+    "picks": 4
   },
   "todayList": [
     {
@@ -283,11 +283,11 @@
       "league": "İNCL",
       "date": "08.12.2026 19:45",
       "matchCode": "4488914",
-      "odds": 1.92,
-      "patternScore": 67.61,
-      "patternText": "229.627/339.615",
-      "aiScore": 52,
-      "picks": 7
+      "odds": 1.47,
+      "patternScore": 67.6,
+      "patternText": "234.500/346.916",
+      "aiScore": 55,
+      "picks": 4
     },
     {
       "home": "Aldershot",
@@ -297,8 +297,20 @@
       "matchCode": "4515085",
       "odds": 1.38,
       "patternScore": 68.05,
-      "patternText": "237.047/348.324",
-      "aiScore": 57,
+      "patternText": "237.073/348.358",
+      "aiScore": 56,
+      "picks": 5
+    },
+    {
+      "home": "Stockport County",
+      "away": "Port Vale",
+      "league": "İNTK",
+      "date": "08.12.2026 19:00",
+      "matchCode": "4584365",
+      "odds": 1.38,
+      "patternScore": 66.65,
+      "patternText": "165.580/248.437",
+      "aiScore": 65,
       "picks": 5
     },
     {
@@ -309,33 +321,21 @@
       "matchCode": "4515092",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "231.494/341.944",
+      "patternText": "231.516/341.974",
       "aiScore": 59,
       "picks": 1
     },
     {
-      "home": "Swansea",
-      "away": "Bolton Wanderers",
-      "league": "İNCL",
-      "date": "08.12.2026 19:45",
-      "matchCode": "4488913",
-      "odds": 1.28,
-      "patternScore": 67.24,
-      "patternText": "91.884/136.652",
-      "aiScore": 69,
-      "picks": 2
-    },
-    {
-      "home": "Alvechurch",
-      "away": "Bromsgrove Spor",
-      "league": "İNGNLP",
-      "date": "08.12.2026 19:45",
-      "matchCode": "4519167",
-      "odds": 1.25,
-      "patternScore": 68.51,
-      "patternText": "223.316/325.962",
+      "home": "Stevenage",
+      "away": "Gillingham",
+      "league": "İNTK",
+      "date": "08.12.2026 19:00",
+      "matchCode": "4584366",
+      "odds": 1.34,
+      "patternScore": 68.11,
+      "patternText": "236.729/347.578",
       "aiScore": 62,
-      "picks": 2
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
@@ -343,7 +343,7 @@
       "home": "West Bromwich Albion",
       "away": "Cardiff City",
       "league": "İNCL",
-      "at": "08.12.2026 18:03",
+      "at": "08.12.2026 18:22",
       "count": 4
     },
     {
