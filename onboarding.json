@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 20:23",
+  "updatedAt": "08.12.2026 20:31",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 130,
-      "lost": 73,
-      "total": 203,
-      "rate": 64.0
+      "won": 134,
+      "lost": 75,
+      "total": 209,
+      "rate": 64.1
     },
-    "totalAnalyses": 1118448,
+    "totalAnalyses": 1118449,
     "leagues": 275,
     "pro": {
-      "won": 1446,
-      "lost": 576,
-      "total": 2022,
-      "rate": 71.5
+      "won": 1455,
+      "lost": 577,
+      "total": 2032,
+      "rate": 71.6
     },
     "insights": {
-      "won": 2335,
-      "lost": 989,
-      "total": 3324,
+      "won": 2347,
+      "lost": 994,
+      "total": 3341,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 533,
-    "analyses30d": 16362
+    "analyses24h": 532,
+    "analyses30d": 16340
   },
   "recentWins": [
     {
@@ -236,42 +236,18 @@
     }
   ],
   "today": {
-    "home": "Real Cartagena",
-    "away": "Envigado",
-    "league": "KOLPB",
-    "date": "08.12.2026 22:45",
-    "matchCode": "4584219",
-    "odds": 1.25,
-    "patternScore": 68.67,
-    "patternText": "206.749/301.086",
-    "aiScore": 63,
+    "home": "America de Cali",
+    "away": "Atletico Bucaramanga",
+    "league": "KOL",
+    "date": "09.12.2026 01:15",
+    "matchCode": "4584217",
+    "odds": 1.12,
+    "patternScore": 71.2,
+    "patternText": "182.050/255.671",
+    "aiScore": 93,
     "picks": 1
   },
   "todayList": [
-    {
-      "home": "Real Cartagena",
-      "away": "Envigado",
-      "league": "KOLPB",
-      "date": "08.12.2026 22:45",
-      "matchCode": "4584219",
-      "odds": 1.25,
-      "patternScore": 68.67,
-      "patternText": "206.749/301.086",
-      "aiScore": 63,
-      "picks": 1
-    },
-    {
-      "home": "Universitario de Deportes",
-      "away": "Alianza Lima",
-      "league": "PER",
-      "date": "08.12.2026 23:00",
-      "matchCode": "4584544",
-      "odds": 1.15,
-      "patternScore": 70.72,
-      "patternText": "265.698/375.699",
-      "aiScore": 84,
-      "picks": 1
-    },
     {
       "home": "America de Cali",
       "away": "Atletico Bucaramanga",
@@ -280,7 +256,7 @@
       "matchCode": "4584217",
       "odds": 1.12,
       "patternScore": 71.2,
-      "patternText": "182.008/255.625",
+      "patternText": "182.050/255.671",
       "aiScore": 93,
       "picks": 1
     },
@@ -292,7 +268,7 @@
       "matchCode": "4584216",
       "odds": 1.06,
       "patternScore": 71.08,
-      "patternText": "273.249/384.435",
+      "patternText": "273.283/384.487",
       "aiScore": 94,
       "picks": 1
     },
@@ -304,8 +280,32 @@
       "matchCode": "4488331",
       "odds": 1.11,
       "patternScore": 70.04,
-      "patternText": "211.102/301.404",
+      "patternText": "211.144/301.458",
       "aiScore": 82,
+      "picks": 1
+    },
+    {
+      "home": "Gol Gohar Sirj",
+      "away": "Al Muharraq",
+      "league": "AFCŞL2",
+      "date": "09.12.2026 13:45",
+      "matchCode": "4549988",
+      "odds": 1.26,
+      "patternScore": 69.08,
+      "patternText": "225.918/327.024",
+      "aiScore": 64,
+      "picks": 3
+    },
+    {
+      "home": "Bugesera",
+      "away": "Mukura",
+      "league": "RUA",
+      "date": "09.12.2026 13:00",
+      "matchCode": "4556544",
+      "odds": 1.17,
+      "patternScore": 71.3,
+      "patternText": "176.036/246.882",
+      "aiScore": 86,
       "picks": 1
     }
   ],
