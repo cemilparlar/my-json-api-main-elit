@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 05:44",
+  "updatedAt": "08.12.2026 05:53",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 163,
       "rate": 63.2
     },
-    "totalAnalyses": 1116511,
+    "totalAnalyses": 1116519,
     "leagues": 279,
     "pro": {
       "won": 1460,
-      "lost": 573,
-      "total": 2033,
+      "lost": 574,
+      "total": 2034,
       "rate": 71.8
     },
     "insights": {
-      "won": 2331,
-      "lost": 976,
-      "total": 3307,
+      "won": 2332,
+      "lost": 977,
+      "total": 3309,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 196,
-    "analyses30d": 16943
+    "analyses24h": 195,
+    "analyses30d": 16942
   },
   "recentWins": [
     {
@@ -216,8 +216,14 @@
       "at": "06.12.2026 13:30"
     },
     {
+      "type": "updated",
+      "at": "08.12.2026 05:41",
+      "home": "Cordoba Ii",
+      "away": "Real Betis Iii"
+    },
+    {
       "type": "analysis",
-      "count": 196
+      "count": 195
     }
   ],
   "today": {
@@ -244,6 +250,30 @@
       "patternText": "198.560/290.726",
       "aiScore": 54,
       "picks": 3
+    },
+    {
+      "home": "Benevento",
+      "away": "Calcio Padova",
+      "league": "İTB",
+      "date": "08.12.2026 11:30",
+      "matchCode": "4534829",
+      "odds": 1.17,
+      "patternScore": 68.72,
+      "patternText": "235.005/341.969",
+      "aiScore": 69,
+      "picks": 2
+    },
+    {
+      "home": "Cordoba Ii",
+      "away": "Real Betis Iii",
+      "league": "İSTL",
+      "date": "08.12.2026 11:00",
+      "matchCode": "4531059",
+      "odds": 1.1,
+      "patternScore": 70.93,
+      "patternText": "292.784/412.770",
+      "aiScore": 94,
+      "picks": 1
     },
     {
       "home": "Athletic Bilbao",
