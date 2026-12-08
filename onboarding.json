@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 09:19",
+  "updatedAt": "08.12.2026 09:27",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 166,
       "rate": 61.4
     },
-    "totalAnalyses": 1116801,
+    "totalAnalyses": 1116806,
     "leagues": 278,
     "pro": {
       "won": 1483,
@@ -36,9 +36,9 @@
       "rate": 71.8
     },
     "insights": {
-      "won": 2375,
+      "won": 2376,
       "lost": 994,
-      "total": 3369,
+      "total": 3370,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 302,
-    "analyses30d": 16956
+    "analyses24h": 299,
+    "analyses30d": 16953
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 2.2,
       "probability": 73.33,
       "patternScore": 68.1,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 2",
       "finalScore": "0 - 3",
       "pro": false
@@ -88,7 +88,7 @@
       "odds": 2.14,
       "probability": 100.0,
       "patternScore": 57.0,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": true
@@ -102,7 +102,7 @@
       "odds": 2.1,
       "probability": 75.0,
       "patternScore": 64.4,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 2",
       "pro": false
@@ -116,7 +116,7 @@
       "odds": 2.05,
       "probability": 71.43,
       "patternScore": 67.93,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 0",
       "pro": false
@@ -241,6 +241,12 @@
     },
     {
       "type": "updated",
+      "at": "08.12.2026 09:13",
+      "home": "Recreativo Hue",
+      "away": "Dos Hermanas 19"
+    },
+    {
+      "type": "updated",
       "at": "08.12.2026 09:12",
       "home": "Cordoba Ii",
       "away": "Real Betis Iii"
@@ -256,12 +262,6 @@
       "home": "La Linense",
       "away": "Xerez Deportivo",
       "at": "08.12.2026 11:00"
-    },
-    {
-      "type": "kickoff",
-      "home": "Athletic Bilbao",
-      "away": "Deportivo Alaves",
-      "at": "08.12.2026 11:00"
     }
   ],
   "today": {
@@ -272,8 +272,8 @@
     "matchCode": "4547700",
     "odds": 1.89,
     "patternScore": 67.64,
-    "patternText": "219.428/324.421",
-    "aiScore": 51,
+    "patternText": "219.432/324.425",
+    "aiScore": 52,
     "picks": 2
   },
   "todayList": [
@@ -285,9 +285,21 @@
       "matchCode": "4547700",
       "odds": 1.89,
       "patternScore": 67.64,
-      "patternText": "219.428/324.421",
-      "aiScore": 51,
+      "patternText": "219.432/324.425",
+      "aiScore": 52,
       "picks": 2
+    },
+    {
+      "home": "Barcelona U19",
+      "away": "Manchester City",
+      "league": "UEGL",
+      "date": "08.12.2026 11:00",
+      "matchCode": "4560815",
+      "odds": 1.68,
+      "patternScore": 67.11,
+      "patternText": "236.258/352.056",
+      "aiScore": 53,
+      "picks": 4
     },
     {
       "home": "Aston Villa U1",
@@ -297,8 +309,8 @@
       "matchCode": "4560814",
       "odds": 1.45,
       "patternScore": 68.16,
-      "patternText": "237.058/347.778",
-      "aiScore": 55,
+      "patternText": "237.062/347.782",
+      "aiScore": 57,
       "picks": 3
     },
     {
@@ -309,32 +321,20 @@
       "matchCode": "4560813",
       "odds": 1.44,
       "patternScore": 68.46,
-      "patternText": "238.272/348.070",
-      "aiScore": 55,
+      "patternText": "238.276/348.074",
+      "aiScore": 57,
       "picks": 3
     },
     {
-      "home": "La Linense",
-      "away": "Xerez Deportivo",
+      "home": "Cordoba Ii",
+      "away": "Real Betis Iii",
       "league": "İSTL",
       "date": "08.12.2026 11:00",
-      "matchCode": "4531060",
-      "odds": 1.37,
-      "patternScore": 68.3,
-      "patternText": "198.656/290.868",
-      "aiScore": 54,
-      "picks": 3
-    },
-    {
-      "home": "Viking U19",
-      "away": "Feyenoord U19",
-      "league": "UEGL",
-      "date": "08.12.2026 11:00",
-      "matchCode": "4560810",
-      "odds": 1.35,
-      "patternScore": 66.99,
-      "patternText": "141.638/211.444",
-      "aiScore": 56,
+      "matchCode": "4531059",
+      "odds": 1.41,
+      "patternScore": 68.23,
+      "patternText": "201.874/295.854",
+      "aiScore": 55,
       "picks": 2
     }
   ],
