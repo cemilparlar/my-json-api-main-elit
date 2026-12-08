@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 05:53",
+  "updatedAt": "08.12.2026 06:04",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 163,
       "rate": 63.2
     },
-    "totalAnalyses": 1116519,
+    "totalAnalyses": 1116521,
     "leagues": 279,
     "pro": {
-      "won": 1460,
+      "won": 1461,
       "lost": 574,
-      "total": 2034,
+      "total": 2035,
       "rate": 71.8
     },
     "insights": {
-      "won": 2332,
-      "lost": 977,
-      "total": 3309,
+      "won": 2333,
+      "lost": 978,
+      "total": 3311,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 195,
-    "analyses30d": 16942
+    "analyses24h": 197,
+    "analyses30d": 16928
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 2.14,
       "probability": 100.0,
       "patternScore": 57.0,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": true
@@ -102,7 +102,7 @@
       "odds": 2.1,
       "probability": 75.0,
       "patternScore": 64.4,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 2",
       "pro": false
@@ -223,7 +223,7 @@
     },
     {
       "type": "analysis",
-      "count": 195
+      "count": 197
     }
   ],
   "today": {
@@ -234,7 +234,7 @@
     "matchCode": "4531060",
     "odds": 1.37,
     "patternScore": 68.3,
-    "patternText": "198.560/290.726",
+    "patternText": "198.562/290.732",
     "aiScore": 54,
     "picks": 3
   },
@@ -247,7 +247,7 @@
       "matchCode": "4531060",
       "odds": 1.37,
       "patternScore": 68.3,
-      "patternText": "198.560/290.726",
+      "patternText": "198.562/290.732",
       "aiScore": 54,
       "picks": 3
     },
@@ -259,9 +259,21 @@
       "matchCode": "4534829",
       "odds": 1.17,
       "patternScore": 68.72,
-      "patternText": "235.005/341.969",
-      "aiScore": 69,
+      "patternText": "235.007/341.983",
+      "aiScore": 68,
       "picks": 2
+    },
+    {
+      "home": "Uskok Klis",
+      "away": "NK Jarun",
+      "league": "HIR2NL",
+      "date": "08.12.2026 12:00",
+      "matchCode": "4527279",
+      "odds": 1.11,
+      "patternScore": 70.84,
+      "patternText": "294.096/415.134",
+      "aiScore": 97,
+      "picks": 1
     },
     {
       "home": "Cordoba Ii",
@@ -271,7 +283,7 @@
       "matchCode": "4531059",
       "odds": 1.1,
       "patternScore": 70.93,
-      "patternText": "292.784/412.770",
+      "patternText": "292.790/412.784",
       "aiScore": 94,
       "picks": 1
     },
@@ -283,20 +295,8 @@
       "matchCode": "4528031",
       "odds": 1.07,
       "patternScore": 72.14,
-      "patternText": "184.882/256.276",
+      "patternText": "184.884/256.280",
       "aiScore": 98,
-      "picks": 1
-    },
-    {
-      "home": "Uskok Klis",
-      "away": "NK Jarun",
-      "league": "HIR2NL",
-      "date": "08.12.2026 12:00",
-      "matchCode": "4527279",
-      "odds": 1.11,
-      "patternScore": 70.84,
-      "patternText": "294.090/415.120",
-      "aiScore": 97,
       "picks": 1
     }
   ],
