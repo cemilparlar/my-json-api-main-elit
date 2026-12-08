@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 18:34",
+  "updatedAt": "08.12.2026 18:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 217,
       "rate": 61.8
     },
-    "totalAnalyses": 1118246,
+    "totalAnalyses": 1118258,
     "leagues": 275,
     "pro": {
       "won": 1497,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 563,
-    "analyses30d": 16407
+    "analyses24h": 572,
+    "analyses30d": 16416
   },
   "recentWins": [
     {
@@ -151,35 +151,6 @@
           "finalScore": "1 - 1"
         }
       ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.5,
-      "winChance": 55.56,
-      "completedAt": "06.12.2026 18:34",
-      "legs": [
-        {
-          "home": "Tainan City FC",
-          "away": "AC Taipei",
-          "prediction": "Double Chance 12",
-          "odds": 1.09,
-          "finalScore": null
-        },
-        {
-          "home": "Bijelo Brdo",
-          "away": "Segesta",
-          "prediction": "Handicap (1:0) 1",
-          "odds": 1.24,
-          "finalScore": "2 - 1"
-        },
-        {
-          "home": "Tamaraceite",
-          "away": "Cd Badajoz",
-          "prediction": "Double Chance 12",
-          "odds": 1.11,
-          "finalScore": "2 - 1"
-        }
-      ]
     }
   ],
   "ticker": [
@@ -272,7 +243,7 @@
     "matchCode": "4515085",
     "odds": 1.38,
     "patternScore": 68.05,
-    "patternText": "237.089/348.398",
+    "patternText": "237.095/348.404",
     "aiScore": 56,
     "picks": 5
   },
@@ -285,7 +256,7 @@
       "matchCode": "4515085",
       "odds": 1.38,
       "patternScore": 68.05,
-      "patternText": "237.089/348.398",
+      "patternText": "237.095/348.404",
       "aiScore": 56,
       "picks": 5
     },
@@ -297,7 +268,7 @@
       "matchCode": "4515092",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "231.532/342.010",
+      "patternText": "231.538/342.016",
       "aiScore": 58,
       "picks": 1
     },
@@ -309,7 +280,7 @@
       "matchCode": "4488913",
       "odds": 1.28,
       "patternScore": 67.24,
-      "patternText": "91.916/136.700",
+      "patternText": "91.920/136.704",
       "aiScore": 68,
       "picks": 2
     },
@@ -321,7 +292,7 @@
       "matchCode": "4519167",
       "odds": 1.25,
       "patternScore": 68.51,
-      "patternText": "223.350/326.024",
+      "patternText": "223.356/326.030",
       "aiScore": 61,
       "picks": 2
     },
@@ -333,12 +304,19 @@
       "matchCode": "4584219",
       "odds": 1.25,
       "patternScore": 68.67,
-      "patternText": "206.709/301.018",
+      "patternText": "206.711/301.020",
       "aiScore": 63,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "league": "ŞMP",
+      "at": "08.12.2026 18:40",
+      "count": 7
+    },
     {
       "home": "West Bromwich Albion",
       "away": "Cardiff City",
@@ -401,13 +379,6 @@
       "league": "İNCL",
       "at": "08.12.2026 16:27",
       "count": 6
-    },
-    {
-      "home": "Lincoln Red Im",
-      "away": "FC Midtjylland",
-      "league": "AVKL",
-      "at": "08.12.2026 15:58",
-      "count": 5
     }
   ],
   "paywall": {
