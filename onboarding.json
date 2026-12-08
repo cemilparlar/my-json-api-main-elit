@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 13:15",
+  "updatedAt": "08.12.2026 13:31",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 103,
-      "lost": 57,
-      "total": 160,
-      "rate": 64.4
+      "won": 109,
+      "lost": 59,
+      "total": 168,
+      "rate": 64.9
     },
-    "totalAnalyses": 1117202,
+    "totalAnalyses": 1117223,
     "leagues": 276,
     "pro": {
       "won": 1469,
@@ -36,9 +36,9 @@
       "rate": 71.6
     },
     "insights": {
-      "won": 2360,
-      "lost": 995,
-      "total": 3355,
+      "won": 2366,
+      "lost": 998,
+      "total": 3364,
       "rate": 70.3
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 28.6
     },
     "analyses24h": 339,
-    "analyses30d": 16692
+    "analyses30d": 16628
   },
   "recentWins": [
     {
@@ -235,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 07:17",
-      "home": "PSM Makassar",
-      "away": "Persik Kediri"
-    },
-    {
-      "type": "updated",
       "at": "08.12.2026 10:26",
       "home": "Benevento",
       "away": "Calcio Padova"
@@ -262,6 +256,12 @@
       "at": "08.12.2026 08:20",
       "home": "SC Villa",
       "away": "NEC Nijmegen"
+    },
+    {
+      "type": "updated",
+      "at": "08.12.2026 10:02",
+      "home": "Amarante Fc",
+      "away": "AVS"
     }
   ],
   "today": {
@@ -271,8 +271,8 @@
     "date": "08.12.2026 17:00",
     "matchCode": "4530752",
     "odds": 1.47,
-    "patternScore": 67.92,
-    "patternText": "128.136/188.644",
+    "patternScore": 67.93,
+    "patternText": "128.156/188.670",
     "aiScore": 57,
     "picks": 2
   },
@@ -284,33 +284,9 @@
       "date": "08.12.2026 17:00",
       "matchCode": "4530752",
       "odds": 1.47,
-      "patternScore": 67.92,
-      "patternText": "128.136/188.644",
+      "patternScore": 67.93,
+      "patternText": "128.156/188.670",
       "aiScore": 57,
-      "picks": 2
-    },
-    {
-      "home": "Aston Villa U1",
-      "away": "Paris Sg U19",
-      "league": "UEGL",
-      "date": "08.12.2026 14:00",
-      "matchCode": "4560814",
-      "odds": 1.28,
-      "patternScore": 69.67,
-      "patternText": "166.374/238.794",
-      "aiScore": 67,
-      "picks": 1
-    },
-    {
-      "home": "Carrarese Calcio",
-      "away": "AC Pisa",
-      "league": "İTB",
-      "date": "08.12.2026 14:00",
-      "matchCode": "4534830",
-      "odds": 1.28,
-      "patternScore": 68.79,
-      "patternText": "235.935/342.981",
-      "aiScore": 65,
       "picks": 2
     },
     {
@@ -320,8 +296,8 @@
       "date": "08.12.2026 16:00",
       "matchCode": "4550013",
       "odds": 1.28,
-      "patternScore": 68.16,
-      "patternText": "208.676/306.144",
+      "patternScore": 68.17,
+      "patternText": "208.708/306.178",
       "aiScore": 59,
       "picks": 2
     },
@@ -333,8 +309,32 @@
       "matchCode": "4581729",
       "odds": 1.23,
       "patternScore": 67.92,
-      "patternText": "239.246/352.248",
+      "patternText": "239.286/352.290",
       "aiScore": 71,
+      "picks": 1
+    },
+    {
+      "home": "Ascoli Calcio",
+      "away": "SS Juve Stabia",
+      "league": "İTB",
+      "date": "08.12.2026 16:15",
+      "matchCode": "4534828",
+      "odds": 1.22,
+      "patternScore": 68.72,
+      "patternText": "234.315/340.952",
+      "aiScore": 73,
+      "picks": 4
+    },
+    {
+      "home": "Siwelele FC",
+      "away": "Durban City",
+      "league": "GAFPSL",
+      "date": "08.12.2026 17:30",
+      "matchCode": "4510621",
+      "odds": 1.19,
+      "patternScore": 70.96,
+      "patternText": "186.372/262.629",
+      "aiScore": 80,
       "picks": 1
     }
   ],
