@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 14:22",
+  "updatedAt": "08.12.2026 14:36",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 112,
-      "lost": 60,
-      "total": 172,
-      "rate": 65.1
+      "won": 111,
+      "lost": 58,
+      "total": 169,
+      "rate": 65.7
     },
-    "totalAnalyses": 1117430,
+    "totalAnalyses": 1117470,
     "leagues": 276,
     "pro": {
-      "won": 1478,
-      "lost": 585,
-      "total": 2063,
-      "rate": 71.6
+      "won": 1476,
+      "lost": 584,
+      "total": 2060,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2377,
-      "lost": 1000,
-      "total": 3377,
+      "won": 2375,
+      "lost": 999,
+      "total": 3374,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 374,
-    "analyses30d": 16602
+    "analyses24h": 380,
+    "analyses30d": 16582
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 2.14,
       "probability": 100.0,
       "patternScore": 57.0,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": true
@@ -265,30 +265,18 @@
     }
   ],
   "today": {
-    "home": "UC Sampdoria",
-    "away": "Modena FC",
-    "league": "İTB",
-    "date": "08.12.2026 18:30",
-    "matchCode": "4534836",
-    "odds": 1.5,
-    "patternScore": 68.07,
-    "patternText": "217.351/319.313",
-    "aiScore": 54,
-    "picks": 2
+    "home": "Boreham Wood",
+    "away": "Sutton United",
+    "league": "İBSL",
+    "date": "08.12.2026 19:00",
+    "matchCode": "4515093",
+    "odds": 1.43,
+    "patternScore": 66.55,
+    "patternText": "98.855/148.539",
+    "aiScore": 62,
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "UC Sampdoria",
-      "away": "Modena FC",
-      "league": "İTB",
-      "date": "08.12.2026 18:30",
-      "matchCode": "4534836",
-      "odds": 1.5,
-      "patternScore": 68.07,
-      "patternText": "217.351/319.313",
-      "aiScore": 54,
-      "picks": 2
-    },
     {
       "home": "Boreham Wood",
       "away": "Sutton United",
@@ -297,9 +285,21 @@
       "matchCode": "4515093",
       "odds": 1.43,
       "patternScore": 66.55,
-      "patternText": "98.849/148.531",
+      "patternText": "98.855/148.539",
       "aiScore": 62,
       "picks": 3
+    },
+    {
+      "home": "Ascoli Calcio",
+      "away": "SS Juve Stabia",
+      "league": "İTB",
+      "date": "08.12.2026 16:15",
+      "matchCode": "4534828",
+      "odds": 1.43,
+      "patternScore": 68.25,
+      "patternText": "207.745/304.406",
+      "aiScore": 55,
+      "picks": 5
     },
     {
       "home": "Al Hussein",
@@ -309,8 +309,8 @@
       "matchCode": "4550012",
       "odds": 1.25,
       "patternScore": 69.05,
-      "patternText": "371.821/538.446",
-      "aiScore": 76,
+      "patternText": "371.827/538.454",
+      "aiScore": 75,
       "picks": 3
     },
     {
@@ -320,25 +320,32 @@
       "date": "08.12.2026 17:00",
       "matchCode": "4581729",
       "odds": 1.23,
-      "patternScore": 67.92,
-      "patternText": "239.422/352.480",
-      "aiScore": 71,
+      "patternScore": 67.93,
+      "patternText": "239.432/352.492",
+      "aiScore": 70,
       "picks": 1
     },
     {
-      "home": "Ascoli Calcio",
-      "away": "SS Juve Stabia",
-      "league": "İTB",
-      "date": "08.12.2026 16:15",
-      "matchCode": "4534828",
-      "odds": 1.23,
-      "patternScore": 68.73,
-      "patternText": "239.493/348.462",
-      "aiScore": 68,
-      "picks": 5
+      "home": "Siwelele FC",
+      "away": "Durban City",
+      "league": "GAFPSL",
+      "date": "08.12.2026 17:30",
+      "matchCode": "4510621",
+      "odds": 1.19,
+      "patternScore": 66.28,
+      "patternText": "345.634/521.443",
+      "aiScore": 70,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "UC Sampdoria",
+      "away": "Modena FC",
+      "league": "İTB",
+      "at": "08.12.2026 14:24",
+      "count": 5
+    },
     {
       "home": "Viking",
       "away": "Feyenoord",
@@ -352,13 +359,6 @@
       "league": "İTB",
       "at": "08.12.2026 14:14",
       "count": 9
-    },
-    {
-      "home": "UC Sampdoria",
-      "away": "Modena FC",
-      "league": "İTB",
-      "at": "08.12.2026 13:44",
-      "count": 5
     },
     {
       "home": "Carrarese Calcio",
