@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 07:10",
+  "updatedAt": "08.12.2026 07:21",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 163,
       "rate": 63.2
     },
-    "totalAnalyses": 1116591,
+    "totalAnalyses": 1116596,
     "leagues": 278,
     "pro": {
       "won": 1469,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 210,
-    "analyses30d": 16928
+    "analyses24h": 212,
+    "analyses30d": 16930
   },
   "recentWins": [
     {
@@ -217,7 +217,7 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 07:06",
+      "at": "08.12.2026 07:18",
       "home": "Madura United",
       "away": "Bali United"
     },
@@ -229,7 +229,7 @@
     },
     {
       "type": "analysis",
-      "count": 210
+      "count": 212
     }
   ],
   "today": {
@@ -240,7 +240,7 @@
     "matchCode": "4531060",
     "odds": 1.37,
     "patternScore": 68.3,
-    "patternText": "198.586/290.764",
+    "patternText": "198.588/290.768",
     "aiScore": 54,
     "picks": 3
   },
@@ -253,9 +253,21 @@
       "matchCode": "4531060",
       "odds": 1.37,
       "patternScore": 68.3,
-      "patternText": "198.586/290.764",
+      "patternText": "198.588/290.768",
       "aiScore": 54,
       "picks": 3
+    },
+    {
+      "home": "Madura United",
+      "away": "Bali United",
+      "league": "ENDL1",
+      "date": "08.12.2026 12:00",
+      "matchCode": "4550428",
+      "odds": 1.28,
+      "patternScore": 68.6,
+      "patternText": "200.037/291.620",
+      "aiScore": 59,
+      "picks": 1
     },
     {
       "home": "Benevento",
@@ -265,8 +277,20 @@
       "matchCode": "4534829",
       "odds": 1.17,
       "patternScore": 68.72,
-      "patternText": "235.033/342.029",
+      "patternText": "235.035/342.035",
       "aiScore": 68,
+      "picks": 2
+    },
+    {
+      "home": "SC Villa",
+      "away": "NEC Nijmegen",
+      "league": "UGA",
+      "date": "08.12.2026 13:00",
+      "matchCode": "4547700",
+      "odds": 1.14,
+      "patternScore": 69.42,
+      "patternText": "251.128/361.771",
+      "aiScore": 75,
       "picks": 2
     },
     {
@@ -277,32 +301,8 @@
       "matchCode": "4527279",
       "odds": 1.11,
       "patternScore": 70.84,
-      "patternText": "294.122/415.170",
-      "aiScore": 97,
-      "picks": 1
-    },
-    {
-      "home": "Cordoba Ii",
-      "away": "Real Betis Iii",
-      "league": "İSTL",
-      "date": "08.12.2026 11:00",
-      "matchCode": "4531059",
-      "odds": 1.1,
-      "patternScore": 70.93,
-      "patternText": "292.812/412.814",
-      "aiScore": 94,
-      "picks": 1
-    },
-    {
-      "home": "Madura United",
-      "away": "Bali United",
-      "league": "ENDL1",
-      "date": "08.12.2026 12:00",
-      "matchCode": "4550428",
-      "odds": 1.09,
-      "patternScore": 72.43,
-      "patternText": "205.204/283.316",
-      "aiScore": 95,
+      "patternText": "294.126/415.176",
+      "aiScore": 96,
       "picks": 1
     }
   ],
