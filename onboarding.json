@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 20:49",
+  "updatedAt": "08.12.2026 21:03",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 134,
-      "lost": 75,
-      "total": 209,
-      "rate": 64.1
+      "won": 138,
+      "lost": 76,
+      "total": 214,
+      "rate": 64.5
     },
-    "totalAnalyses": 1118452,
+    "totalAnalyses": 1118453,
     "leagues": 275,
     "pro": {
-      "won": 1456,
+      "won": 1459,
       "lost": 577,
-      "total": 2033,
-      "rate": 71.6
+      "total": 2036,
+      "rate": 71.7
     },
     "insights": {
-      "won": 2350,
-      "lost": 994,
-      "total": 3344,
-      "rate": 70.3
+      "won": 2356,
+      "lost": 998,
+      "total": 3354,
+      "rate": 70.2
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 532,
-    "analyses30d": 16340
+    "analyses24h": 530,
+    "analyses30d": 16336
   },
   "recentWins": [
     {
@@ -224,15 +224,15 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 14:52",
-      "home": "Conil",
-      "away": "Tomares"
-    },
-    {
-      "type": "updated",
       "at": "08.12.2026 17:05",
       "home": "Al Ahli Jeddah",
       "away": "Al Ahli Dubai"
+    },
+    {
+      "type": "updated",
+      "at": "08.12.2026 17:57",
+      "home": "UC Sampdoria",
+      "away": "Modena FC"
     }
   ],
   "today": {
@@ -261,18 +261,6 @@
       "picks": 1
     },
     {
-      "home": "Los Millionarios",
-      "away": "Deportivo Cali",
-      "league": "KOL",
-      "date": "09.12.2026 01:15",
-      "matchCode": "4584216",
-      "odds": 1.06,
-      "patternScore": 71.08,
-      "patternText": "273.323/384.537",
-      "aiScore": 94,
-      "picks": 1
-    },
-    {
       "home": "INAC Kobe Leonessa",
       "away": "Albirex Niigata",
       "league": "JWEL",
@@ -282,6 +270,18 @@
       "patternScore": 70.04,
       "patternText": "211.164/301.484",
       "aiScore": 82,
+      "picks": 1
+    },
+    {
+      "home": "Los Millionarios",
+      "away": "Deportivo Cali",
+      "league": "KOL",
+      "date": "09.12.2026 01:15",
+      "matchCode": "4584216",
+      "odds": 1.06,
+      "patternScore": 71.08,
+      "patternText": "273.323/384.537",
+      "aiScore": 94,
       "picks": 1
     },
     {
