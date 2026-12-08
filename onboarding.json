@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 18:24",
+  "updatedAt": "08.12.2026 18:34",
   "config": {
     "pages": [
       "engine",
@@ -22,22 +22,22 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 133,
+      "won": 134,
       "lost": 83,
-      "total": 216,
-      "rate": 61.6
+      "total": 217,
+      "rate": 61.8
     },
-    "totalAnalyses": 1118213,
+    "totalAnalyses": 1118246,
     "leagues": 275,
     "pro": {
-      "won": 1496,
+      "won": 1497,
       "lost": 595,
-      "total": 2091,
-      "rate": 71.5
+      "total": 2092,
+      "rate": 71.6
     },
     "insights": {
-      "won": 2409,
-      "lost": 1022,
+      "won": 2410,
+      "lost": 1021,
       "total": 3431,
       "rate": 70.2
     },
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 567,
-    "analyses30d": 16433
+    "analyses24h": 563,
+    "analyses30d": 16407
   },
   "recentWins": [
     {
@@ -265,30 +265,18 @@
     }
   ],
   "today": {
-    "home": "West Bromwich Albion",
-    "away": "Cardiff City",
-    "league": "İNCL",
+    "home": "Aldershot",
+    "away": "Altrincham",
+    "league": "İBSL",
     "date": "08.12.2026 19:45",
-    "matchCode": "4488914",
-    "odds": 1.47,
-    "patternScore": 67.6,
-    "patternText": "234.500/346.916",
-    "aiScore": 55,
-    "picks": 4
+    "matchCode": "4515085",
+    "odds": 1.38,
+    "patternScore": 68.05,
+    "patternText": "237.089/348.398",
+    "aiScore": 56,
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "West Bromwich Albion",
-      "away": "Cardiff City",
-      "league": "İNCL",
-      "date": "08.12.2026 19:45",
-      "matchCode": "4488914",
-      "odds": 1.47,
-      "patternScore": 67.6,
-      "patternText": "234.500/346.916",
-      "aiScore": 55,
-      "picks": 4
-    },
     {
       "home": "Aldershot",
       "away": "Altrincham",
@@ -297,20 +285,8 @@
       "matchCode": "4515085",
       "odds": 1.38,
       "patternScore": 68.05,
-      "patternText": "237.073/348.358",
+      "patternText": "237.089/348.398",
       "aiScore": 56,
-      "picks": 5
-    },
-    {
-      "home": "Stockport County",
-      "away": "Port Vale",
-      "league": "İNTK",
-      "date": "08.12.2026 19:00",
-      "matchCode": "4584365",
-      "odds": 1.38,
-      "patternScore": 66.65,
-      "patternText": "165.580/248.437",
-      "aiScore": 65,
       "picks": 5
     },
     {
@@ -321,21 +297,45 @@
       "matchCode": "4515092",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "231.516/341.974",
-      "aiScore": 59,
+      "patternText": "231.532/342.010",
+      "aiScore": 58,
       "picks": 1
     },
     {
-      "home": "Stevenage",
-      "away": "Gillingham",
-      "league": "İNTK",
-      "date": "08.12.2026 19:00",
-      "matchCode": "4584366",
-      "odds": 1.34,
-      "patternScore": 68.11,
-      "patternText": "236.729/347.578",
-      "aiScore": 62,
-      "picks": 6
+      "home": "Swansea",
+      "away": "Bolton Wanderers",
+      "league": "İNCL",
+      "date": "08.12.2026 19:45",
+      "matchCode": "4488913",
+      "odds": 1.28,
+      "patternScore": 67.24,
+      "patternText": "91.916/136.700",
+      "aiScore": 68,
+      "picks": 2
+    },
+    {
+      "home": "Alvechurch",
+      "away": "Bromsgrove Spor",
+      "league": "İNGNLP",
+      "date": "08.12.2026 19:45",
+      "matchCode": "4519167",
+      "odds": 1.25,
+      "patternScore": 68.51,
+      "patternText": "223.350/326.024",
+      "aiScore": 61,
+      "picks": 2
+    },
+    {
+      "home": "Real Cartagena",
+      "away": "Envigado",
+      "league": "KOLPB",
+      "date": "08.12.2026 22:45",
+      "matchCode": "4584219",
+      "odds": 1.25,
+      "patternScore": 68.67,
+      "patternText": "206.709/301.018",
+      "aiScore": 63,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
