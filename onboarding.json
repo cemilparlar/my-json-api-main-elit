@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 15:56",
+  "updatedAt": "08.12.2026 16:11",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 123,
-      "lost": 64,
-      "total": 187,
-      "rate": 65.8
+      "won": 128,
+      "lost": 76,
+      "total": 204,
+      "rate": 62.7
     },
-    "totalAnalyses": 1117880,
+    "totalAnalyses": 1117916,
     "leagues": 275,
     "pro": {
-      "won": 1483,
-      "lost": 585,
-      "total": 2068,
-      "rate": 71.7
+      "won": 1485,
+      "lost": 588,
+      "total": 2073,
+      "rate": 71.6
     },
     "insights": {
-      "won": 2389,
-      "lost": 1003,
-      "total": 3392,
-      "rate": 70.4
+      "won": 2393,
+      "lost": 1012,
+      "total": 3405,
+      "rate": 70.3
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 524,
-    "analyses30d": 16566
+    "analyses24h": 516,
+    "analyses30d": 16524
   },
   "recentWins": [
     {
@@ -64,20 +64,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": true
-    },
-    {
-      "home": "FK Sumgayit",
-      "away": "Turan",
-      "league": "AZERPL",
-      "date": "06.12.2026 14:00",
-      "prediction": "1st Half Result 2",
-      "odds": 1.92,
-      "probability": 83.33,
-      "patternScore": 67.12,
-      "aiScore": 51,
-      "firstHalf": "0 - 2",
-      "finalScore": "1 - 2",
-      "pro": false
     },
     {
       "home": "Viborg FF",
@@ -120,6 +106,20 @@
       "firstHalf": "2 - 0",
       "finalScore": "2 - 0",
       "pro": false
+    },
+    {
+      "home": "Viking U19",
+      "away": "Feyenoord U19",
+      "league": "UEGL",
+      "date": "08.12.2026 11:00",
+      "prediction": "Under 3.5 Goals",
+      "odds": 1.72,
+      "probability": 100.0,
+      "patternScore": 57.26,
+      "aiScore": 52,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 0",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -193,14 +193,6 @@
     },
     {
       "type": "won",
-      "home": "FK Sumgayit",
-      "away": "Turan",
-      "prediction": "1st Half Result 2",
-      "odds": 1.92,
-      "at": "06.12.2026 14:00"
-    },
-    {
-      "type": "won",
       "home": "Viborg FF",
       "away": "SonderjyskE",
       "prediction": "1st Half Over 1.5",
@@ -216,6 +208,14 @@
       "at": "08.12.2026 12:15"
     },
     {
+      "type": "won",
+      "home": "Guabira",
+      "away": "Academia Del Ba",
+      "prediction": "Handicap (0:1) 1",
+      "odds": 1.8,
+      "at": "06.12.2026 20:00"
+    },
+    {
       "type": "updated",
       "at": "08.12.2026 11:22",
       "home": "Uskok Klis",
@@ -229,7 +229,7 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 13:41",
+      "at": "08.12.2026 16:09",
       "home": "Siwelele FC",
       "away": "Durban City"
     },
@@ -247,12 +247,6 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 10:02",
-      "home": "Amarante Fc",
-      "away": "AVS"
-    },
-    {
-      "type": "updated",
       "at": "08.12.2026 11:07",
       "home": "Carrarese Calcio",
       "away": "AC Pisa"
@@ -262,6 +256,12 @@
       "at": "08.12.2026 14:06",
       "home": "Al Najma",
       "away": "Al Adalah"
+    },
+    {
+      "type": "updated",
+      "at": "08.12.2026 14:11",
+      "home": "SS Campobasso",
+      "away": "Spezia Calcio"
     }
   ],
   "today": {
@@ -340,6 +340,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "SSC Napoli",
+      "away": "Club Brugge",
+      "league": "ŞMP",
+      "at": "08.12.2026 16:11",
+      "count": 6
+    },
+    {
+      "home": "Lincoln Red Im",
+      "away": "FC Midtjylland",
+      "league": "AVKL",
+      "at": "08.12.2026 15:58",
+      "count": 5
+    },
+    {
       "home": "AS Roma",
       "away": "Sporting CP",
       "league": "ŞMP",
@@ -352,13 +366,6 @@
       "league": "İTB",
       "at": "08.12.2026 15:31",
       "count": 7
-    },
-    {
-      "home": "SSC Napoli",
-      "away": "Club Brugge",
-      "league": "ŞMP",
-      "at": "08.12.2026 15:17",
-      "count": 13
     },
     {
       "home": "Birmingham City",
@@ -401,13 +408,6 @@
       "league": "İNCL",
       "at": "08.12.2026 15:10",
       "count": 3
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Charlton Athletic",
-      "league": "İNCL",
-      "at": "08.12.2026 15:08",
-      "count": 5
     }
   ],
   "paywall": {
