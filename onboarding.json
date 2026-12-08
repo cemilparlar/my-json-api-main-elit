@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 16:56",
+  "updatedAt": "08.12.2026 17:07",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 131,
-      "lost": 82,
-      "total": 213,
-      "rate": 61.5
+      "won": 143,
+      "lost": 83,
+      "total": 226,
+      "rate": 63.3
     },
-    "totalAnalyses": 1118037,
+    "totalAnalyses": 1118073,
     "leagues": 275,
     "pro": {
-      "won": 1485,
-      "lost": 589,
-      "total": 2074,
+      "won": 1488,
+      "lost": 590,
+      "total": 2078,
       "rate": 71.6
     },
     "insights": {
-      "won": 2393,
-      "lost": 1011,
-      "total": 3404,
+      "won": 2396,
+      "lost": 1012,
+      "total": 3408,
       "rate": 70.3
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 28.6
     },
     "analyses24h": 574,
-    "analyses30d": 16523
+    "analyses30d": 16497
   },
   "recentWins": [
     {
@@ -216,6 +216,12 @@
       "at": "06.12.2026 20:00"
     },
     {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.52,
+      "at": "08.12.2026 17:07"
+    },
+    {
       "type": "updated",
       "at": "08.12.2026 11:22",
       "home": "Uskok Klis",
@@ -256,39 +262,21 @@
       "at": "08.12.2026 15:29",
       "home": "Al Shorta",
       "away": "East Bengal FC"
-    },
-    {
-      "type": "updated",
-      "at": "08.12.2026 14:12",
-      "home": "Al Hussein",
-      "away": "Al Seeb"
     }
   ],
   "today": {
-    "home": "SSC Napoli",
-    "away": "Club Brugge",
-    "league": "ŞMP",
-    "date": "08.12.2026 20:00",
-    "matchCode": "4549535",
-    "odds": 1.55,
-    "patternScore": 66.18,
-    "patternText": "131.224/198.278",
-    "aiScore": 52,
+    "home": "Aldershot",
+    "away": "Altrincham",
+    "league": "İBSL",
+    "date": "08.12.2026 19:45",
+    "matchCode": "4515085",
+    "odds": 1.38,
+    "patternScore": 68.05,
+    "patternText": "236.903/348.108",
+    "aiScore": 55,
     "picks": 5
   },
   "todayList": [
-    {
-      "home": "SSC Napoli",
-      "away": "Club Brugge",
-      "league": "ŞMP",
-      "date": "08.12.2026 20:00",
-      "matchCode": "4549535",
-      "odds": 1.55,
-      "patternScore": 66.18,
-      "patternText": "131.224/198.278",
-      "aiScore": 52,
-      "picks": 5
-    },
     {
       "home": "Aldershot",
       "away": "Altrincham",
@@ -297,7 +285,7 @@
       "matchCode": "4515085",
       "odds": 1.38,
       "patternScore": 68.05,
-      "patternText": "236.901/348.106",
+      "patternText": "236.903/348.108",
       "aiScore": 55,
       "picks": 5
     },
@@ -309,7 +297,7 @@
       "matchCode": "4515092",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "231.360/341.742",
+      "patternText": "231.362/341.744",
       "aiScore": 58,
       "picks": 1
     },
@@ -333,12 +321,38 @@
       "matchCode": "4516185",
       "odds": 1.28,
       "patternScore": 68.33,
-      "patternText": "226.239/331.089",
+      "patternText": "226.241/331.091",
       "aiScore": 66,
       "picks": 3
+    },
+    {
+      "home": "West Bromwich Albion",
+      "away": "Cardiff City",
+      "league": "İNCL",
+      "date": "08.12.2026 19:45",
+      "matchCode": "4488914",
+      "odds": 1.28,
+      "patternScore": 67.79,
+      "patternText": "239.087/352.663",
+      "aiScore": 60,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Queens Park Rangers",
+      "away": "Wolverhampton Wanderers",
+      "league": "İNCL",
+      "at": "08.12.2026 17:06",
+      "count": 7
+    },
+    {
+      "home": "UC Sampdoria",
+      "away": "Modena FC",
+      "league": "İTB",
+      "at": "08.12.2026 17:05",
+      "count": 7
+    },
     {
       "home": "West Bromwich Albion",
       "away": "Cardiff City",
@@ -352,13 +366,6 @@
       "league": "ŞMP",
       "at": "08.12.2026 16:47",
       "count": 12
-    },
-    {
-      "home": "Queens Park Rangers",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "at": "08.12.2026 16:46",
-      "count": 2
     },
     {
       "home": "Birmingham City",
@@ -394,13 +401,6 @@
       "league": "ŞMP",
       "at": "08.12.2026 15:35",
       "count": 6
-    },
-    {
-      "home": "UC Sampdoria",
-      "away": "Modena FC",
-      "league": "İTB",
-      "at": "08.12.2026 15:31",
-      "count": 7
     },
     {
       "home": "West Ham United",
