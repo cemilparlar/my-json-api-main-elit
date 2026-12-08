@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 12:52",
+  "updatedAt": "08.12.2026 13:06",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 92,
-      "lost": 54,
-      "total": 146,
-      "rate": 63.0
+      "won": 99,
+      "lost": 56,
+      "total": 155,
+      "rate": 63.9
     },
-    "totalAnalyses": 1117171,
-    "leagues": 277,
+    "totalAnalyses": 1117194,
+    "leagues": 276,
     "pro": {
-      "won": 1464,
-      "lost": 580,
-      "total": 2044,
+      "won": 1469,
+      "lost": 583,
+      "total": 2052,
       "rate": 71.6
     },
     "insights": {
-      "won": 2361,
-      "lost": 991,
-      "total": 3352,
-      "rate": 70.4
+      "won": 2356,
+      "lost": 994,
+      "total": 3350,
+      "rate": 70.3
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 341,
-    "analyses30d": 16794
+    "analyses24h": 339,
+    "analyses30d": 16692
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": false
     },
     {
-      "home": "Muang Thong United",
-      "away": "Khonkaen Utd",
-      "league": "TAY1",
-      "date": "06.12.2026 11:00",
-      "prediction": "Both Teams to Score - No",
-      "odds": 2.05,
-      "probability": 71.43,
-      "patternScore": 67.93,
-      "aiScore": 51,
-      "firstHalf": "1 - 0",
-      "finalScore": "3 - 0",
-      "pro": false
-    },
-    {
       "home": "FK Sumgayit",
       "away": "Turan",
       "league": "AZERPL",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 2",
       "finalScore": "1 - 2",
       "pro": false
+    },
+    {
+      "home": "FC Midtjylland",
+      "away": "Silkeborg IF",
+      "league": "DAN",
+      "date": "06.12.2026 13:00",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.91,
+      "probability": 80.0,
+      "patternScore": 66.76,
+      "aiScore": 52,
+      "firstHalf": "3 - 1",
+      "finalScore": "3 - 1",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -209,11 +209,11 @@
     },
     {
       "type": "won",
-      "home": "Muang Thong United",
-      "away": "Khonkaen Utd",
-      "prediction": "Both Teams to Score - No",
-      "odds": 2.05,
-      "at": "06.12.2026 11:00"
+      "home": "FK Sumgayit",
+      "away": "Turan",
+      "prediction": "1st Half Result 2",
+      "odds": 1.92,
+      "at": "06.12.2026 14:00"
     },
     {
       "type": "updated",
