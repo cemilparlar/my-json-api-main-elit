@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 15:21",
+  "updatedAt": "08.12.2026 15:31",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 120,
-      "lost": 63,
-      "total": 183,
-      "rate": 65.6
+      "won": 123,
+      "lost": 64,
+      "total": 187,
+      "rate": 65.8
     },
-    "totalAnalyses": 1117759,
+    "totalAnalyses": 1117845,
     "leagues": 275,
     "pro": {
-      "won": 1477,
-      "lost": 584,
-      "total": 2061,
+      "won": 1481,
+      "lost": 585,
+      "total": 2066,
       "rate": 71.7
     },
     "insights": {
-      "won": 2382,
-      "lost": 1002,
-      "total": 3384,
+      "won": 2387,
+      "lost": 1003,
+      "total": 3390,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 521,
-    "analyses30d": 16648
+    "analyses24h": 513,
+    "analyses30d": 16559
   },
   "recentWins": [
     {
@@ -64,20 +64,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": true
-    },
-    {
-      "home": "Go Ahead Eagles",
-      "away": "FC Twente",
-      "league": "HOL",
-      "date": "06.12.2026 13:30",
-      "prediction": "Handicap (1:0) 1",
-      "odds": 2.1,
-      "probability": 75.0,
-      "patternScore": 64.4,
-      "aiScore": 51,
-      "firstHalf": "1 - 0",
-      "finalScore": "3 - 2",
-      "pro": false
     },
     {
       "home": "FK Sumgayit",
@@ -119,6 +105,20 @@
       "aiScore": 52,
       "firstHalf": "0 - 2",
       "finalScore": "3 - 2",
+      "pro": false
+    },
+    {
+      "home": "Guabira",
+      "away": "Academia Del Ba",
+      "league": "BOLİ",
+      "date": "06.12.2026 20:00",
+      "prediction": "Handicap (0:1) 1",
+      "odds": 1.8,
+      "probability": 87.5,
+      "patternScore": 66.8,
+      "aiScore": 52,
+      "firstHalf": "2 - 0",
+      "finalScore": "2 - 0",
       "pro": false
     }
   ],
@@ -193,14 +193,6 @@
     },
     {
       "type": "won",
-      "home": "Go Ahead Eagles",
-      "away": "FC Twente",
-      "prediction": "Handicap (1:0) 1",
-      "odds": 2.1,
-      "at": "06.12.2026 13:30"
-    },
-    {
-      "type": "won",
       "home": "FK Sumgayit",
       "away": "Turan",
       "prediction": "1st Half Result 2",
@@ -214,6 +206,14 @@
       "prediction": "1st Half Over 1.5",
       "odds": 1.85,
       "at": "07.12.2026 18:00"
+    },
+    {
+      "type": "won",
+      "home": "Al Safa",
+      "away": "Mabarra",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.82,
+      "at": "08.12.2026 12:15"
     },
     {
       "type": "updated",
@@ -297,7 +297,7 @@
       "matchCode": "4534828",
       "odds": 1.43,
       "patternScore": 68.25,
-      "patternText": "207.809/304.488",
+      "patternText": "207.815/304.494",
       "aiScore": 54,
       "picks": 5
     },
@@ -309,9 +309,21 @@
       "matchCode": "4515085",
       "odds": 1.38,
       "patternScore": 68.07,
-      "patternText": "236.755/347.802",
+      "patternText": "236.761/347.808",
       "aiScore": 56,
       "picks": 5
+    },
+    {
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "league": "ŞMP",
+      "date": "08.12.2026 20:00",
+      "matchCode": "4549512",
+      "odds": 1.36,
+      "patternScore": 66.96,
+      "patternText": "137.727/205.675",
+      "aiScore": 63,
+      "picks": 3
     },
     {
       "home": "Southend",
@@ -321,24 +333,19 @@
       "matchCode": "4515092",
       "odds": 1.35,
       "patternScore": 67.71,
-      "patternText": "231.222/341.482",
+      "patternText": "231.228/341.488",
       "aiScore": 58,
       "picks": 1
-    },
-    {
-      "home": "Maidenhead Utd",
-      "away": "Truro City",
-      "league": "İCON",
-      "date": "08.12.2026 19:45",
-      "matchCode": "4516185",
-      "odds": 1.29,
-      "patternScore": 68.74,
-      "patternText": "252.263/366.982",
-      "aiScore": 63,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "UC Sampdoria",
+      "away": "Modena FC",
+      "league": "İTB",
+      "at": "08.12.2026 15:31",
+      "count": 7
+    },
     {
       "home": "SSC Napoli",
       "away": "Club Brugge",
@@ -400,13 +407,6 @@
       "away": "Charlton Athletic",
       "league": "İNCL",
       "at": "08.12.2026 15:08",
-      "count": 5
-    },
-    {
-      "home": "Blackburn",
-      "away": "Norwich City",
-      "league": "İNCL",
-      "at": "08.12.2026 15:03",
       "count": 5
     }
   ],
