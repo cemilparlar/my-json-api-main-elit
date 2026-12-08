@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "08.12.2026 21:51",
+  "updatedAt": "08.12.2026 22:01",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 338,
       "rate": 63.0
     },
-    "totalAnalyses": 1118457,
+    "totalAnalyses": 1118460,
     "leagues": 275,
     "pro": {
       "won": 1502,
@@ -51,6 +51,20 @@
     "analyses30d": 16331
   },
   "recentWins": [
+    {
+      "home": "Ebbsfleet",
+      "away": "Slough Town",
+      "league": "İCON",
+      "date": "08.12.2026 19:45",
+      "prediction": "Handicap (0:2) X",
+      "odds": 3.48,
+      "probability": 100.0,
+      "patternScore": 56.26,
+      "aiScore": 50,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 0",
+      "pro": false
+    },
     {
       "home": "El Geish",
       "away": "Wadi Degla",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 2",
       "finalScore": "3 - 2",
       "pro": false
-    },
-    {
-      "home": "Guabira",
-      "away": "Academia Del Ba",
-      "league": "BOLİ",
-      "date": "06.12.2026 20:00",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 1.8,
-      "probability": 87.5,
-      "patternScore": 66.8,
-      "aiScore": 52,
-      "firstHalf": "2 - 0",
-      "finalScore": "2 - 0",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -156,6 +156,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Ebbsfleet",
+      "away": "Slough Town",
+      "prediction": "Handicap (0:2) X",
+      "odds": 3.48,
+      "at": "08.12.2026 19:45"
+    },
+    {
+      "type": "won",
       "home": "El Geish",
       "away": "Wadi Degla",
       "prediction": "Match Result X",
@@ -177,14 +185,6 @@
       "prediction": "1st Half Double Chance 1X",
       "odds": 1.84,
       "at": "08.12.2026 16:00"
-    },
-    {
-      "type": "won",
-      "home": "Al Safa",
-      "away": "Mabarra",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.82,
-      "at": "08.12.2026 12:15"
     },
     {
       "type": "coupon",
@@ -243,7 +243,7 @@
     "matchCode": "4488331",
     "odds": 1.11,
     "patternScore": 70.04,
-    "patternText": "211.176/301.516",
+    "patternText": "211.280/301.668",
     "aiScore": 82,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4488331",
       "odds": 1.11,
       "patternScore": 70.04,
-      "patternText": "211.176/301.516",
+      "patternText": "211.280/301.668",
       "aiScore": 82,
       "picks": 1
     },
@@ -268,7 +268,7 @@
       "matchCode": "4584217",
       "odds": 1.07,
       "patternScore": 70.5,
-      "patternText": "213.657/303.062",
+      "patternText": "213.763/303.218",
       "aiScore": 97,
       "picks": 1
     },
@@ -280,9 +280,21 @@
       "matchCode": "4584216",
       "odds": 1.06,
       "patternScore": 71.3,
-      "patternText": "267.873/375.719",
+      "patternText": "268.041/375.957",
       "aiScore": 98,
       "picks": 1
+    },
+    {
+      "home": "Khalidiya",
+      "away": "Al Kuwait SC",
+      "league": "AFCŞL2",
+      "date": "09.12.2026 16:00",
+      "matchCode": "4549976",
+      "odds": 1.31,
+      "patternScore": 67.98,
+      "patternText": "219.527/322.923",
+      "aiScore": 62,
+      "picks": 3
     },
     {
       "home": "Gol Gohar Sirj",
@@ -292,21 +304,9 @@
       "matchCode": "4549988",
       "odds": 1.26,
       "patternScore": 69.08,
-      "patternText": "225.948/327.080",
+      "patternText": "226.096/327.290",
       "aiScore": 63,
       "picks": 3
-    },
-    {
-      "home": "Bugesera",
-      "away": "Mukura",
-      "league": "RUA",
-      "date": "09.12.2026 13:00",
-      "matchCode": "4556544",
-      "odds": 1.17,
-      "patternScore": 71.3,
-      "patternText": "176.048/246.910",
-      "aiScore": 86,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
