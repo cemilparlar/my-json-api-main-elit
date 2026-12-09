@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 16:59",
+  "updatedAt": "09.12.2026 17:10",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 258,
-      "lost": 135,
-      "total": 393,
-      "rate": 65.6
+      "won": 262,
+      "lost": 136,
+      "total": 398,
+      "rate": 65.8
     },
-    "totalAnalyses": 1261713,
+    "totalAnalyses": 1261719,
     "leagues": 277,
     "pro": {
-      "won": 1553,
-      "lost": 620,
-      "total": 2173,
+      "won": 1548,
+      "lost": 617,
+      "total": 2165,
       "rate": 71.5
     },
     "insights": {
-      "won": 2508,
-      "lost": 1061,
-      "total": 3569,
-      "rate": 70.3
+      "won": 2493,
+      "lost": 1057,
+      "total": 3550,
+      "rate": 70.2
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 23.5
     },
-    "analyses24h": 639,
-    "analyses30d": 16533
+    "analyses24h": 635,
+    "analyses30d": 16531
   },
   "recentWins": [
     {
@@ -189,6 +189,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.51,
+      "at": "09.12.2026 17:10"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.52,
       "at": "09.12.2026 11:03"
     },
@@ -227,12 +233,6 @@
       "at": "09.12.2026 16:12",
       "home": "SE Palmeiras",
       "away": "Deportivo Toluca"
-    },
-    {
-      "type": "updated",
-      "at": "09.12.2026 16:45",
-      "home": "Real Betis",
-      "away": "Como 1907"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4488920",
     "odds": 2.31,
     "patternScore": 66.77,
-    "patternText": "200.916/300.929",
+    "patternText": "200.930/300.945",
     "aiScore": 51,
     "picks": 3
   },
@@ -256,7 +256,7 @@
       "matchCode": "4488920",
       "odds": 2.31,
       "patternScore": 66.77,
-      "patternText": "200.916/300.929",
+      "patternText": "200.930/300.945",
       "aiScore": 51,
       "picks": 3
     },
@@ -268,7 +268,7 @@
       "matchCode": "4515090",
       "odds": 1.7,
       "patternScore": 68.1,
-      "patternText": "250.741/368.202",
+      "patternText": "250.751/368.214",
       "aiScore": 53,
       "picks": 7
     },
@@ -280,8 +280,8 @@
       "matchCode": "4488918",
       "odds": 1.5,
       "patternScore": 68.08,
-      "patternText": "208.553/306.322",
-      "aiScore": 54,
+      "patternText": "208.563/306.334",
+      "aiScore": 53,
       "picks": 3
     },
     {
@@ -292,7 +292,7 @@
       "matchCode": "4584372",
       "odds": 1.45,
       "patternScore": 67.87,
-      "patternText": "239.648/353.110",
+      "patternText": "239.658/353.126",
       "aiScore": 54,
       "picks": 6
     },
@@ -304,12 +304,19 @@
       "matchCode": "4549539",
       "odds": 1.38,
       "patternScore": 67.63,
-      "patternText": "220.087/325.417",
+      "patternText": "220.097/325.429",
       "aiScore": 60,
       "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Derby County",
+      "away": "Bristol City",
+      "league": "İNCL",
+      "at": "09.12.2026 17:02",
+      "count": 5
+    },
     {
       "home": "PSV Eindhoven",
       "away": "Atletico Madrid",
@@ -372,13 +379,6 @@
       "league": "ŞMP",
       "at": "09.12.2026 14:18",
       "count": 4
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "Inter",
-      "league": "ŞMP",
-      "at": "09.12.2026 14:17",
-      "count": 5
     }
   ],
   "paywall": {
