@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 14:22",
+  "updatedAt": "09.12.2026 14:34",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 268,
-      "lost": 143,
-      "total": 411,
-      "rate": 65.2
+      "won": 270,
+      "lost": 145,
+      "total": 415,
+      "rate": 65.1
     },
-    "totalAnalyses": 1261335,
+    "totalAnalyses": 1261364,
     "leagues": 277,
     "pro": {
-      "won": 1545,
+      "won": 1544,
       "lost": 615,
-      "total": 2160,
+      "total": 2159,
       "rate": 71.5
     },
     "insights": {
-      "won": 2489,
+      "won": 2487,
       "lost": 1056,
-      "total": 3545,
+      "total": 3543,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 709,
-    "analyses30d": 16564
+    "analyses24h": 702,
+    "analyses30d": 16555
   },
   "recentWins": [
     {
@@ -206,12 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "09.12.2026 08:32",
-      "home": "Avia Swidnik",
-      "away": "Gornik Zabrze"
-    },
-    {
-      "type": "updated",
       "at": "09.12.2026 11:24",
       "home": "Azam FC",
       "away": "Mashujaa"
@@ -233,21 +227,39 @@
       "at": "09.12.2026 09:24",
       "home": "Kashima Antlers",
       "away": "Cerezo Osaka"
+    },
+    {
+      "type": "updated",
+      "at": "09.12.2026 09:23",
+      "home": "Kyoto Sanga FC",
+      "away": "Sanfrecce Hiroshima"
     }
   ],
   "today": {
-    "home": "Scunthorpe United",
-    "away": "Afc Fylde",
-    "league": "İBSL",
-    "date": "09.12.2026 19:45",
-    "matchCode": "4515090",
-    "odds": 1.7,
-    "patternScore": 68.1,
-    "patternText": "250.573/367.958",
-    "aiScore": 52,
-    "picks": 7
+    "home": "Southam",
+    "away": "Burnley",
+    "league": "İNCL",
+    "date": "09.12.2026 20:00",
+    "matchCode": "4488920",
+    "odds": 2.31,
+    "patternScore": 66.76,
+    "patternText": "200.788/300.771",
+    "aiScore": 51,
+    "picks": 3
   },
   "todayList": [
+    {
+      "home": "Southam",
+      "away": "Burnley",
+      "league": "İNCL",
+      "date": "09.12.2026 20:00",
+      "matchCode": "4488920",
+      "odds": 2.31,
+      "patternScore": 66.76,
+      "patternText": "200.788/300.771",
+      "aiScore": 51,
+      "picks": 3
+    },
     {
       "home": "Scunthorpe United",
       "away": "Afc Fylde",
@@ -255,8 +267,8 @@
       "date": "09.12.2026 19:45",
       "matchCode": "4515090",
       "odds": 1.7,
-      "patternScore": 68.1,
-      "patternText": "250.573/367.958",
+      "patternScore": 68.09,
+      "patternText": "250.603/368.020",
       "aiScore": 52,
       "picks": 7
     },
@@ -268,7 +280,7 @@
       "matchCode": "4488918",
       "odds": 1.5,
       "patternScore": 68.07,
-      "patternText": "208.329/306.044",
+      "patternText": "208.351/306.090",
       "aiScore": 53,
       "picks": 3
     },
@@ -280,7 +292,7 @@
       "matchCode": "4549539",
       "odds": 1.46,
       "patternScore": 67.56,
-      "patternText": "245.569/363.473",
+      "patternText": "245.599/363.535",
       "aiScore": 54,
       "picks": 2
     },
@@ -291,22 +303,10 @@
       "date": "09.12.2026 19:30",
       "matchCode": "4581736",
       "odds": 1.43,
-      "patternScore": 67.51,
-      "patternText": "207.062/306.720",
+      "patternScore": 67.5,
+      "patternText": "207.084/306.790",
       "aiScore": 53,
       "picks": 4
-    },
-    {
-      "home": "RSB Berkane",
-      "away": "FAR Rabat",
-      "league": "FAS",
-      "date": "09.12.2026 20:00",
-      "matchCode": "4566286",
-      "odds": 1.35,
-      "patternScore": 67.77,
-      "patternText": "193.184/285.051",
-      "aiScore": 57,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
