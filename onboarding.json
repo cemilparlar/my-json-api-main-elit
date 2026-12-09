@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 19:56",
+  "updatedAt": "09.12.2026 20:04",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 147,
-      "lost": 80,
-      "total": 227,
-      "rate": 64.8
+      "won": 132,
+      "lost": 68,
+      "total": 200,
+      "rate": 66.0
     },
-    "totalAnalyses": 1262138,
+    "totalAnalyses": 1262150,
     "leagues": 277,
     "pro": {
-      "won": 1535,
-      "lost": 615,
-      "total": 2150,
-      "rate": 71.4
+      "won": 1538,
+      "lost": 613,
+      "total": 2151,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2470,
-      "lost": 1051,
+      "won": 2474,
+      "lost": 1047,
       "total": 3521,
-      "rate": 70.2
+      "rate": 70.3
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 411,
-    "analyses30d": 16501
+    "analyses24h": 373,
+    "analyses30d": 16500
   },
   "recentWins": [
     {
@@ -108,18 +108,18 @@
       "pro": false
     },
     {
-      "home": "Viborg FF",
-      "away": "SonderjyskE",
-      "league": "DAN",
-      "date": "07.12.2026 18:00",
-      "prediction": "1st Half Over 1.5",
-      "odds": 1.85,
+      "home": "Al Gharafa",
+      "away": "Al Nassr",
+      "league": "AŞMP",
+      "date": "08.12.2026 16:00",
+      "prediction": "1st Half Double Chance 1X",
+      "odds": 1.84,
       "probability": 100.0,
-      "patternScore": 55.93,
-      "aiScore": 51,
-      "firstHalf": "2 - 0",
-      "finalScore": "2 - 0",
-      "pro": false
+      "patternScore": 57.69,
+      "aiScore": 52,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 3",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -218,12 +218,6 @@
     },
     {
       "type": "updated",
-      "at": "09.12.2026 16:44",
-      "home": "Slovan Bratisl",
-      "away": "Shakhtar Donetsk"
-    },
-    {
-      "type": "updated",
       "at": "09.12.2026 17:18",
       "home": "Zamalek SC",
       "away": "Al Masry"
@@ -233,21 +227,39 @@
       "at": "09.12.2026 16:46",
       "home": "SS Arezzo",
       "away": "Cesena FC"
+    },
+    {
+      "type": "updated",
+      "at": "09.12.2026 17:41",
+      "home": "Palermo FC",
+      "away": "US Cremonese"
     }
   ],
   "today": {
-    "home": "Marsa",
-    "away": "CS Sfaxien",
-    "league": "TUN1",
-    "date": "10.12.2026 13:00",
-    "matchCode": "4539659",
-    "odds": 1.46,
-    "patternScore": 67.35,
-    "patternText": "161.316/239.529",
-    "aiScore": 56,
+    "home": "Independiente Santa Fe",
+    "away": "Independiente Medellin",
+    "league": "KOL",
+    "date": "10.12.2026 00:30",
+    "matchCode": "4584212",
+    "odds": 1.11,
+    "patternScore": 67.49,
+    "patternText": "318.458/471.881",
+    "aiScore": 80,
     "picks": 2
   },
   "todayList": [
+    {
+      "home": "Independiente Santa Fe",
+      "away": "Independiente Medellin",
+      "league": "KOL",
+      "date": "10.12.2026 00:30",
+      "matchCode": "4584212",
+      "odds": 1.11,
+      "patternScore": 67.49,
+      "patternText": "318.458/471.881",
+      "aiScore": 80,
+      "picks": 2
+    },
     {
       "home": "Marsa",
       "away": "CS Sfaxien",
@@ -256,7 +268,7 @@
       "matchCode": "4539659",
       "odds": 1.46,
       "patternScore": 67.35,
-      "patternText": "161.316/239.529",
+      "patternText": "161.324/239.545",
       "aiScore": 56,
       "picks": 2
     },
@@ -268,7 +280,7 @@
       "matchCode": "4540961",
       "odds": 1.33,
       "patternScore": 68.38,
-      "patternText": "195.816/286.360",
+      "patternText": "195.822/286.370",
       "aiScore": 59,
       "picks": 3
     },
@@ -280,7 +292,7 @@
       "matchCode": "4547704",
       "odds": 1.17,
       "patternScore": 69.99,
-      "patternText": "285.622/408.086",
+      "patternText": "285.632/408.102",
       "aiScore": 69,
       "picks": 2
     },
@@ -292,20 +304,8 @@
       "matchCode": "4571256",
       "odds": 1.17,
       "patternScore": 69.76,
-      "patternText": "282.088/404.364",
+      "patternText": "282.098/404.382",
       "aiScore": 73,
-      "picks": 1
-    },
-    {
-      "home": "Jezero Plav",
-      "away": "Mornar Bar",
-      "league": "KARA",
-      "date": "10.12.2026 13:00",
-      "matchCode": "4485013",
-      "odds": 1.13,
-      "patternScore": 71.37,
-      "patternText": "193.540/271.171",
-      "aiScore": 85,
       "picks": 1
     }
   ],
