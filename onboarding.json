@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 11:23",
+  "updatedAt": "09.12.2026 11:37",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 268,
-      "lost": 147,
+      "won": 266,
+      "lost": 149,
       "total": 415,
-      "rate": 64.6
+      "rate": 64.1
     },
-    "totalAnalyses": 1260615,
-    "leagues": 276,
+    "totalAnalyses": 1260641,
+    "leagues": 277,
     "pro": {
-      "won": 1522,
-      "lost": 604,
-      "total": 2126,
-      "rate": 71.6
+      "won": 1524,
+      "lost": 606,
+      "total": 2130,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2458,
-      "lost": 1042,
-      "total": 3500,
+      "won": 2461,
+      "lost": 1044,
+      "total": 3505,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 667,
-    "analyses30d": 16465
+    "analyses24h": 676,
+    "analyses30d": 16478
   },
   "recentWins": [
     {
@@ -200,6 +200,12 @@
     },
     {
       "type": "updated",
+      "at": "09.12.2026 11:24",
+      "home": "Azam FC",
+      "away": "Mashujaa"
+    },
+    {
+      "type": "updated",
       "at": "09.12.2026 08:11",
       "home": "Gamba Osaka",
       "away": "Urawa Red Diamonds"
@@ -227,51 +233,21 @@
       "at": "09.12.2026 09:23",
       "home": "Kyoto Sanga FC",
       "away": "Sanfrecce Hiroshima"
-    },
-    {
-      "type": "updated",
-      "at": "09.12.2026 10:43",
-      "home": "Odisha FC",
-      "away": "FC Goa"
     }
   ],
   "today": {
-    "home": "Benfica U19",
-    "away": "Dinamo Zagreb U",
-    "league": "UEGL",
-    "date": "09.12.2026 16:00",
-    "matchCode": "4581733",
-    "odds": 1.46,
-    "patternScore": 67.76,
-    "patternText": "214.946/317.200",
-    "aiScore": 54,
-    "picks": 1
+    "home": "Gorilla",
+    "away": "As Kigali",
+    "league": "RUA",
+    "date": "09.12.2026 13:00",
+    "matchCode": "4556547",
+    "odds": 1.31,
+    "patternScore": 69.74,
+    "patternText": "141.124/202.350",
+    "aiScore": 68,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "Benfica U19",
-      "away": "Dinamo Zagreb U",
-      "league": "UEGL",
-      "date": "09.12.2026 16:00",
-      "matchCode": "4581733",
-      "odds": 1.46,
-      "patternScore": 67.76,
-      "patternText": "214.946/317.200",
-      "aiScore": 54,
-      "picks": 1
-    },
-    {
-      "home": "Khalidiya",
-      "away": "Al Kuwait SC",
-      "league": "AFCŞL2",
-      "date": "09.12.2026 16:00",
-      "matchCode": "4549976",
-      "odds": 1.31,
-      "patternScore": 67.98,
-      "patternText": "219.657/323.123",
-      "aiScore": 63,
-      "picks": 3
-    },
     {
       "home": "Gorilla",
       "away": "As Kigali",
@@ -281,7 +257,7 @@
       "odds": 1.31,
       "patternScore": 69.74,
       "patternText": "141.124/202.350",
-      "aiScore": 69,
+      "aiScore": 68,
       "picks": 2
     },
     {
@@ -307,9 +283,40 @@
       "patternText": "202.728/297.308",
       "aiScore": 56,
       "picks": 3
+    },
+    {
+      "home": "Vfb Stuttgart",
+      "away": "Lille U19",
+      "league": "UEGL",
+      "date": "09.12.2026 14:00",
+      "matchCode": "4560827",
+      "odds": 1.26,
+      "patternScore": 69.79,
+      "patternText": "143.030/204.948",
+      "aiScore": 75,
+      "picks": 2
+    },
+    {
+      "home": "Paok U19",
+      "away": "Hoffenheim U19",
+      "league": "UEGL",
+      "date": "09.12.2026 15:30",
+      "matchCode": "4581742",
+      "odds": 1.25,
+      "patternScore": 67.94,
+      "patternText": "227.780/335.242",
+      "aiScore": 66,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SE Palmeiras",
+      "away": "Deportivo Toluca",
+      "league": "KKŞ",
+      "at": "09.12.2026 11:29",
+      "count": 5
+    },
     {
       "home": "Arsenal",
       "away": "Real Madrid",
@@ -372,13 +379,6 @@
       "league": "İNCL",
       "at": "08.12.2026 19:01",
       "count": 6
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Paris Saint-Germain",
-      "league": "ŞMP",
-      "at": "08.12.2026 18:40",
-      "count": 7
     }
   ],
   "paywall": {
