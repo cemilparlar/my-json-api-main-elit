@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 11:57",
+  "updatedAt": "09.12.2026 12:12",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 270,
-      "lost": 152,
-      "total": 422,
-      "rate": 64.0
+      "won": 273,
+      "lost": 150,
+      "total": 423,
+      "rate": 64.5
     },
-    "totalAnalyses": 1260692,
+    "totalAnalyses": 1260750,
     "leagues": 277,
     "pro": {
-      "won": 1530,
-      "lost": 607,
-      "total": 2137,
-      "rate": 71.6
+      "won": 1531,
+      "lost": 609,
+      "total": 2140,
+      "rate": 71.5
     },
     "insights": {
-      "won": 2467,
-      "lost": 1047,
-      "total": 3514,
+      "won": 2470,
+      "lost": 1051,
+      "total": 3521,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 673,
-    "analyses30d": 16470
+    "analyses24h": 692,
+    "analyses30d": 16502
   },
   "recentWins": [
     {
@@ -194,6 +194,12 @@
     },
     {
       "type": "updated",
+      "at": "09.12.2026 11:51",
+      "home": "AmaZulu FC",
+      "away": "Milford"
+    },
+    {
+      "type": "updated",
       "at": "09.12.2026 08:32",
       "home": "Avia Swidnik",
       "away": "Gornik Zabrze"
@@ -227,12 +233,6 @@
       "at": "09.12.2026 09:24",
       "home": "Kashima Antlers",
       "away": "Cerezo Osaka"
-    },
-    {
-      "type": "updated",
-      "at": "09.12.2026 09:23",
-      "home": "Kyoto Sanga FC",
-      "away": "Sanfrecce Hiroshima"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4581733",
     "odds": 1.34,
     "patternScore": 68.65,
-    "patternText": "231.566/337.312",
+    "patternText": "231.594/337.350",
     "aiScore": 60,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4581733",
       "odds": 1.34,
       "patternScore": 68.65,
-      "patternText": "231.566/337.312",
+      "patternText": "231.594/337.350",
       "aiScore": 60,
       "picks": 1
     },
@@ -268,7 +268,7 @@
       "matchCode": "4556547",
       "odds": 1.31,
       "patternScore": 69.74,
-      "patternText": "141.138/202.368",
+      "patternText": "141.166/202.418",
       "aiScore": 68,
       "picks": 2
     },
@@ -280,7 +280,7 @@
       "matchCode": "4549988",
       "odds": 1.3,
       "patternScore": 68.19,
-      "patternText": "202.742/297.334",
+      "patternText": "202.766/297.368",
       "aiScore": 56,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4584414",
       "odds": 1.29,
       "patternScore": 68.73,
-      "patternText": "227.334/330.748",
+      "patternText": "227.350/330.778",
       "aiScore": 62,
       "picks": 2
     },
@@ -304,12 +304,33 @@
       "matchCode": "4560827",
       "odds": 1.26,
       "patternScore": 69.79,
-      "patternText": "143.040/204.962",
+      "patternText": "143.076/205.012",
       "aiScore": 75,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Verona",
+      "away": "US Avellino",
+      "league": "İTB",
+      "at": "09.12.2026 12:10",
+      "count": 3
+    },
+    {
+      "home": "Real Betis",
+      "away": "Como 1907",
+      "league": "ŞMP",
+      "at": "09.12.2026 12:10",
+      "count": 2
+    },
+    {
+      "home": "Slovan Bratisl",
+      "away": "Shakhtar Donetsk",
+      "league": "ŞMP",
+      "at": "09.12.2026 12:10",
+      "count": 3
+    },
     {
       "home": "SE Palmeiras",
       "away": "Deportivo Toluca",
@@ -357,27 +378,6 @@
       "away": "Cardiff City",
       "league": "İNCL",
       "at": "08.12.2026 19:04",
-      "count": 6
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Charlton Athletic",
-      "league": "İNCL",
-      "at": "08.12.2026 19:04",
-      "count": 6
-    },
-    {
-      "home": "Blackburn",
-      "away": "Norwich City",
-      "league": "İNCL",
-      "at": "08.12.2026 19:02",
-      "count": 6
-    },
-    {
-      "home": "Queens Park Rangers",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "at": "08.12.2026 19:01",
       "count": 6
     }
   ],
