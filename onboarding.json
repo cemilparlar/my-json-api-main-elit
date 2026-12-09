@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 16:51",
+  "updatedAt": "09.12.2026 16:59",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 255,
-      "lost": 134,
-      "total": 389,
+      "won": 258,
+      "lost": 135,
+      "total": 393,
       "rate": 65.6
     },
-    "totalAnalyses": 1261702,
+    "totalAnalyses": 1261713,
     "leagues": 277,
     "pro": {
-      "won": 1552,
-      "lost": 619,
-      "total": 2171,
+      "won": 1553,
+      "lost": 620,
+      "total": 2173,
       "rate": 71.5
     },
     "insights": {
-      "won": 2506,
-      "lost": 1060,
-      "total": 3566,
+      "won": 2508,
+      "lost": 1061,
+      "total": 3569,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 23.5
     },
-    "analyses24h": 643,
-    "analyses30d": 16538
+    "analyses24h": 639,
+    "analyses30d": 16533
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.85,
       "probability": 100.0,
       "patternScore": 55.93,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "2 - 0",
       "finalScore": "2 - 0",
       "pro": false
@@ -285,18 +285,6 @@
       "picks": 3
     },
     {
-      "home": "Real Betis",
-      "away": "Como 1907",
-      "league": "ŞMP",
-      "date": "09.12.2026 17:45",
-      "matchCode": "4549539",
-      "odds": 1.46,
-      "patternScore": 67.56,
-      "patternText": "245.713/363.689",
-      "aiScore": 55,
-      "picks": 2
-    },
-    {
       "home": "Plymouth Argyle",
       "away": "Peterborough United",
       "league": "İNTK",
@@ -307,6 +295,18 @@
       "patternText": "239.648/353.110",
       "aiScore": 54,
       "picks": 6
+    },
+    {
+      "home": "Real Betis",
+      "away": "Como 1907",
+      "league": "ŞMP",
+      "date": "09.12.2026 17:45",
+      "matchCode": "4549539",
+      "odds": 1.38,
+      "patternScore": 67.63,
+      "patternText": "220.087/325.417",
+      "aiScore": 60,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
