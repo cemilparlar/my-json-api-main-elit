@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 23:18",
+  "updatedAt": "09.12.2026 23:42",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 307,
       "rate": 62.5
     },
-    "totalAnalyses": 1262905,
+    "totalAnalyses": 1262906,
     "leagues": 278,
     "pro": {
-      "won": 1562,
+      "won": 1561,
       "lost": 629,
-      "total": 2191,
+      "total": 2190,
       "rate": 71.3
     },
     "insights": {
-      "won": 2502,
+      "won": 2500,
       "lost": 1068,
-      "total": 3570,
+      "total": 3568,
       "rate": 70.1
     },
     "coupons": {
@@ -194,18 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "09.12.2026 17:18",
-      "home": "Zamalek SC",
-      "away": "Al Masry"
-    },
-    {
-      "type": "updated",
-      "at": "09.12.2026 17:41",
-      "home": "Palermo FC",
-      "away": "US Cremonese"
-    },
-    {
-      "type": "updated",
       "at": "09.12.2026 22:32",
       "home": "Independiente Santa Fe",
       "away": "Independiente Medellin"
@@ -215,12 +203,6 @@
       "at": "09.12.2026 22:13",
       "home": "Guadalajara Women",
       "away": "Monterrey Women"
-    },
-    {
-      "type": "updated",
-      "at": "09.12.2026 17:41",
-      "home": "St Patricks U1",
-      "away": "Flora U19"
     },
     {
       "type": "kickoff",
@@ -233,6 +215,10 @@
       "home": "Guadalajara Women",
       "away": "Monterrey Women",
       "at": "10.12.2026 02:07"
+    },
+    {
+      "type": "analysis",
+      "count": 380
     }
   ],
   "today": {
@@ -273,6 +259,18 @@
       "picks": 1
     },
     {
+      "home": "Al Akhaa Al Ah",
+      "away": "Reyady Abaseya",
+      "league": "LUBN",
+      "date": "10.12.2026 11:30",
+      "matchCode": "4571256",
+      "odds": 1.17,
+      "patternScore": 69.76,
+      "patternText": "282.258/404.622",
+      "aiScore": 71,
+      "picks": 1
+    },
+    {
       "home": "Marsa",
       "away": "CS Sfaxien",
       "league": "TUN1",
@@ -295,18 +293,6 @@
       "patternText": "195.928/286.528",
       "aiScore": 57,
       "picks": 3
-    },
-    {
-      "home": "Al Golan",
-      "away": "Karbala",
-      "league": "IRAK",
-      "date": "10.12.2026 14:30",
-      "matchCode": "4540966",
-      "odds": 1.29,
-      "patternScore": 68.83,
-      "patternText": "134.186/194.943",
-      "aiScore": 61,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
