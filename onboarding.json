@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 22:39",
+  "updatedAt": "09.12.2026 22:48",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 194,
+      "won": 193,
       "lost": 115,
-      "total": 309,
-      "rate": 62.8
+      "total": 308,
+      "rate": 62.7
     },
-    "totalAnalyses": 1262719,
+    "totalAnalyses": 1262721,
     "leagues": 278,
     "pro": {
       "won": 1565,
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 23.5
     },
-    "analyses24h": 382,
-    "analyses30d": 16499
+    "analyses24h": 379,
+    "analyses30d": 16497
   },
   "recentWins": [
     {
@@ -200,21 +200,9 @@
     },
     {
       "type": "updated",
-      "at": "09.12.2026 16:45",
-      "home": "Real Betis",
-      "away": "Como 1907"
-    },
-    {
-      "type": "updated",
       "at": "09.12.2026 17:18",
       "home": "Zamalek SC",
       "away": "Al Masry"
-    },
-    {
-      "type": "updated",
-      "at": "09.12.2026 16:46",
-      "home": "SS Arezzo",
-      "away": "Cesena FC"
     },
     {
       "type": "updated",
@@ -233,6 +221,18 @@
       "at": "09.12.2026 16:48",
       "home": "Barrow AFC",
       "away": "Tamworth"
+    },
+    {
+      "type": "updated",
+      "at": "09.12.2026 16:48",
+      "home": "PSV Eindhoven",
+      "away": "Atletico Madrid"
+    },
+    {
+      "type": "updated",
+      "at": "09.12.2026 22:32",
+      "home": "Independiente Santa Fe",
+      "away": "Independiente Medellin"
     }
   ],
   "today": {
@@ -261,28 +261,16 @@
       "picks": 1
     },
     {
-      "home": "Real Espana",
-      "away": "Deportivo Olimpia",
-      "league": "HON",
-      "date": "10.12.2026 01:30",
-      "matchCode": "4584588",
-      "odds": 1.1,
-      "patternScore": 71.03,
-      "patternText": "119.498/168.233",
-      "aiScore": 88,
-      "picks": 1
-    },
-    {
       "home": "Independiente Santa Fe",
       "away": "Independiente Medellin",
       "league": "KOL",
       "date": "10.12.2026 00:30",
       "matchCode": "4584212",
-      "odds": 1.09,
-      "patternScore": 71.03,
-      "patternText": "274.837/386.907",
-      "aiScore": 87,
-      "picks": 2
+      "odds": 1.06,
+      "patternScore": 70.73,
+      "patternText": "220.648/311.957",
+      "aiScore": 93,
+      "picks": 1
     },
     {
       "home": "Marsa",
@@ -307,6 +295,18 @@
       "patternText": "195.928/286.528",
       "aiScore": 57,
       "picks": 3
+    },
+    {
+      "home": "Al Golan",
+      "away": "Karbala",
+      "league": "IRAK",
+      "date": "10.12.2026 14:30",
+      "matchCode": "4540966",
+      "odds": 1.29,
+      "patternScore": 68.83,
+      "patternText": "134.186/194.943",
+      "aiScore": 61,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
