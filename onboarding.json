@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 03:40",
+  "updatedAt": "09.12.2026 03:50",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 546,
-    "analyses30d": 16336
+    "analyses24h": 545,
+    "analyses30d": 16335
   },
   "recentWins": [
     {
@@ -206,34 +206,40 @@
     },
     {
       "type": "updated",
-      "at": "08.12.2026 23:15",
-      "home": "Los Millionarios",
-      "away": "Deportivo Cali"
-    },
-    {
-      "type": "updated",
       "at": "08.12.2026 23:16",
       "home": "INAC Kobe Leonessa",
       "away": "Albirex Niigata"
     },
     {
       "type": "analysis",
-      "count": 546
+      "count": 545
     }
   ],
   "today": {
-    "home": "Arema FC",
-    "away": "Malut United",
-    "league": "ENDL1",
-    "date": "09.12.2026 08:30",
-    "matchCode": "4550430",
-    "odds": 1.13,
-    "patternScore": 70.21,
-    "patternText": "213.775/304.487",
-    "aiScore": 84,
-    "picks": 1
+    "home": "FC Machida Zelvia",
+    "away": "Tokyo Verdy",
+    "league": "JPK",
+    "date": "09.12.2026 09:30",
+    "matchCode": "4577355",
+    "odds": 1.15,
+    "patternScore": 69.84,
+    "patternText": "221.601/317.287",
+    "aiScore": 77,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "FC Machida Zelvia",
+      "away": "Tokyo Verdy",
+      "league": "JPK",
+      "date": "09.12.2026 09:30",
+      "matchCode": "4577355",
+      "odds": 1.15,
+      "patternScore": 69.84,
+      "patternText": "221.601/317.287",
+      "aiScore": 77,
+      "picks": 2
+    },
     {
       "home": "Arema FC",
       "away": "Malut United",
@@ -241,9 +247,21 @@
       "date": "09.12.2026 08:30",
       "matchCode": "4550430",
       "odds": 1.13,
-      "patternScore": 70.21,
-      "patternText": "213.775/304.487",
+      "patternScore": 70.2,
+      "patternText": "213.793/304.527",
       "aiScore": 84,
+      "picks": 1
+    },
+    {
+      "home": "Gamba Osaka",
+      "away": "Urawa Red Diamonds",
+      "league": "JPK",
+      "date": "09.12.2026 09:00",
+      "matchCode": "4577354",
+      "odds": 1.12,
+      "patternScore": 69.91,
+      "patternText": "227.471/325.400",
+      "aiScore": 77,
       "picks": 1
     },
     {
@@ -253,8 +271,8 @@
       "date": "09.12.2026 08:30",
       "matchCode": "4550433",
       "odds": 1.08,
-      "patternScore": 70.45,
-      "patternText": "212.875/302.175",
+      "patternScore": 70.44,
+      "patternText": "212.893/302.215",
       "aiScore": 89,
       "picks": 1
     },
@@ -266,33 +284,9 @@
       "matchCode": "4549988",
       "odds": 1.26,
       "patternScore": 69.08,
-      "patternText": "226.168/327.392",
+      "patternText": "226.184/327.422",
       "aiScore": 64,
       "picks": 3
-    },
-    {
-      "home": "Bugesera",
-      "away": "Mukura",
-      "league": "RUA",
-      "date": "09.12.2026 13:00",
-      "matchCode": "4556544",
-      "odds": 1.17,
-      "patternScore": 71.31,
-      "patternText": "176.238/247.154",
-      "aiScore": 87,
-      "picks": 1
-    },
-    {
-      "home": "Etoile du Sahel",
-      "away": "Club Africain",
-      "league": "TUN1",
-      "date": "09.12.2026 13:00",
-      "matchCode": "4539654",
-      "odds": 1.17,
-      "patternScore": 67.2,
-      "patternText": "232.140/345.436",
-      "aiScore": 63,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
