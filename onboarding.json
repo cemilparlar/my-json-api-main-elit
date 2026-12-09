@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 08:25",
+  "updatedAt": "09.12.2026 08:42",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 281,
-      "lost": 153,
-      "total": 434,
+      "won": 282,
+      "lost": 154,
+      "total": 436,
       "rate": 64.7
     },
-    "totalAnalyses": 1118749,
+    "totalAnalyses": 1118874,
     "leagues": 276,
     "pro": {
       "won": 1542,
-      "lost": 610,
-      "total": 2152,
+      "lost": 608,
+      "total": 2150,
       "rate": 71.7
     },
     "insights": {
-      "won": 2483,
-      "lost": 1052,
+      "won": 2485,
+      "lost": 1050,
       "total": 3535,
-      "rate": 70.2
+      "rate": 70.3
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 589,
-    "analyses30d": 16379
+    "analyses24h": 657,
+    "analyses30d": 16449
   },
   "recentWins": [
     {
@@ -217,22 +217,22 @@
       "away": "Yokohama F. Marinos"
     },
     {
-      "type": "kickoff",
-      "home": "PSIM Yogyakarta",
-      "away": "Pss Sleman",
-      "at": "09.12.2026 08:30"
+      "type": "updated",
+      "at": "09.12.2026 08:28",
+      "home": "Etoile du Sahel",
+      "away": "Club Africain"
     },
     {
-      "type": "kickoff",
-      "home": "Arema FC",
-      "away": "Malut United",
-      "at": "09.12.2026 08:30"
+      "type": "updated",
+      "at": "09.12.2026 08:19",
+      "home": "Mudhar",
+      "away": "Al Taraji"
     },
     {
-      "type": "kickoff",
-      "home": "Gamba Osaka",
-      "away": "Urawa Red Diamonds",
-      "at": "09.12.2026 09:00"
+      "type": "updated",
+      "at": "09.12.2026 08:20",
+      "home": "Al Sahel",
+      "away": "Baish"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4564431",
     "odds": 1.36,
     "patternScore": 68.85,
-    "patternText": "203.938/296.216",
+    "patternText": "203.950/296.238",
     "aiScore": 63,
     "picks": 3
   },
@@ -256,7 +256,7 @@
       "matchCode": "4564431",
       "odds": 1.36,
       "patternScore": 68.85,
-      "patternText": "203.938/296.216",
+      "patternText": "203.950/296.238",
       "aiScore": 63,
       "picks": 3
     },
@@ -268,21 +268,9 @@
       "matchCode": "4577355",
       "odds": 1.29,
       "patternScore": 68.61,
-      "patternText": "187.238/272.894",
+      "patternText": "187.250/272.910",
       "aiScore": 61,
       "picks": 2
-    },
-    {
-      "home": "Gamba Osaka",
-      "away": "Urawa Red Diamonds",
-      "league": "JPK",
-      "date": "09.12.2026 09:00",
-      "matchCode": "4577354",
-      "odds": 1.28,
-      "patternScore": 68.42,
-      "patternText": "191.175/279.409",
-      "aiScore": 61,
-      "picks": 4
     },
     {
       "home": "Gol Gohar Sirj",
@@ -292,9 +280,21 @@
       "matchCode": "4549988",
       "odds": 1.26,
       "patternScore": 69.09,
-      "patternText": "226.244/327.482",
-      "aiScore": 64,
+      "patternText": "226.262/327.504",
+      "aiScore": 63,
       "picks": 3
+    },
+    {
+      "home": "Petrovac",
+      "away": "Bokelj Kotor",
+      "league": "KARA",
+      "date": "09.12.2026 12:00",
+      "matchCode": "4485015",
+      "odds": 1.23,
+      "patternScore": 68.71,
+      "patternText": "236.687/344.463",
+      "aiScore": 65,
+      "picks": 1
     },
     {
       "home": "Vissel Kobe",
@@ -304,7 +304,7 @@
       "matchCode": "4577356",
       "odds": 1.21,
       "patternScore": 68.38,
-      "patternText": "220.682/322.739",
+      "patternText": "220.694/322.755",
       "aiScore": 76,
       "picks": 2
     }
