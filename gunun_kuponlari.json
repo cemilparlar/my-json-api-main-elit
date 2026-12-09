@@ -3,26 +3,27 @@
   "stats7": {
     "multi": {
       "won": 4,
-      "lost": 12
+      "lost": 13
     },
     "cyz_3": {
       "won": 4,
-      "lost": 12
+      "lost": 13
     }
   },
   "stats30": {
     "multi": {
       "won": 16,
-      "lost": 30
+      "lost": 31
     },
     "cyz_3": {
       "won": 16,
-      "lost": 30
+      "lost": 31
     }
   },
-  "updatedAt": "09.12.2026 21:37",
-  "updatedAtUtc": "2026-12-09T21:37:00Z",
-  "upcoming": [
+  "updatedAt": "09.12.2026 21:47",
+  "updatedAtUtc": "2026-12-09T21:47:00Z",
+  "upcoming": [],
+  "completed": [
     {
       "id": "20261209-20-1",
       "createdAt": "09.12.2026 17:10",
@@ -33,8 +34,8 @@
       "winChance": 56.04,
       "firstKickoff": "09.12.2026 19:45",
       "lastKickoff": "09.12.2026 19:45",
-      "status": "live",
-      "completedAt": null,
+      "status": "lost",
+      "completedAt": "09.12.2026 21:47",
       "kind": "cyz_3",
       "group": "multi",
       "formula": "3",
@@ -59,9 +60,9 @@
           "patternScore": 69.33,
           "patternText": "88.043/126.988",
           "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
+          "firstHalf": "1 - 1",
+          "finalScore": "1 - 1",
+          "status": "won",
           "aiScore": 100
         },
         {
@@ -82,9 +83,9 @@
           "patternScore": 69.99,
           "patternText": "295.332/421.980",
           "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
+          "firstHalf": "1 - 0",
+          "finalScore": "3 - 0",
+          "status": "won",
           "aiScore": 86
         },
         {
@@ -105,15 +106,13 @@
           "patternScore": 69.84,
           "patternText": "152.869/218.869",
           "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
+          "firstHalf": "0 - 0",
+          "finalScore": "0 - 1",
+          "status": "lost",
           "aiScore": 82
         }
       ]
-    }
-  ],
-  "completed": [
+    },
     {
       "id": "20261209-14-1",
       "createdAt": "09.12.2026 11:03",
