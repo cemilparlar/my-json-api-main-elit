@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "09.12.2026 14:09",
+  "updatedAt": "09.12.2026 14:22",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 260,
-      "lost": 139,
-      "total": 399,
+      "won": 268,
+      "lost": 143,
+      "total": 411,
       "rate": 65.2
     },
-    "totalAnalyses": 1261274,
+    "totalAnalyses": 1261335,
     "leagues": 277,
     "pro": {
-      "won": 1539,
-      "lost": 614,
-      "total": 2153,
+      "won": 1545,
+      "lost": 615,
+      "total": 2160,
       "rate": 71.5
     },
     "insights": {
-      "won": 2481,
-      "lost": 1055,
-      "total": 3536,
+      "won": 2489,
+      "lost": 1056,
+      "total": 3545,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 692,
-    "analyses30d": 16548
+    "analyses24h": 709,
+    "analyses30d": 16564
   },
   "recentWins": [
     {
@@ -200,6 +200,12 @@
     },
     {
       "type": "updated",
+      "at": "09.12.2026 14:03",
+      "home": "Holywell Town",
+      "away": "Llandudno"
+    },
+    {
+      "type": "updated",
       "at": "09.12.2026 08:32",
       "home": "Avia Swidnik",
       "away": "Gornik Zabrze"
@@ -209,12 +215,6 @@
       "at": "09.12.2026 11:24",
       "home": "Azam FC",
       "away": "Mashujaa"
-    },
-    {
-      "type": "updated",
-      "at": "09.12.2026 08:11",
-      "home": "Gamba Osaka",
-      "away": "Urawa Red Diamonds"
     },
     {
       "type": "updated",
@@ -236,18 +236,42 @@
     }
   ],
   "today": {
-    "home": "Real Betis",
-    "away": "Como 1907",
-    "league": "ŞMP",
-    "date": "09.12.2026 17:45",
-    "matchCode": "4549539",
-    "odds": 1.46,
-    "patternScore": 67.57,
-    "patternText": "245.489/363.299",
-    "aiScore": 54,
-    "picks": 2
+    "home": "Scunthorpe United",
+    "away": "Afc Fylde",
+    "league": "İBSL",
+    "date": "09.12.2026 19:45",
+    "matchCode": "4515090",
+    "odds": 1.7,
+    "patternScore": 68.1,
+    "patternText": "250.573/367.958",
+    "aiScore": 52,
+    "picks": 7
   },
   "todayList": [
+    {
+      "home": "Scunthorpe United",
+      "away": "Afc Fylde",
+      "league": "İBSL",
+      "date": "09.12.2026 19:45",
+      "matchCode": "4515090",
+      "odds": 1.7,
+      "patternScore": 68.1,
+      "patternText": "250.573/367.958",
+      "aiScore": 52,
+      "picks": 7
+    },
+    {
+      "home": "Lincoln City",
+      "away": "Stoke City",
+      "league": "İNCL",
+      "date": "09.12.2026 19:45",
+      "matchCode": "4488918",
+      "odds": 1.5,
+      "patternScore": 68.07,
+      "patternText": "208.329/306.044",
+      "aiScore": 53,
+      "picks": 3
+    },
     {
       "home": "Real Betis",
       "away": "Como 1907",
@@ -255,34 +279,22 @@
       "date": "09.12.2026 17:45",
       "matchCode": "4549539",
       "odds": 1.46,
-      "patternScore": 67.57,
-      "patternText": "245.489/363.299",
+      "patternScore": 67.56,
+      "patternText": "245.569/363.473",
       "aiScore": 54,
       "picks": 2
     },
     {
-      "home": "Liverpool Fc U",
-      "away": "Porto U19",
+      "home": "St Patricks U1",
+      "away": "Flora U19",
       "league": "UEGL",
-      "date": "09.12.2026 15:00",
-      "matchCode": "4560824",
-      "odds": 1.45,
-      "patternScore": 67.53,
-      "patternText": "240.350/355.890",
-      "aiScore": 56,
-      "picks": 3
-    },
-    {
-      "home": "Slovan Bratisl",
-      "away": "Shakhtar Donetsk",
-      "league": "ŞMP",
-      "date": "09.12.2026 17:45",
-      "matchCode": "4549540",
-      "odds": 1.44,
-      "patternScore": 66.53,
-      "patternText": "153.719/231.040",
-      "aiScore": 54,
-      "picks": 3
+      "date": "09.12.2026 19:30",
+      "matchCode": "4581736",
+      "odds": 1.43,
+      "patternScore": 67.51,
+      "patternText": "207.062/306.720",
+      "aiScore": 53,
+      "picks": 4
     },
     {
       "home": "RSB Berkane",
@@ -292,24 +304,40 @@
       "matchCode": "4566286",
       "odds": 1.35,
       "patternScore": 67.77,
-      "patternText": "193.112/284.933",
-      "aiScore": 58,
+      "patternText": "193.184/285.051",
+      "aiScore": 57,
       "picks": 3
-    },
-    {
-      "home": "Benfica U19",
-      "away": "Dinamo Zagreb U",
-      "league": "UEGL",
-      "date": "09.12.2026 16:00",
-      "matchCode": "4581733",
-      "odds": 1.34,
-      "patternScore": 68.65,
-      "patternText": "231.724/337.556",
-      "aiScore": 60,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "VfB Stuttgart",
+      "away": "LOSC Lille",
+      "league": "ŞMP",
+      "at": "09.12.2026 14:19",
+      "count": 8
+    },
+    {
+      "home": "RC Lens",
+      "away": "FK Bodo/Glimt",
+      "league": "ŞMP",
+      "at": "09.12.2026 14:18",
+      "count": 4
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "league": "ŞMP",
+      "at": "09.12.2026 14:17",
+      "count": 5
+    },
+    {
+      "home": "Southam",
+      "away": "Burnley",
+      "league": "İNCL",
+      "at": "09.12.2026 14:16",
+      "count": 5
+    },
     {
       "home": "PSV Eindhoven",
       "away": "Atletico Madrid",
@@ -351,34 +379,6 @@
       "league": "ŞMP",
       "at": "09.12.2026 13:57",
       "count": 5
-    },
-    {
-      "home": "Palermo FC",
-      "away": "US Cremonese",
-      "league": "İTB",
-      "at": "09.12.2026 13:34",
-      "count": 5
-    },
-    {
-      "home": "SS Arezzo",
-      "away": "Cesena FC",
-      "league": "İTB",
-      "at": "09.12.2026 13:33",
-      "count": 6
-    },
-    {
-      "home": "Real Betis",
-      "away": "Como 1907",
-      "league": "ŞMP",
-      "at": "09.12.2026 12:45",
-      "count": 6
-    },
-    {
-      "home": "Verona",
-      "away": "US Avellino",
-      "league": "İTB",
-      "at": "09.12.2026 12:10",
-      "count": 3
     }
   ],
   "paywall": {
