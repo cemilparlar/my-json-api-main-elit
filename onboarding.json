@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 19:57",
+  "updatedAt": "10.12.2026 20:12",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 148,
-      "lost": 99,
-      "total": 247,
-      "rate": 59.9
+      "won": 143,
+      "lost": 86,
+      "total": 229,
+      "rate": 62.4
     },
-    "totalAnalyses": 1271980,
+    "totalAnalyses": 1272116,
     "leagues": 278,
     "pro": {
-      "won": 1501,
-      "lost": 636,
-      "total": 2137,
+      "won": 1502,
+      "lost": 637,
+      "total": 2139,
       "rate": 70.2
     },
     "insights": {
-      "won": 2415,
-      "lost": 1060,
-      "total": 3475,
+      "won": 2417,
+      "lost": 1063,
+      "total": 3480,
       "rate": 69.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1327,
-    "analyses30d": 17579
+    "analyses24h": 1305,
+    "analyses30d": 17585
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.96,
       "probability": 100.0,
       "patternScore": 56.16,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "1 - 0",
       "finalScore": "1 - 1",
       "pro": false
@@ -317,9 +317,9 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 14:06",
-      "home": "SK Brann",
-      "away": "SC Braga"
+      "at": "10.12.2026 16:16",
+      "home": "AZ Alkmaar",
+      "away": "SK Sturm Graz"
     }
   ],
   "today": {
@@ -348,6 +348,18 @@
       "picks": 1
     },
     {
+      "home": "Colo-Colo",
+      "away": "O'Higgins FC",
+      "league": "ŞİLİK",
+      "date": "10.12.2026 21:00",
+      "matchCode": "4583503",
+      "odds": 1.21,
+      "patternScore": 68.47,
+      "patternText": "215.867/315.293",
+      "aiScore": 61,
+      "picks": 1
+    },
+    {
       "home": "Cruz Azul",
       "away": "Club Deportivo Guadalajara",
       "league": "MEK",
@@ -355,44 +367,32 @@
       "matchCode": "4584551",
       "odds": 1.18,
       "patternScore": 70.21,
-      "patternText": "287.307/409.231",
-      "aiScore": 73,
+      "patternText": "287.309/409.233",
+      "aiScore": 72,
       "picks": 3
     },
     {
-      "home": "La Viena Fc",
-      "away": "El Mansoura",
-      "league": "MSR2",
-      "date": "11.12.2026 12:30",
-      "matchCode": "4538154",
-      "odds": 2.4,
-      "patternScore": 67.36,
-      "patternText": "243.483/361.464",
-      "aiScore": 51,
-      "picks": 5
-    },
-    {
-      "home": "Nam Dinh FC",
-      "away": "FK SLNA Nitra",
-      "league": "VİET",
-      "date": "11.12.2026 11:00",
-      "matchCode": "4551376",
-      "odds": 1.49,
-      "patternScore": 67.99,
-      "patternText": "262.455/386.032",
-      "aiScore": 53,
+      "home": "Club Deportivo Motagua",
+      "away": "Club Deportivo Maraton",
+      "league": "HON",
+      "date": "11.12.2026 01:30",
+      "matchCode": "4584589",
+      "odds": 1.09,
+      "patternScore": 70.69,
+      "patternText": "266.062/376.356",
+      "aiScore": 93,
       "picks": 1
     },
     {
-      "home": "Saham Club",
-      "away": "Al Nasr Dubai",
-      "league": "UMM",
-      "date": "11.12.2026 12:45",
-      "matchCode": "4585536",
-      "odds": 1.37,
-      "patternScore": 67.54,
-      "patternText": "259.605/384.382",
-      "aiScore": 55,
+      "home": "Western Sydney Wanderers",
+      "away": "Newcastle Jets",
+      "league": "AVUSTW",
+      "date": "11.12.2026 08:00",
+      "matchCode": "4551584",
+      "odds": 1.31,
+      "patternScore": 68.35,
+      "patternText": "221.333/323.832",
+      "aiScore": 57,
       "picks": 3
     }
   ],
