@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 22:52",
+  "updatedAt": "10.12.2026 23:04",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 207,
+      "won": 210,
       "lost": 117,
-      "total": 324,
-      "rate": 63.9
+      "total": 327,
+      "rate": 64.2
     },
-    "totalAnalyses": 1272605,
+    "totalAnalyses": 1272649,
     "leagues": 278,
     "pro": {
       "won": 1535,
@@ -36,9 +36,9 @@
       "rate": 70.3
     },
     "insights": {
-      "won": 2464,
+      "won": 2465,
       "lost": 1088,
-      "total": 3552,
+      "total": 3553,
       "rate": 69.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1378,
-    "analyses30d": 17655
+    "analyses24h": 1391,
+    "analyses30d": 17668
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 17:02",
-      "home": "Marseille",
-      "away": "Celta de Vigo"
-    },
-    {
-      "type": "updated",
       "at": "10.12.2026 17:04",
       "home": "Jagiellonia Bialystok",
       "away": "Crystal Palace"
@@ -299,18 +293,6 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 17:02",
-      "home": "Stade Rennais",
-      "away": "Dinamo Zagreb"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 17:03",
-      "home": "RSC Anderlecht",
-      "away": "TSG Hoffenheim"
-    },
-    {
-      "type": "updated",
       "at": "10.12.2026 17:14",
       "home": "SC Freiburg",
       "away": "Panathinaikos"
@@ -320,6 +302,24 @@
       "at": "10.12.2026 17:46",
       "home": "Heart of Midlothian",
       "away": "FK Borac Banja Luka"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 18:31",
+      "home": "AC Milan",
+      "away": "Sunderland"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 17:22",
+      "home": "Sint-Truidense VV",
+      "away": "Ajax"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 19:53",
+      "home": "Colo-Colo",
+      "away": "O'Higgins FC"
     }
   ],
   "today": {
@@ -348,16 +348,28 @@
       "picks": 1
     },
     {
+      "home": "Club Deportivo Motagua",
+      "away": "Club Deportivo Maraton",
+      "league": "HON",
+      "date": "11.12.2026 01:30",
+      "matchCode": "4584589",
+      "odds": 1.22,
+      "patternScore": 68.97,
+      "patternText": "131.420/190.558",
+      "aiScore": 64,
+      "picks": 3
+    },
+    {
       "home": "Sporting San J",
       "away": "CS Cartaginés",
       "league": "KOSTA",
       "date": "11.12.2026 02:00",
       "matchCode": "4584547",
-      "odds": 1.25,
-      "patternScore": 68.87,
-      "patternText": "216.396/314.226",
-      "aiScore": 61,
-      "picks": 4
+      "odds": 1.22,
+      "patternScore": 68.35,
+      "patternText": "215.890/315.880",
+      "aiScore": 62,
+      "picks": 3
     },
     {
       "home": "Cruz Azul",
@@ -372,28 +384,16 @@
       "picks": 3
     },
     {
-      "home": "Club Deportivo Motagua",
-      "away": "Club Deportivo Maraton",
-      "league": "HON",
-      "date": "11.12.2026 01:30",
-      "matchCode": "4584589",
-      "odds": 1.09,
-      "patternScore": 70.7,
-      "patternText": "266.200/376.544",
-      "aiScore": 93,
+      "home": "Nam Dinh FC",
+      "away": "FK SLNA Nitra",
+      "league": "VİET",
+      "date": "11.12.2026 11:00",
+      "matchCode": "4551376",
+      "odds": 1.49,
+      "patternScore": 67.99,
+      "patternText": "262.571/386.200",
+      "aiScore": 53,
       "picks": 1
-    },
-    {
-      "home": "Western Sydney Wanderers",
-      "away": "Newcastle Jets",
-      "league": "AVUSTW",
-      "date": "11.12.2026 08:00",
-      "matchCode": "4551584",
-      "odds": 1.31,
-      "patternScore": 68.34,
-      "patternText": "221.441/324.012",
-      "aiScore": 57,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
