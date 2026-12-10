@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 00:34",
+  "updatedAt": "10.12.2026 00:42",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 23.5
     },
-    "analyses24h": 384,
-    "analyses30d": 16501
+    "analyses24h": 383,
+    "analyses30d": 16500
   },
   "recentWins": [
     {
@@ -200,9 +200,21 @@
     },
     {
       "type": "updated",
+      "at": "10.12.2026 00:33",
+      "home": "LD Alajuelense",
+      "away": "Deportivo Saprissa"
+    },
+    {
+      "type": "updated",
       "at": "10.12.2026 00:34",
       "home": "Guadalajara Women",
       "away": "Monterrey Women"
+    },
+    {
+      "type": "kickoff",
+      "home": "LD Alajuelense",
+      "away": "Deportivo Saprissa",
+      "at": "10.12.2026 02:00"
     },
     {
       "type": "kickoff",
@@ -212,32 +224,44 @@
     },
     {
       "type": "analysis",
-      "count": 384
+      "count": 383
     }
   ],
   "today": {
-    "home": "Guadalajara Women",
-    "away": "Monterrey Women",
-    "league": "MEKKA",
-    "date": "10.12.2026 02:07",
-    "matchCode": "4584560",
-    "odds": 1.11,
-    "patternScore": 72.04,
-    "patternText": "162.296/225.300",
-    "aiScore": 90,
-    "picks": 1
+    "home": "LD Alajuelense",
+    "away": "Deportivo Saprissa",
+    "league": "KOSTA",
+    "date": "10.12.2026 02:00",
+    "matchCode": "4584546",
+    "odds": 1.3,
+    "patternScore": 68.6,
+    "patternText": "185.694/270.693",
+    "aiScore": 59,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "LD Alajuelense",
+      "away": "Deportivo Saprissa",
+      "league": "KOSTA",
+      "date": "10.12.2026 02:00",
+      "matchCode": "4584546",
+      "odds": 1.3,
+      "patternScore": 68.6,
+      "patternText": "185.694/270.693",
+      "aiScore": 59,
+      "picks": 2
+    },
     {
       "home": "Guadalajara Women",
       "away": "Monterrey Women",
       "league": "MEKKA",
       "date": "10.12.2026 02:07",
       "matchCode": "4584560",
-      "odds": 1.11,
-      "patternScore": 72.04,
-      "patternText": "162.296/225.300",
-      "aiScore": 90,
+      "odds": 1.09,
+      "patternScore": 70.25,
+      "patternText": "205.648/292.748",
+      "aiScore": 96,
       "picks": 1
     },
     {
@@ -274,18 +298,6 @@
       "patternScore": 70.44,
       "patternText": "299.256/424.833",
       "aiScore": 88,
-      "picks": 1
-    },
-    {
-      "home": "Cand",
-      "away": "Pkr Svay Rieng",
-      "league": "AFCAKŞ",
-      "date": "10.12.2026 12:30",
-      "matchCode": "4478184",
-      "odds": 1.06,
-      "patternScore": 71.0,
-      "patternText": "294.272/414.445",
-      "aiScore": 96,
       "picks": 1
     }
   ],
