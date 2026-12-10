@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 21:43",
+  "updatedAt": "10.12.2026 21:54",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 144,
-      "lost": 88,
-      "total": 232,
-      "rate": 62.1
+      "won": 158,
+      "lost": 97,
+      "total": 255,
+      "rate": 62.0
     },
-    "totalAnalyses": 1272528,
+    "totalAnalyses": 1272559,
     "leagues": 278,
     "pro": {
-      "won": 1503,
-      "lost": 637,
-      "total": 2140,
+      "won": 1510,
+      "lost": 640,
+      "total": 2150,
       "rate": 70.2
     },
     "insights": {
-      "won": 2415,
-      "lost": 1065,
-      "total": 3480,
-      "rate": 69.4
+      "won": 2429,
+      "lost": 1074,
+      "total": 3503,
+      "rate": 69.3
     },
     "coupons": {
       "won": 4,
@@ -51,20 +51,6 @@
     "analyses30d": 17655
   },
   "recentWins": [
-    {
-      "home": "Ebbsfleet",
-      "away": "Slough Town",
-      "league": "İCON",
-      "date": "08.12.2026 19:45",
-      "prediction": "Handicap (0:2) X",
-      "odds": 3.48,
-      "probability": 100.0,
-      "patternScore": 56.26,
-      "aiScore": 50,
-      "firstHalf": "1 - 0",
-      "finalScore": "2 - 0",
-      "pro": false
-    },
     {
       "home": "Southam",
       "away": "Burnley",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "0 - 3",
       "finalScore": "0 - 4",
+      "pro": false
+    },
+    {
+      "home": "Stade Rennais",
+      "away": "Dinamo Zagreb",
+      "league": "AVL",
+      "date": "10.12.2026 17:45",
+      "prediction": "Match Result 1",
+      "odds": 1.53,
+      "probability": 75.0,
+      "patternScore": 66.95,
+      "aiScore": 52,
+      "firstHalf": "0 - 1",
+      "finalScore": "2 - 1",
       "pro": false
     }
   ],
@@ -243,14 +243,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "Ebbsfleet",
-      "away": "Slough Town",
-      "prediction": "Handicap (0:2) X",
-      "odds": 3.48,
-      "at": "08.12.2026 19:45"
-    },
-    {
-      "type": "won",
       "home": "Southam",
       "away": "Burnley",
       "prediction": "1st Half Result X",
@@ -272,6 +264,14 @@
       "prediction": "Total Goals 2-3",
       "odds": 1.96,
       "at": "09.12.2026 14:00"
+    },
+    {
+      "type": "won",
+      "home": "Hottain",
+      "away": "Al-Ain",
+      "prediction": "Over 2.5 Goals",
+      "odds": 1.57,
+      "at": "09.12.2026 12:35"
     },
     {
       "type": "updated",
