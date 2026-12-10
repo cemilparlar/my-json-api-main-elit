@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 23:37",
+  "updatedAt": "10.12.2026 23:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 327,
       "rate": 64.2
     },
-    "totalAnalyses": 1272887,
+    "totalAnalyses": 1272989,
     "leagues": 278,
     "pro": {
       "won": 1535,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1503,
-    "analyses30d": 17780
+    "analyses24h": 1603,
+    "analyses30d": 17880
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 17:46",
-      "home": "Heart of Midlothian",
-      "away": "FK Borac Banja Luka"
-    },
-    {
-      "type": "updated",
       "at": "10.12.2026 18:31",
       "home": "AC Milan",
       "away": "Sunderland"
@@ -320,6 +314,10 @@
       "home": "Cruz Azul",
       "away": "Club Deportivo Guadalajara",
       "at": "11.12.2026 02:00"
+    },
+    {
+      "type": "analysis",
+      "count": 1603
     }
   ],
   "today": {
@@ -398,6 +396,48 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "FC Metz",
+      "away": "Stade de Reims",
+      "league": "FR2",
+      "at": "10.12.2026 23:48",
+      "count": 6
+    },
+    {
+      "home": "UC Sampdoria",
+      "away": "LR Vicenza",
+      "league": "İTB",
+      "at": "10.12.2026 23:45",
+      "count": 5
+    },
+    {
+      "home": "CS Maritimo",
+      "away": "Rio Ave FC",
+      "league": "POR",
+      "at": "10.12.2026 23:45",
+      "count": 4
+    },
+    {
+      "home": "SC Heerenveen",
+      "away": "Go Ahead Eagles",
+      "league": "HOL",
+      "at": "10.12.2026 23:41",
+      "count": 10
+    },
+    {
+      "home": "Real Oviedo",
+      "away": "Real Sociedad B",
+      "league": "İS2",
+      "at": "10.12.2026 23:39",
+      "count": 6
+    },
+    {
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "league": "İNP",
+      "at": "10.12.2026 23:38",
+      "count": 5
+    },
+    {
       "home": "Borussia Monchengladbach",
       "away": "Eintracht Frankfurt",
       "league": "AL1",
@@ -424,48 +464,6 @@
       "league": "FR1",
       "at": "10.12.2026 23:10",
       "count": 10
-    },
-    {
-      "home": "Cesena FC",
-      "away": "Palermo FC",
-      "league": "İTB",
-      "at": "10.12.2026 23:08",
-      "count": 5
-    },
-    {
-      "home": "Estoril Praia",
-      "away": "CD Santa Clara",
-      "league": "POR",
-      "at": "10.12.2026 20:47",
-      "count": 4
-    },
-    {
-      "home": "FC Utrecht",
-      "away": "Fortuna Sittard",
-      "league": "HOL",
-      "at": "10.12.2026 20:35",
-      "count": 4
-    },
-    {
-      "home": "Villarreal CF",
-      "away": "Rayo Vallecano",
-      "league": "İS1",
-      "at": "10.12.2026 20:21",
-      "count": 4
-    },
-    {
-      "home": "Cadiz CF",
-      "away": "CE Sabadell",
-      "league": "İS2",
-      "at": "10.12.2026 20:21",
-      "count": 5
-    },
-    {
-      "home": "Charlton Athletic",
-      "away": "Swansea",
-      "league": "İNCL",
-      "at": "10.12.2026 19:57",
-      "count": 7
     }
   ],
   "paywall": {
