@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 17:14",
+  "updatedAt": "10.12.2026 17:27",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 124,
-      "lost": 80,
-      "total": 204,
-      "rate": 60.8
+      "won": 133,
+      "lost": 82,
+      "total": 215,
+      "rate": 61.9
     },
-    "totalAnalyses": 1270637,
+    "totalAnalyses": 1270747,
     "leagues": 277,
     "pro": {
-      "won": 1489,
+      "won": 1492,
       "lost": 623,
-      "total": 2112,
+      "total": 2115,
       "rate": 70.5
     },
     "insights": {
-      "won": 2396,
+      "won": 2399,
       "lost": 1052,
-      "total": 3448,
+      "total": 3451,
       "rate": 69.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1167,
-    "analyses30d": 17465
+    "analyses24h": 1174,
+    "analyses30d": 17472
   },
   "recentWins": [
     {
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 11:20",
-      "home": "Asyut Petroleum",
-      "away": "Zed"
-    },
-    {
-      "type": "updated",
       "at": "10.12.2026 16:15",
       "home": "Zawisza Bydgoszcz",
       "away": "Gks Tychy"
@@ -320,6 +314,12 @@
       "at": "10.12.2026 17:04",
       "home": "FC Copenhagen",
       "away": "FC Lugano"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 16:17",
+      "home": "Ararat-Armenia",
+      "away": "NEC Nijmegen"
     }
   ],
   "today": {
@@ -360,30 +360,6 @@
       "picks": 2
     },
     {
-      "home": "Stade Rennais",
-      "away": "Dinamo Zagreb",
-      "league": "AVL",
-      "date": "10.12.2026 17:45",
-      "matchCode": "4549680",
-      "odds": 1.53,
-      "patternScore": 66.94,
-      "patternText": "235.032/351.094",
-      "aiScore": 52,
-      "picks": 6
-    },
-    {
-      "home": "NK Celje",
-      "away": "Olympiakos",
-      "league": "AVL",
-      "date": "10.12.2026 17:45",
-      "matchCode": "4549682",
-      "odds": 1.47,
-      "patternScore": 66.53,
-      "patternText": "232.994/350.205",
-      "aiScore": 52,
-      "picks": 6
-    },
-    {
       "home": "Sint-Truidense VV",
       "away": "Ajax",
       "league": "AVKL",
@@ -394,15 +370,67 @@
       "patternText": "211.997/313.411",
       "aiScore": 55,
       "picks": 5
+    },
+    {
+      "home": "MC Alger",
+      "away": "ES Setif",
+      "league": "CZYR",
+      "date": "10.12.2026 19:00",
+      "matchCode": "4546137",
+      "odds": 1.28,
+      "patternScore": 66.78,
+      "patternText": "230.948/345.857",
+      "aiScore": 60,
+      "picks": 1
+    },
+    {
+      "home": "AGF Aarhus",
+      "away": "FC Twente",
+      "league": "AVKL",
+      "date": "10.12.2026 20:00",
+      "matchCode": "4549763",
+      "odds": 1.27,
+      "patternScore": 68.41,
+      "patternText": "215.854/315.535",
+      "aiScore": 66,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Heart of Midlothian",
+      "away": "FK Borac Banja Luka",
+      "league": "AVKL",
+      "at": "10.12.2026 17:24",
+      "count": 2
+    },
+    {
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "league": "AVL",
+      "at": "10.12.2026 17:22",
+      "count": 6
+    },
+    {
+      "home": "Sint-Truidense VV",
+      "away": "Ajax",
+      "league": "AVKL",
+      "at": "10.12.2026 17:22",
+      "count": 8
+    },
     {
       "home": "Fc Iberia",
       "away": "FK Crvena zvezda",
       "league": "AVKL",
       "at": "10.12.2026 17:14",
       "count": 8
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "Panathinaikos",
+      "league": "AVKL",
+      "at": "10.12.2026 17:14",
+      "count": 2
     },
     {
       "home": "NK Celje",
@@ -438,34 +466,6 @@
       "league": "AVL",
       "at": "10.12.2026 17:03",
       "count": 4
-    },
-    {
-      "home": "Marseille",
-      "away": "Celta de Vigo",
-      "league": "AVL",
-      "at": "10.12.2026 17:02",
-      "count": 5
-    },
-    {
-      "home": "Hapoel Beer Sh",
-      "away": "Juventus",
-      "league": "AVL",
-      "at": "10.12.2026 17:02",
-      "count": 13
-    },
-    {
-      "home": "Stade Rennais",
-      "away": "Dinamo Zagreb",
-      "league": "AVL",
-      "at": "10.12.2026 17:02",
-      "count": 9
-    },
-    {
-      "home": "FC Koln",
-      "away": "RB Leipzig",
-      "league": "AL1",
-      "at": "10.12.2026 16:39",
-      "count": 9
     }
   ],
   "paywall": {
