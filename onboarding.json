@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 04:49",
+  "updatedAt": "10.12.2026 04:59",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 314,
       "rate": 63.1
     },
-    "totalAnalyses": 1263380,
+    "totalAnalyses": 1263394,
     "leagues": 278,
     "pro": {
       "won": 1523,
@@ -148,6 +148,93 @@
           "away": "Deportivo Madry",
           "prediction": "Handicap (1:0) 1",
           "odds": 1.22,
+          "finalScore": "1 - 1"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.5,
+      "winChance": 55.56,
+      "completedAt": "06.12.2026 18:34",
+      "legs": [
+        {
+          "home": "Tainan City FC",
+          "away": "AC Taipei",
+          "prediction": "Double Chance 12",
+          "odds": 1.09,
+          "finalScore": null
+        },
+        {
+          "home": "Bijelo Brdo",
+          "away": "Segesta",
+          "prediction": "Handicap (1:0) 1",
+          "odds": 1.24,
+          "finalScore": "2 - 1"
+        },
+        {
+          "home": "Tamaraceite",
+          "away": "Cd Badajoz",
+          "prediction": "Double Chance 12",
+          "odds": 1.11,
+          "finalScore": "2 - 1"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.52,
+      "winChance": 51.97,
+      "completedAt": "06.12.2026 04:14",
+      "legs": [
+        {
+          "home": "",
+          "away": "Kidderminster",
+          "prediction": "Double Chance 12",
+          "odds": 1.09,
+          "finalScore": null
+        },
+        {
+          "home": "Talleres de Cordoba",
+          "away": "Camioneros Luja",
+          "prediction": "1st Half Double Chance X2",
+          "odds": 1.21,
+          "finalScore": null
+        },
+        {
+          "home": "Xelaju MC",
+          "away": "Deportivo Guastatoya",
+          "prediction": "Match Result 1",
+          "odds": 1.15,
+          "finalScore": "1 - 0"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.54,
+      "winChance": 54.45,
+      "completedAt": "06.12.2026 01:00",
+      "legs": [
+        {
+          "home": "SSC Napoli",
+          "away": "US Lecce",
+          "prediction": "1st Half Over 0.5",
+          "odds": 1.07,
+          "finalScore": "0 - 1"
+        },
+        {
+          "home": "Club Deportivo Palestino",
+          "away": "Everton de Vina del Mar",
+          "prediction": "1st Half Double Chance X2",
+          "odds": 1.2,
+          "finalScore": "0 - 3"
+        },
+        {
+          "home": "Huachipato",
+          "away": "Atletico Nublense",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.2,
           "finalScore": "1 - 1"
         }
       ]
