@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 18:46",
+  "updatedAt": "10.12.2026 18:57",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 202,
       "rate": 61.4
     },
-    "totalAnalyses": 1271439,
+    "totalAnalyses": 1271599,
     "leagues": 278,
     "pro": {
       "won": 1478,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1302,
-    "analyses30d": 17601
+    "analyses24h": 1371,
+    "analyses30d": 17670
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.96,
       "probability": 100.0,
       "patternScore": 56.16,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "1 - 1",
       "pro": false
@@ -384,19 +384,54 @@
       "picks": 2
     },
     {
-      "home": "PFC Levski Sofia",
-      "away": "Lillestrom SK",
-      "league": "AVL",
-      "date": "10.12.2026 20:00",
-      "matchCode": "4549685",
-      "odds": 1.22,
-      "patternScore": 68.51,
-      "patternText": "208.539/304.392",
-      "aiScore": 72,
-      "picks": 5
+      "home": "Universidad Catolica",
+      "away": "Indep. Jose Ter",
+      "league": "EKVK",
+      "date": "11.12.2026 00:00",
+      "matchCode": "4582837",
+      "odds": 1.26,
+      "patternScore": 68.26,
+      "patternText": "229.489/336.181",
+      "aiScore": 62,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Fulham",
+      "away": "Brentford",
+      "league": "İNP",
+      "at": "10.12.2026 18:55",
+      "count": 4
+    },
+    {
+      "home": "Blackburn",
+      "away": "Derby County",
+      "league": "İNCL",
+      "at": "10.12.2026 18:55",
+      "count": 3
+    },
+    {
+      "home": "KV Kortrijk",
+      "away": "Lommel United",
+      "league": "BEL",
+      "at": "10.12.2026 18:48",
+      "count": 6
+    },
+    {
+      "home": "West Ham United",
+      "away": "Bristol City",
+      "league": "İNCL",
+      "at": "10.12.2026 18:46",
+      "count": 5
+    },
+    {
+      "home": "Wolverhampton Wanderers",
+      "away": "Millwall",
+      "league": "İNCL",
+      "at": "10.12.2026 18:46",
+      "count": 3
+    },
     {
       "home": "Ipswich Town",
       "away": "Newcastle United",
@@ -431,41 +466,6 @@
       "league": "İNCL",
       "at": "10.12.2026 18:00",
       "count": 9
-    },
-    {
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "league": "İNP",
-      "at": "10.12.2026 17:58",
-      "count": 6
-    },
-    {
-      "home": "Heart of Midlothian",
-      "away": "FK Borac Banja Luka",
-      "league": "AVKL",
-      "at": "10.12.2026 17:46",
-      "count": 4
-    },
-    {
-      "home": "Sint-Truidense VV",
-      "away": "Ajax",
-      "league": "AVKL",
-      "at": "10.12.2026 17:22",
-      "count": 8
-    },
-    {
-      "home": "Fc Iberia",
-      "away": "FK Crvena zvezda",
-      "league": "AVKL",
-      "at": "10.12.2026 17:14",
-      "count": 8
-    },
-    {
-      "home": "SC Freiburg",
-      "away": "Panathinaikos",
-      "league": "AVKL",
-      "at": "10.12.2026 17:14",
-      "count": 2
     }
   ],
   "paywall": {
