@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 08:30",
+  "updatedAt": "10.12.2026 08:44",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 198,
+      "won": 194,
       "lost": 120,
-      "total": 318,
-      "rate": 62.3
+      "total": 314,
+      "rate": 61.8
     },
-    "totalAnalyses": 1263956,
+    "totalAnalyses": 1264104,
     "leagues": 278,
     "pro": {
       "won": 1523,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 495,
-    "analyses30d": 16619
+    "analyses24h": 551,
+    "analyses30d": 16675
   },
   "recentWins": [
     {
@@ -328,11 +328,11 @@
     "league": "TUN1",
     "date": "10.12.2026 13:00",
     "matchCode": "4539659",
-    "odds": 1.46,
-    "patternScore": 67.34,
-    "patternText": "161.436/239.727",
-    "aiScore": 53,
-    "picks": 2
+    "odds": 1.5,
+    "patternScore": 68.14,
+    "patternText": "229.259/336.476",
+    "aiScore": 52,
+    "picks": 1
   },
   "todayList": [
     {
@@ -341,11 +341,11 @@
       "league": "TUN1",
       "date": "10.12.2026 13:00",
       "matchCode": "4539659",
-      "odds": 1.46,
-      "patternScore": 67.34,
-      "patternText": "161.436/239.727",
-      "aiScore": 53,
-      "picks": 2
+      "odds": 1.5,
+      "patternScore": 68.14,
+      "patternText": "229.259/336.476",
+      "aiScore": 52,
+      "picks": 1
     },
     {
       "home": "Al Sharq",
@@ -372,6 +372,18 @@
       "picks": 3
     },
     {
+      "home": "Al Golan",
+      "away": "Karbala",
+      "league": "IRAK",
+      "date": "10.12.2026 14:30",
+      "matchCode": "4540966",
+      "odds": 1.29,
+      "patternScore": 68.83,
+      "patternText": "134.204/194.983",
+      "aiScore": 59,
+      "picks": 1
+    },
+    {
       "home": "Al Akhaa Al Ah",
       "away": "Reyady Abaseya",
       "league": "LUBN",
@@ -380,23 +392,39 @@
       "odds": 1.21,
       "patternScore": 68.68,
       "patternText": "218.910/318.752",
-      "aiScore": 63,
-      "picks": 1
-    },
-    {
-      "home": "Lugazi Municipal FC",
-      "away": "UPDF FC",
-      "league": "UGA",
-      "date": "10.12.2026 13:00",
-      "matchCode": "4547704",
-      "odds": 1.19,
-      "patternScore": 67.76,
-      "patternText": "225.826/333.280",
       "aiScore": 62,
-      "picks": 2
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Magdeburg",
+      "away": "Nuremberg",
+      "league": "AL2",
+      "at": "10.12.2026 08:38",
+      "count": 5
+    },
+    {
+      "home": "Arminia Bielef",
+      "away": "Kaiserslautern",
+      "league": "AL2",
+      "at": "10.12.2026 08:37",
+      "count": 7
+    },
+    {
+      "home": "Antalyaspor",
+      "away": "Manisa FK",
+      "league": "T1L",
+      "at": "10.12.2026 08:37",
+      "count": 4
+    },
+    {
+      "home": "Corum FK",
+      "away": "Amed SK",
+      "league": "TSL",
+      "at": "10.12.2026 08:36",
+      "count": 6
+    },
     {
       "home": "FC Sudtirol",
       "away": "Verona",
@@ -438,34 +466,6 @@
       "league": "FR2",
       "at": "10.12.2026 07:30",
       "count": 6
-    },
-    {
-      "home": "Olympique Lyonnais",
-      "away": "Marseille",
-      "league": "FR1",
-      "at": "10.12.2026 07:29",
-      "count": 6
-    },
-    {
-      "home": "Palermo FC",
-      "away": "US Cremonese",
-      "league": "İTB",
-      "at": "09.12.2026 17:41",
-      "count": 3
-    },
-    {
-      "home": "Derby County",
-      "away": "Bristol City",
-      "league": "İNCL",
-      "at": "09.12.2026 17:02",
-      "count": 5
-    },
-    {
-      "home": "PSV Eindhoven",
-      "away": "Atletico Madrid",
-      "league": "ŞMP",
-      "at": "09.12.2026 16:48",
-      "count": 5
     }
   ],
   "paywall": {
