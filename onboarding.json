@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 23:04",
+  "updatedAt": "10.12.2026 23:16",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 327,
       "rate": 64.2
     },
-    "totalAnalyses": 1272649,
+    "totalAnalyses": 1272789,
     "leagues": 278,
     "pro": {
       "won": 1535,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1391,
-    "analyses30d": 17668
+    "analyses24h": 1474,
+    "analyses30d": 17751
   },
   "recentWins": [
     {
@@ -275,30 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 17:04",
-      "home": "Jagiellonia Bialystok",
-      "away": "Crystal Palace"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 17:04",
-      "home": "FC Copenhagen",
-      "away": "FC Lugano"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 17:14",
-      "home": "Fc Iberia",
-      "away": "FK Crvena zvezda"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 17:14",
-      "home": "SC Freiburg",
-      "away": "Panathinaikos"
-    },
-    {
-      "type": "updated",
       "at": "10.12.2026 17:46",
       "home": "Heart of Midlothian",
       "away": "FK Borac Banja Luka"
@@ -320,6 +296,30 @@
       "at": "10.12.2026 19:53",
       "home": "Colo-Colo",
       "away": "O'Higgins FC"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 22:53",
+      "home": "Sporting San J",
+      "away": "CS Cartaginés"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 22:53",
+      "home": "Club Deportivo Motagua",
+      "away": "Club Deportivo Maraton"
+    },
+    {
+      "type": "kickoff",
+      "home": "Universidad Catolica",
+      "away": "Indep. Jose Ter",
+      "at": "11.12.2026 00:00"
+    },
+    {
+      "type": "kickoff",
+      "home": "Club Deportivo Motagua",
+      "away": "Club Deportivo Maraton",
+      "at": "11.12.2026 01:30"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4582837",
     "odds": 1.26,
     "patternScore": 68.27,
-    "patternText": "229.699/336.479",
+    "patternText": "229.717/336.497",
     "aiScore": 62,
     "picks": 1
   },
@@ -343,7 +343,7 @@
       "matchCode": "4582837",
       "odds": 1.26,
       "patternScore": 68.27,
-      "patternText": "229.699/336.479",
+      "patternText": "229.717/336.497",
       "aiScore": 62,
       "picks": 1
     },
@@ -355,7 +355,7 @@
       "matchCode": "4584589",
       "odds": 1.22,
       "patternScore": 68.97,
-      "patternText": "131.420/190.558",
+      "patternText": "131.426/190.564",
       "aiScore": 64,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4584547",
       "odds": 1.22,
       "patternScore": 68.35,
-      "patternText": "215.890/315.880",
+      "patternText": "215.908/315.898",
       "aiScore": 62,
       "picks": 3
     },
@@ -379,7 +379,7 @@
       "matchCode": "4584551",
       "odds": 1.18,
       "patternScore": 70.21,
-      "patternText": "287.459/409.439",
+      "patternText": "287.485/409.465",
       "aiScore": 72,
       "picks": 3
     },
@@ -391,12 +391,33 @@
       "matchCode": "4551376",
       "odds": 1.49,
       "patternScore": 67.99,
-      "patternText": "262.571/386.200",
+      "patternText": "262.589/386.218",
       "aiScore": 53,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SE Palmeiras",
+      "away": "Mamelodi Sundowns",
+      "league": "KKŞ",
+      "at": "10.12.2026 23:16",
+      "count": 9
+    },
+    {
+      "home": "Paris Saint-Germain",
+      "away": "Paris FC",
+      "league": "FR1",
+      "at": "10.12.2026 23:10",
+      "count": 10
+    },
+    {
+      "home": "Cesena FC",
+      "away": "Palermo FC",
+      "league": "İTB",
+      "at": "10.12.2026 23:08",
+      "count": 5
+    },
     {
       "home": "Estoril Praia",
       "away": "CD Santa Clara",
@@ -444,27 +465,6 @@
       "away": "Derby County",
       "league": "İNCL",
       "at": "10.12.2026 18:55",
-      "count": 3
-    },
-    {
-      "home": "KV Kortrijk",
-      "away": "Lommel United",
-      "league": "BEL",
-      "at": "10.12.2026 18:48",
-      "count": 6
-    },
-    {
-      "home": "West Ham United",
-      "away": "Bristol City",
-      "league": "İNCL",
-      "at": "10.12.2026 18:46",
-      "count": 5
-    },
-    {
-      "home": "Wolverhampton Wanderers",
-      "away": "Millwall",
-      "league": "İNCL",
-      "at": "10.12.2026 18:46",
       "count": 3
     }
   ],
