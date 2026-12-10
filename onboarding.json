@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 11:48",
+  "updatedAt": "10.12.2026 12:02",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 168,
-      "lost": 106,
-      "total": 274,
-      "rate": 61.3
+      "won": 151,
+      "lost": 96,
+      "total": 247,
+      "rate": 61.1
     },
-    "totalAnalyses": 1266968,
-    "leagues": 278,
+    "totalAnalyses": 1267076,
+    "leagues": 277,
     "pro": {
       "won": 1514,
-      "lost": 619,
-      "total": 2133,
+      "lost": 618,
+      "total": 2132,
       "rate": 71.0
     },
     "insights": {
       "won": 2431,
-      "lost": 1046,
-      "total": 3477,
+      "lost": 1045,
+      "total": 3476,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 704,
-    "analyses30d": 16878
+    "analyses24h": 778,
+    "analyses30d": 16976
   },
   "recentWins": [
     {
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "10.12.2026 11:50",
+      "home": "Petrojet",
+      "away": "Pyramids FC"
+    },
+    {
+      "type": "updated",
       "at": "10.12.2026 10:27",
       "home": "Kerala Blasters",
       "away": "Sporting Delhi"
@@ -299,7 +305,13 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 11:18",
+      "at": "10.12.2026 11:51",
+      "home": "FC Kairat Almaty",
+      "away": "Universitatea Craiova"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 11:49",
       "home": "Haras El Hodoo",
       "away": "Tersana SC"
     },
@@ -308,45 +320,21 @@
       "at": "10.12.2026 10:29",
       "home": "El Harby",
       "away": "Team"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 09:33",
-      "home": "Marsa",
-      "away": "CS Sfaxien"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 06:52",
-      "home": "Al Shoalah",
-      "away": "Najran"
     }
   ],
   "today": {
-    "home": "Haras El Hodoo",
-    "away": "Tersana SC",
-    "league": "MSR2",
-    "date": "10.12.2026 12:30",
-    "matchCode": "4538148",
-    "odds": 1.33,
-    "patternScore": 67.14,
-    "patternText": "224.123/333.836",
-    "aiScore": 57,
-    "picks": 2
+    "home": "FC Kairat Almaty",
+    "away": "Universitatea Craiova",
+    "league": "AVKL",
+    "date": "10.12.2026 15:30",
+    "matchCode": "4549754",
+    "odds": 1.29,
+    "patternScore": 68.35,
+    "patternText": "244.031/357.042",
+    "aiScore": 61,
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "Haras El Hodoo",
-      "away": "Tersana SC",
-      "league": "MSR2",
-      "date": "10.12.2026 12:30",
-      "matchCode": "4538148",
-      "odds": 1.33,
-      "patternScore": 67.14,
-      "patternText": "224.123/333.836",
-      "aiScore": 57,
-      "picks": 2
-    },
     {
       "home": "FC Kairat Almaty",
       "away": "Universitatea Craiova",
@@ -394,78 +382,90 @@
       "patternText": "225.826/333.280",
       "aiScore": 63,
       "picks": 2
+    },
+    {
+      "home": "Zawisza Bydgoszcz",
+      "away": "Gks Tychy",
+      "league": "POL2",
+      "date": "10.12.2026 17:00",
+      "matchCode": "4486563",
+      "odds": 1.18,
+      "patternScore": 68.33,
+      "patternText": "219.708/321.532",
+      "aiScore": 68,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Academico FC Viseu",
-      "away": "FC Arouca",
-      "league": "POR",
-      "at": "10.12.2026 11:31",
-      "count": 6
-    },
-    {
-      "home": "FC Kairat Almaty",
-      "away": "Universitatea Craiova",
+      "home": "FC Copenhagen",
+      "away": "FC Lugano",
       "league": "AVKL",
-      "at": "10.12.2026 11:21",
-      "count": 8
+      "at": "10.12.2026 12:00",
+      "count": 3
     },
     {
-      "home": "KRC Genk",
-      "away": "OH Leuven",
-      "league": "BEL",
-      "at": "10.12.2026 09:20",
-      "count": 9
+      "home": "Jagiellonia Bialystok",
+      "away": "Crystal Palace",
+      "league": "AVL",
+      "at": "10.12.2026 11:59",
+      "count": 2
     },
     {
-      "home": "AJ Auxerre",
-      "away": "Toulouse FC",
-      "league": "FR1",
-      "at": "10.12.2026 09:20",
-      "count": 9
-    },
-    {
-      "home": "UD Almeria",
-      "away": "Albacete Balompie",
-      "league": "İS2",
-      "at": "10.12.2026 09:18",
-      "count": 5
-    },
-    {
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04",
-      "league": "AL1",
-      "at": "10.12.2026 09:17",
-      "count": 4
-    },
-    {
-      "home": "Boulogne",
-      "away": "Rodez AF",
-      "league": "FR2",
-      "at": "10.12.2026 09:15",
-      "count": 4
-    },
-    {
-      "home": "En Avant Guingamp",
-      "away": "Dijon FCO",
-      "league": "FR2",
-      "at": "10.12.2026 09:11",
-      "count": 8
-    },
-    {
-      "home": "AS Nancy",
-      "away": "Clermont Foot",
-      "league": "FR2",
-      "at": "10.12.2026 09:10",
+      "home": "Ararat-Armenia",
+      "away": "NEC Nijmegen",
+      "league": "AVL",
+      "at": "10.12.2026 11:59",
       "count": 7
     },
     {
-      "home": "Stade Lavalois",
-      "away": "USL Dunkerque",
-      "league": "FR2",
-      "at": "10.12.2026 09:08",
-      "count": 3
+      "home": "Omonia",
+      "away": "Celtic",
+      "league": "AVL",
+      "at": "10.12.2026 11:58",
+      "count": 4
+    },
+    {
+      "home": "NK Celje",
+      "away": "Olympiakos",
+      "league": "AVL",
+      "at": "10.12.2026 11:58",
+      "count": 6
+    },
+    {
+      "home": "Kuopion",
+      "away": "CSKA Sofia",
+      "league": "AVKL",
+      "at": "10.12.2026 11:58",
+      "count": 10
+    },
+    {
+      "home": "SK Brann",
+      "away": "SC Braga",
+      "league": "AVKL",
+      "at": "10.12.2026 11:57",
+      "count": 8
+    },
+    {
+      "home": "Fc Iberia",
+      "away": "FK Crvena zvezda",
+      "league": "AVKL",
+      "at": "10.12.2026 11:57",
+      "count": 15
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "Panathinaikos",
+      "league": "AVKL",
+      "at": "10.12.2026 11:56",
+      "count": 5
+    },
+    {
+      "home": "Riga Fc",
+      "away": "Atalanta",
+      "league": "AVKL",
+      "at": "10.12.2026 11:56",
+      "count": 1
     }
   ],
   "paywall": {
