@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 09:07",
+  "updatedAt": "10.12.2026 09:21",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 312,
       "rate": 61.5
     },
-    "totalAnalyses": 1264552,
+    "totalAnalyses": 1265352,
     "leagues": 278,
     "pro": {
       "won": 1523,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 552,
-    "analyses30d": 16684
+    "analyses24h": 667,
+    "analyses30d": 16799
   },
   "recentWins": [
     {
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "10.12.2026 08:56",
+      "home": "El Harby",
+      "away": "Team"
+    },
+    {
+      "type": "updated",
       "at": "10.12.2026 08:25",
       "home": "Abha",
       "away": "Al Riyadh"
@@ -314,12 +320,6 @@
       "at": "10.12.2026 08:17",
       "home": "Al Akhaa Al Ah",
       "away": "Reyady Abaseya"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 08:55",
-      "home": "Cand",
-      "away": "Pkr Svay Rieng"
     }
   ],
   "today": {
@@ -348,6 +348,18 @@
       "picks": 1
     },
     {
+      "home": "Cand",
+      "away": "Pkr Svay Rieng",
+      "league": "AFCAKŞ",
+      "date": "10.12.2026 12:30",
+      "matchCode": "4478184",
+      "odds": 1.36,
+      "patternScore": 67.69,
+      "patternText": "194.585/287.455",
+      "aiScore": 52,
+      "picks": 1
+    },
+    {
       "home": "Al Sharq",
       "away": "Jubbah",
       "league": "SUUD2",
@@ -372,18 +384,6 @@
       "picks": 3
     },
     {
-      "home": "Al Golan",
-      "away": "Karbala",
-      "league": "IRAK",
-      "date": "10.12.2026 14:30",
-      "matchCode": "4540966",
-      "odds": 1.29,
-      "patternScore": 68.83,
-      "patternText": "134.204/194.983",
-      "aiScore": 59,
-      "picks": 1
-    },
-    {
       "home": "Al Akhaa Al Ah",
       "away": "Reyady Abaseya",
       "league": "LUBN",
@@ -392,11 +392,67 @@
       "odds": 1.21,
       "patternScore": 68.68,
       "patternText": "218.910/318.752",
-      "aiScore": 63,
+      "aiScore": 62,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "KRC Genk",
+      "away": "OH Leuven",
+      "league": "BEL",
+      "at": "10.12.2026 09:20",
+      "count": 9
+    },
+    {
+      "home": "AJ Auxerre",
+      "away": "Toulouse FC",
+      "league": "FR1",
+      "at": "10.12.2026 09:20",
+      "count": 9
+    },
+    {
+      "home": "UD Almeria",
+      "away": "Albacete Balompie",
+      "league": "İS2",
+      "at": "10.12.2026 09:18",
+      "count": 5
+    },
+    {
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "league": "AL1",
+      "at": "10.12.2026 09:17",
+      "count": 4
+    },
+    {
+      "home": "Boulogne",
+      "away": "Rodez AF",
+      "league": "FR2",
+      "at": "10.12.2026 09:15",
+      "count": 4
+    },
+    {
+      "home": "En Avant Guingamp",
+      "away": "Dijon FCO",
+      "league": "FR2",
+      "at": "10.12.2026 09:11",
+      "count": 8
+    },
+    {
+      "home": "AS Nancy",
+      "away": "Clermont Foot",
+      "league": "FR2",
+      "at": "10.12.2026 09:10",
+      "count": 7
+    },
+    {
+      "home": "Stade Lavalois",
+      "away": "USL Dunkerque",
+      "league": "FR2",
+      "at": "10.12.2026 09:08",
+      "count": 3
+    },
     {
       "home": "FC Magdeburg",
       "away": "Nuremberg",
@@ -410,62 +466,6 @@
       "league": "AL2",
       "at": "10.12.2026 08:37",
       "count": 7
-    },
-    {
-      "home": "Antalyaspor",
-      "away": "Manisa FK",
-      "league": "T1L",
-      "at": "10.12.2026 08:37",
-      "count": 4
-    },
-    {
-      "home": "Corum FK",
-      "away": "Amed SK",
-      "league": "TSL",
-      "at": "10.12.2026 08:36",
-      "count": 6
-    },
-    {
-      "home": "FC Sudtirol",
-      "away": "Verona",
-      "league": "İTB",
-      "at": "10.12.2026 08:01",
-      "count": 6
-    },
-    {
-      "home": "SS Lazio",
-      "away": "AS Roma",
-      "league": "İTA",
-      "at": "10.12.2026 08:00",
-      "count": 7
-    },
-    {
-      "home": "Bodrum FK",
-      "away": "Igdir FK",
-      "league": "T1L",
-      "at": "10.12.2026 08:00",
-      "count": 3
-    },
-    {
-      "home": "Eintracht Braunschweig",
-      "away": "Karlsruher SC",
-      "league": "AL2",
-      "at": "10.12.2026 07:57",
-      "count": 7
-    },
-    {
-      "home": "Udinese",
-      "away": "Frosinone Calcio",
-      "league": "İTA",
-      "at": "10.12.2026 07:56",
-      "count": 6
-    },
-    {
-      "home": "FC Sochaux",
-      "away": "Montpellier HSC",
-      "league": "FR2",
-      "at": "10.12.2026 07:30",
-      "count": 6
     }
   ],
   "paywall": {
