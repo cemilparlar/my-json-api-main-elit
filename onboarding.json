@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 16:09",
+  "updatedAt": "10.12.2026 16:22",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 134,
+      "won": 135,
       "lost": 88,
-      "total": 222,
-      "rate": 60.4
+      "total": 223,
+      "rate": 60.5
     },
-    "totalAnalyses": 1269865,
+    "totalAnalyses": 1270098,
     "leagues": 277,
     "pro": {
       "won": 1492,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1121,
-    "analyses30d": 17392
+    "analyses24h": 1111,
+    "analyses30d": 17382
   },
   "recentWins": [
     {
@@ -299,6 +299,12 @@
     },
     {
       "type": "updated",
+      "at": "10.12.2026 16:15",
+      "home": "Zawisza Bydgoszcz",
+      "away": "Gks Tychy"
+    },
+    {
+      "type": "updated",
       "at": "10.12.2026 14:49",
       "home": "Marseille",
       "away": "Celta de Vigo"
@@ -314,12 +320,6 @@
       "at": "10.12.2026 15:33",
       "home": "Jagiellonia Bialystok",
       "away": "Crystal Palace"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 14:49",
-      "home": "Hapoel Beer Sh",
-      "away": "Juventus"
     }
   ],
   "today": {
@@ -398,6 +398,55 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Egnatia",
+      "away": "Kauno Zalgiris",
+      "league": "AVKL",
+      "at": "10.12.2026 16:21",
+      "count": 1
+    },
+    {
+      "home": "FC Thun",
+      "away": "KAA Gent",
+      "league": "AVKL",
+      "at": "10.12.2026 16:20",
+      "count": 10
+    },
+    {
+      "home": "Sint-Truidense VV",
+      "away": "Ajax",
+      "league": "AVKL",
+      "at": "10.12.2026 16:18",
+      "count": 5
+    },
+    {
+      "home": "Ararat-Armenia",
+      "away": "NEC Nijmegen",
+      "league": "AVL",
+      "at": "10.12.2026 16:17",
+      "count": 6
+    },
+    {
+      "home": "Fc Iberia",
+      "away": "FK Crvena zvezda",
+      "league": "AVKL",
+      "at": "10.12.2026 16:17",
+      "count": 7
+    },
+    {
+      "home": "AZ Alkmaar",
+      "away": "SK Sturm Graz",
+      "league": "AVL",
+      "at": "10.12.2026 16:16",
+      "count": 4
+    },
+    {
+      "home": "Riga Fc",
+      "away": "Atalanta",
+      "league": "AVKL",
+      "at": "10.12.2026 16:16",
+      "count": 7
+    },
+    {
       "home": "Cagliari Calcio",
       "away": "Unione V.",
       "league": "İTA",
@@ -417,55 +466,6 @@
       "league": "TSL",
       "at": "10.12.2026 15:44",
       "count": 6
-    },
-    {
-      "home": "Lech Poznan",
-      "away": "Ferencvaros",
-      "league": "AVL",
-      "at": "10.12.2026 15:35",
-      "count": 4
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "AS Monaco",
-      "league": "AVKL",
-      "at": "10.12.2026 15:35",
-      "count": 4
-    },
-    {
-      "home": "AC Milan",
-      "away": "Sunderland",
-      "league": "AVL",
-      "at": "10.12.2026 15:35",
-      "count": 3
-    },
-    {
-      "home": "Egnatia",
-      "away": "Kauno Zalgiris",
-      "league": "AVKL",
-      "at": "10.12.2026 15:35",
-      "count": 7
-    },
-    {
-      "home": "Jagiellonia Bialystok",
-      "away": "Crystal Palace",
-      "league": "AVL",
-      "at": "10.12.2026 15:33",
-      "count": 6
-    },
-    {
-      "home": "Riga Fc",
-      "away": "Atalanta",
-      "league": "AVKL",
-      "at": "10.12.2026 15:32",
-      "count": 6
-    },
-    {
-      "home": "CD Leganes",
-      "away": "AD Ceuta",
-      "league": "İS2",
-      "at": "10.12.2026 15:18",
-      "count": 8
     }
   ],
   "paywall": {
