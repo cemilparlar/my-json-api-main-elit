@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 08:17",
+  "updatedAt": "10.12.2026 08:30",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 318,
       "rate": 62.3
     },
-    "totalAnalyses": 1263763,
+    "totalAnalyses": 1263956,
     "leagues": 278,
     "pro": {
       "won": 1523,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 454,
-    "analyses30d": 16574
+    "analyses24h": 495,
+    "analyses30d": 16619
   },
   "recentWins": [
     {
@@ -275,9 +275,15 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 06:55",
+      "at": "10.12.2026 08:25",
       "home": "Abha",
       "away": "Al Riyadh"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 08:25",
+      "home": "Marsa",
+      "away": "CS Sfaxien"
     },
     {
       "type": "updated",
@@ -298,8 +304,22 @@
       "away": "UPDF FC"
     },
     {
-      "type": "analysis",
-      "count": 454
+      "type": "updated",
+      "at": "10.12.2026 08:17",
+      "home": "Al Akhaa Al Ah",
+      "away": "Reyady Abaseya"
+    },
+    {
+      "type": "kickoff",
+      "home": "Lion City Sailors",
+      "away": "Persib Bandung",
+      "at": "10.12.2026 11:30"
+    },
+    {
+      "type": "kickoff",
+      "home": "Al Akhaa Al Ah",
+      "away": "Reyady Abaseya",
+      "at": "10.12.2026 11:30"
     }
   ],
   "today": {
@@ -352,6 +372,18 @@
       "picks": 3
     },
     {
+      "home": "Al Akhaa Al Ah",
+      "away": "Reyady Abaseya",
+      "league": "LUBN",
+      "date": "10.12.2026 11:30",
+      "matchCode": "4571256",
+      "odds": 1.21,
+      "patternScore": 68.68,
+      "patternText": "218.910/318.752",
+      "aiScore": 63,
+      "picks": 1
+    },
+    {
       "home": "Lugazi Municipal FC",
       "away": "UPDF FC",
       "league": "UGA",
@@ -360,20 +392,8 @@
       "odds": 1.19,
       "patternScore": 67.76,
       "patternText": "225.826/333.280",
-      "aiScore": 61,
+      "aiScore": 62,
       "picks": 2
-    },
-    {
-      "home": "Jezero Plav",
-      "away": "Mornar Bar",
-      "league": "KARA",
-      "date": "10.12.2026 13:00",
-      "matchCode": "4485013",
-      "odds": 1.13,
-      "patternScore": 71.36,
-      "patternText": "193.676/271.405",
-      "aiScore": 84,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
