@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "10.12.2026 17:46",
+  "updatedAt": "10.12.2026 18:00",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 213,
       "rate": 62.9
     },
-    "totalAnalyses": 1270807,
+    "totalAnalyses": 1270947,
     "leagues": 277,
     "pro": {
       "won": 1484,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1165,
-    "analyses30d": 17457
+    "analyses24h": 1230,
+    "analyses30d": 17529
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 11:50",
-      "home": "Petrojet",
-      "away": "Pyramids FC"
-    },
-    {
-      "type": "updated",
       "at": "10.12.2026 14:48",
       "home": "FC Kairat Almaty",
       "away": "Universitatea Craiova"
@@ -320,21 +314,39 @@
       "at": "10.12.2026 17:04",
       "home": "FC Copenhagen",
       "away": "FC Lugano"
+    },
+    {
+      "type": "updated",
+      "at": "10.12.2026 16:17",
+      "home": "Ararat-Armenia",
+      "away": "NEC Nijmegen"
     }
   ],
   "today": {
-    "home": "Sint-Truidense VV",
-    "away": "Ajax",
+    "home": "Heart of Midlothian",
+    "away": "FK Borac Banja Luka",
     "league": "AVKL",
     "date": "10.12.2026 20:00",
-    "matchCode": "4549768",
-    "odds": 1.3,
-    "patternScore": 67.0,
-    "patternText": "122.297/182.539",
-    "aiScore": 60,
-    "picks": 5
+    "matchCode": "4549766",
+    "odds": 1.31,
+    "patternScore": 67.41,
+    "patternText": "199.871/296.487",
+    "aiScore": 61,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Heart of Midlothian",
+      "away": "FK Borac Banja Luka",
+      "league": "AVKL",
+      "date": "10.12.2026 20:00",
+      "matchCode": "4549766",
+      "odds": 1.31,
+      "patternScore": 67.41,
+      "patternText": "199.871/296.487",
+      "aiScore": 61,
+      "picks": 4
+    },
     {
       "home": "Sint-Truidense VV",
       "away": "Ajax",
@@ -382,21 +394,16 @@
       "patternText": "127.549/185.564",
       "aiScore": 71,
       "picks": 2
-    },
-    {
-      "home": "PFC Levski Sofia",
-      "away": "Lillestrom SK",
-      "league": "AVL",
-      "date": "10.12.2026 20:00",
-      "matchCode": "4549685",
-      "odds": 1.22,
-      "patternScore": 68.51,
-      "patternText": "208.539/304.392",
-      "aiScore": 73,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "league": "İNP",
+      "at": "10.12.2026 17:58",
+      "count": 6
+    },
     {
       "home": "Heart of Midlothian",
       "away": "FK Borac Banja Luka",
@@ -459,13 +466,6 @@
       "league": "AVKL",
       "at": "10.12.2026 17:04",
       "count": 3
-    },
-    {
-      "home": "RSC Anderlecht",
-      "away": "TSG Hoffenheim",
-      "league": "AVL",
-      "at": "10.12.2026 17:03",
-      "count": 4
     }
   ],
   "paywall": {
