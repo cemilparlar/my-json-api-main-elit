@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 01:29",
+  "updatedAt": "11.12.2026 01:43",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 208,
-      "lost": 117,
-      "total": 325,
-      "rate": 64.0
+      "lost": 113,
+      "total": 321,
+      "rate": 64.8
     },
-    "totalAnalyses": 1273540,
+    "totalAnalyses": 1273607,
     "leagues": 278,
     "pro": {
       "won": 1534,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1830,
-    "analyses30d": 18110
+    "analyses24h": 1883,
+    "analyses30d": 18167
   },
   "recentWins": [
     {
@@ -305,12 +305,6 @@
     },
     {
       "type": "kickoff",
-      "home": "Club Deportivo Motagua",
-      "away": "Club Deportivo Maraton",
-      "at": "11.12.2026 01:30"
-    },
-    {
-      "type": "kickoff",
       "home": "Cruz Azul",
       "away": "Club Deportivo Guadalajara",
       "at": "11.12.2026 02:00"
@@ -320,45 +314,25 @@
       "home": "Sporting San J",
       "away": "CS Cartaginés",
       "at": "11.12.2026 02:00"
+    },
+    {
+      "type": "analysis",
+      "count": 1883
     }
   ],
   "today": {
-    "home": "Sporting San J",
-    "away": "CS Cartaginés",
-    "league": "KOSTA",
-    "date": "11.12.2026 02:00",
-    "matchCode": "4584547",
-    "odds": 1.22,
-    "patternScore": 68.35,
-    "patternText": "215.912/315.904",
-    "aiScore": 63,
-    "picks": 3
+    "home": "Adelaide United",
+    "away": "Sydney FC Women",
+    "league": "AVUSTW",
+    "date": "11.12.2026 05:50",
+    "matchCode": "4551583",
+    "odds": 1.08,
+    "patternScore": 70.2,
+    "patternText": "419.657/597.803",
+    "aiScore": 85,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Sporting San J",
-      "away": "CS Cartaginés",
-      "league": "KOSTA",
-      "date": "11.12.2026 02:00",
-      "matchCode": "4584547",
-      "odds": 1.22,
-      "patternScore": 68.35,
-      "patternText": "215.912/315.904",
-      "aiScore": 63,
-      "picks": 3
-    },
-    {
-      "home": "Cruz Azul",
-      "away": "Club Deportivo Guadalajara",
-      "league": "MEK",
-      "date": "11.12.2026 02:00",
-      "matchCode": "4584551",
-      "odds": 1.18,
-      "patternScore": 70.21,
-      "patternText": "287.493/409.475",
-      "aiScore": 73,
-      "picks": 3
-    },
     {
       "home": "Adelaide United",
       "away": "Sydney FC Women",
@@ -394,6 +368,30 @@
       "patternText": "262.593/386.224",
       "aiScore": 53,
       "picks": 1
+    },
+    {
+      "home": "Saham Club",
+      "away": "Al Nasr Dubai",
+      "league": "UMM",
+      "date": "11.12.2026 12:45",
+      "matchCode": "4585536",
+      "odds": 1.37,
+      "patternScore": 67.54,
+      "patternText": "259.733/384.570",
+      "aiScore": 55,
+      "picks": 3
+    },
+    {
+      "home": "Western Sydney Wanderers",
+      "away": "Newcastle Jets",
+      "league": "AVUSTW",
+      "date": "11.12.2026 08:00",
+      "matchCode": "4551584",
+      "odds": 1.31,
+      "patternScore": 68.35,
+      "patternText": "221.463/324.036",
+      "aiScore": 57,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
