@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 16:23",
+  "updatedAt": "11.12.2026 16:37",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 216,
-      "lost": 134,
-      "total": 350,
-      "rate": 61.7
+      "won": 218,
+      "lost": 135,
+      "total": 353,
+      "rate": 61.8
     },
-    "totalAnalyses": 1276835,
+    "totalAnalyses": 1276946,
     "leagues": 277,
     "pro": {
-      "won": 1514,
+      "won": 1510,
       "lost": 641,
-      "total": 2155,
-      "rate": 70.3
+      "total": 2151,
+      "rate": 70.2
     },
     "insights": {
-      "won": 2416,
+      "won": 2411,
       "lost": 1073,
-      "total": 3489,
+      "total": 3484,
       "rate": 69.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 26.7
     },
-    "analyses24h": 2599,
-    "analyses30d": 18940
+    "analyses24h": 2612,
+    "analyses30d": 18953
   },
   "recentWins": [
     {
@@ -372,31 +372,52 @@
       "picks": 2
     },
     {
-      "home": "P. Bielsko",
-      "away": "Miedz Legnica",
-      "league": "POL1",
-      "date": "11.12.2026 17:00",
-      "matchCode": "4486279",
-      "odds": 1.35,
-      "patternScore": 67.78,
-      "patternText": "244.628/360.937",
-      "aiScore": 58,
+      "home": "Sportfreunde Siegen",
+      "away": "FC Schalke 04 Amat.",
+      "league": "ALMBÖL",
+      "date": "11.12.2026 18:00",
+      "matchCode": "4507366",
+      "odds": 1.34,
+      "patternScore": 67.95,
+      "patternText": "258.879/380.996",
+      "aiScore": 57,
       "picks": 1
     },
     {
-      "home": "BFC Dynamo",
-      "away": "Aue",
-      "league": "ALMBÖL",
-      "date": "11.12.2026 17:00",
-      "matchCode": "4507065",
-      "odds": 1.34,
-      "patternScore": 67.65,
-      "patternText": "254.395/376.027",
-      "aiScore": 57,
-      "picks": 2
+      "home": "FC Nantes",
+      "away": "Annecy",
+      "league": "FR2",
+      "date": "11.12.2026 19:00",
+      "matchCode": "4476941",
+      "odds": 1.3,
+      "patternScore": 67.62,
+      "patternText": "289.683/428.396",
+      "aiScore": 62,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "UD Almeria",
+      "away": "Albacete Balompie",
+      "league": "İS2",
+      "at": "11.12.2026 16:34",
+      "count": 5
+    },
+    {
+      "home": "AS Nancy",
+      "away": "Clermont Foot",
+      "league": "FR2",
+      "at": "11.12.2026 16:33",
+      "count": 7
+    },
+    {
+      "home": "Stade Lavalois",
+      "away": "USL Dunkerque",
+      "league": "FR2",
+      "at": "11.12.2026 16:32",
+      "count": 8
+    },
     {
       "home": "Elche CF",
       "away": "Sevilla FC",
@@ -426,13 +447,6 @@
       "count": 5
     },
     {
-      "home": "Stade Lavalois",
-      "away": "USL Dunkerque",
-      "league": "FR2",
-      "at": "11.12.2026 15:54",
-      "count": 4
-    },
-    {
       "home": "Academico FC Viseu",
       "away": "FC Arouca",
       "league": "POR",
@@ -452,20 +466,6 @@
       "league": "FR2",
       "at": "11.12.2026 14:57",
       "count": 7
-    },
-    {
-      "home": "Boulogne",
-      "away": "Rodez AF",
-      "league": "FR2",
-      "at": "11.12.2026 14:56",
-      "count": 5
-    },
-    {
-      "home": "FC Magdeburg",
-      "away": "Nuremberg",
-      "league": "AL2",
-      "at": "11.12.2026 14:55",
-      "count": 11
     }
   ],
   "paywall": {
