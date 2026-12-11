@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 00:49",
+  "updatedAt": "11.12.2026 01:06",
   "config": {
     "pages": [
       "engine",
@@ -22,17 +22,17 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 206,
-      "lost": 116,
-      "total": 322,
+      "won": 208,
+      "lost": 117,
+      "total": 325,
       "rate": 64.0
     },
-    "totalAnalyses": 1273401,
+    "totalAnalyses": 1273466,
     "leagues": 278,
     "pro": {
-      "won": 1535,
+      "won": 1534,
       "lost": 647,
-      "total": 2182,
+      "total": 2181,
       "rate": 70.3
     },
     "insights": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1784,
-    "analyses30d": 18066
+    "analyses24h": 1811,
+    "analyses30d": 18091
   },
   "recentWins": [
     {
@@ -287,7 +287,7 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 22:53",
+      "at": "11.12.2026 00:51",
       "home": "Club Deportivo Motagua",
       "away": "Club Deportivo Maraton"
     },
@@ -317,34 +317,22 @@
     },
     {
       "type": "analysis",
-      "count": 1784
+      "count": 1811
     }
   ],
   "today": {
-    "home": "Club Deportivo Motagua",
-    "away": "Club Deportivo Maraton",
-    "league": "HON",
-    "date": "11.12.2026 01:30",
-    "matchCode": "4584589",
+    "home": "Sporting San J",
+    "away": "CS Cartaginés",
+    "league": "KOSTA",
+    "date": "11.12.2026 02:00",
+    "matchCode": "4584547",
     "odds": 1.22,
-    "patternScore": 68.97,
-    "patternText": "131.426/190.564",
-    "aiScore": 64,
+    "patternScore": 68.35,
+    "patternText": "215.908/315.898",
+    "aiScore": 63,
     "picks": 3
   },
   "todayList": [
-    {
-      "home": "Club Deportivo Motagua",
-      "away": "Club Deportivo Maraton",
-      "league": "HON",
-      "date": "11.12.2026 01:30",
-      "matchCode": "4584589",
-      "odds": 1.22,
-      "patternScore": 68.97,
-      "patternText": "131.426/190.564",
-      "aiScore": 64,
-      "picks": 3
-    },
     {
       "home": "Sporting San J",
       "away": "CS Cartaginés",
@@ -392,6 +380,18 @@
       "patternText": "243.599/361.634",
       "aiScore": 50,
       "picks": 5
+    },
+    {
+      "home": "Nam Dinh FC",
+      "away": "FK SLNA Nitra",
+      "league": "VİET",
+      "date": "11.12.2026 11:00",
+      "matchCode": "4551376",
+      "odds": 1.49,
+      "patternScore": 67.99,
+      "patternText": "262.589/386.218",
+      "aiScore": 53,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
