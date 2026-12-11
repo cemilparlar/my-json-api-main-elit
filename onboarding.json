@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 13:45",
+  "updatedAt": "11.12.2026 13:54",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 196,
-      "lost": 105,
-      "total": 301,
-      "rate": 65.1
+      "won": 199,
+      "lost": 106,
+      "total": 305,
+      "rate": 65.2
     },
-    "totalAnalyses": 1275836,
+    "totalAnalyses": 1275886,
     "leagues": 277,
     "pro": {
-      "won": 1513,
+      "won": 1514,
       "lost": 643,
-      "total": 2156,
+      "total": 2157,
       "rate": 70.2
     },
     "insights": {
-      "won": 2425,
+      "won": 2428,
       "lost": 1072,
-      "total": 3497,
-      "rate": 69.3
+      "total": 3500,
+      "rate": 69.4
     },
     "coupons": {
       "won": 4,
@@ -348,6 +348,18 @@
       "picks": 5
     },
     {
+      "home": "Bangor Fc",
+      "away": "Linfield",
+      "league": "KİRL",
+      "date": "11.12.2026 19:45",
+      "matchCode": "4486951",
+      "odds": 1.72,
+      "patternScore": 67.06,
+      "patternText": "177.359/264.495",
+      "aiScore": 51,
+      "picks": 4
+    },
+    {
       "home": "BFC Dynamo",
       "away": "Aue",
       "league": "ALMBÖL",
@@ -381,18 +393,6 @@
       "patternScore": 68.02,
       "patternText": "266.502/391.781",
       "aiScore": 58,
-      "picks": 1
-    },
-    {
-      "home": "USM Alger",
-      "away": "MC Oran",
-      "league": "CZYR",
-      "date": "11.12.2026 17:00",
-      "matchCode": "4546160",
-      "odds": 1.29,
-      "patternScore": 66.25,
-      "patternText": "103.040/155.522",
-      "aiScore": 64,
       "picks": 1
     }
   ],
