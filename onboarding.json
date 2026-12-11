@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 20:54",
+  "updatedAt": "11.12.2026 21:04",
   "config": {
     "pages": [
       "engine",
@@ -22,32 +22,32 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 141,
-      "lost": 81,
-      "total": 222,
-      "rate": 63.5
+      "won": 185,
+      "lost": 113,
+      "total": 298,
+      "rate": 62.1
     },
-    "totalAnalyses": 1277989,
+    "totalAnalyses": 1278024,
     "leagues": 278,
     "pro": {
-      "won": 1435,
-      "lost": 611,
-      "total": 2046,
+      "won": 1461,
+      "lost": 624,
+      "total": 2085,
       "rate": 70.1
     },
     "insights": {
-      "won": 2297,
-      "lost": 1014,
-      "total": 3311,
-      "rate": 69.4
+      "won": 2338,
+      "lost": 1037,
+      "total": 3375,
+      "rate": 69.3
     },
     "coupons": {
       "won": 4,
-      "lost": 10,
-      "total": 14,
-      "rate": 28.6
+      "lost": 9,
+      "total": 13,
+      "rate": 30.8
     },
-    "analyses24h": 2445,
+    "analyses24h": 2439,
     "analyses30d": 18994
   },
   "recentWins": [
@@ -299,18 +299,6 @@
     },
     {
       "type": "updated",
-      "at": "11.12.2026 14:55",
-      "home": "Mesaimeer",
-      "away": "Al Khor"
-    },
-    {
-      "type": "updated",
-      "at": "11.12.2026 14:55",
-      "home": "FC Magdeburg",
-      "away": "Nuremberg"
-    },
-    {
-      "type": "updated",
       "at": "11.12.2026 17:25",
       "home": "Rayo Majadahon",
       "away": "SD Huesca"
@@ -320,6 +308,18 @@
       "at": "11.12.2026 17:44",
       "home": "Austria Lust",
       "away": "TSV Hartberg"
+    },
+    {
+      "type": "updated",
+      "at": "11.12.2026 17:27",
+      "home": "Stade Lavalois",
+      "away": "USL Dunkerque"
+    },
+    {
+      "type": "updated",
+      "at": "11.12.2026 18:03",
+      "home": "Roda JC Kerkrade",
+      "away": "FC Den Bosch"
     }
   ],
   "today": {
@@ -348,6 +348,18 @@
       "picks": 3
     },
     {
+      "home": "Viitorul Selim",
+      "away": "Fc Bacau",
+      "league": "ROM2",
+      "date": "12.12.2026 09:00",
+      "matchCode": "4513379",
+      "odds": 1.39,
+      "patternScore": 69.03,
+      "patternText": "322.204/466.772",
+      "aiScore": 58,
+      "picks": 2
+    },
+    {
       "home": "Giravanz Kitakyushu",
       "away": "Fukushima United FC",
       "league": "JAP3",
@@ -356,7 +368,7 @@
       "odds": 1.37,
       "patternScore": 68.35,
       "patternText": "308.156/450.873",
-      "aiScore": 57,
+      "aiScore": 56,
       "picks": 2
     },
     {
@@ -372,28 +384,16 @@
       "picks": 2
     },
     {
-      "home": "Cerezo Osaka",
-      "away": "FC Machida Zelvia",
-      "league": "JAP",
-      "date": "12.12.2026 05:00",
-      "matchCode": "4487310",
-      "odds": 1.21,
-      "patternScore": 69.2,
-      "patternText": "208.702/301.590",
-      "aiScore": 71,
-      "picks": 6
-    },
-    {
-      "home": "Sagan Tosu",
-      "away": "Yokohama FC",
-      "league": "JAP2",
-      "date": "12.12.2026 05:00",
-      "matchCode": "4487725",
-      "odds": 1.2,
-      "patternScore": 68.86,
-      "patternText": "317.773/461.481",
-      "aiScore": 70,
-      "picks": 2
+      "home": "Metaloglobus Bucharest",
+      "away": "Acs Gloria Bist",
+      "league": "ROM2",
+      "date": "12.12.2026 09:00",
+      "matchCode": "4513371",
+      "odds": 1.22,
+      "patternScore": 65.91,
+      "patternText": "358.525/543.973",
+      "aiScore": 61,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
