@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 21:04",
+  "updatedAt": "11.12.2026 21:13",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 185,
-      "lost": 113,
-      "total": 298,
-      "rate": 62.1
+      "won": 199,
+      "lost": 116,
+      "total": 315,
+      "rate": 63.2
     },
-    "totalAnalyses": 1278024,
+    "totalAnalyses": 1278063,
     "leagues": 278,
     "pro": {
-      "won": 1461,
-      "lost": 624,
-      "total": 2085,
+      "won": 1467,
+      "lost": 627,
+      "total": 2094,
       "rate": 70.1
     },
     "insights": {
-      "won": 2338,
-      "lost": 1037,
-      "total": 3375,
+      "won": 2348,
+      "lost": 1040,
+      "total": 3388,
       "rate": 69.3
     },
     "coupons": {
@@ -94,6 +94,20 @@
       "pro": false
     },
     {
+      "home": "Jong AZ",
+      "away": "NAC Breda",
+      "league": "HOL2",
+      "date": "11.12.2026 19:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 2.1,
+      "probability": 75.0,
+      "patternScore": 67.15,
+      "aiScore": 51,
+      "firstHalf": "0 - 1",
+      "finalScore": "1 - 2",
+      "pro": false
+    },
+    {
       "home": "Blida",
       "away": "RC Kouba",
       "league": "CZYR2",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
-      "pro": false
-    },
-    {
-      "home": "FC Thun",
-      "away": "KAA Gent",
-      "league": "AVKL",
-      "date": "10.12.2026 20:00",
-      "prediction": "Match Result 2",
-      "odds": 1.87,
-      "probability": 83.33,
-      "patternScore": 67.38,
-      "aiScore": 52,
-      "firstHalf": "2 - 2",
-      "finalScore": "2 - 3",
       "pro": false
     }
   ],
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Blida",
-      "away": "RC Kouba",
-      "prediction": "Under 1.5 Goals",
-      "odds": 1.91,
-      "at": "11.12.2026 14:00"
+      "home": "Jong AZ",
+      "away": "NAC Breda",
+      "prediction": "Total Goals 2-3",
+      "odds": 2.1,
+      "at": "11.12.2026 19:00"
     },
     {
       "type": "coupon",
@@ -329,8 +329,8 @@
     "date": "11.12.2026 22:00",
     "matchCode": "4581973",
     "odds": 1.53,
-    "patternScore": 67.98,
-    "patternText": "267.902/394.100",
+    "patternScore": 67.97,
+    "patternText": "267.962/394.216",
     "aiScore": 52,
     "picks": 3
   },
@@ -342,8 +342,8 @@
       "date": "11.12.2026 22:00",
       "matchCode": "4581973",
       "odds": 1.53,
-      "patternScore": 67.98,
-      "patternText": "267.902/394.100",
+      "patternScore": 67.97,
+      "patternText": "267.962/394.216",
       "aiScore": 52,
       "picks": 3
     },
@@ -354,9 +354,9 @@
       "date": "12.12.2026 09:00",
       "matchCode": "4513379",
       "odds": 1.39,
-      "patternScore": 69.03,
-      "patternText": "322.204/466.772",
-      "aiScore": 58,
+      "patternScore": 69.02,
+      "patternText": "322.290/466.956",
+      "aiScore": 57,
       "picks": 2
     },
     {
@@ -366,8 +366,8 @@
       "date": "12.12.2026 05:00",
       "matchCode": "4488103",
       "odds": 1.37,
-      "patternScore": 68.35,
-      "patternText": "308.156/450.873",
+      "patternScore": 68.34,
+      "patternText": "308.236/451.019",
       "aiScore": 56,
       "picks": 2
     },
@@ -378,8 +378,8 @@
       "date": "12.12.2026 05:00",
       "matchCode": "4487724",
       "odds": 1.22,
-      "patternScore": 69.18,
-      "patternText": "322.935/466.837",
+      "patternScore": 69.17,
+      "patternText": "322.989/466.933",
       "aiScore": 72,
       "picks": 2
     },
@@ -391,7 +391,7 @@
       "matchCode": "4513371",
       "odds": 1.22,
       "patternScore": 65.91,
-      "patternText": "358.525/543.973",
+      "patternText": "358.603/544.107",
       "aiScore": 61,
       "picks": 3
     }
