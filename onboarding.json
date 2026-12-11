@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 04:31",
+  "updatedAt": "11.12.2026 04:45",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 324,
       "rate": 65.1
     },
-    "totalAnalyses": 1274054,
+    "totalAnalyses": 1274124,
     "leagues": 278,
     "pro": {
       "won": 1540,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2134,
-    "analyses30d": 18424
+    "analyses24h": 2205,
+    "analyses30d": 18495
   },
   "recentWins": [
     {
@@ -294,12 +294,6 @@
     {
       "type": "updated",
       "at": "11.12.2026 04:24",
-      "home": "Adelaide United",
-      "away": "Macarthur FC"
-    },
-    {
-      "type": "updated",
-      "at": "11.12.2026 04:24",
       "home": "FK Keshla",
       "away": "FK Sumgayit"
     },
@@ -317,7 +311,7 @@
     },
     {
       "type": "analysis",
-      "count": 2134
+      "count": 2205
     }
   ],
   "today": {
@@ -328,8 +322,8 @@
     "matchCode": "4551584",
     "odds": 1.31,
     "patternScore": 68.35,
-    "patternText": "221.497/324.076",
-    "aiScore": 57,
+    "patternText": "221.509/324.094",
+    "aiScore": 58,
     "picks": 3
   },
   "todayList": [
@@ -341,33 +335,9 @@
       "matchCode": "4551584",
       "odds": 1.31,
       "patternScore": 68.35,
-      "patternText": "221.497/324.076",
-      "aiScore": 57,
+      "patternText": "221.509/324.094",
+      "aiScore": 58,
       "picks": 3
-    },
-    {
-      "home": "FK Keshla",
-      "away": "FK Sumgayit",
-      "league": "AZERPL",
-      "date": "11.12.2026 10:00",
-      "matchCode": "4523936",
-      "odds": 1.23,
-      "patternScore": 68.53,
-      "patternText": "390.966/570.486",
-      "aiScore": 60,
-      "picks": 3
-    },
-    {
-      "home": "Adelaide United",
-      "away": "Macarthur FC",
-      "league": "AVUS",
-      "date": "11.12.2026 08:40",
-      "matchCode": "4546768",
-      "odds": 1.18,
-      "patternScore": 65.43,
-      "patternText": "289.690/442.747",
-      "aiScore": 66,
-      "picks": 2
     },
     {
       "home": "Preston Lions",
@@ -377,7 +347,7 @@
       "matchCode": "4584570",
       "odds": 1.14,
       "patternScore": 69.12,
-      "patternText": "236.729/342.511",
+      "patternText": "236.749/342.537",
       "aiScore": 74,
       "picks": 2
     },
@@ -389,12 +359,50 @@
       "matchCode": "4551583",
       "odds": 1.08,
       "patternScore": 70.2,
-      "patternText": "419.727/597.883",
+      "patternText": "419.747/597.949",
       "aiScore": 85,
       "picks": 1
+    },
+    {
+      "home": "FK Keshla",
+      "away": "FK Sumgayit",
+      "league": "AZERPL",
+      "date": "11.12.2026 10:00",
+      "matchCode": "4523936",
+      "odds": 1.07,
+      "patternScore": 71.23,
+      "patternText": "167.584/235.286",
+      "aiScore": 99,
+      "picks": 1
+    },
+    {
+      "home": "La Viena Fc",
+      "away": "El Mansoura",
+      "league": "MSR2",
+      "date": "11.12.2026 12:30",
+      "matchCode": "4538154",
+      "odds": 2.4,
+      "patternScore": 67.36,
+      "patternText": "243.637/361.686",
+      "aiScore": 51,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Sariyer",
+      "away": "Bursaspor",
+      "league": "T1L",
+      "at": "11.12.2026 04:42",
+      "count": 3
+    },
+    {
+      "home": "Fenerbahce",
+      "away": "Trabzonspor",
+      "league": "TSL",
+      "at": "11.12.2026 04:31",
+      "count": 10
+    },
     {
       "home": "AZ Alkmaar",
       "away": "NEC Nijmegen",
@@ -450,20 +458,6 @@
       "league": "İNP",
       "at": "11.12.2026 03:50",
       "count": 8
-    },
-    {
-      "home": "Inter",
-      "away": "Torino FC",
-      "league": "İTA",
-      "at": "11.12.2026 03:50",
-      "count": 6
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Everton",
-      "league": "İNP",
-      "at": "11.12.2026 03:47",
-      "count": 4
     }
   ],
   "paywall": {
