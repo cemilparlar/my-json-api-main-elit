@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 15:45",
+  "updatedAt": "11.12.2026 16:00",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 206,
+      "won": 208,
       "lost": 126,
-      "total": 332,
-      "rate": 62.0
+      "total": 334,
+      "rate": 62.3
     },
-    "totalAnalyses": 1276768,
+    "totalAnalyses": 1276804,
     "leagues": 277,
     "pro": {
       "won": 1514,
@@ -36,9 +36,9 @@
       "rate": 70.2
     },
     "insights": {
-      "won": 2416,
+      "won": 2417,
       "lost": 1072,
-      "total": 3488,
+      "total": 3489,
       "rate": 69.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 26.7
     },
-    "analyses24h": 2593,
-    "analyses30d": 18934
+    "analyses24h": 2600,
+    "analyses30d": 18941
   },
   "recentWins": [
     {
@@ -275,7 +275,7 @@
     },
     {
       "type": "updated",
-      "at": "11.12.2026 14:10",
+      "at": "11.12.2026 15:53",
       "home": "Drochtersen As",
       "away": "Hamburger SV Amat."
     },
@@ -329,8 +329,8 @@
     "date": "11.12.2026 19:00",
     "matchCode": "4476940",
     "odds": 1.82,
-    "patternScore": 67.03,
-    "patternText": "272.449/406.429",
+    "patternScore": 67.04,
+    "patternText": "272.457/406.437",
     "aiScore": 52,
     "picks": 2
   },
@@ -342,8 +342,8 @@
       "date": "11.12.2026 19:00",
       "matchCode": "4476940",
       "odds": 1.82,
-      "patternScore": 67.03,
-      "patternText": "272.449/406.429",
+      "patternScore": 67.04,
+      "patternText": "272.457/406.437",
       "aiScore": 52,
       "picks": 2
     },
@@ -355,7 +355,7 @@
       "matchCode": "4476622",
       "odds": 1.64,
       "patternScore": 67.54,
-      "patternText": "259.714/384.556",
+      "patternText": "259.718/384.560",
       "aiScore": 52,
       "picks": 7
     },
@@ -367,7 +367,7 @@
       "matchCode": "4516924",
       "odds": 1.37,
       "patternScore": 68.27,
-      "patternText": "261.008/382.328",
+      "patternText": "261.012/382.332",
       "aiScore": 56,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4486279",
       "odds": 1.35,
       "patternScore": 67.78,
-      "patternText": "244.576/360.861",
+      "patternText": "244.580/360.865",
       "aiScore": 58,
       "picks": 1
     },
@@ -391,12 +391,33 @@
       "matchCode": "4507065",
       "odds": 1.34,
       "patternScore": 67.65,
-      "patternText": "254.343/375.951",
+      "patternText": "254.347/375.955",
       "aiScore": 57,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AJ Auxerre",
+      "away": "Toulouse FC",
+      "league": "FR1",
+      "at": "11.12.2026 15:58",
+      "count": 8
+    },
+    {
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "league": "AL1",
+      "at": "11.12.2026 15:56",
+      "count": 5
+    },
+    {
+      "home": "Stade Lavalois",
+      "away": "USL Dunkerque",
+      "league": "FR2",
+      "at": "11.12.2026 15:54",
+      "count": 4
+    },
     {
       "home": "Academico FC Viseu",
       "away": "FC Arouca",
@@ -419,24 +440,10 @@
       "count": 3
     },
     {
-      "home": "AJ Auxerre",
-      "away": "Toulouse FC",
-      "league": "FR1",
-      "at": "11.12.2026 15:03",
-      "count": 8
-    },
-    {
       "home": "KRC Genk",
       "away": "OH Leuven",
       "league": "BEL",
       "at": "11.12.2026 15:02",
-      "count": 3
-    },
-    {
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04",
-      "league": "AL1",
-      "at": "11.12.2026 14:59",
       "count": 3
     },
     {
@@ -459,13 +466,6 @@
       "league": "AL2",
       "at": "11.12.2026 14:55",
       "count": 11
-    },
-    {
-      "home": "Corum FK",
-      "away": "Amed SK",
-      "league": "TSL",
-      "at": "11.12.2026 14:40",
-      "count": 2
     }
   ],
   "paywall": {
