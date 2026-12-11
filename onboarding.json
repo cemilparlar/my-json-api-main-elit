@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 05:08",
+  "updatedAt": "11.12.2026 05:18",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 324,
       "rate": 65.1
     },
-    "totalAnalyses": 1274214,
+    "totalAnalyses": 1274217,
     "leagues": 278,
     "pro": {
       "won": 1540,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2248,
-    "analyses30d": 18538
+    "analyses24h": 2247,
+    "analyses30d": 18537
   },
   "recentWins": [
     {
@@ -316,10 +316,10 @@
       "away": "Sydney FC Women"
     },
     {
-      "type": "kickoff",
-      "home": "Adelaide United",
-      "away": "Sydney FC Women",
-      "at": "11.12.2026 05:50"
+      "type": "updated",
+      "at": "11.12.2026 05:11",
+      "home": "Cagliari U20",
+      "away": "Atalanta U20"
     }
   ],
   "today": {
@@ -353,10 +353,34 @@
       "league": "AVUSTW",
       "date": "11.12.2026 08:00",
       "matchCode": "4551584",
-      "odds": 1.31,
-      "patternScore": 68.35,
-      "patternText": "221.509/324.094",
-      "aiScore": 58,
+      "odds": 1.42,
+      "patternScore": 67.98,
+      "patternText": "214.054/314.880",
+      "aiScore": 53,
+      "picks": 3
+    },
+    {
+      "home": "Perth Glory",
+      "away": "Melbourne City FC",
+      "league": "AVUS",
+      "date": "11.12.2026 10:45",
+      "matchCode": "4546769",
+      "odds": 1.25,
+      "patternScore": 68.8,
+      "patternText": "249.396/362.511",
+      "aiScore": 61,
+      "picks": 5
+    },
+    {
+      "home": "Preston Lions",
+      "away": "South Melbourne",
+      "league": "AVC",
+      "date": "11.12.2026 08:30",
+      "matchCode": "4584570",
+      "odds": 1.22,
+      "patternScore": 68.68,
+      "patternText": "209.795/305.475",
+      "aiScore": 61,
       "picks": 3
     },
     {
@@ -370,30 +394,6 @@
       "patternText": "211.706/296.649",
       "aiScore": 90,
       "picks": 1
-    },
-    {
-      "home": "Preston Lions",
-      "away": "South Melbourne",
-      "league": "AVC",
-      "date": "11.12.2026 08:30",
-      "matchCode": "4584570",
-      "odds": 1.14,
-      "patternScore": 69.12,
-      "patternText": "236.749/342.537",
-      "aiScore": 74,
-      "picks": 2
-    },
-    {
-      "home": "Cagliari U20",
-      "away": "Atalanta U20",
-      "league": "İTAPŞ1",
-      "date": "11.12.2026 11:00",
-      "matchCode": "4544783",
-      "odds": 1.11,
-      "patternScore": 71.56,
-      "patternText": "209.238/292.388",
-      "aiScore": 96,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
