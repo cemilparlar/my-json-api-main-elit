@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 19:50",
+  "updatedAt": "11.12.2026 20:03",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 183,
-      "lost": 100,
-      "total": 283,
-      "rate": 64.7
+      "won": 132,
+      "lost": 77,
+      "total": 209,
+      "rate": 63.2
     },
-    "totalAnalyses": 1277739,
+    "totalAnalyses": 1277743,
     "leagues": 278,
     "pro": {
-      "won": 1435,
-      "lost": 612,
-      "total": 2047,
+      "won": 1430,
+      "lost": 609,
+      "total": 2039,
       "rate": 70.1
     },
     "insights": {
-      "won": 2292,
-      "lost": 1013,
-      "total": 3305,
-      "rate": 69.3
+      "won": 2288,
+      "lost": 1011,
+      "total": 3299,
+      "rate": 69.4
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2521,
-    "analyses30d": 18987
+    "analyses24h": 2442,
+    "analyses30d": 18993
   },
   "recentWins": [
     {
@@ -360,18 +360,6 @@
       "picks": 1
     },
     {
-      "home": "Mushuc Runa SC",
-      "away": "Deportivo Cuenca",
-      "league": "EKV1",
-      "date": "11.12.2026 20:30",
-      "matchCode": "4563376",
-      "odds": 1.07,
-      "patternScore": 70.51,
-      "patternText": "307.268/435.760",
-      "aiScore": 92,
-      "picks": 1
-    },
-    {
       "home": "Giravanz Kitakyushu",
       "away": "Fukushima United FC",
       "league": "JAP3",
@@ -394,6 +382,18 @@
       "patternText": "322.913/466.805",
       "aiScore": 72,
       "picks": 2
+    },
+    {
+      "home": "Cerezo Osaka",
+      "away": "FC Machida Zelvia",
+      "league": "JAP",
+      "date": "12.12.2026 05:00",
+      "matchCode": "4487310",
+      "odds": 1.21,
+      "patternScore": 69.2,
+      "patternText": "208.686/301.570",
+      "aiScore": 70,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
