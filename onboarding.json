@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 19:30",
+  "updatedAt": "11.12.2026 19:40",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 181,
-      "lost": 102,
-      "total": 283,
-      "rate": 64.0
+      "won": 187,
+      "lost": 103,
+      "total": 290,
+      "rate": 64.5
     },
-    "totalAnalyses": 1277675,
+    "totalAnalyses": 1277713,
     "leagues": 278,
     "pro": {
-      "won": 1469,
-      "lost": 622,
-      "total": 2091,
-      "rate": 70.3
+      "won": 1451,
+      "lost": 615,
+      "total": 2066,
+      "rate": 70.2
     },
     "insights": {
-      "won": 2344,
-      "lost": 1038,
-      "total": 3382,
-      "rate": 69.3
+      "won": 2319,
+      "lost": 1024,
+      "total": 3343,
+      "rate": 69.4
     },
     "coupons": {
       "won": 4,
@@ -51,6 +51,20 @@
     "analyses30d": 18988
   },
   "recentWins": [
+    {
+      "home": "FC Magdeburg",
+      "away": "Nuremberg",
+      "league": "AL2",
+      "date": "11.12.2026 17:30",
+      "prediction": "Under 2.5 Goals",
+      "odds": 2.36,
+      "probability": 71.43,
+      "patternScore": 67.03,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 1",
+      "pro": false
+    },
     {
       "home": "Southam",
       "away": "Burnley",
@@ -105,20 +119,6 @@
       "aiScore": 52,
       "firstHalf": "2 - 2",
       "finalScore": "2 - 3",
-      "pro": false
-    },
-    {
-      "home": "US El Bayadh",
-      "away": "RC Arbaa",
-      "league": "CZYR2",
-      "date": "11.12.2026 14:00",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.86,
-      "probability": 100.0,
-      "patternScore": 57.2,
-      "aiScore": 51,
-      "firstHalf": "1 - 0",
-      "finalScore": "2 - 1",
       "pro": false
     }
   ],
@@ -243,6 +243,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "FC Magdeburg",
+      "away": "Nuremberg",
+      "prediction": "Under 2.5 Goals",
+      "odds": 2.36,
+      "at": "11.12.2026 17:30"
+    },
+    {
+      "type": "won",
       "home": "Southam",
       "away": "Burnley",
       "prediction": "1st Half Result X",
@@ -264,14 +272,6 @@
       "prediction": "Under 1.5 Goals",
       "odds": 1.91,
       "at": "11.12.2026 14:00"
-    },
-    {
-      "type": "won",
-      "home": "FC Thun",
-      "away": "KAA Gent",
-      "prediction": "Match Result 2",
-      "odds": 1.87,
-      "at": "10.12.2026 20:00"
     },
     {
       "type": "coupon",
@@ -330,7 +330,7 @@
     "matchCode": "4584561",
     "odds": 1.48,
     "patternScore": 67.32,
-    "patternText": "289.635/430.216",
+    "patternText": "289.669/430.270",
     "aiScore": 52,
     "picks": 2
   },
@@ -343,7 +343,7 @@
       "matchCode": "4584561",
       "odds": 1.48,
       "patternScore": 67.32,
-      "patternText": "289.635/430.216",
+      "patternText": "289.669/430.270",
       "aiScore": 52,
       "picks": 2
     },
@@ -354,8 +354,8 @@
       "date": "11.12.2026 20:15",
       "matchCode": "4517072",
       "odds": 1.23,
-      "patternScore": 68.14,
-      "patternText": "234.575/344.278",
+      "patternScore": 68.13,
+      "patternText": "234.645/344.384",
       "aiScore": 73,
       "picks": 2
     },
@@ -367,7 +367,7 @@
       "matchCode": "4581973",
       "odds": 1.15,
       "patternScore": 71.02,
-      "patternText": "255.308/359.496",
+      "patternText": "255.324/359.526",
       "aiScore": 87,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4493680",
       "odds": 1.09,
       "patternScore": 70.13,
-      "patternText": "267.554/381.501",
+      "patternText": "267.612/381.611",
       "aiScore": 83,
       "picks": 2
     },
@@ -391,7 +391,7 @@
       "matchCode": "4563376",
       "odds": 1.07,
       "patternScore": 70.51,
-      "patternText": "307.154/435.588",
+      "patternText": "307.220/435.706",
       "aiScore": 92,
       "picks": 1
     }
