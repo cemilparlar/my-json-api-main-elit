@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 04:58",
+  "updatedAt": "11.12.2026 05:08",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 324,
       "rate": 65.1
     },
-    "totalAnalyses": 1274191,
+    "totalAnalyses": 1274214,
     "leagues": 278,
     "pro": {
       "won": 1540,
@@ -287,7 +287,13 @@
     },
     {
       "type": "updated",
-      "at": "11.12.2026 03:45",
+      "at": "11.12.2026 05:04",
+      "home": "Western Sydney Wanderers",
+      "away": "Newcastle Jets"
+    },
+    {
+      "type": "updated",
+      "at": "11.12.2026 05:05",
       "home": "Preston Lions",
       "away": "South Melbourne"
     },
@@ -296,6 +302,12 @@
       "at": "11.12.2026 04:24",
       "home": "FK Keshla",
       "away": "FK Sumgayit"
+    },
+    {
+      "type": "updated",
+      "at": "11.12.2026 05:05",
+      "home": "Perth Glory",
+      "away": "Melbourne City FC"
     },
     {
       "type": "updated",
@@ -308,25 +320,33 @@
       "home": "Adelaide United",
       "away": "Sydney FC Women",
       "at": "11.12.2026 05:50"
-    },
-    {
-      "type": "analysis",
-      "count": 2248
     }
   ],
   "today": {
-    "home": "Western Sydney Wanderers",
-    "away": "Newcastle Jets",
-    "league": "AVUSTW",
-    "date": "11.12.2026 08:00",
-    "matchCode": "4551584",
-    "odds": 1.31,
-    "patternScore": 68.35,
-    "patternText": "221.509/324.094",
-    "aiScore": 58,
-    "picks": 3
+    "home": "Nam Dinh FC",
+    "away": "FK SLNA Nitra",
+    "league": "VİET",
+    "date": "11.12.2026 11:00",
+    "matchCode": "4551376",
+    "odds": 1.49,
+    "patternScore": 67.99,
+    "patternText": "262.627/386.270",
+    "aiScore": 54,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Nam Dinh FC",
+      "away": "FK SLNA Nitra",
+      "league": "VİET",
+      "date": "11.12.2026 11:00",
+      "matchCode": "4551376",
+      "odds": 1.49,
+      "patternScore": 67.99,
+      "patternText": "262.627/386.270",
+      "aiScore": 54,
+      "picks": 1
+    },
     {
       "home": "Western Sydney Wanderers",
       "away": "Newcastle Jets",
@@ -338,6 +358,18 @@
       "patternText": "221.509/324.094",
       "aiScore": 58,
       "picks": 3
+    },
+    {
+      "home": "Posta Rangers",
+      "away": "Kakamega Homeboyz",
+      "league": "KEN",
+      "date": "11.12.2026 11:00",
+      "matchCode": "4581441",
+      "odds": 1.14,
+      "patternScore": 71.37,
+      "patternText": "211.706/296.649",
+      "aiScore": 90,
+      "picks": 1
     },
     {
       "home": "Preston Lions",
@@ -352,40 +384,16 @@
       "picks": 2
     },
     {
-      "home": "Adelaide United",
-      "away": "Sydney FC Women",
-      "league": "AVUSTW",
-      "date": "11.12.2026 05:50",
-      "matchCode": "4551583",
-      "odds": 1.08,
-      "patternScore": 70.2,
-      "patternText": "419.747/597.949",
-      "aiScore": 85,
-      "picks": 1
-    },
-    {
-      "home": "Perth Glory",
-      "away": "Melbourne City FC",
-      "league": "AVUS",
-      "date": "11.12.2026 10:45",
-      "matchCode": "4546769",
-      "odds": 1.07,
-      "patternScore": 69.32,
-      "patternText": "274.762/396.352",
-      "aiScore": 89,
+      "home": "Cagliari U20",
+      "away": "Atalanta U20",
+      "league": "İTAPŞ1",
+      "date": "11.12.2026 11:00",
+      "matchCode": "4544783",
+      "odds": 1.11,
+      "patternScore": 71.56,
+      "patternText": "209.238/292.388",
+      "aiScore": 96,
       "picks": 2
-    },
-    {
-      "home": "FK Keshla",
-      "away": "FK Sumgayit",
-      "league": "AZERPL",
-      "date": "11.12.2026 10:00",
-      "matchCode": "4523936",
-      "odds": 1.07,
-      "patternScore": 71.23,
-      "patternText": "167.584/235.286",
-      "aiScore": 98,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
