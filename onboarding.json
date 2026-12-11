@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 21:52",
+  "updatedAt": "11.12.2026 22:01",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 224,
-      "lost": 133,
-      "total": 357,
-      "rate": 62.7
+      "won": 233,
+      "lost": 140,
+      "total": 373,
+      "rate": 62.5
     },
     "totalAnalyses": 1278097,
     "leagues": 278,
     "pro": {
-      "won": 1481,
-      "lost": 633,
-      "total": 2114,
-      "rate": 70.1
+      "won": 1488,
+      "lost": 639,
+      "total": 2127,
+      "rate": 70.0
     },
     "insights": {
-      "won": 2370,
-      "lost": 1055,
-      "total": 3425,
-      "rate": 69.2
+      "won": 2378,
+      "lost": 1062,
+      "total": 3440,
+      "rate": 69.1
     },
     "coupons": {
-      "won": 4,
-      "lost": 9,
+      "won": 5,
+      "lost": 8,
       "total": 13,
-      "rate": 30.8
+      "rate": 38.5
     },
     "analyses24h": 2439,
-    "analyses30d": 18993
+    "analyses30d": 18990
   },
   "recentWins": [
     {
@@ -60,20 +60,6 @@
       "odds": 2.36,
       "probability": 71.43,
       "patternScore": 67.03,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 1",
-      "pro": false
-    },
-    {
-      "home": "Southam",
-      "away": "Burnley",
-      "league": "İNCL",
-      "date": "09.12.2026 20:00",
-      "prediction": "1st Half Result X",
-      "odds": 2.31,
-      "probability": 71.43,
-      "patternScore": 66.73,
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
@@ -120,122 +106,49 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": false
+    },
+    {
+      "home": "FC Thun",
+      "away": "KAA Gent",
+      "league": "AVKL",
+      "date": "10.12.2026 20:00",
+      "prediction": "Match Result 2",
+      "odds": 1.87,
+      "probability": 83.33,
+      "patternScore": 67.38,
+      "aiScore": 52,
+      "firstHalf": "2 - 2",
+      "finalScore": "2 - 3",
+      "pro": false
     }
   ],
   "recentCoupons": [
     {
       "size": 3,
-      "totalOdds": 1.52,
-      "winChance": 52.2,
-      "completedAt": "08.12.2026 04:49",
-      "legs": [
-        {
-          "home": "Marseille",
-          "away": "OGC Nice",
-          "prediction": "Handicap (0:2) 2",
-          "odds": 1.1,
-          "finalScore": null
-        },
-        {
-          "home": "Cobresal",
-          "away": "Colo-Colo",
-          "prediction": "Double Chance 1X",
-          "odds": 1.13,
-          "finalScore": null
-        },
-        {
-          "home": "Atlanta",
-          "away": "Deportivo Madry",
-          "prediction": "Handicap (1:0) 1",
-          "odds": 1.22,
-          "finalScore": "1 - 1"
-        }
-      ]
-    },
-    {
-      "size": 3,
       "totalOdds": 1.5,
-      "winChance": 55.56,
-      "completedAt": "06.12.2026 18:34",
+      "winChance": 53.42,
+      "completedAt": "11.12.2026 22:01",
       "legs": [
         {
-          "home": "Tainan City FC",
-          "away": "AC Taipei",
-          "prediction": "Double Chance 12",
-          "odds": 1.09,
-          "finalScore": null
-        },
-        {
-          "home": "Bijelo Brdo",
-          "away": "Segesta",
-          "prediction": "Handicap (1:0) 1",
-          "odds": 1.24,
-          "finalScore": "2 - 1"
-        },
-        {
-          "home": "Tamaraceite",
-          "away": "Cd Badajoz",
-          "prediction": "Double Chance 12",
-          "odds": 1.11,
-          "finalScore": "2 - 1"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.52,
-      "winChance": 51.97,
-      "completedAt": "06.12.2026 04:14",
-      "legs": [
-        {
-          "home": "",
-          "away": "Kidderminster",
-          "prediction": "Double Chance 12",
-          "odds": 1.09,
-          "finalScore": null
-        },
-        {
-          "home": "Talleres de Cordoba",
-          "away": "Camioneros Luja",
+          "home": "Austria Lust",
+          "away": "TSV Hartberg",
           "prediction": "1st Half Double Chance X2",
-          "odds": 1.21,
-          "finalScore": null
+          "odds": 1.09,
+          "finalScore": "0 - 5"
         },
         {
-          "home": "Xelaju MC",
-          "away": "Deportivo Guastatoya",
+          "home": "Elche CF",
+          "away": "Sevilla FC",
+          "prediction": "Under 3.5 Goals",
+          "odds": 1.17,
+          "finalScore": "0 - 0"
+        },
+        {
+          "home": "Paris Women",
+          "away": "Marseille",
           "prediction": "Match Result 1",
-          "odds": 1.15,
-          "finalScore": "1 - 0"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.54,
-      "winChance": 54.45,
-      "completedAt": "06.12.2026 01:00",
-      "legs": [
-        {
-          "home": "SSC Napoli",
-          "away": "US Lecce",
-          "prediction": "1st Half Over 0.5",
-          "odds": 1.07,
-          "finalScore": "0 - 1"
-        },
-        {
-          "home": "Club Deportivo Palestino",
-          "away": "Everton de Vina del Mar",
-          "prediction": "1st Half Double Chance X2",
-          "odds": 1.2,
-          "finalScore": "0 - 3"
-        },
-        {
-          "home": "Huachipato",
-          "away": "Atletico Nublense",
-          "prediction": "1st Half Double Chance 1X",
-          "odds": 1.2,
-          "finalScore": "1 - 1"
+          "odds": 1.18,
+          "finalScore": "5 - 1"
         }
       ]
     }
@@ -248,14 +161,6 @@
       "prediction": "Under 2.5 Goals",
       "odds": 2.36,
       "at": "11.12.2026 17:30"
-    },
-    {
-      "type": "won",
-      "home": "Southam",
-      "away": "Burnley",
-      "prediction": "1st Half Result X",
-      "odds": 2.31,
-      "at": "09.12.2026 20:00"
     },
     {
       "type": "won",
@@ -274,16 +179,18 @@
       "at": "11.12.2026 19:00"
     },
     {
+      "type": "won",
+      "home": "Blida",
+      "away": "RC Kouba",
+      "prediction": "Under 1.5 Goals",
+      "odds": 1.91,
+      "at": "11.12.2026 14:00"
+    },
+    {
       "type": "coupon",
       "size": 3,
       "odds": 1.5,
       "at": "11.12.2026 17:02"
-    },
-    {
-      "type": "updated",
-      "at": "11.12.2026 15:53",
-      "home": "Drochtersen As",
-      "away": "Hamburger SV Amat."
     },
     {
       "type": "updated",
@@ -320,21 +227,39 @@
       "at": "11.12.2026 18:03",
       "home": "Roda JC Kerkrade",
       "away": "FC Den Bosch"
+    },
+    {
+      "type": "updated",
+      "at": "11.12.2026 17:45",
+      "home": "FC Nantes",
+      "away": "Annecy"
     }
   ],
   "today": {
-    "home": "Viitorul Selim",
-    "away": "Fc Bacau",
-    "league": "ROM2",
-    "date": "12.12.2026 09:00",
-    "matchCode": "4513379",
-    "odds": 1.39,
-    "patternScore": 69.02,
-    "patternText": "322.350/467.058",
-    "aiScore": 57,
-    "picks": 2
+    "home": "Honda Fc",
+    "away": "Reinmeer Aomori",
+    "league": "JAPF",
+    "date": "12.12.2026 04:00",
+    "matchCode": "4536456",
+    "odds": 1.12,
+    "patternScore": 69.88,
+    "patternText": "321.179/459.620",
+    "aiScore": 91,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Honda Fc",
+      "away": "Reinmeer Aomori",
+      "league": "JAPF",
+      "date": "12.12.2026 04:00",
+      "matchCode": "4536456",
+      "odds": 1.12,
+      "patternScore": 69.88,
+      "patternText": "321.179/459.620",
+      "aiScore": 91,
+      "picks": 1
+    },
     {
       "home": "Viitorul Selim",
       "away": "Fc Bacau",
@@ -382,18 +307,6 @@
       "patternText": "358.659/544.195",
       "aiScore": 61,
       "picks": 3
-    },
-    {
-      "home": "Cerezo Osaka",
-      "away": "FC Machida Zelvia",
-      "league": "JAP",
-      "date": "12.12.2026 05:00",
-      "matchCode": "4487310",
-      "odds": 1.21,
-      "patternScore": 69.21,
-      "patternText": "208.802/301.714",
-      "aiScore": 70,
-      "picks": 6
     }
   ],
   "recentAnalyzed": [
