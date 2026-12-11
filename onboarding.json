@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 09:19",
+  "updatedAt": "11.12.2026 09:33",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 329,
       "rate": 65.0
     },
-    "totalAnalyses": 1274922,
+    "totalAnalyses": 1275060,
     "leagues": 278,
     "pro": {
-      "won": 1540,
-      "lost": 651,
-      "total": 2191,
+      "won": 1538,
+      "lost": 650,
+      "total": 2188,
       "rate": 70.3
     },
     "insights": {
-      "won": 2470,
-      "lost": 1088,
-      "total": 3558,
+      "won": 2467,
+      "lost": 1086,
+      "total": 3553,
       "rate": 69.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2473,
-    "analyses30d": 18763
+    "analyses24h": 2551,
+    "analyses30d": 18841
   },
   "recentWins": [
     {
@@ -372,6 +372,18 @@
       "picks": 1
     },
     {
+      "home": "Hungry Lions",
+      "away": "Leicesterfield",
+      "league": "GAF1",
+      "date": "11.12.2026 13:30",
+      "matchCode": "4547370",
+      "odds": 1.34,
+      "patternScore": 67.45,
+      "patternText": "250.586/371.498",
+      "aiScore": 58,
+      "picks": 1
+    },
+    {
       "home": "Mombasa United",
       "away": "3k",
       "league": "KEN",
@@ -382,21 +394,65 @@
       "patternText": "234.540/343.528",
       "aiScore": 56,
       "picks": 3
-    },
-    {
-      "home": "Nam Dinh FC",
-      "away": "FK SLNA Nitra",
-      "league": "VİET",
-      "date": "11.12.2026 11:00",
-      "matchCode": "4551376",
-      "odds": 1.28,
-      "patternScore": 68.28,
-      "patternText": "236.941/347.006",
-      "aiScore": 59,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SL Benfica",
+      "away": "SC Braga",
+      "league": "POR",
+      "at": "11.12.2026 09:31",
+      "count": 3
+    },
+    {
+      "home": "RCD Espanyol",
+      "away": "Celta de Vigo",
+      "league": "İS1",
+      "at": "11.12.2026 09:30",
+      "count": 6
+    },
+    {
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "league": "İNP",
+      "at": "11.12.2026 09:30",
+      "count": 5
+    },
+    {
+      "home": "Juventus",
+      "away": "AC Monza",
+      "league": "İTA",
+      "at": "11.12.2026 09:29",
+      "count": 2
+    },
+    {
+      "home": "CD Eldense",
+      "away": "FC Andorra",
+      "league": "İS2",
+      "at": "11.12.2026 09:28",
+      "count": 7
+    },
+    {
+      "home": "Atalanta",
+      "away": "Genoa CFC",
+      "league": "İTA",
+      "at": "11.12.2026 09:23",
+      "count": 5
+    },
+    {
+      "home": "Van Spor FK",
+      "away": "Esenler Erokspor",
+      "league": "T1L",
+      "at": "11.12.2026 09:21",
+      "count": 4
+    },
+    {
+      "home": "Gaziantep FK",
+      "away": "Besiktas",
+      "league": "TSL",
+      "at": "11.12.2026 09:20",
+      "count": 16
+    },
     {
       "home": "Real Valladolid",
       "away": "CD Tenerife",
@@ -410,62 +466,6 @@
       "league": "İTA",
       "at": "11.12.2026 08:40",
       "count": 5
-    },
-    {
-      "home": "Ajax",
-      "away": "SC Cambuur",
-      "league": "HOL",
-      "at": "11.12.2026 08:39",
-      "count": 3
-    },
-    {
-      "home": "Werder Bremen",
-      "away": "Bayer Leverkusen",
-      "league": "AL1",
-      "at": "11.12.2026 08:30",
-      "count": 12
-    },
-    {
-      "home": "Modena FC",
-      "away": "US Catanzaro",
-      "league": "İTB",
-      "at": "11.12.2026 08:28",
-      "count": 6
-    },
-    {
-      "home": "KAA Gent",
-      "away": "Sint-Truidense VV",
-      "league": "BEL",
-      "at": "11.12.2026 08:28",
-      "count": 4
-    },
-    {
-      "home": "Vitoria Guimaraes",
-      "away": "FC Alverca",
-      "league": "POR",
-      "at": "11.12.2026 08:28",
-      "count": 6
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "Getafe CF",
-      "league": "İS1",
-      "at": "11.12.2026 08:25",
-      "count": 2
-    },
-    {
-      "home": "Cordoba CF",
-      "away": "Castellon",
-      "league": "İS2",
-      "at": "11.12.2026 08:24",
-      "count": 8
-    },
-    {
-      "home": "KV Mechelen",
-      "away": "Union St.G",
-      "league": "BEL",
-      "at": "11.12.2026 08:23",
-      "count": 4
     }
   ],
   "paywall": {
