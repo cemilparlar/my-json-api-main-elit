@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 06:44",
+  "updatedAt": "11.12.2026 06:54",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 327,
       "rate": 65.1
     },
-    "totalAnalyses": 1274294,
+    "totalAnalyses": 1274301,
     "leagues": 278,
     "pro": {
       "won": 1541,
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "11.12.2026 00:51",
-      "home": "Club Deportivo Motagua",
-      "away": "Club Deportivo Maraton"
-    },
-    {
-      "type": "updated",
       "at": "11.12.2026 05:04",
       "home": "Western Sydney Wanderers",
       "away": "Newcastle Jets"
@@ -320,6 +314,12 @@
       "home": "Western Sydney Wanderers",
       "away": "Newcastle Jets",
       "at": "11.12.2026 08:00"
+    },
+    {
+      "type": "kickoff",
+      "home": "Preston Lions",
+      "away": "South Melbourne",
+      "at": "11.12.2026 08:30"
     }
   ],
   "today": {
@@ -372,6 +372,18 @@
       "picks": 3
     },
     {
+      "home": "Saham Club",
+      "away": "Al Nasr Dubai",
+      "league": "UMM",
+      "date": "11.12.2026 12:45",
+      "matchCode": "4585536",
+      "odds": 1.37,
+      "patternScore": 67.54,
+      "patternText": "259.775/384.626",
+      "aiScore": 55,
+      "picks": 3
+    },
+    {
       "home": "Perth Glory",
       "away": "Melbourne City FC",
       "league": "AVUS",
@@ -382,18 +394,6 @@
       "patternText": "249.404/362.521",
       "aiScore": 61,
       "picks": 5
-    },
-    {
-      "home": "Skendija",
-      "away": "Shkendija Harac",
-      "league": "MAKE1",
-      "date": "11.12.2026 12:00",
-      "matchCode": "4477307",
-      "odds": 1.23,
-      "patternScore": 68.34,
-      "patternText": "156.897/229.598",
-      "aiScore": 60,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
