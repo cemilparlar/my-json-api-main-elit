@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 08:20",
+  "updatedAt": "11.12.2026 08:35",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 329,
       "rate": 65.0
     },
-    "totalAnalyses": 1274468,
+    "totalAnalyses": 1274735,
     "leagues": 278,
     "pro": {
-      "won": 1541,
+      "won": 1540,
       "lost": 651,
-      "total": 2192,
+      "total": 2191,
       "rate": 70.3
     },
     "insights": {
-      "won": 2471,
+      "won": 2470,
       "lost": 1088,
-      "total": 3559,
+      "total": 3558,
       "rate": 69.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2320,
-    "analyses30d": 18610
+    "analyses24h": 2387,
+    "analyses30d": 18677
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.65,
       "probability": 100.0,
       "patternScore": 56.04,
-      "aiScore": 52,
+      "aiScore": 53,
       "firstHalf": "2 - 1",
       "finalScore": "2 - 3",
       "pro": false
@@ -360,18 +360,6 @@
       "picks": 1
     },
     {
-      "home": "Kolea",
-      "away": "Widad Amel",
-      "league": "CZYR2",
-      "date": "11.12.2026 14:00",
-      "matchCode": "4584514",
-      "odds": 1.53,
-      "patternScore": 68.97,
-      "patternText": "158.295/229.517",
-      "aiScore": 55,
-      "picks": 2
-    },
-    {
       "home": "Al Jazira Al H",
       "away": "Dibba Al-Hisn",
       "league": "BAE2",
@@ -394,9 +382,70 @@
       "patternText": "259.785/384.646",
       "aiScore": 55,
       "picks": 3
+    },
+    {
+      "home": "Mombasa United",
+      "away": "3k",
+      "league": "KEN",
+      "date": "11.12.2026 12:00",
+      "matchCode": "4581442",
+      "odds": 1.3,
+      "patternScore": 68.27,
+      "patternText": "234.540/343.528",
+      "aiScore": 56,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Werder Bremen",
+      "away": "Bayer Leverkusen",
+      "league": "AL1",
+      "at": "11.12.2026 08:30",
+      "count": 12
+    },
+    {
+      "home": "Modena FC",
+      "away": "US Catanzaro",
+      "league": "İTB",
+      "at": "11.12.2026 08:28",
+      "count": 6
+    },
+    {
+      "home": "KAA Gent",
+      "away": "Sint-Truidense VV",
+      "league": "BEL",
+      "at": "11.12.2026 08:28",
+      "count": 4
+    },
+    {
+      "home": "Vitoria Guimaraes",
+      "away": "FC Alverca",
+      "league": "POR",
+      "at": "11.12.2026 08:28",
+      "count": 6
+    },
+    {
+      "home": "Real Sociedad",
+      "away": "Getafe CF",
+      "league": "İS1",
+      "at": "11.12.2026 08:25",
+      "count": 2
+    },
+    {
+      "home": "Cordoba CF",
+      "away": "Castellon",
+      "league": "İS2",
+      "at": "11.12.2026 08:24",
+      "count": 8
+    },
+    {
+      "home": "KV Mechelen",
+      "away": "Union St.G",
+      "league": "BEL",
+      "at": "11.12.2026 08:23",
+      "count": 4
+    },
     {
       "home": "Coventry City",
       "away": "Aston Villa",
@@ -417,55 +466,6 @@
       "league": "FR1",
       "at": "11.12.2026 04:48",
       "count": 6
-    },
-    {
-      "home": "US Avellino",
-      "away": "Empoli",
-      "league": "İTB",
-      "at": "11.12.2026 04:47",
-      "count": 5
-    },
-    {
-      "home": "Sariyer",
-      "away": "Bursaspor",
-      "league": "T1L",
-      "at": "11.12.2026 04:42",
-      "count": 3
-    },
-    {
-      "home": "Fenerbahce",
-      "away": "Trabzonspor",
-      "league": "TSL",
-      "at": "11.12.2026 04:31",
-      "count": 10
-    },
-    {
-      "home": "AZ Alkmaar",
-      "away": "NEC Nijmegen",
-      "league": "HOL",
-      "at": "11.12.2026 04:31",
-      "count": 4
-    },
-    {
-      "home": "Moreirense FC",
-      "away": "FC Famalicao",
-      "league": "POR",
-      "at": "11.12.2026 04:26",
-      "count": 3
-    },
-    {
-      "home": "Granada CF",
-      "away": "Girona FC",
-      "league": "İS2",
-      "at": "11.12.2026 04:01",
-      "count": 6
-    },
-    {
-      "home": "Deportivo La Coruna",
-      "away": "Athletic Bilbao",
-      "league": "İS1",
-      "at": "11.12.2026 04:00",
-      "count": 5
     }
   ],
   "paywall": {
