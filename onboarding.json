@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 02:36",
+  "updatedAt": "11.12.2026 02:46",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 317,
       "rate": 65.0
     },
-    "totalAnalyses": 1273820,
+    "totalAnalyses": 1273850,
     "leagues": 278,
     "pro": {
       "won": 1535,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1976,
-    "analyses30d": 18266
+    "analyses24h": 1993,
+    "analyses30d": 18283
   },
   "recentWins": [
     {
@@ -293,7 +293,7 @@
     },
     {
       "type": "analysis",
-      "count": 1976
+      "count": 1993
     }
   ],
   "today": {
@@ -335,6 +335,18 @@
     },
     {
       "home": "Adelaide United",
+      "away": "Macarthur FC",
+      "league": "AVUS",
+      "date": "11.12.2026 08:40",
+      "matchCode": "4546768",
+      "odds": 1.18,
+      "patternScore": 65.43,
+      "patternText": "289.668/442.719",
+      "aiScore": 66,
+      "picks": 2
+    },
+    {
+      "home": "Adelaide United",
       "away": "Sydney FC Women",
       "league": "AVUSTW",
       "date": "11.12.2026 05:50",
@@ -356,21 +368,16 @@
       "patternText": "243.611/361.648",
       "aiScore": 51,
       "picks": 5
-    },
-    {
-      "home": "Kolea",
-      "away": "Widad Amel",
-      "league": "CZYR2",
-      "date": "11.12.2026 14:00",
-      "matchCode": "4584514",
-      "odds": 1.53,
-      "patternScore": 68.97,
-      "patternText": "158.271/229.481",
-      "aiScore": 55,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Lincoln City",
+      "away": "Norwich City",
+      "league": "İNCL",
+      "at": "11.12.2026 02:45",
+      "count": 6
+    },
     {
       "home": "Rizespor",
       "away": "Istanbul Basaksehir",
@@ -433,13 +440,6 @@
       "league": "T1L",
       "at": "11.12.2026 00:43",
       "count": 4
-    },
-    {
-      "home": "Kocaelispor",
-      "away": "Genclerbirligi",
-      "league": "TSL",
-      "at": "11.12.2026 00:43",
-      "count": 3
     }
   ],
   "paywall": {
