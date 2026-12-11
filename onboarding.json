@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 19:40",
+  "updatedAt": "11.12.2026 19:50",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 187,
-      "lost": 103,
-      "total": 290,
-      "rate": 64.5
+      "won": 183,
+      "lost": 100,
+      "total": 283,
+      "rate": 64.7
     },
-    "totalAnalyses": 1277713,
+    "totalAnalyses": 1277739,
     "leagues": 278,
     "pro": {
-      "won": 1451,
-      "lost": 615,
-      "total": 2066,
-      "rate": 70.2
+      "won": 1435,
+      "lost": 612,
+      "total": 2047,
+      "rate": 70.1
     },
     "insights": {
-      "won": 2319,
-      "lost": 1024,
-      "total": 3343,
-      "rate": 69.4
+      "won": 2292,
+      "lost": 1013,
+      "total": 3305,
+      "rate": 69.3
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2528,
-    "analyses30d": 18988
+    "analyses24h": 2521,
+    "analyses30d": 18987
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4584561",
     "odds": 1.48,
     "patternScore": 67.32,
-    "patternText": "289.669/430.270",
+    "patternText": "289.679/430.280",
     "aiScore": 52,
     "picks": 2
   },
@@ -343,20 +343,8 @@
       "matchCode": "4584561",
       "odds": 1.48,
       "patternScore": 67.32,
-      "patternText": "289.669/430.270",
+      "patternText": "289.679/430.280",
       "aiScore": 52,
-      "picks": 2
-    },
-    {
-      "home": "Academico FC Viseu",
-      "away": "FC Arouca",
-      "league": "POR",
-      "date": "11.12.2026 20:15",
-      "matchCode": "4517072",
-      "odds": 1.23,
-      "patternScore": 68.13,
-      "patternText": "234.645/344.384",
-      "aiScore": 73,
       "picks": 2
     },
     {
@@ -367,21 +355,9 @@
       "matchCode": "4581973",
       "odds": 1.15,
       "patternScore": 71.02,
-      "patternText": "255.324/359.526",
+      "patternText": "255.336/359.552",
       "aiScore": 87,
       "picks": 1
-    },
-    {
-      "home": "Sant Andreu",
-      "away": "AD Alcorcon",
-      "league": "İS3",
-      "date": "11.12.2026 20:15",
-      "matchCode": "4493680",
-      "odds": 1.09,
-      "patternScore": 70.13,
-      "patternText": "267.612/381.611",
-      "aiScore": 83,
-      "picks": 2
     },
     {
       "home": "Mushuc Runa SC",
@@ -391,9 +367,33 @@
       "matchCode": "4563376",
       "odds": 1.07,
       "patternScore": 70.51,
-      "patternText": "307.220/435.706",
+      "patternText": "307.268/435.760",
       "aiScore": 92,
       "picks": 1
+    },
+    {
+      "home": "Giravanz Kitakyushu",
+      "away": "Fukushima United FC",
+      "league": "JAP3",
+      "date": "12.12.2026 05:00",
+      "matchCode": "4488103",
+      "odds": 1.37,
+      "patternScore": 68.34,
+      "patternText": "308.112/450.819",
+      "aiScore": 56,
+      "picks": 2
+    },
+    {
+      "home": "Fujieda MYFC",
+      "away": "Tochigi City FC",
+      "league": "JAP2",
+      "date": "12.12.2026 05:00",
+      "matchCode": "4487724",
+      "odds": 1.22,
+      "patternScore": 69.18,
+      "patternText": "322.913/466.805",
+      "aiScore": 72,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
