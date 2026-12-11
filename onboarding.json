@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 18:37",
+  "updatedAt": "11.12.2026 18:49",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 150,
+      "won": 152,
       "lost": 92,
-      "total": 242,
-      "rate": 62.0
+      "total": 244,
+      "rate": 62.3
     },
-    "totalAnalyses": 1277413,
+    "totalAnalyses": 1277416,
     "leagues": 278,
     "pro": {
-      "won": 1481,
-      "lost": 634,
+      "won": 1482,
+      "lost": 633,
       "total": 2115,
-      "rate": 70.0
+      "rate": 70.1
     },
     "insights": {
-      "won": 2365,
-      "lost": 1056,
+      "won": 2366,
+      "lost": 1055,
       "total": 3421,
-      "rate": 69.1
+      "rate": 69.2
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 28.6
     },
-    "analyses24h": 2536,
-    "analyses30d": 18998
+    "analyses24h": 2537,
+    "analyses30d": 18999
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 7
     },
     {
-      "home": "Etoile Carouge",
-      "away": "Stade Nyonnais",
-      "league": "İSV2",
-      "date": "11.12.2026 19:15",
-      "matchCode": "4482262",
-      "odds": 1.41,
-      "patternScore": 68.46,
-      "patternText": "270.354/394.918",
-      "aiScore": 56,
-      "picks": 1
-    },
-    {
       "home": "KRC Genk",
       "away": "OH Leuven",
       "league": "BEL",
@@ -394,9 +382,35 @@
       "patternText": "234.497/344.188",
       "aiScore": 73,
       "picks": 2
+    },
+    {
+      "home": "Bolton Wanderers",
+      "away": "Wrexham AFC",
+      "league": "İNCL",
+      "date": "11.12.2026 20:00",
+      "matchCode": "4488922",
+      "odds": 1.22,
+      "patternScore": 69.04,
+      "patternText": "241.685/350.042",
+      "aiScore": 73,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AJ Auxerre",
+      "away": "Toulouse FC",
+      "league": "FR1",
+      "at": "11.12.2026 18:44",
+      "count": 10
+    },
+    {
+      "home": "KRC Genk",
+      "away": "OH Leuven",
+      "league": "BEL",
+      "at": "11.12.2026 18:44",
+      "count": 4
+    },
     {
       "home": "Udinese",
       "away": "Frosinone Calcio",
@@ -440,13 +454,6 @@
       "count": 5
     },
     {
-      "home": "AJ Auxerre",
-      "away": "Toulouse FC",
-      "league": "FR1",
-      "at": "11.12.2026 17:28",
-      "count": 4
-    },
-    {
       "home": "Stade Lavalois",
       "away": "USL Dunkerque",
       "league": "FR2",
@@ -459,13 +466,6 @@
       "league": "İNCL",
       "at": "11.12.2026 16:05",
       "count": 8
-    },
-    {
-      "home": "Academico FC Viseu",
-      "away": "FC Arouca",
-      "league": "POR",
-      "at": "11.12.2026 15:14",
-      "count": 5
     }
   ],
   "paywall": {
