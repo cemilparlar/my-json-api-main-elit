@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 16:13",
+  "updatedAt": "11.12.2026 16:23",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 350,
       "rate": 61.7
     },
-    "totalAnalyses": 1276812,
+    "totalAnalyses": 1276835,
     "leagues": 277,
     "pro": {
       "won": 1514,
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 26.7
     },
-    "analyses24h": 2601,
-    "analyses30d": 18942
+    "analyses24h": 2599,
+    "analyses30d": 18940
   },
   "recentWins": [
     {
@@ -80,6 +80,20 @@
       "pro": false
     },
     {
+      "home": "Blida",
+      "away": "RC Kouba",
+      "league": "CZYR2",
+      "date": "11.12.2026 14:00",
+      "prediction": "Under 1.5 Goals",
+      "odds": 1.91,
+      "probability": 85.71,
+      "patternScore": 67.37,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 1",
+      "pro": false
+    },
+    {
       "home": "FC Thun",
       "away": "KAA Gent",
       "league": "AVKL",
@@ -94,31 +108,17 @@
       "pro": false
     },
     {
-      "home": "Al Karkh",
-      "away": "Al Minaa Basra",
-      "league": "IRAK",
-      "date": "11.12.2026 12:00",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.75,
-      "probability": 75.0,
-      "patternScore": 67.53,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 2",
-      "pro": true
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "FC Viktoria Plzen",
-      "league": "AVL",
-      "date": "10.12.2026 20:00",
-      "prediction": "Handicap (0:2) 2",
-      "odds": 1.65,
+      "home": "US El Bayadh",
+      "away": "RC Arbaa",
+      "league": "CZYR2",
+      "date": "11.12.2026 14:00",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.86,
       "probability": 100.0,
-      "patternScore": 56.04,
-      "aiScore": 52,
-      "firstHalf": "2 - 1",
-      "finalScore": "2 - 3",
+      "patternScore": 57.2,
+      "aiScore": 51,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 1",
       "pro": false
     }
   ],
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
+      "home": "Blida",
+      "away": "RC Kouba",
+      "prediction": "Under 1.5 Goals",
+      "odds": 1.91,
+      "at": "11.12.2026 14:00"
+    },
+    {
+      "type": "won",
       "home": "FC Thun",
       "away": "KAA Gent",
       "prediction": "Match Result 2",
       "odds": 1.87,
       "at": "10.12.2026 20:00"
-    },
-    {
-      "type": "won",
-      "home": "Al Karkh",
-      "away": "Al Minaa Basra",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.75,
-      "at": "11.12.2026 12:00"
     },
     {
       "type": "updated",
@@ -329,8 +329,8 @@
     "date": "11.12.2026 19:00",
     "matchCode": "4476940",
     "odds": 1.82,
-    "patternScore": 67.04,
-    "patternText": "272.469/406.449",
+    "patternScore": 67.03,
+    "patternText": "272.517/406.561",
     "aiScore": 52,
     "picks": 2
   },
@@ -342,8 +342,8 @@
       "date": "11.12.2026 19:00",
       "matchCode": "4476940",
       "odds": 1.82,
-      "patternScore": 67.04,
-      "patternText": "272.469/406.449",
+      "patternScore": 67.03,
+      "patternText": "272.517/406.561",
       "aiScore": 52,
       "picks": 2
     },
@@ -355,7 +355,7 @@
       "matchCode": "4482262",
       "odds": 1.43,
       "patternScore": 67.8,
-      "patternText": "250.849/369.981",
+      "patternText": "250.877/370.033",
       "aiScore": 56,
       "picks": 2
     },
@@ -367,7 +367,7 @@
       "matchCode": "4516924",
       "odds": 1.37,
       "patternScore": 68.27,
-      "patternText": "261.024/382.344",
+      "patternText": "261.048/382.396",
       "aiScore": 56,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4486279",
       "odds": 1.35,
       "patternScore": 67.78,
-      "patternText": "244.592/360.877",
+      "patternText": "244.628/360.937",
       "aiScore": 58,
       "picks": 1
     },
@@ -390,8 +390,8 @@
       "date": "11.12.2026 17:00",
       "matchCode": "4507065",
       "odds": 1.34,
-      "patternScore": 67.66,
-      "patternText": "254.367/375.975",
+      "patternScore": 67.65,
+      "patternText": "254.395/376.027",
       "aiScore": 57,
       "picks": 2
     }
