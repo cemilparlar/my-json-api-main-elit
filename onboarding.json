@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 04:18",
+  "updatedAt": "11.12.2026 04:31",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 209,
-      "lost": 112,
-      "total": 321,
+      "won": 211,
+      "lost": 113,
+      "total": 324,
       "rate": 65.1
     },
-    "totalAnalyses": 1274002,
+    "totalAnalyses": 1274054,
     "leagues": 278,
     "pro": {
-      "won": 1538,
-      "lost": 648,
-      "total": 2186,
+      "won": 1540,
+      "lost": 649,
+      "total": 2189,
       "rate": 70.4
     },
     "insights": {
-      "won": 2467,
-      "lost": 1085,
-      "total": 3552,
+      "won": 2469,
+      "lost": 1086,
+      "total": 3555,
       "rate": 69.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2089,
-    "analyses30d": 18379
+    "analyses24h": 2134,
+    "analyses30d": 18424
   },
   "recentWins": [
     {
@@ -293,6 +293,18 @@
     },
     {
       "type": "updated",
+      "at": "11.12.2026 04:24",
+      "home": "Adelaide United",
+      "away": "Macarthur FC"
+    },
+    {
+      "type": "updated",
+      "at": "11.12.2026 04:24",
+      "home": "FK Keshla",
+      "away": "FK Sumgayit"
+    },
+    {
+      "type": "updated",
       "at": "11.12.2026 00:19",
       "home": "Adelaide United",
       "away": "Sydney FC Women"
@@ -305,7 +317,7 @@
     },
     {
       "type": "analysis",
-      "count": 2089
+      "count": 2134
     }
   ],
   "today": {
@@ -384,6 +396,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "AZ Alkmaar",
+      "away": "NEC Nijmegen",
+      "league": "HOL",
+      "at": "11.12.2026 04:31",
+      "count": 4
+    },
+    {
+      "home": "Moreirense FC",
+      "away": "FC Famalicao",
+      "league": "POR",
+      "at": "11.12.2026 04:26",
+      "count": 3
+    },
+    {
       "home": "Granada CF",
       "away": "Girona FC",
       "league": "İS2",
@@ -438,20 +464,6 @@
       "league": "İNP",
       "at": "11.12.2026 03:47",
       "count": 4
-    },
-    {
-      "home": "Lincoln City",
-      "away": "Norwich City",
-      "league": "İNCL",
-      "at": "11.12.2026 02:45",
-      "count": 6
-    },
-    {
-      "home": "Rizespor",
-      "away": "Istanbul Basaksehir",
-      "league": "TSL",
-      "at": "11.12.2026 02:05",
-      "count": 5
     }
   ],
   "paywall": {
