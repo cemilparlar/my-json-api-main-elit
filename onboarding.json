@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 03:32",
+  "updatedAt": "11.12.2026 03:55",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 317,
       "rate": 65.0
     },
-    "totalAnalyses": 1273866,
+    "totalAnalyses": 1273940,
     "leagues": 278,
     "pro": {
       "won": 1535,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1993,
-    "analyses30d": 18283
+    "analyses24h": 2067,
+    "analyses30d": 18357
   },
   "recentWins": [
     {
@@ -287,6 +287,12 @@
     },
     {
       "type": "updated",
+      "at": "11.12.2026 03:45",
+      "home": "Preston Lions",
+      "away": "South Melbourne"
+    },
+    {
+      "type": "updated",
       "at": "11.12.2026 00:19",
       "home": "Adelaide United",
       "away": "Sydney FC Women"
@@ -299,7 +305,7 @@
     },
     {
       "type": "analysis",
-      "count": 1993
+      "count": 2067
     }
   ],
   "today": {
@@ -378,6 +384,48 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "FSV Mainz 05",
+      "away": "SC Freiburg",
+      "league": "AL1",
+      "at": "11.12.2026 03:53",
+      "count": 4
+    },
+    {
+      "home": "FC Lorient",
+      "away": "LOSC Lille",
+      "league": "FR1",
+      "at": "11.12.2026 03:53",
+      "count": 6
+    },
+    {
+      "home": "Arsenal",
+      "away": "AFC Bournemouth",
+      "league": "İNP",
+      "at": "11.12.2026 03:52",
+      "count": 4
+    },
+    {
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "at": "11.12.2026 03:50",
+      "count": 8
+    },
+    {
+      "home": "Inter",
+      "away": "Torino FC",
+      "league": "İTA",
+      "at": "11.12.2026 03:50",
+      "count": 6
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Everton",
+      "league": "İNP",
+      "at": "11.12.2026 03:47",
+      "count": 4
+    },
+    {
       "home": "Lincoln City",
       "away": "Norwich City",
       "league": "İNCL",
@@ -404,48 +452,6 @@
       "league": "İS1",
       "at": "11.12.2026 02:04",
       "count": 14
-    },
-    {
-      "home": "Goztepe",
-      "away": "Konyaspor",
-      "league": "TSL",
-      "at": "11.12.2026 01:51",
-      "count": 8
-    },
-    {
-      "home": "SpVgg Greuther Furth",
-      "away": "VfL Wolfsburg",
-      "league": "AL2",
-      "at": "11.12.2026 01:49",
-      "count": 8
-    },
-    {
-      "home": "RSC Anderlecht",
-      "away": "Sporting Charleroi",
-      "league": "BEL",
-      "at": "11.12.2026 01:47",
-      "count": 8
-    },
-    {
-      "home": "Osnabruck",
-      "away": "St Pauli",
-      "league": "AL2",
-      "at": "11.12.2026 01:46",
-      "count": 6
-    },
-    {
-      "home": "Bandirmaspor",
-      "away": "Kayserispor",
-      "league": "T1L",
-      "at": "11.12.2026 00:44",
-      "count": 2
-    },
-    {
-      "home": "Boluspor",
-      "away": "Istanbulspor",
-      "league": "T1L",
-      "at": "11.12.2026 00:43",
-      "count": 4
     }
   ],
   "paywall": {
