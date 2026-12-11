@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "11.12.2026 01:43",
+  "updatedAt": "11.12.2026 01:56",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 321,
       "rate": 64.8
     },
-    "totalAnalyses": 1273607,
+    "totalAnalyses": 1273731,
     "leagues": 278,
     "pro": {
       "won": 1534,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1883,
-    "analyses30d": 18167
+    "analyses24h": 1935,
+    "analyses30d": 18219
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "10.12.2026 19:53",
-      "home": "Colo-Colo",
-      "away": "O'Higgins FC"
-    },
-    {
-      "type": "updated",
       "at": "11.12.2026 01:23",
       "home": "Sporting San J",
       "away": "CS Cartaginés"
@@ -290,12 +284,6 @@
       "at": "11.12.2026 00:51",
       "home": "Club Deportivo Motagua",
       "away": "Club Deportivo Maraton"
-    },
-    {
-      "type": "updated",
-      "at": "10.12.2026 19:54",
-      "home": "Xelaju MC",
-      "away": "Antigua Guatema"
     },
     {
       "type": "updated",
@@ -317,7 +305,7 @@
     },
     {
       "type": "analysis",
-      "count": 1883
+      "count": 1935
     }
   ],
   "today": {
@@ -396,6 +384,34 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Goztepe",
+      "away": "Konyaspor",
+      "league": "TSL",
+      "at": "11.12.2026 01:51",
+      "count": 8
+    },
+    {
+      "home": "SpVgg Greuther Furth",
+      "away": "VfL Wolfsburg",
+      "league": "AL2",
+      "at": "11.12.2026 01:49",
+      "count": 8
+    },
+    {
+      "home": "RSC Anderlecht",
+      "away": "Sporting Charleroi",
+      "league": "BEL",
+      "at": "11.12.2026 01:47",
+      "count": 8
+    },
+    {
+      "home": "Osnabruck",
+      "away": "St Pauli",
+      "league": "AL2",
+      "at": "11.12.2026 01:46",
+      "count": 6
+    },
+    {
       "home": "Bandirmaspor",
       "away": "Kayserispor",
       "league": "T1L",
@@ -436,34 +452,6 @@
       "league": "İS2",
       "at": "10.12.2026 23:57",
       "count": 4
-    },
-    {
-      "home": "Zwolle",
-      "away": "Excelsior Rotterdam",
-      "league": "HOL",
-      "at": "10.12.2026 23:55",
-      "count": 5
-    },
-    {
-      "home": "Waasland-Beveren",
-      "away": "Cercle Brugge",
-      "league": "BEL",
-      "at": "10.12.2026 23:54",
-      "count": 3
-    },
-    {
-      "home": "Le Havre AC",
-      "away": "Le Mans FC",
-      "league": "FR1",
-      "at": "10.12.2026 23:53",
-      "count": 4
-    },
-    {
-      "home": "Stade Brest",
-      "away": "ESTAC Troyes",
-      "league": "FR1",
-      "at": "10.12.2026 23:52",
-      "count": 5
     }
   ],
   "paywall": {
