@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 19:59",
+  "updatedAt": "12.12.2026 20:08",
   "config": {
     "pages": [
       "engine",
@@ -22,32 +22,32 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 760,
-      "lost": 363,
-      "total": 1123,
-      "rate": 67.7
+      "won": 763,
+      "lost": 366,
+      "total": 1129,
+      "rate": 67.6
     },
-    "totalAnalyses": 1283744,
+    "totalAnalyses": 1283772,
     "leagues": 279,
     "pro": {
-      "won": 1346,
-      "lost": 593,
-      "total": 1939,
-      "rate": 69.4
+      "won": 1341,
+      "lost": 589,
+      "total": 1930,
+      "rate": 69.5
     },
     "insights": {
-      "won": 2202,
-      "lost": 973,
-      "total": 3175,
+      "won": 2200,
+      "lost": 972,
+      "total": 3172,
       "rate": 69.4
     },
     "coupons": {
       "won": 6,
-      "lost": 10,
-      "total": 16,
-      "rate": 37.5
+      "lost": 11,
+      "total": 17,
+      "rate": 35.3
     },
-    "analyses24h": 2363,
+    "analyses24h": 2347,
     "analyses30d": 19193
   },
   "recentWins": [
@@ -247,21 +247,21 @@
     },
     {
       "type": "updated",
-      "at": "12.12.2026 14:04",
-      "home": "Worthing",
-      "away": "Forest Green Rovers"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 14:04",
-      "home": "Boston United",
-      "away": "Marine"
-    },
-    {
-      "type": "updated",
       "at": "12.12.2026 14:25",
       "home": "Chertsey Town",
       "away": "Havant And W."
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 14:34",
+      "home": "Peterhead",
+      "away": "Hamilton Academical"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 14:37",
+      "home": "Cadiz CF",
+      "away": "CE Sabadell"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4584590",
     "odds": 1.65,
     "patternScore": 67.75,
-    "patternText": "242.948/358.579",
+    "patternText": "242.962/358.601",
     "aiScore": 52,
     "picks": 2
   },
@@ -285,8 +285,20 @@
       "matchCode": "4584590",
       "odds": 1.65,
       "patternScore": 67.75,
-      "patternText": "242.948/358.579",
+      "patternText": "242.962/358.601",
       "aiScore": 52,
+      "picks": 2
+    },
+    {
+      "home": "Deportivo Saprissa",
+      "away": "LD Alajuelense",
+      "league": "KOSTA",
+      "date": "13.12.2026 02:00",
+      "matchCode": "4584548",
+      "odds": 1.37,
+      "patternScore": 68.88,
+      "patternText": "253.844/368.538",
+      "aiScore": 61,
       "picks": 2
     },
     {
@@ -297,21 +309,9 @@
       "matchCode": "4584592",
       "odds": 1.36,
       "patternScore": 68.02,
-      "patternText": "262.681/386.164",
+      "patternText": "262.705/386.202",
       "aiScore": 57,
       "picks": 4
-    },
-    {
-      "home": "Gil Vicente FC",
-      "away": "Sporting CP",
-      "league": "POR",
-      "date": "12.12.2026 20:30",
-      "matchCode": "4517075",
-      "odds": 1.21,
-      "patternScore": 68.67,
-      "patternText": "215.720/314.118",
-      "aiScore": 70,
-      "picks": 1
     },
     {
       "home": "Carabobo FC",
@@ -321,7 +321,7 @@
       "matchCode": "4584479",
       "odds": 1.21,
       "patternScore": 68.75,
-      "patternText": "273.237/397.416",
+      "patternText": "273.253/397.442",
       "aiScore": 75,
       "picks": 4
     },
@@ -333,7 +333,7 @@
       "matchCode": "4585658",
       "odds": 1.11,
       "patternScore": 70.48,
-      "patternText": "335.263/475.682",
+      "patternText": "335.283/475.726",
       "aiScore": 95,
       "picks": 1
     }
