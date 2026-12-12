@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 09:59",
+  "updatedAt": "12.12.2026 10:11",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 304,
-      "lost": 194,
-      "total": 498,
-      "rate": 61.0
+      "won": 303,
+      "lost": 193,
+      "total": 496,
+      "rate": 61.1
     },
-    "totalAnalyses": 1279894,
+    "totalAnalyses": 1279926,
     "leagues": 279,
     "pro": {
-      "won": 1494,
-      "lost": 642,
-      "total": 2136,
-      "rate": 69.9
+      "won": 1490,
+      "lost": 639,
+      "total": 2129,
+      "rate": 70.0
     },
     "insights": {
-      "won": 2397,
-      "lost": 1067,
-      "total": 3464,
+      "won": 2392,
+      "lost": 1064,
+      "total": 3456,
       "rate": 69.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 35.7
     },
-    "analyses24h": 2571,
-    "analyses30d": 19140
+    "analyses24h": 2576,
+    "analyses30d": 19145
   },
   "recentWins": [
     {
@@ -190,6 +190,12 @@
       "type": "coupon",
       "size": 3,
       "odds": 1.51,
+      "at": "12.12.2026 10:11"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.51,
       "at": "12.12.2026 09:06"
     },
     {
@@ -218,36 +224,54 @@
     },
     {
       "type": "updated",
-      "at": "12.12.2026 04:10",
-      "home": "Thespa Kusatsu Gunma",
-      "away": "Gainare Tottori"
-    },
-    {
-      "type": "updated",
       "at": "12.12.2026 04:11",
       "home": "Oita Trinita",
       "away": "Tegevajaro Miyazaki"
     },
     {
       "type": "updated",
-      "at": "12.12.2026 04:09",
-      "home": "Cerezo Osaka",
-      "away": "FC Machida Zelvia"
+      "at": "12.12.2026 05:03",
+      "home": "Central Coast Mariners",
+      "away": "Brisbane Roar"
     }
   ],
   "today": {
-    "home": "Hertha BSC",
-    "away": "SV Darmstadt 98",
-    "league": "AL2",
-    "date": "12.12.2026 12:00",
-    "matchCode": "4495864",
-    "odds": 1.61,
-    "patternScore": 66.99,
-    "patternText": "229.081/341.942",
+    "home": "Selangor FA",
+    "away": "Negeri Sembilan FC",
+    "league": "MALES",
+    "date": "12.12.2026 12:30",
+    "matchCode": "4537726",
+    "odds": 1.91,
+    "patternScore": 67.89,
+    "patternText": "352.823/519.735",
     "aiScore": 52,
-    "picks": 9
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Selangor FA",
+      "away": "Negeri Sembilan FC",
+      "league": "MALES",
+      "date": "12.12.2026 12:30",
+      "matchCode": "4537726",
+      "odds": 1.91,
+      "patternScore": 67.89,
+      "patternText": "352.823/519.735",
+      "aiScore": 52,
+      "picks": 2
+    },
+    {
+      "home": "Preston North End",
+      "away": "Middlesbrough",
+      "league": "İNCL",
+      "date": "12.12.2026 12:30",
+      "matchCode": "4488927",
+      "odds": 1.84,
+      "patternScore": 66.89,
+      "patternText": "230.651/344.829",
+      "aiScore": 51,
+      "picks": 5
+    },
     {
       "home": "Hertha BSC",
       "away": "SV Darmstadt 98",
@@ -283,33 +307,23 @@
       "patternText": "338.393/504.760",
       "aiScore": 53,
       "picks": 4
-    },
-    {
-      "home": "FC Saarbrucken",
-      "away": "Wurzburger Kick",
-      "league": "AL3",
-      "date": "12.12.2026 13:00",
-      "matchCode": "4517757",
-      "odds": 1.47,
-      "patternScore": 67.62,
-      "patternText": "358.093/529.596",
-      "aiScore": 54,
-      "picks": 7
-    },
-    {
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "league": "İNP",
-      "date": "12.12.2026 15:00",
-      "matchCode": "4481157",
-      "odds": 1.44,
-      "patternScore": 67.97,
-      "patternText": "339.476/499.437",
-      "aiScore": 54,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Pau FC",
+      "away": "AS Saint-Etienne",
+      "league": "FR2",
+      "at": "12.12.2026 10:03",
+      "count": 4
+    },
+    {
+      "home": "Levante UD",
+      "away": "Deportivo Alaves",
+      "league": "İS1",
+      "at": "12.12.2026 10:03",
+      "count": 5
+    },
     {
       "home": "Preston North End",
       "away": "Middlesbrough",
@@ -365,20 +379,6 @@
       "league": "FR2",
       "at": "12.12.2026 08:38",
       "count": 3
-    },
-    {
-      "home": "CD Leganes",
-      "away": "AD Ceuta",
-      "league": "İS2",
-      "at": "12.12.2026 08:38",
-      "count": 7
-    },
-    {
-      "home": "Pendikspor",
-      "away": "Muglaspor",
-      "league": "T1L",
-      "at": "12.12.2026 08:21",
-      "count": 4
     }
   ],
   "paywall": {
