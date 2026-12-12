@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 03:14",
+  "updatedAt": "12.12.2026 03:24",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 437,
       "rate": 60.6
     },
-    "totalAnalyses": 1278598,
+    "totalAnalyses": 1278620,
     "leagues": 278,
     "pro": {
       "won": 1502,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2482,
-    "analyses30d": 19041
+    "analyses24h": 2493,
+    "analyses30d": 19052
   },
   "recentWins": [
     {
@@ -212,6 +212,12 @@
     },
     {
       "type": "updated",
+      "at": "12.12.2026 03:12",
+      "home": "Giravanz Kitakyushu",
+      "away": "Fukushima United FC"
+    },
+    {
+      "type": "updated",
       "at": "12.12.2026 00:54",
       "home": "Omiya Ardija",
       "away": "Vegalta Sendai"
@@ -227,39 +233,21 @@
       "at": "12.12.2026 00:54",
       "home": "Cerezo Osaka",
       "away": "FC Machida Zelvia"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 00:58",
-      "home": "Cerezo Osaka",
-      "away": "SC Sagamihara"
     }
   ],
   "today": {
-    "home": "Viitorul Selim",
-    "away": "Fc Bacau",
-    "league": "ROM2",
-    "date": "12.12.2026 09:00",
-    "matchCode": "4513379",
-    "odds": 1.39,
-    "patternScore": 69.01,
-    "patternText": "322.470/467.258",
-    "aiScore": 57,
+    "home": "North District FC",
+    "away": "Eastern District FC",
+    "league": "HK1",
+    "date": "12.12.2026 07:00",
+    "matchCode": "4527607",
+    "odds": 1.37,
+    "patternScore": 68.24,
+    "patternText": "294.799/432.009",
+    "aiScore": 56,
     "picks": 2
   },
   "todayList": [
-    {
-      "home": "Viitorul Selim",
-      "away": "Fc Bacau",
-      "league": "ROM2",
-      "date": "12.12.2026 09:00",
-      "matchCode": "4513379",
-      "odds": 1.39,
-      "patternScore": 69.01,
-      "patternText": "322.470/467.258",
-      "aiScore": 57,
-      "picks": 2
-    },
     {
       "home": "North District FC",
       "away": "Eastern District FC",
@@ -268,8 +256,20 @@
       "matchCode": "4527607",
       "odds": 1.37,
       "patternScore": 68.24,
-      "patternText": "294.791/431.987",
+      "patternText": "294.799/432.009",
       "aiScore": 56,
+      "picks": 2
+    },
+    {
+      "home": "Asa Targu Mure",
+      "away": "Gloria Popesti",
+      "league": "ROM2",
+      "date": "12.12.2026 09:00",
+      "matchCode": "4513372",
+      "odds": 1.36,
+      "patternScore": 68.13,
+      "patternText": "187.038/274.538",
+      "aiScore": 59,
       "picks": 2
     },
     {
@@ -280,33 +280,33 @@
       "matchCode": "4536459",
       "odds": 1.35,
       "patternScore": 68.26,
-      "patternText": "284.019/416.075",
+      "patternText": "284.027/416.097",
       "aiScore": 58,
       "picks": 1
     },
     {
-      "home": "Melbourne Victory",
-      "away": "Newcastle Jets",
-      "league": "AVUS",
-      "date": "12.12.2026 08:40",
-      "matchCode": "4546772",
-      "odds": 1.29,
-      "patternScore": 67.78,
-      "patternText": "294.363/434.302",
-      "aiScore": 59,
-      "picks": 6
+      "home": "Madura United",
+      "away": "Farmel",
+      "league": "ENDL1",
+      "date": "12.12.2026 08:30",
+      "matchCode": "4550435",
+      "odds": 1.32,
+      "patternScore": 68.35,
+      "patternText": "282.289/413.033",
+      "aiScore": 58,
+      "picks": 1
     },
     {
-      "home": "Shimizu S-Pulse",
-      "away": "Vissel Kobe",
-      "league": "JAP",
+      "home": "Giravanz Kitakyushu",
+      "away": "Fukushima United FC",
+      "league": "JAP3",
       "date": "12.12.2026 05:00",
-      "matchCode": "4487306",
-      "odds": 1.26,
-      "patternScore": 68.24,
-      "patternText": "328.859/481.946",
-      "aiScore": 59,
-      "picks": 7
+      "matchCode": "4488103",
+      "odds": 1.31,
+      "patternScore": 68.91,
+      "patternText": "179.962/261.138",
+      "aiScore": 62,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
