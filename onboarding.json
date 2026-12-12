@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 10:31",
+  "updatedAt": "12.12.2026 10:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 497,
       "rate": 61.0
     },
-    "totalAnalyses": 1280012,
+    "totalAnalyses": 1280031,
     "leagues": 279,
     "pro": {
       "won": 1477,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 35.7
     },
-    "analyses24h": 2580,
-    "analyses30d": 19149
+    "analyses24h": 2591,
+    "analyses30d": 19160
   },
   "recentWins": [
     {
@@ -206,6 +206,12 @@
     },
     {
       "type": "updated",
+      "at": "12.12.2026 10:34",
+      "home": "Eintracht Braunschweig",
+      "away": "Karlsruher SC"
+    },
+    {
+      "type": "updated",
       "at": "12.12.2026 09:48",
       "home": "Stoke City",
       "away": "West Bromwich Albion"
@@ -227,12 +233,6 @@
       "at": "12.12.2026 05:03",
       "home": "Central Coast Mariners",
       "away": "Brisbane Roar"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 04:46",
-      "home": "Iwaki FC",
-      "away": "Tokushima Vortis"
     }
   ],
   "today": {
@@ -242,8 +242,8 @@
     "date": "12.12.2026 12:30",
     "matchCode": "4537726",
     "odds": 1.91,
-    "patternScore": 67.89,
-    "patternText": "352.823/519.735",
+    "patternScore": 67.88,
+    "patternText": "352.823/519.741",
     "aiScore": 52,
     "picks": 2
   },
@@ -255,8 +255,8 @@
       "date": "12.12.2026 12:30",
       "matchCode": "4537726",
       "odds": 1.91,
-      "patternScore": 67.89,
-      "patternText": "352.823/519.735",
+      "patternScore": 67.88,
+      "patternText": "352.823/519.741",
       "aiScore": 52,
       "picks": 2
     },
@@ -268,7 +268,7 @@
       "matchCode": "4488927",
       "odds": 1.84,
       "patternScore": 66.89,
-      "patternText": "230.651/344.829",
+      "patternText": "230.651/344.831",
       "aiScore": 51,
       "picks": 5
     },
@@ -280,7 +280,7 @@
       "matchCode": "4495864",
       "odds": 1.61,
       "patternScore": 66.99,
-      "patternText": "229.081/341.942",
+      "patternText": "229.081/341.944",
       "aiScore": 52,
       "picks": 9
     },
@@ -291,8 +291,8 @@
       "date": "12.12.2026 12:30",
       "matchCode": "4488928",
       "odds": 1.57,
-      "patternScore": 67.86,
-      "patternText": "356.648/525.602",
+      "patternScore": 67.85,
+      "patternText": "356.648/525.608",
       "aiScore": 53,
       "picks": 3
     },
@@ -304,25 +304,39 @@
       "matchCode": "4484699",
       "odds": 1.53,
       "patternScore": 68.12,
-      "patternText": "327.265/480.389",
+      "patternText": "327.265/480.395",
       "aiScore": 55,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "Levante UD",
+      "away": "Deportivo Alaves",
+      "league": "İS1",
+      "at": "12.12.2026 10:40",
+      "count": 5
+    },
+    {
+      "home": "Pendikspor",
+      "away": "Muglaspor",
+      "league": "T1L",
+      "at": "12.12.2026 10:37",
+      "count": 5
+    },
+    {
+      "home": "Eintracht Braunschweig",
+      "away": "Karlsruher SC",
+      "league": "AL2",
+      "at": "12.12.2026 10:34",
+      "count": 2
+    },
+    {
       "home": "Pau FC",
       "away": "AS Saint-Etienne",
       "league": "FR2",
       "at": "12.12.2026 10:03",
       "count": 4
-    },
-    {
-      "home": "Levante UD",
-      "away": "Deportivo Alaves",
-      "league": "İS1",
-      "at": "12.12.2026 10:03",
-      "count": 5
     },
     {
       "home": "Preston North End",
@@ -364,20 +378,6 @@
       "away": "Fatih Karagumruk",
       "league": "T1L",
       "at": "12.12.2026 09:41",
-      "count": 3
-    },
-    {
-      "home": "Alanyaspor",
-      "away": "Samsunspor",
-      "league": "TSL",
-      "at": "12.12.2026 08:39",
-      "count": 6
-    },
-    {
-      "home": "Red Star FC",
-      "away": "Grenoble Foot",
-      "league": "FR2",
-      "at": "12.12.2026 08:38",
       "count": 3
     }
   ],
