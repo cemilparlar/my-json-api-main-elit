@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 15:18",
+  "updatedAt": "12.12.2026 15:43",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 406,
-      "lost": 216,
-      "total": 622,
-      "rate": 65.3
+      "won": 439,
+      "lost": 228,
+      "total": 667,
+      "rate": 65.8
     },
-    "totalAnalyses": 1281820,
+    "totalAnalyses": 1281955,
     "leagues": 279,
     "pro": {
-      "won": 1197,
-      "lost": 548,
-      "total": 1745,
-      "rate": 68.6
+      "won": 1206,
+      "lost": 542,
+      "total": 1748,
+      "rate": 69.0
     },
     "insights": {
-      "won": 1987,
-      "lost": 891,
+      "won": 1993,
+      "lost": 885,
       "total": 2878,
-      "rate": 69.0
+      "rate": 69.2
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 37.5
     },
-    "analyses24h": 2527,
-    "analyses30d": 19196
+    "analyses24h": 2526,
+    "analyses30d": 19197
   },
   "recentWins": [
     {
@@ -271,8 +271,8 @@
     "date": "12.12.2026 17:45",
     "matchCode": "4481625",
     "odds": 2.42,
-    "patternScore": 66.61,
-    "patternText": "231.325/347.261",
+    "patternScore": 66.6,
+    "patternText": "231.355/347.357",
     "aiScore": 50,
     "picks": 8
   },
@@ -284,8 +284,8 @@
       "date": "12.12.2026 17:45",
       "matchCode": "4481625",
       "odds": 2.42,
-      "patternScore": 66.61,
-      "patternText": "231.325/347.261",
+      "patternScore": 66.6,
+      "patternText": "231.355/347.357",
       "aiScore": 50,
       "picks": 8
     },
@@ -297,33 +297,9 @@
       "matchCode": "4495866",
       "odds": 2.38,
       "patternScore": 67.04,
-      "patternText": "333.393/497.297",
+      "patternText": "333.443/497.413",
       "aiScore": 50,
       "picks": 6
-    },
-    {
-      "home": "SE Palmeiras",
-      "away": "Mamelodi Sundowns",
-      "league": "KKŞ",
-      "date": "12.12.2026 17:00",
-      "matchCode": "4585522",
-      "odds": 1.9,
-      "patternScore": 66.93,
-      "patternText": "228.189/340.931",
-      "aiScore": 51,
-      "picks": 9
-    },
-    {
-      "home": "Amal Tiznit",
-      "away": "CR Khemis Zemamra",
-      "league": "FAS",
-      "date": "12.12.2026 16:00",
-      "matchCode": "4582805",
-      "odds": 1.76,
-      "patternScore": 66.72,
-      "patternText": "228.117/341.888",
-      "aiScore": 53,
-      "picks": 3
     },
     {
       "home": "UD Las Palmas",
@@ -333,12 +309,78 @@
       "matchCode": "4492873",
       "odds": 1.5,
       "patternScore": 68.24,
-      "patternText": "322.216/472.189",
+      "patternText": "322.254/472.253",
       "aiScore": 56,
       "picks": 4
+    },
+    {
+      "home": "FC Metz",
+      "away": "Stade de Reims",
+      "league": "FR2",
+      "date": "12.12.2026 19:00",
+      "matchCode": "4476939",
+      "odds": 1.39,
+      "patternScore": 67.7,
+      "patternText": "322.308/476.065",
+      "aiScore": 54,
+      "picks": 6
+    },
+    {
+      "home": "Angers SCO",
+      "away": "RC Strasbourg",
+      "league": "FR1",
+      "date": "12.12.2026 19:45",
+      "matchCode": "4476621",
+      "odds": 1.36,
+      "patternScore": 68.52,
+      "patternText": "366.294/534.582",
+      "aiScore": 58,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SC Heerenveen",
+      "away": "Go Ahead Eagles",
+      "league": "HOL",
+      "at": "12.12.2026 15:35",
+      "count": 4
+    },
+    {
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "league": "İNP",
+      "at": "12.12.2026 15:32",
+      "count": 16
+    },
+    {
+      "home": "Borussia Monchengladbach",
+      "away": "Eintracht Frankfurt",
+      "league": "AL1",
+      "at": "12.12.2026 15:29",
+      "count": 4
+    },
+    {
+      "home": "Real Oviedo",
+      "away": "Real Sociedad B",
+      "league": "İS2",
+      "at": "12.12.2026 15:27",
+      "count": 8
+    },
+    {
+      "home": "SE Palmeiras",
+      "away": "Mamelodi Sundowns",
+      "league": "KKŞ",
+      "at": "12.12.2026 15:24",
+      "count": 6
+    },
+    {
+      "home": "US Lecce",
+      "away": "US Sassuolo",
+      "league": "İTA",
+      "at": "12.12.2026 15:20",
+      "count": 3
+    },
     {
       "home": "Cesena FC",
       "away": "Palermo FC",
@@ -366,48 +408,6 @@
       "league": "HOL",
       "at": "12.12.2026 14:38",
       "count": 5
-    },
-    {
-      "home": "Cadiz CF",
-      "away": "CE Sabadell",
-      "league": "İS2",
-      "at": "12.12.2026 14:37",
-      "count": 6
-    },
-    {
-      "home": "Villarreal CF",
-      "away": "Rayo Vallecano",
-      "league": "İS1",
-      "at": "12.12.2026 14:37",
-      "count": 5
-    },
-    {
-      "home": "Charlton Athletic",
-      "away": "Swansea",
-      "league": "İNCL",
-      "at": "12.12.2026 13:50",
-      "count": 4
-    },
-    {
-      "home": "FC Koln",
-      "away": "RB Leipzig",
-      "league": "AL1",
-      "at": "12.12.2026 13:46",
-      "count": 7
-    },
-    {
-      "home": "SC Paderborn",
-      "away": "SV Elversberg",
-      "league": "AL1",
-      "at": "12.12.2026 13:44",
-      "count": 8
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg",
-      "league": "AL1",
-      "at": "12.12.2026 13:43",
-      "count": 9
     }
   ],
   "paywall": {
