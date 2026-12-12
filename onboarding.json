@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 10:43",
+  "updatedAt": "12.12.2026 10:57",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 303,
-      "lost": 194,
-      "total": 497,
-      "rate": 61.0
+      "won": 307,
+      "lost": 192,
+      "total": 499,
+      "rate": 61.5
     },
-    "totalAnalyses": 1280031,
+    "totalAnalyses": 1280188,
     "leagues": 279,
     "pro": {
-      "won": 1477,
+      "won": 1475,
       "lost": 628,
-      "total": 2105,
-      "rate": 70.2
+      "total": 2103,
+      "rate": 70.1
     },
     "insights": {
-      "won": 2376,
+      "won": 2378,
       "lost": 1052,
-      "total": 3428,
+      "total": 3430,
       "rate": 69.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 35.7
     },
-    "analyses24h": 2591,
-    "analyses30d": 19160
+    "analyses24h": 2594,
+    "analyses30d": 19168
   },
   "recentWins": [
     {
@@ -206,6 +206,12 @@
     },
     {
       "type": "updated",
+      "at": "12.12.2026 10:56",
+      "home": "FC Penafiel",
+      "away": "Leixoes SC"
+    },
+    {
+      "type": "updated",
       "at": "12.12.2026 10:34",
       "home": "Eintracht Braunschweig",
       "away": "Karlsruher SC"
@@ -227,12 +233,6 @@
       "at": "12.12.2026 10:15",
       "home": "Atalanta U23",
       "away": "ASD Pianese"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 05:03",
-      "home": "Central Coast Mariners",
-      "away": "Brisbane Roar"
     }
   ],
   "today": {
@@ -311,6 +311,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Mantova 1911",
+      "away": "Benevento",
+      "league": "İTB",
+      "at": "12.12.2026 10:56",
+      "count": 4
+    },
+    {
+      "home": "Cagliari Calcio",
+      "away": "Unione V.",
+      "league": "İTA",
+      "at": "12.12.2026 10:52",
+      "count": 5
+    },
+    {
       "home": "Levante UD",
       "away": "Deportivo Alaves",
       "league": "İS1",
@@ -365,20 +379,6 @@
       "league": "TSL",
       "at": "12.12.2026 09:43",
       "count": 4
-    },
-    {
-      "home": "A. Keciorengucu",
-      "away": "Mardin 1969",
-      "league": "T1L",
-      "at": "12.12.2026 09:42",
-      "count": 4
-    },
-    {
-      "home": "Sivasspor",
-      "away": "Fatih Karagumruk",
-      "league": "T1L",
-      "at": "12.12.2026 09:41",
-      "count": 3
     }
   ],
   "paywall": {
