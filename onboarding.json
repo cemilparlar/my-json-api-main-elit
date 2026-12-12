@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 17:30",
+  "updatedAt": "12.12.2026 17:39",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 755,
-      "lost": 378,
-      "total": 1133,
-      "rate": 66.6
+      "won": 747,
+      "lost": 372,
+      "total": 1119,
+      "rate": 66.8
     },
-    "totalAnalyses": 1282782,
+    "totalAnalyses": 1282827,
     "leagues": 279,
     "pro": {
-      "won": 1302,
-      "lost": 591,
-      "total": 1893,
+      "won": 1294,
+      "lost": 588,
+      "total": 1882,
       "rate": 68.8
     },
     "insights": {
-      "won": 2158,
-      "lost": 960,
-      "total": 3118,
-      "rate": 69.2
+      "won": 2148,
+      "lost": 959,
+      "total": 3107,
+      "rate": 69.1
     },
     "coupons": {
       "won": 6,
@@ -47,10 +47,24 @@
       "total": 16,
       "rate": 37.5
     },
-    "analyses24h": 2479,
-    "analyses30d": 19177
+    "analyses24h": 2478,
+    "analyses30d": 19176
   },
   "recentWins": [
+    {
+      "home": "Nkana",
+      "away": "Napsa Stars",
+      "league": "ZAM",
+      "date": "12.12.2026 13:00",
+      "prediction": "Handicap (0:1) X",
+      "odds": 2.82,
+      "probability": 100.0,
+      "patternScore": 58.07,
+      "aiScore": 50,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 0",
+      "pro": false
+    },
     {
       "home": "Redditch Unite",
       "away": "Real Bedford",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 0",
       "pro": false
-    },
-    {
-      "home": "Oriente Petrol",
-      "away": "Real Oruro",
-      "league": "BOLİ",
-      "date": "12.12.2026 00:30",
-      "prediction": "1st Half Under 1.5",
-      "odds": 2.1,
-      "probability": 100.0,
-      "patternScore": 58.23,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 1",
-      "pro": true
     }
   ],
   "recentCoupons": [
@@ -185,6 +185,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Nkana",
+      "away": "Napsa Stars",
+      "prediction": "Handicap (0:1) X",
+      "odds": 2.82,
+      "at": "12.12.2026 13:00"
+    },
+    {
+      "type": "won",
       "home": "Redditch Unite",
       "away": "Real Bedford",
       "prediction": "Handicap (1:0) 2",
@@ -206,14 +214,6 @@
       "prediction": "Under 2.5 Goals",
       "odds": 2.36,
       "at": "11.12.2026 17:30"
-    },
-    {
-      "type": "won",
-      "home": "Skikda",
-      "away": "JS Djijel",
-      "prediction": "Under 1.5 Goals",
-      "odds": 2.13,
-      "at": "12.12.2026 13:00"
     },
     {
       "type": "coupon",
@@ -272,8 +272,8 @@
     "matchCode": "4495866",
     "odds": 2.38,
     "patternScore": 67.04,
-    "patternText": "334.585/499.061",
-    "aiScore": 50,
+    "patternText": "335.339/500.209",
+    "aiScore": 51,
     "picks": 6
   },
   "todayList": [
@@ -285,8 +285,8 @@
       "matchCode": "4495866",
       "odds": 2.38,
       "patternScore": 67.04,
-      "patternText": "334.585/499.061",
-      "aiScore": 50,
+      "patternText": "335.339/500.209",
+      "aiScore": 51,
       "picks": 6
     },
     {
@@ -296,9 +296,9 @@
       "date": "12.12.2026 20:00",
       "matchCode": "4492873",
       "odds": 1.5,
-      "patternScore": 68.25,
-      "patternText": "323.472/473.985",
-      "aiScore": 57,
+      "patternScore": 68.24,
+      "patternText": "324.314/475.261",
+      "aiScore": 56,
       "picks": 4
     },
     {
@@ -308,8 +308,8 @@
       "date": "12.12.2026 18:30",
       "matchCode": "4534844",
       "odds": 1.42,
-      "patternScore": 68.24,
-      "patternText": "357.440/523.799",
+      "patternScore": 68.23,
+      "patternText": "358.262/525.043",
       "aiScore": 55,
       "picks": 4
     },
@@ -321,7 +321,7 @@
       "matchCode": "4476939",
       "odds": 1.39,
       "patternScore": 67.72,
-      "patternText": "323.558/477.801",
+      "patternText": "324.444/479.093",
       "aiScore": 54,
       "picks": 6
     },
@@ -332,8 +332,8 @@
       "date": "12.12.2026 19:45",
       "matchCode": "4476621",
       "odds": 1.36,
-      "patternScore": 68.53,
-      "patternText": "367.616/536.430",
+      "patternScore": 68.52,
+      "patternText": "368.482/537.738",
       "aiScore": 58,
       "picks": 2
     }
