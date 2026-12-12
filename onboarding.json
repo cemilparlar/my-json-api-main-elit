@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 12:21",
+  "updatedAt": "12.12.2026 12:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 294,
-      "lost": 189,
-      "total": 483,
-      "rate": 60.9
+      "won": 284,
+      "lost": 173,
+      "total": 457,
+      "rate": 62.1
     },
-    "totalAnalyses": 1280571,
+    "totalAnalyses": 1280628,
     "leagues": 279,
     "pro": {
-      "won": 1427,
-      "lost": 611,
-      "total": 2038,
-      "rate": 70.0
+      "won": 1403,
+      "lost": 606,
+      "total": 2009,
+      "rate": 69.8
     },
     "insights": {
-      "won": 2309,
-      "lost": 1026,
-      "total": 3335,
-      "rate": 69.2
+      "won": 2275,
+      "lost": 1019,
+      "total": 3294,
+      "rate": 69.1
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 35.7
     },
-    "analyses24h": 2587,
-    "analyses30d": 19181
+    "analyses24h": 2550,
+    "analyses30d": 19170
   },
   "recentWins": [
     {
@@ -278,44 +278,58 @@
       "league": "AL1",
       "date": "12.12.2026 14:30",
       "matchCode": "4495540",
-      "odds": 1.69,
-      "patternScore": 67.02,
-      "patternText": "248.759/371.191",
-      "aiScore": 52,
-      "picks": 4
-    },
-    {
-      "home": "Pau FC",
-      "away": "AS Saint-Etienne",
-      "league": "FR2",
-      "date": "12.12.2026 13:00",
-      "matchCode": "4476942",
-      "odds": 1.54,
-      "patternScore": 67.04,
-      "patternText": "338.439/504.820",
+      "odds": 1.68,
+      "patternScore": 67.56,
+      "patternText": "279.020/412.995",
       "aiScore": 53,
-      "picks": 4
+      "picks": 5
     },
     {
-      "home": "FC Saarbrucken",
-      "away": "Wurzburger Kick",
-      "league": "AL3",
-      "date": "12.12.2026 13:00",
-      "matchCode": "4517757",
-      "odds": 1.47,
-      "patternScore": 67.62,
-      "patternText": "358.199/529.728",
+      "home": "Ipswich Town",
+      "away": "Newcastle United",
+      "league": "İNP",
+      "date": "12.12.2026 15:00",
+      "matchCode": "4481157",
+      "odds": 1.44,
+      "patternScore": 67.97,
+      "patternText": "339.522/499.497",
       "aiScore": 54,
-      "picks": 7
+      "picks": 5
+    },
+    {
+      "home": "WSG Tirol Wattens",
+      "away": "SC Rheindorf Altach",
+      "league": "AVU",
+      "date": "12.12.2026 16:00",
+      "matchCode": "4496551",
+      "odds": 1.44,
+      "patternScore": 67.7,
+      "patternText": "318.029/469.736",
+      "aiScore": 55,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SC Paderborn",
+      "away": "SV Elversberg",
+      "league": "AL1",
+      "at": "12.12.2026 12:22",
+      "count": 5
+    },
     {
       "home": "VfB Stuttgart",
       "away": "Union Berlin",
       "league": "AL1",
       "at": "12.12.2026 12:21",
       "count": 5
+    },
+    {
+      "home": "FC Koln",
+      "away": "RB Leipzig",
+      "league": "AL1",
+      "at": "12.12.2026 12:21",
+      "count": 8
     },
     {
       "home": "Borussia Dortmund",
@@ -358,20 +372,6 @@
       "league": "İS1",
       "at": "12.12.2026 12:04",
       "count": 5
-    },
-    {
-      "home": "FC Koln",
-      "away": "RB Leipzig",
-      "league": "AL1",
-      "at": "12.12.2026 11:47",
-      "count": 13
-    },
-    {
-      "home": "SC Paderborn",
-      "away": "SV Elversberg",
-      "league": "AL1",
-      "at": "12.12.2026 11:42",
-      "count": 8
     },
     {
       "home": "Preston North End",
