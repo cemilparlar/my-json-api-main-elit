@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 13:48",
+  "updatedAt": "12.12.2026 14:01",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 313,
-      "lost": 179,
-      "total": 492,
-      "rate": 63.6
+      "won": 309,
+      "lost": 171,
+      "total": 480,
+      "rate": 64.4
     },
-    "totalAnalyses": 1281099,
+    "totalAnalyses": 1281210,
     "leagues": 279,
     "pro": {
-      "won": 1334,
-      "lost": 586,
-      "total": 1920,
-      "rate": 69.5
+      "won": 1302,
+      "lost": 576,
+      "total": 1878,
+      "rate": 69.3
     },
     "insights": {
-      "won": 2178,
-      "lost": 986,
-      "total": 3164,
+      "won": 2135,
+      "lost": 966,
+      "total": 3101,
       "rate": 68.8
     },
     "coupons": {
-      "won": 5,
+      "won": 6,
       "lost": 9,
-      "total": 14,
-      "rate": 35.7
+      "total": 15,
+      "rate": 40.0
     },
-    "analyses24h": 2545,
-    "analyses30d": 19178
+    "analyses24h": 2533,
+    "analyses30d": 19184
   },
   "recentWins": [
     {
@@ -123,6 +123,35 @@
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 52.47,
+      "completedAt": "12.12.2026 14:01",
+      "legs": [
+        {
+          "home": "Metalul Buzau",
+          "away": "Csm Resita",
+          "prediction": "Double Chance 12",
+          "odds": 1.14,
+          "finalScore": "5 - 0"
+        },
+        {
+          "home": "Lamphun Warrior",
+          "away": "Prachuap FC",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.11,
+          "finalScore": "2 - 3"
+        },
+        {
+          "home": "Ulinzi Stars",
+          "away": "KCB FC",
+          "prediction": "Double Chance 12",
+          "odds": 1.19,
+          "finalScore": "0 - 3"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.5,
@@ -243,8 +272,8 @@
     "matchCode": "4481625",
     "odds": 2.42,
     "patternScore": 66.61,
-    "patternText": "230.983/346.783",
-    "aiScore": 51,
+    "patternText": "230.989/346.791",
+    "aiScore": 50,
     "picks": 8
   },
   "todayList": [
@@ -256,8 +285,8 @@
       "matchCode": "4481625",
       "odds": 2.42,
       "patternScore": 66.61,
-      "patternText": "230.983/346.783",
-      "aiScore": 51,
+      "patternText": "230.989/346.791",
+      "aiScore": 50,
       "picks": 8
     },
     {
@@ -268,7 +297,7 @@
       "matchCode": "4495866",
       "odds": 2.38,
       "patternScore": 67.04,
-      "patternText": "332.819/496.471",
+      "patternText": "332.821/496.479",
       "aiScore": 51,
       "picks": 6
     },
@@ -280,21 +309,21 @@
       "matchCode": "4585522",
       "odds": 1.9,
       "patternScore": 66.93,
-      "patternText": "227.851/340.449",
+      "patternText": "227.857/340.457",
       "aiScore": 51,
       "picks": 9
     },
     {
-      "home": "VfB Stuttgart",
-      "away": "Union Berlin",
-      "league": "AL1",
-      "date": "12.12.2026 14:30",
-      "matchCode": "4495540",
-      "odds": 1.68,
-      "patternScore": 67.56,
-      "patternText": "279.164/413.187",
-      "aiScore": 53,
-      "picks": 5
+      "home": "UD Las Palmas",
+      "away": "Celta Vigo B",
+      "league": "İS2",
+      "date": "12.12.2026 20:00",
+      "matchCode": "4492873",
+      "odds": 1.5,
+      "patternScore": 68.24,
+      "patternText": "321.680/471.399",
+      "aiScore": 57,
+      "picks": 4
     },
     {
       "home": "Ipswich Town",
@@ -304,12 +333,19 @@
       "matchCode": "4481157",
       "odds": 1.44,
       "patternScore": 67.98,
-      "patternText": "339.746/499.765",
+      "patternText": "339.748/499.773",
       "aiScore": 54,
       "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Charlton Athletic",
+      "away": "Swansea",
+      "league": "İNCL",
+      "at": "12.12.2026 13:50",
+      "count": 4
+    },
     {
       "home": "FC Koln",
       "away": "RB Leipzig",
@@ -371,13 +407,6 @@
       "away": "Deportivo Alaves",
       "league": "İS1",
       "at": "12.12.2026 12:04",
-      "count": 5
-    },
-    {
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "league": "İNCL",
-      "at": "12.12.2026 11:25",
       "count": 5
     }
   ],
