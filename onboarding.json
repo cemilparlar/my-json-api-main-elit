@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 14:48",
+  "updatedAt": "12.12.2026 15:01",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 338,
-      "lost": 193,
-      "total": 531,
-      "rate": 63.7
+      "won": 399,
+      "lost": 209,
+      "total": 608,
+      "rate": 65.6
     },
-    "totalAnalyses": 1281580,
+    "totalAnalyses": 1281588,
     "leagues": 279,
     "pro": {
-      "won": 1285,
-      "lost": 577,
-      "total": 1862,
-      "rate": 69.0
+      "won": 1197,
+      "lost": 547,
+      "total": 1744,
+      "rate": 68.6
     },
     "insights": {
-      "won": 2121,
-      "lost": 967,
-      "total": 3088,
-      "rate": 68.7
+      "won": 1990,
+      "lost": 888,
+      "total": 2878,
+      "rate": 69.1
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 15,
       "rate": 40.0
     },
-    "analyses24h": 2546,
-    "analyses30d": 19200
+    "analyses24h": 2517,
+    "analyses30d": 19186
   },
   "recentWins": [
     {
@@ -218,6 +218,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.52,
+      "at": "12.12.2026 15:01"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.51,
       "at": "12.12.2026 10:11"
     },
@@ -226,12 +232,6 @@
       "size": 3,
       "odds": 1.51,
       "at": "12.12.2026 09:06"
-    },
-    {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.55,
-      "at": "12.12.2026 04:00"
     },
     {
       "type": "updated",
@@ -259,9 +259,9 @@
     },
     {
       "type": "updated",
-      "at": "12.12.2026 09:41",
-      "home": "Sivasspor",
-      "away": "Fatih Karagumruk"
+      "at": "12.12.2026 14:51",
+      "home": "Bodrum FK",
+      "away": "Igdir FK"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4481625",
     "odds": 2.42,
     "patternScore": 66.61,
-    "patternText": "231.065/346.899",
+    "patternText": "231.099/346.947",
     "aiScore": 50,
     "picks": 8
   },
@@ -285,7 +285,7 @@
       "matchCode": "4481625",
       "odds": 2.42,
       "patternScore": 66.61,
-      "patternText": "231.065/346.899",
+      "patternText": "231.099/346.947",
       "aiScore": 50,
       "picks": 8
     },
@@ -297,7 +297,7 @@
       "matchCode": "4495866",
       "odds": 2.38,
       "patternScore": 67.03,
-      "patternText": "332.953/496.703",
+      "patternText": "333.019/496.799",
       "aiScore": 51,
       "picks": 6
     },
@@ -309,7 +309,7 @@
       "matchCode": "4585522",
       "odds": 1.9,
       "patternScore": 66.93,
-      "patternText": "227.933/340.573",
+      "patternText": "227.963/340.617",
       "aiScore": 51,
       "picks": 9
     },
@@ -321,24 +321,31 @@
       "matchCode": "4492873",
       "odds": 1.5,
       "patternScore": 68.23,
-      "patternText": "321.760/471.547",
+      "patternText": "321.830/471.667",
       "aiScore": 56,
       "picks": 4
     },
     {
-      "home": "WSG Tirol Wattens",
-      "away": "SC Rheindorf Altach",
-      "league": "AVU",
-      "date": "12.12.2026 16:00",
-      "matchCode": "4496551",
-      "odds": 1.44,
+      "home": "FC Metz",
+      "away": "Stade de Reims",
+      "league": "FR2",
+      "date": "12.12.2026 19:00",
+      "matchCode": "4476939",
+      "odds": 1.39,
       "patternScore": 67.7,
-      "patternText": "318.327/470.172",
-      "aiScore": 55,
-      "picks": 4
+      "patternText": "321.808/475.371",
+      "aiScore": 54,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bodrum FK",
+      "away": "Igdir FK",
+      "league": "T1L",
+      "at": "12.12.2026 14:51",
+      "count": 3
+    },
     {
       "home": "Estoril Praia",
       "away": "CD Santa Clara",
@@ -401,13 +408,6 @@
       "league": "AL1",
       "at": "12.12.2026 13:42",
       "count": 13
-    },
-    {
-      "home": "Cagliari Calcio",
-      "away": "Unione V.",
-      "league": "İTA",
-      "at": "12.12.2026 12:14",
-      "count": 3
     }
   ],
   "paywall": {
