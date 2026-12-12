@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 19:27",
+  "updatedAt": "12.12.2026 19:36",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 752,
-      "lost": 372,
-      "total": 1124,
-      "rate": 66.9
+      "won": 754,
+      "lost": 364,
+      "total": 1118,
+      "rate": 67.4
     },
-    "totalAnalyses": 1283629,
+    "totalAnalyses": 1283732,
     "leagues": 279,
     "pro": {
-      "won": 1336,
-      "lost": 603,
-      "total": 1939,
-      "rate": 68.9
+      "won": 1343,
+      "lost": 600,
+      "total": 1943,
+      "rate": 69.1
     },
     "insights": {
-      "won": 2189,
+      "won": 2199,
       "lost": 978,
-      "total": 3167,
-      "rate": 69.1
+      "total": 3177,
+      "rate": 69.2
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 37.5
     },
-    "analyses24h": 2431,
-    "analyses30d": 19243
+    "analyses24h": 2395,
+    "analyses30d": 19238
   },
   "recentWins": [
     {
@@ -265,30 +265,18 @@
     }
   ],
   "today": {
-    "home": "UD Las Palmas",
-    "away": "Celta Vigo B",
-    "league": "İS2",
-    "date": "12.12.2026 20:00",
-    "matchCode": "4492873",
-    "odds": 1.5,
-    "patternScore": 68.24,
-    "patternText": "324.786/475.971",
-    "aiScore": 56,
+    "home": "New England Revolution",
+    "away": "Charlotte FC",
+    "league": "ABD",
+    "date": "12.12.2026 23:30",
+    "matchCode": "4584592",
+    "odds": 1.36,
+    "patternScore": 68.02,
+    "patternText": "262.649/386.122",
+    "aiScore": 57,
     "picks": 4
   },
   "todayList": [
-    {
-      "home": "UD Las Palmas",
-      "away": "Celta Vigo B",
-      "league": "İS2",
-      "date": "12.12.2026 20:00",
-      "matchCode": "4492873",
-      "odds": 1.5,
-      "patternScore": 68.24,
-      "patternText": "324.786/475.971",
-      "aiScore": 56,
-      "picks": 4
-    },
     {
       "home": "New England Revolution",
       "away": "Charlotte FC",
@@ -297,21 +285,9 @@
       "matchCode": "4584592",
       "odds": 1.36,
       "patternScore": 68.02,
-      "patternText": "262.643/386.114",
+      "patternText": "262.649/386.122",
       "aiScore": 57,
       "picks": 4
-    },
-    {
-      "home": "Zwolle",
-      "away": "Excelsior Rotterdam",
-      "league": "HOL",
-      "date": "12.12.2026 20:00",
-      "matchCode": "4481623",
-      "odds": 1.22,
-      "patternScore": 68.2,
-      "patternText": "291.339/427.156",
-      "aiScore": 65,
-      "picks": 3
     },
     {
       "home": "Gil Vicente FC",
@@ -321,7 +297,7 @@
       "matchCode": "4517075",
       "odds": 1.21,
       "patternScore": 68.67,
-      "patternText": "215.640/314.022",
+      "patternText": "215.650/314.034",
       "aiScore": 70,
       "picks": 1
     },
@@ -333,9 +309,33 @@
       "matchCode": "4584479",
       "odds": 1.21,
       "patternScore": 68.75,
-      "patternText": "273.187/397.350",
+      "patternText": "273.197/397.362",
       "aiScore": 75,
       "picks": 4
+    },
+    {
+      "home": "Rosario Central",
+      "away": "River Plate",
+      "league": "ARJ",
+      "date": "12.12.2026 22:00",
+      "matchCode": "4585564",
+      "odds": 1.21,
+      "patternScore": 69.43,
+      "patternText": "256.931/370.074",
+      "aiScore": 85,
+      "picks": 3
+    },
+    {
+      "home": "Real Esteli FC",
+      "away": "Managua FC",
+      "league": "NİK",
+      "date": "13.12.2026 01:00",
+      "matchCode": "4585658",
+      "odds": 1.11,
+      "patternScore": 70.48,
+      "patternText": "335.211/475.616",
+      "aiScore": 95,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
