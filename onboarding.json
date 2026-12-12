@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 16:59",
+  "updatedAt": "12.12.2026 17:17",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 550,
-      "lost": 292,
-      "total": 842,
-      "rate": 65.3
+      "won": 613,
+      "lost": 310,
+      "total": 923,
+      "rate": 66.4
     },
-    "totalAnalyses": 1282549,
+    "totalAnalyses": 1282674,
     "leagues": 279,
     "pro": {
-      "won": 1219,
-      "lost": 557,
-      "total": 1776,
-      "rate": 68.6
+      "won": 1231,
+      "lost": 555,
+      "total": 1786,
+      "rate": 68.9
     },
     "insights": {
-      "won": 2018,
-      "lost": 904,
-      "total": 2922,
-      "rate": 69.1
+      "won": 2041,
+      "lost": 903,
+      "total": 2944,
+      "rate": 69.3
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 37.5
     },
-    "analyses24h": 2522,
-    "analyses30d": 19178
+    "analyses24h": 2513,
+    "analyses30d": 19182
   },
   "recentWins": [
     {
@@ -218,6 +218,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.5,
+      "at": "12.12.2026 17:17"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.52,
       "at": "12.12.2026 15:01"
     },
@@ -226,12 +232,6 @@
       "size": 3,
       "odds": 1.51,
       "at": "12.12.2026 10:11"
-    },
-    {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.51,
-      "at": "12.12.2026 09:06"
     },
     {
       "type": "updated",
@@ -271,8 +271,8 @@
     "date": "12.12.2026 19:30",
     "matchCode": "4495866",
     "odds": 2.38,
-    "patternScore": 67.03,
-    "patternText": "334.239/498.609",
+    "patternScore": 67.04,
+    "patternText": "334.513/498.983",
     "aiScore": 50,
     "picks": 6
   },
@@ -284,10 +284,22 @@
       "date": "12.12.2026 19:30",
       "matchCode": "4495866",
       "odds": 2.38,
-      "patternScore": 67.03,
-      "patternText": "334.239/498.609",
+      "patternScore": 67.04,
+      "patternText": "334.513/498.983",
       "aiScore": 50,
       "picks": 6
+    },
+    {
+      "home": "Fc Steaua",
+      "away": "Sepsi OSK",
+      "league": "ROM",
+      "date": "12.12.2026 18:00",
+      "matchCode": "4501680",
+      "odds": 1.57,
+      "patternScore": 68.01,
+      "patternText": "211.488/310.948",
+      "aiScore": 52,
+      "picks": 4
     },
     {
       "home": "UD Las Palmas",
@@ -297,8 +309,8 @@
       "matchCode": "4492873",
       "odds": 1.5,
       "patternScore": 68.24,
-      "patternText": "323.082/473.469",
-      "aiScore": 56,
+      "patternText": "323.392/473.891",
+      "aiScore": 57,
       "picks": 4
     },
     {
@@ -309,7 +321,7 @@
       "matchCode": "4476939",
       "odds": 1.39,
       "patternScore": 67.71,
-      "patternText": "323.180/477.321",
+      "patternText": "323.478/477.715",
       "aiScore": 54,
       "picks": 6
     },
@@ -320,25 +332,20 @@
       "date": "12.12.2026 19:45",
       "matchCode": "4476621",
       "odds": 1.36,
-      "patternScore": 68.52,
-      "patternText": "367.234/535.938",
+      "patternScore": 68.53,
+      "patternText": "367.528/536.336",
       "aiScore": 58,
       "picks": 2
-    },
-    {
-      "home": "SC Heerenveen",
-      "away": "Go Ahead Eagles",
-      "league": "HOL",
-      "date": "12.12.2026 17:45",
-      "matchCode": "4481625",
-      "odds": 1.29,
-      "patternScore": 66.48,
-      "patternText": "246.547/370.845",
-      "aiScore": 59,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "UC Sampdoria",
+      "away": "LR Vicenza",
+      "league": "İTB",
+      "at": "12.12.2026 17:08",
+      "count": 7
+    },
     {
       "home": "Borussia Monchengladbach",
       "away": "Eintracht Frankfurt",
@@ -401,13 +408,6 @@
       "league": "POR",
       "at": "12.12.2026 14:42",
       "count": 6
-    },
-    {
-      "home": "FC Utrecht",
-      "away": "Fortuna Sittard",
-      "league": "HOL",
-      "at": "12.12.2026 14:38",
-      "count": 5
     }
   ],
   "paywall": {
