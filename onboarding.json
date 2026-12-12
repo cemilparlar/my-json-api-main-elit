@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 09:47",
+  "updatedAt": "12.12.2026 09:59",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 498,
       "rate": 61.0
     },
-    "totalAnalyses": 1279844,
+    "totalAnalyses": 1279894,
     "leagues": 279,
     "pro": {
       "won": 1494,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 35.7
     },
-    "analyses24h": 2580,
-    "analyses30d": 19147
+    "analyses24h": 2571,
+    "analyses30d": 19140
   },
   "recentWins": [
     {
@@ -200,6 +200,12 @@
     },
     {
       "type": "updated",
+      "at": "12.12.2026 09:48",
+      "home": "Stoke City",
+      "away": "West Bromwich Albion"
+    },
+    {
+      "type": "updated",
       "at": "12.12.2026 08:37",
       "home": "FC Saarbrucken",
       "away": "Wurzburger Kick"
@@ -212,27 +218,21 @@
     },
     {
       "type": "updated",
-      "at": "12.12.2026 03:49",
-      "home": "Consadole Sapporo",
-      "away": "Kataller Toyama"
-    },
-    {
-      "type": "updated",
       "at": "12.12.2026 04:10",
       "home": "Thespa Kusatsu Gunma",
       "away": "Gainare Tottori"
     },
     {
       "type": "updated",
-      "at": "12.12.2026 03:50",
-      "home": "Fujieda MYFC",
-      "away": "Tochigi City FC"
-    },
-    {
-      "type": "updated",
       "at": "12.12.2026 04:11",
       "home": "Oita Trinita",
       "away": "Tegevajaro Miyazaki"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 04:09",
+      "home": "Cerezo Osaka",
+      "away": "FC Machida Zelvia"
     }
   ],
   "today": {
@@ -259,6 +259,18 @@
       "patternText": "229.081/341.942",
       "aiScore": 52,
       "picks": 9
+    },
+    {
+      "home": "Queens Park Rangers",
+      "away": "Watford",
+      "league": "İNCL",
+      "date": "12.12.2026 12:30",
+      "matchCode": "4488928",
+      "odds": 1.57,
+      "patternScore": 67.86,
+      "patternText": "356.648/525.602",
+      "aiScore": 53,
+      "picks": 3
     },
     {
       "home": "Pau FC",
@@ -295,21 +307,30 @@
       "patternText": "339.476/499.437",
       "aiScore": 54,
       "picks": 5
-    },
-    {
-      "home": "Esperanca Dand",
-      "away": "Penya",
-      "league": "AND",
-      "date": "12.12.2026 13:00",
-      "matchCode": "4551769",
-      "odds": 1.43,
-      "patternScore": 67.87,
-      "patternText": "318.100/468.699",
-      "aiScore": 54,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Preston North End",
+      "away": "Middlesbrough",
+      "league": "İNCL",
+      "at": "12.12.2026 09:50",
+      "count": 5
+    },
+    {
+      "home": "Stoke City",
+      "away": "West Bromwich Albion",
+      "league": "İNCL",
+      "at": "12.12.2026 09:48",
+      "count": 5
+    },
+    {
+      "home": "Queens Park Rangers",
+      "away": "Watford",
+      "league": "İNCL",
+      "at": "12.12.2026 09:47",
+      "count": 3
+    },
     {
       "home": "Erzurumspor FK",
       "away": "Kasimpasa",
@@ -358,27 +379,6 @@
       "league": "T1L",
       "at": "12.12.2026 08:21",
       "count": 4
-    },
-    {
-      "home": "Pau FC",
-      "away": "AS Saint-Etienne",
-      "league": "FR2",
-      "at": "12.12.2026 08:20",
-      "count": 6
-    },
-    {
-      "home": "Levante UD",
-      "away": "Deportivo Alaves",
-      "league": "İS1",
-      "at": "12.12.2026 08:20",
-      "count": 5
-    },
-    {
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "league": "İNCL",
-      "at": "12.12.2026 08:09",
-      "count": 12
     }
   ],
   "paywall": {
