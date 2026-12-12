@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 17:50",
+  "updatedAt": "12.12.2026 17:59",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 762,
-      "lost": 383,
-      "total": 1145,
-      "rate": 66.6
+      "won": 779,
+      "lost": 386,
+      "total": 1165,
+      "rate": 66.9
     },
-    "totalAnalyses": 1282844,
+    "totalAnalyses": 1283051,
     "leagues": 279,
     "pro": {
-      "won": 1298,
-      "lost": 592,
-      "total": 1890,
-      "rate": 68.7
+      "won": 1312,
+      "lost": 595,
+      "total": 1907,
+      "rate": 68.8
     },
     "insights": {
-      "won": 2146,
-      "lost": 963,
-      "total": 3109,
-      "rate": 69.0
+      "won": 2162,
+      "lost": 966,
+      "total": 3128,
+      "rate": 69.1
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 37.5
     },
-    "analyses24h": 2485,
-    "analyses30d": 19178
+    "analyses24h": 2483,
+    "analyses30d": 19176
   },
   "recentWins": [
     {
@@ -271,8 +271,8 @@
     "date": "12.12.2026 19:30",
     "matchCode": "4495866",
     "odds": 2.38,
-    "patternScore": 67.04,
-    "patternText": "335.339/500.209",
+    "patternScore": 67.03,
+    "patternText": "335.405/500.357",
     "aiScore": 51,
     "picks": 6
   },
@@ -284,9 +284,21 @@
       "date": "12.12.2026 19:30",
       "matchCode": "4495866",
       "odds": 2.38,
-      "patternScore": 67.04,
-      "patternText": "335.339/500.209",
+      "patternScore": 67.03,
+      "patternText": "335.405/500.357",
       "aiScore": 51,
+      "picks": 6
+    },
+    {
+      "home": "FC Metz",
+      "away": "Stade de Reims",
+      "league": "FR2",
+      "date": "12.12.2026 19:00",
+      "matchCode": "4476939",
+      "odds": 1.62,
+      "patternScore": 67.88,
+      "patternText": "316.054/465.575",
+      "aiScore": 53,
       "picks": 6
     },
     {
@@ -296,8 +308,8 @@
       "date": "12.12.2026 20:00",
       "matchCode": "4492873",
       "odds": 1.5,
-      "patternScore": 68.24,
-      "patternText": "324.314/475.261",
+      "patternScore": 68.23,
+      "patternText": "324.376/475.381",
       "aiScore": 56,
       "picks": 4
     },
@@ -309,21 +321,9 @@
       "matchCode": "4534844",
       "odds": 1.42,
       "patternScore": 68.23,
-      "patternText": "358.262/525.043",
+      "patternText": "358.324/525.163",
       "aiScore": 55,
       "picks": 4
-    },
-    {
-      "home": "FC Metz",
-      "away": "Stade de Reims",
-      "league": "FR2",
-      "date": "12.12.2026 19:00",
-      "matchCode": "4476939",
-      "odds": 1.39,
-      "patternScore": 67.72,
-      "patternText": "324.444/479.093",
-      "aiScore": 54,
-      "picks": 6
     },
     {
       "home": "Angers SCO",
@@ -333,7 +333,7 @@
       "matchCode": "4476621",
       "odds": 1.36,
       "patternScore": 68.52,
-      "patternText": "368.482/537.738",
+      "patternText": "368.544/537.866",
       "aiScore": 58,
       "picks": 2
     }
