@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 15:43",
+  "updatedAt": "12.12.2026 15:52",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 439,
-      "lost": 228,
-      "total": 667,
-      "rate": 65.8
+      "won": 462,
+      "lost": 246,
+      "total": 708,
+      "rate": 65.3
     },
-    "totalAnalyses": 1281955,
+    "totalAnalyses": 1282008,
     "leagues": 279,
     "pro": {
-      "won": 1206,
-      "lost": 542,
-      "total": 1748,
-      "rate": 69.0
+      "won": 1223,
+      "lost": 551,
+      "total": 1774,
+      "rate": 68.9
     },
     "insights": {
-      "won": 1993,
-      "lost": 885,
-      "total": 2878,
+      "won": 2014,
+      "lost": 895,
+      "total": 2909,
       "rate": 69.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 37.5
     },
-    "analyses24h": 2526,
-    "analyses30d": 19197
+    "analyses24h": 2520,
+    "analyses30d": 19191
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 2.46,
       "probability": 100.0,
       "patternScore": 58.04,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": false
@@ -247,12 +247,6 @@
     },
     {
       "type": "updated",
-      "at": "12.12.2026 09:48",
-      "home": "Stoke City",
-      "away": "West Bromwich Albion"
-    },
-    {
-      "type": "updated",
       "at": "12.12.2026 12:14",
       "home": "Atalanta U23",
       "away": "ASD Pianese"
@@ -262,33 +256,27 @@
       "at": "12.12.2026 14:51",
       "home": "Bodrum FK",
       "away": "Igdir FK"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 12:02",
+      "home": "Saham Club",
+      "away": "Al Nasr Dubai"
     }
   ],
   "today": {
-    "home": "SC Heerenveen",
-    "away": "Go Ahead Eagles",
-    "league": "HOL",
-    "date": "12.12.2026 17:45",
-    "matchCode": "4481625",
-    "odds": 2.42,
-    "patternScore": 66.6,
-    "patternText": "231.355/347.357",
+    "home": "Dynamo Dresden",
+    "away": "Energie Cottbus",
+    "league": "AL2",
+    "date": "12.12.2026 19:30",
+    "matchCode": "4495866",
+    "odds": 2.38,
+    "patternScore": 67.04,
+    "patternText": "333.639/497.659",
     "aiScore": 50,
-    "picks": 8
+    "picks": 6
   },
   "todayList": [
-    {
-      "home": "SC Heerenveen",
-      "away": "Go Ahead Eagles",
-      "league": "HOL",
-      "date": "12.12.2026 17:45",
-      "matchCode": "4481625",
-      "odds": 2.42,
-      "patternScore": 66.6,
-      "patternText": "231.355/347.357",
-      "aiScore": 50,
-      "picks": 8
-    },
     {
       "home": "Dynamo Dresden",
       "away": "Energie Cottbus",
@@ -297,9 +285,21 @@
       "matchCode": "4495866",
       "odds": 2.38,
       "patternScore": 67.04,
-      "patternText": "333.443/497.413",
+      "patternText": "333.639/497.659",
       "aiScore": 50,
       "picks": 6
+    },
+    {
+      "home": "FC Winterthur",
+      "away": "SC Kriens",
+      "league": "İSV2",
+      "date": "12.12.2026 17:00",
+      "matchCode": "4482265",
+      "odds": 1.97,
+      "patternScore": 67.77,
+      "patternText": "330.028/486.947",
+      "aiScore": 52,
+      "picks": 3
     },
     {
       "home": "UD Las Palmas",
@@ -309,7 +309,7 @@
       "matchCode": "4492873",
       "odds": 1.5,
       "patternScore": 68.24,
-      "patternText": "322.254/472.253",
+      "patternText": "322.434/472.483",
       "aiScore": 56,
       "picks": 4
     },
@@ -320,8 +320,8 @@
       "date": "12.12.2026 19:00",
       "matchCode": "4476939",
       "odds": 1.39,
-      "patternScore": 67.7,
-      "patternText": "322.308/476.065",
+      "patternScore": 67.71,
+      "patternText": "322.488/476.295",
       "aiScore": 54,
       "picks": 6
     },
@@ -333,7 +333,7 @@
       "matchCode": "4476621",
       "odds": 1.36,
       "patternScore": 68.52,
-      "patternText": "366.294/534.582",
+      "patternText": "366.514/534.868",
       "aiScore": 58,
       "picks": 2
     }
