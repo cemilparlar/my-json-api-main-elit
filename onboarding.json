@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 11:35",
+  "updatedAt": "12.12.2026 11:52",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 303,
+      "won": 302,
       "lost": 191,
-      "total": 494,
+      "total": 493,
       "rate": 61.3
     },
-    "totalAnalyses": 1280331,
+    "totalAnalyses": 1280488,
     "leagues": 279,
     "pro": {
       "won": 1455,
@@ -37,8 +37,8 @@
     },
     "insights": {
       "won": 2344,
-      "lost": 1043,
-      "total": 3387,
+      "lost": 1041,
+      "total": 3385,
       "rate": 69.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 35.7
     },
-    "analyses24h": 2592,
-    "analyses30d": 19174
+    "analyses24h": 2601,
+    "analyses30d": 19184
   },
   "recentWins": [
     {
@@ -236,18 +236,30 @@
     }
   ],
   "today": {
-    "home": "Selangor FA",
-    "away": "Negeri Sembilan FC",
-    "league": "MALES",
-    "date": "12.12.2026 12:30",
-    "matchCode": "4537726",
-    "odds": 1.91,
-    "patternScore": 67.89,
-    "patternText": "352.859/519.785",
-    "aiScore": 52,
-    "picks": 2
+    "home": "SC Heerenveen",
+    "away": "Go Ahead Eagles",
+    "league": "HOL",
+    "date": "12.12.2026 17:45",
+    "matchCode": "4481625",
+    "odds": 2.42,
+    "patternScore": 66.6,
+    "patternText": "230.853/346.605",
+    "aiScore": 50,
+    "picks": 8
   },
   "todayList": [
+    {
+      "home": "SC Heerenveen",
+      "away": "Go Ahead Eagles",
+      "league": "HOL",
+      "date": "12.12.2026 17:45",
+      "matchCode": "4481625",
+      "odds": 2.42,
+      "patternScore": 66.6,
+      "patternText": "230.853/346.605",
+      "aiScore": 50,
+      "picks": 8
+    },
     {
       "home": "Selangor FA",
       "away": "Negeri Sembilan FC",
@@ -273,16 +285,16 @@
       "picks": 9
     },
     {
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "league": "İNCL",
-      "date": "12.12.2026 12:30",
-      "matchCode": "4488927",
-      "odds": 1.84,
-      "patternScore": 66.89,
-      "patternText": "230.675/344.863",
-      "aiScore": 51,
-      "picks": 5
+      "home": "VfB Stuttgart",
+      "away": "Union Berlin",
+      "league": "AL1",
+      "date": "12.12.2026 14:30",
+      "matchCode": "4495540",
+      "odds": 1.69,
+      "patternScore": 67.02,
+      "patternText": "248.753/371.185",
+      "aiScore": 52,
+      "picks": 4
     },
     {
       "home": "Queens Park Rangers",
@@ -295,21 +307,37 @@
       "patternText": "356.684/525.652",
       "aiScore": 53,
       "picks": 3
-    },
-    {
-      "home": "Paksi",
-      "away": "Nyiregyhaza",
-      "league": "MAC",
-      "date": "12.12.2026 13:30",
-      "matchCode": "4484699",
-      "odds": 1.53,
-      "patternScore": 68.13,
-      "patternText": "327.309/480.447",
-      "aiScore": 55,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Koln",
+      "away": "RB Leipzig",
+      "league": "AL1",
+      "at": "12.12.2026 11:47",
+      "count": 13
+    },
+    {
+      "home": "SC Paderborn",
+      "away": "SV Elversberg",
+      "league": "AL1",
+      "at": "12.12.2026 11:42",
+      "count": 8
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "league": "AL1",
+      "at": "12.12.2026 11:39",
+      "count": 2
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "Union Berlin",
+      "league": "AL1",
+      "at": "12.12.2026 11:38",
+      "count": 4
+    },
     {
       "home": "Preston North End",
       "away": "Middlesbrough",
@@ -351,34 +379,6 @@
       "league": "T1L",
       "at": "12.12.2026 10:37",
       "count": 5
-    },
-    {
-      "home": "Eintracht Braunschweig",
-      "away": "Karlsruher SC",
-      "league": "AL2",
-      "at": "12.12.2026 10:34",
-      "count": 2
-    },
-    {
-      "home": "Pau FC",
-      "away": "AS Saint-Etienne",
-      "league": "FR2",
-      "at": "12.12.2026 10:03",
-      "count": 4
-    },
-    {
-      "home": "Stoke City",
-      "away": "West Bromwich Albion",
-      "league": "İNCL",
-      "at": "12.12.2026 09:48",
-      "count": 5
-    },
-    {
-      "home": "Queens Park Rangers",
-      "away": "Watford",
-      "league": "İNCL",
-      "at": "12.12.2026 09:47",
-      "count": 3
     }
   ],
   "paywall": {
