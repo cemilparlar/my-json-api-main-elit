@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 08:54",
+  "updatedAt": "12.12.2026 09:06",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 300,
-      "lost": 191,
-      "total": 491,
+      "won": 299,
+      "lost": 190,
+      "total": 489,
       "rate": 61.1
     },
-    "totalAnalyses": 1279336,
+    "totalAnalyses": 1279789,
     "leagues": 279,
     "pro": {
-      "won": 1497,
-      "lost": 644,
-      "total": 2141,
-      "rate": 69.9
+      "won": 1492,
+      "lost": 640,
+      "total": 2132,
+      "rate": 70.0
     },
     "insights": {
-      "won": 2399,
-      "lost": 1069,
-      "total": 3468,
+      "won": 2393,
+      "lost": 1064,
+      "total": 3457,
       "rate": 69.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 35.7
     },
-    "analyses24h": 2569,
-    "analyses30d": 19134
+    "analyses24h": 2574,
+    "analyses30d": 19141
   },
   "recentWins": [
     {
@@ -189,6 +189,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.51,
+      "at": "12.12.2026 09:06"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.55,
       "at": "12.12.2026 04:00"
     },
@@ -197,6 +203,12 @@
       "at": "12.12.2026 08:37",
       "home": "FC Saarbrucken",
       "away": "Wurzburger Kick"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 08:56",
+      "home": "Atalanta U23",
+      "away": "ASD Pianese"
     },
     {
       "type": "updated",
@@ -221,18 +233,6 @@
       "at": "12.12.2026 03:50",
       "home": "Fujieda MYFC",
       "away": "Tochigi City FC"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 04:11",
-      "home": "Oita Trinita",
-      "away": "Tegevajaro Miyazaki"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 04:09",
-      "home": "Cerezo Osaka",
-      "away": "FC Machida Zelvia"
     }
   ],
   "today": {
@@ -285,6 +285,18 @@
       "picks": 7
     },
     {
+      "home": "Ipswich Town",
+      "away": "Newcastle United",
+      "league": "İNP",
+      "date": "12.12.2026 15:00",
+      "matchCode": "4481157",
+      "odds": 1.44,
+      "patternScore": 67.97,
+      "patternText": "339.450/499.391",
+      "aiScore": 54,
+      "picks": 5
+    },
+    {
       "home": "Esperanca Dand",
       "away": "Penya",
       "league": "AND",
@@ -295,18 +307,6 @@
       "patternText": "318.074/468.653",
       "aiScore": 54,
       "picks": 1
-    },
-    {
-      "home": "Ulinzi Stars",
-      "away": "KCB FC",
-      "league": "KEN",
-      "date": "12.12.2026 12:00",
-      "matchCode": "4581443",
-      "odds": 1.37,
-      "patternScore": 66.63,
-      "patternText": "235.233/353.040",
-      "aiScore": 55,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
