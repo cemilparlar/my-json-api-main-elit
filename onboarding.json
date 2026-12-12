@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 02:38",
+  "updatedAt": "12.12.2026 02:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 428,
       "rate": 61.0
     },
-    "totalAnalyses": 1278544,
+    "totalAnalyses": 1278549,
     "leagues": 278,
     "pro": {
       "won": 1502,
@@ -80,6 +80,20 @@
       "pro": false
     },
     {
+      "home": "Oriente Petrol",
+      "away": "Real Oruro",
+      "league": "BOLİ",
+      "date": "12.12.2026 00:30",
+      "prediction": "1st Half Under 1.5",
+      "odds": 2.1,
+      "probability": 100.0,
+      "patternScore": 58.23,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "2 - 1",
+      "pro": true
+    },
+    {
       "home": "Jong AZ",
       "away": "NAC Breda",
       "league": "HOL2",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
-      "pro": false
-    },
-    {
-      "home": "FC Thun",
-      "away": "KAA Gent",
-      "league": "AVKL",
-      "date": "10.12.2026 20:00",
-      "prediction": "Match Result 2",
-      "odds": 1.87,
-      "probability": 83.33,
-      "patternScore": 67.38,
-      "aiScore": 52,
-      "firstHalf": "2 - 2",
-      "finalScore": "2 - 3",
       "pro": false
     }
   ],
@@ -172,19 +172,19 @@
     },
     {
       "type": "won",
+      "home": "Oriente Petrol",
+      "away": "Real Oruro",
+      "prediction": "1st Half Under 1.5",
+      "odds": 2.1,
+      "at": "12.12.2026 00:30"
+    },
+    {
+      "type": "won",
       "home": "Jong AZ",
       "away": "NAC Breda",
       "prediction": "Total Goals 2-3",
       "odds": 2.1,
       "at": "11.12.2026 19:00"
-    },
-    {
-      "type": "won",
-      "home": "Blida",
-      "away": "RC Kouba",
-      "prediction": "Under 1.5 Goals",
-      "odds": 1.91,
-      "at": "11.12.2026 14:00"
     },
     {
       "type": "coupon",
@@ -243,7 +243,7 @@
     "matchCode": "4527607",
     "odds": 1.37,
     "patternScore": 68.24,
-    "patternText": "294.777/431.973",
+    "patternText": "294.791/431.987",
     "aiScore": 56,
     "picks": 2
   },
@@ -256,7 +256,7 @@
       "matchCode": "4527607",
       "odds": 1.37,
       "patternScore": 68.24,
-      "patternText": "294.777/431.973",
+      "patternText": "294.791/431.987",
       "aiScore": 56,
       "picks": 2
     },
@@ -268,7 +268,7 @@
       "matchCode": "4536459",
       "odds": 1.35,
       "patternScore": 68.26,
-      "patternText": "284.005/416.061",
+      "patternText": "284.019/416.075",
       "aiScore": 58,
       "picks": 1
     },
@@ -279,8 +279,8 @@
       "date": "12.12.2026 05:00",
       "matchCode": "4487306",
       "odds": 1.26,
-      "patternScore": 68.23,
-      "patternText": "328.849/481.936",
+      "patternScore": 68.24,
+      "patternText": "328.859/481.946",
       "aiScore": 59,
       "picks": 7
     },
@@ -292,7 +292,7 @@
       "matchCode": "4546770",
       "odds": 1.23,
       "patternScore": 68.59,
-      "patternText": "278.888/406.608",
+      "patternText": "278.898/406.618",
       "aiScore": 63,
       "picks": 3
     },
@@ -304,7 +304,7 @@
       "matchCode": "4488100",
       "odds": 1.23,
       "patternScore": 68.4,
-      "patternText": "295.858/432.561",
+      "patternText": "295.872/432.575",
       "aiScore": 79,
       "picks": 3
     }
