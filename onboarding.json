@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "12.12.2026 03:03",
+  "updatedAt": "12.12.2026 03:14",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 261,
-      "lost": 167,
-      "total": 428,
-      "rate": 61.0
+      "won": 265,
+      "lost": 172,
+      "total": 437,
+      "rate": 60.6
     },
-    "totalAnalyses": 1278566,
+    "totalAnalyses": 1278598,
     "leagues": 278,
     "pro": {
       "won": 1502,
-      "lost": 649,
-      "total": 2151,
+      "lost": 650,
+      "total": 2152,
       "rate": 69.8
     },
     "insights": {
-      "won": 2401,
-      "lost": 1076,
-      "total": 3477,
-      "rate": 69.1
+      "won": 2405,
+      "lost": 1081,
+      "total": 3486,
+      "rate": 69.0
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2461,
-    "analyses30d": 19020
+    "analyses24h": 2482,
+    "analyses30d": 19041
   },
   "recentWins": [
     {
@@ -218,6 +218,12 @@
     },
     {
       "type": "updated",
+      "at": "12.12.2026 03:03",
+      "home": "Oita Trinita",
+      "away": "Tegevajaro Miyazaki"
+    },
+    {
+      "type": "updated",
       "at": "12.12.2026 00:54",
       "home": "Cerezo Osaka",
       "away": "FC Machida Zelvia"
@@ -227,12 +233,6 @@
       "at": "12.12.2026 00:58",
       "home": "Cerezo Osaka",
       "away": "SC Sagamihara"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 00:56",
-      "home": "Iwaki FC",
-      "away": "Tokushima Vortis"
     }
   ],
   "today": {
@@ -285,6 +285,18 @@
       "picks": 1
     },
     {
+      "home": "Melbourne Victory",
+      "away": "Newcastle Jets",
+      "league": "AVUS",
+      "date": "12.12.2026 08:40",
+      "matchCode": "4546772",
+      "odds": 1.29,
+      "patternScore": 67.78,
+      "patternText": "294.363/434.302",
+      "aiScore": 59,
+      "picks": 6
+    },
+    {
       "home": "Shimizu S-Pulse",
       "away": "Vissel Kobe",
       "league": "JAP",
@@ -295,18 +307,6 @@
       "patternText": "328.859/481.946",
       "aiScore": 59,
       "picks": 7
-    },
-    {
-      "home": "Auckland",
-      "away": "Sydney FC",
-      "league": "AVUS",
-      "date": "12.12.2026 04:00",
-      "matchCode": "4546770",
-      "odds": 1.23,
-      "patternScore": 68.59,
-      "patternText": "278.898/406.618",
-      "aiScore": 63,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
