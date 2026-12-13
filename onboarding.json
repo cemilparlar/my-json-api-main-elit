@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 12:54",
+  "updatedAt": "13.12.2026 13:03",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 802,
-      "lost": 381,
-      "total": 1183,
-      "rate": 67.8
+      "won": 737,
+      "lost": 358,
+      "total": 1095,
+      "rate": 67.3
     },
-    "totalAnalyses": 1286871,
+    "totalAnalyses": 1286916,
     "leagues": 280,
     "pro": {
-      "won": 1341,
-      "lost": 587,
-      "total": 1928,
+      "won": 1310,
+      "lost": 572,
+      "total": 1882,
       "rate": 69.6
     },
     "insights": {
-      "won": 2185,
-      "lost": 986,
-      "total": 3171,
-      "rate": 68.9
+      "won": 2135,
+      "lost": 961,
+      "total": 3096,
+      "rate": 69.0
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2240,
-    "analyses30d": 19381
+    "analyses24h": 2145,
+    "analyses30d": 19371
   },
   "recentWins": [
     {
@@ -253,42 +253,30 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 07:02",
-      "home": "Western Sydney Wanderers",
-      "away": "Wellington Phoenix"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 08:29",
       "home": "Asu Poli Timis",
       "away": "FC Slatina"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 09:53",
+      "home": "Eibar Ii",
+      "away": "Sestao River Club"
     }
   ],
   "today": {
-    "home": "Potenza Calcio",
-    "away": "Giugliano Calcio",
-    "league": "İTC",
-    "date": "13.12.2026 13:30",
-    "matchCode": "4535994",
-    "odds": 1.75,
-    "patternScore": 67.66,
-    "patternText": "288.204/425.983",
-    "aiScore": 52,
+    "home": "Sariyer",
+    "away": "Bursaspor",
+    "league": "T1L",
+    "date": "13.12.2026 16:00",
+    "matchCode": "4498913",
+    "odds": 1.6,
+    "patternScore": 66.83,
+    "patternText": "298.548/446.695",
+    "aiScore": 53,
     "picks": 3
   },
   "todayList": [
-    {
-      "home": "Potenza Calcio",
-      "away": "Giugliano Calcio",
-      "league": "İTC",
-      "date": "13.12.2026 13:30",
-      "matchCode": "4535994",
-      "odds": 1.75,
-      "patternScore": 67.66,
-      "patternText": "288.204/425.983",
-      "aiScore": 52,
-      "picks": 3
-    },
     {
       "home": "Sariyer",
       "away": "Bursaspor",
@@ -297,7 +285,7 @@
       "matchCode": "4498913",
       "odds": 1.6,
       "patternScore": 66.83,
-      "patternText": "298.402/446.517",
+      "patternText": "298.548/446.695",
       "aiScore": 53,
       "picks": 3
     },
@@ -309,9 +297,21 @@
       "matchCode": "4528042",
       "odds": 1.56,
       "patternScore": 68.05,
-      "patternText": "283.171/416.144",
+      "patternText": "283.277/416.282",
       "aiScore": 52,
       "picks": 5
+    },
+    {
+      "home": "FC Sion",
+      "away": "FC Basel",
+      "league": "İSV",
+      "date": "13.12.2026 15:30",
+      "matchCode": "4482369",
+      "odds": 1.54,
+      "patternScore": 67.84,
+      "patternText": "330.956/487.882",
+      "aiScore": 55,
+      "picks": 3
     },
     {
       "home": "Fenerbahce",
@@ -321,7 +321,7 @@
       "matchCode": "4542785",
       "odds": 1.53,
       "patternScore": 67.08,
-      "patternText": "215.501/321.258",
+      "patternText": "215.607/321.412",
       "aiScore": 55,
       "picks": 8
     },
@@ -333,7 +333,7 @@
       "matchCode": "4493677",
       "odds": 1.53,
       "patternScore": 68.33,
-      "patternText": "292.963/428.766",
+      "patternText": "293.077/428.916",
       "aiScore": 55,
       "picks": 3
     }
