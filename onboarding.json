@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 02:00",
+  "updatedAt": "13.12.2026 02:10",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 865,
-      "lost": 411,
-      "total": 1276,
+      "won": 870,
+      "lost": 414,
+      "total": 1284,
       "rate": 67.8
     },
-    "totalAnalyses": 1284650,
+    "totalAnalyses": 1284654,
     "leagues": 279,
     "pro": {
-      "won": 1390,
+      "won": 1389,
       "lost": 612,
-      "total": 2002,
+      "total": 2001,
       "rate": 69.4
     },
     "insights": {
-      "won": 2277,
+      "won": 2275,
       "lost": 1015,
-      "total": 3292,
-      "rate": 69.2
+      "total": 3290,
+      "rate": 69.1
     },
     "coupons": {
       "won": 5,
@@ -290,6 +290,18 @@
       "picks": 1
     },
     {
+      "home": "Western Sydney Wanderers",
+      "away": "Wellington Phoenix",
+      "league": "AVUS",
+      "date": "13.12.2026 08:00",
+      "matchCode": "4546773",
+      "odds": 1.39,
+      "patternScore": 68.59,
+      "patternText": "271.597/395.952",
+      "aiScore": 56,
+      "picks": 5
+    },
+    {
       "home": "Yokohama F. Marinos",
       "away": "V-Varen Nagasaki",
       "league": "JAP",
@@ -323,18 +335,6 @@
       "patternScore": 68.6,
       "patternText": "166.795/243.133",
       "aiScore": 69,
-      "picks": 3
-    },
-    {
-      "home": "Kyoto Sanga FC",
-      "away": "JEF United Chiba",
-      "league": "JAP",
-      "date": "13.12.2026 05:00",
-      "matchCode": "4487308",
-      "odds": 1.24,
-      "patternScore": 68.28,
-      "patternText": "271.200/397.210",
-      "aiScore": 63,
       "picks": 3
     }
   ],
