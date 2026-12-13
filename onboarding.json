@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 10:56",
+  "updatedAt": "13.12.2026 11:12",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 881,
-      "lost": 423,
-      "total": 1304,
+      "won": 863,
+      "lost": 414,
+      "total": 1277,
       "rate": 67.6
     },
-    "totalAnalyses": 1286321,
+    "totalAnalyses": 1286369,
     "leagues": 279,
     "pro": {
-      "won": 1389,
-      "lost": 608,
-      "total": 1997,
-      "rate": 69.6
+      "won": 1365,
+      "lost": 600,
+      "total": 1965,
+      "rate": 69.5
     },
     "insights": {
-      "won": 2271,
-      "lost": 1018,
-      "total": 3289,
+      "won": 2227,
+      "lost": 1002,
+      "total": 3229,
       "rate": 69.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2407,
-    "analyses30d": 19375
+    "analyses24h": 2368,
+    "analyses30d": 19367
   },
   "recentWins": [
     {
@@ -241,6 +241,12 @@
     },
     {
       "type": "updated",
+      "at": "13.12.2026 10:58",
+      "home": "FC Sudtirol",
+      "away": "Verona"
+    },
+    {
+      "type": "updated",
       "at": "13.12.2026 05:16",
       "home": "Urawa Red Diamonds",
       "away": "Kawasaki Frontale"
@@ -256,12 +262,6 @@
       "at": "13.12.2026 08:29",
       "home": "Asu Poli Timis",
       "away": "FC Slatina"
-    },
-    {
-      "type": "updated",
-      "at": "13.12.2026 06:37",
-      "home": "Deportiva Minero",
-      "away": "Atletico Baleares"
     }
   ],
   "today": {
@@ -310,7 +310,7 @@
       "odds": 1.6,
       "patternScore": 66.83,
       "patternText": "298.326/446.383",
-      "aiScore": 53,
+      "aiScore": 54,
       "picks": 3
     },
     {
@@ -340,6 +340,41 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "FSV Mainz 05",
+      "away": "SC Freiburg",
+      "league": "AL1",
+      "at": "13.12.2026 11:04",
+      "count": 4
+    },
+    {
+      "home": "FC Sudtirol",
+      "away": "Verona",
+      "league": "İTB",
+      "at": "13.12.2026 10:58",
+      "count": 4
+    },
+    {
+      "home": "Inter",
+      "away": "Torino FC",
+      "league": "İTA",
+      "at": "13.12.2026 10:58",
+      "count": 7
+    },
+    {
+      "home": "Virtus Entella",
+      "away": "SS Arezzo",
+      "league": "İTB",
+      "at": "13.12.2026 10:57",
+      "count": 5
+    },
+    {
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "at": "13.12.2026 10:57",
+      "count": 8
+    },
+    {
       "home": "Atletico Madrid",
       "away": "Valencia CF",
       "league": "İS1",
@@ -368,46 +403,11 @@
       "count": 6
     },
     {
-      "home": "Virtus Entella",
-      "away": "SS Arezzo",
-      "league": "İTB",
-      "at": "13.12.2026 10:19",
-      "count": 8
-    },
-    {
       "home": "Brighton & Hove Albion",
       "away": "Everton",
       "league": "İNP",
       "at": "13.12.2026 10:18",
       "count": 4
-    },
-    {
-      "home": "FC Groningen",
-      "away": "Feyenoord",
-      "league": "HOL",
-      "at": "13.12.2026 10:15",
-      "count": 10
-    },
-    {
-      "home": "Bandirmaspor",
-      "away": "Kayserispor",
-      "league": "T1L",
-      "at": "13.12.2026 09:54",
-      "count": 4
-    },
-    {
-      "home": "Willem",
-      "away": "ADO Den Haag",
-      "league": "HOL",
-      "at": "13.12.2026 09:37",
-      "count": 5
-    },
-    {
-      "home": "Osnabruck",
-      "away": "St Pauli",
-      "league": "AL2",
-      "at": "13.12.2026 09:33",
-      "count": 9
     }
   ],
   "paywall": {
