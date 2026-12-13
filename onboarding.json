@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 17:11",
+  "updatedAt": "13.12.2026 17:24",
   "config": {
     "pages": [
       "engine",
@@ -22,35 +22,49 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 554,
-      "lost": 291,
-      "total": 845,
+      "won": 569,
+      "lost": 298,
+      "total": 867,
       "rate": 65.6
     },
-    "totalAnalyses": 1288386,
+    "totalAnalyses": 1288447,
     "leagues": 280,
     "pro": {
-      "won": 1303,
-      "lost": 579,
-      "total": 1882,
-      "rate": 69.2
+      "won": 1309,
+      "lost": 580,
+      "total": 1889,
+      "rate": 69.3
     },
     "insights": {
-      "won": 2099,
-      "lost": 970,
-      "total": 3069,
-      "rate": 68.4
+      "won": 2109,
+      "lost": 971,
+      "total": 3080,
+      "rate": 68.5
     },
     "coupons": {
-      "won": 4,
+      "won": 5,
       "lost": 12,
-      "total": 16,
-      "rate": 25.0
+      "total": 17,
+      "rate": 29.4
     },
-    "analyses24h": 1488,
+    "analyses24h": 1484,
     "analyses30d": 19374
   },
   "recentWins": [
+    {
+      "home": "Karela",
+      "away": "Debibi United",
+      "league": "GANA",
+      "date": "13.12.2026 15:00",
+      "prediction": "Handicap (0:1) X",
+      "odds": 2.98,
+      "probability": 100.0,
+      "patternScore": 57.17,
+      "aiScore": 50,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 1",
+      "pro": true
+    },
     {
       "home": "Nkana",
       "away": "Napsa Stars",
@@ -106,23 +120,38 @@
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": false
-    },
-    {
-      "home": "Dynamo Dresden",
-      "away": "Energie Cottbus",
-      "league": "AL2",
-      "date": "12.12.2026 19:30",
-      "prediction": "Both Teams to Score - No",
-      "odds": 2.31,
-      "probability": 71.43,
-      "patternScore": 66.83,
-      "aiScore": 50,
-      "firstHalf": "2 - 0",
-      "finalScore": "3 - 0",
-      "pro": false
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 53.76,
+      "completedAt": "13.12.2026 17:24",
+      "legs": [
+        {
+          "home": "Neuchatel Xamax",
+          "away": "FC Wil",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.14,
+          "finalScore": "1 - 1"
+        },
+        {
+          "home": "Al Sulaibikhat",
+          "away": "Al Tadhamon",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.15,
+          "finalScore": "0 - 0"
+        },
+        {
+          "home": "Getafe U18",
+          "away": "Rayo Alcobendas",
+          "prediction": "Match Result 1",
+          "odds": 1.15,
+          "finalScore": "3 - 1"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.51,
@@ -185,6 +214,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Karela",
+      "away": "Debibi United",
+      "prediction": "Handicap (0:1) X",
+      "odds": 2.98,
+      "at": "13.12.2026 15:00"
+    },
+    {
+      "type": "won",
       "home": "Nkana",
       "away": "Napsa Stars",
       "prediction": "Handicap (0:1) X",
@@ -206,14 +243,6 @@
       "prediction": "1st Half Result X",
       "odds": 2.46,
       "at": "12.12.2026 13:00"
-    },
-    {
-      "type": "won",
-      "home": "FC Magdeburg",
-      "away": "Nuremberg",
-      "prediction": "Under 2.5 Goals",
-      "odds": 2.36,
-      "at": "11.12.2026 17:30"
     },
     {
       "type": "coupon",
@@ -272,7 +301,7 @@
     "matchCode": "4534842",
     "odds": 1.34,
     "patternScore": 67.32,
-    "patternText": "311.199/462.253",
+    "patternText": "311.331/462.457",
     "aiScore": 56,
     "picks": 3
   },
@@ -285,7 +314,7 @@
       "matchCode": "4534842",
       "odds": 1.34,
       "patternScore": 67.32,
-      "patternText": "311.199/462.253",
+      "patternText": "311.331/462.457",
       "aiScore": 56,
       "picks": 3
     },
@@ -297,7 +326,7 @@
       "matchCode": "4562949",
       "odds": 1.27,
       "patternScore": 67.81,
-      "patternText": "290.407/428.261",
+      "patternText": "290.543/428.485",
       "aiScore": 64,
       "picks": 1
     },
@@ -309,21 +338,9 @@
       "matchCode": "4517080",
       "odds": 1.24,
       "patternScore": 67.9,
-      "patternText": "304.679/448.687",
-      "aiScore": 65,
+      "patternText": "304.823/448.919",
+      "aiScore": 66,
       "picks": 3
-    },
-    {
-      "home": "Real Murcia Ii",
-      "away": "Valencia Mestalla",
-      "league": "İS4",
-      "date": "13.12.2026 17:45",
-      "matchCode": "4551980",
-      "odds": 1.21,
-      "patternScore": 68.5,
-      "patternText": "307.216/448.468",
-      "aiScore": 68,
-      "picks": 2
     },
     {
       "home": "Camioneros Luj",
@@ -332,9 +349,21 @@
       "date": "13.12.2026 20:00",
       "matchCode": "4585565",
       "odds": 1.2,
-      "patternScore": 69.35,
-      "patternText": "360.486/519.832",
+      "patternScore": 69.34,
+      "patternText": "360.662/520.104",
       "aiScore": 69,
+      "picks": 1
+    },
+    {
+      "home": "Wydad AC",
+      "away": "Maghreb Fes",
+      "league": "FAS",
+      "date": "13.12.2026 18:00",
+      "matchCode": "4582809",
+      "odds": 1.18,
+      "patternScore": 70.43,
+      "patternText": "257.071/365.010",
+      "aiScore": 78,
       "picks": 1
     }
   ],
