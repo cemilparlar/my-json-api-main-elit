@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 20:23",
+  "updatedAt": "13.12.2026 20:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 607,
-      "lost": 327,
-      "total": 934,
+      "won": 604,
+      "lost": 325,
+      "total": 929,
       "rate": 65.0
     },
-    "totalAnalyses": 1288731,
+    "totalAnalyses": 1288748,
     "leagues": 280,
     "pro": {
-      "won": 1362,
-      "lost": 610,
-      "total": 1972,
-      "rate": 69.1
+      "won": 1356,
+      "lost": 609,
+      "total": 1965,
+      "rate": 69.0
     },
     "insights": {
-      "won": 2198,
-      "lost": 1026,
-      "total": 3224,
-      "rate": 68.2
+      "won": 2189,
+      "lost": 1024,
+      "total": 3213,
+      "rate": 68.1
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 1317,
-    "analyses30d": 19237
+    "analyses24h": 1308,
+    "analyses30d": 19233
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "Club Deportivo Guadalajara",
-    "away": "Cruz Azul",
-    "league": "MEK",
-    "date": "14.12.2026 02:07",
-    "matchCode": "4584550",
+    "home": "Independiente Santa Fe",
+    "away": "Atletico Bucaramanga",
+    "league": "KOL",
+    "date": "13.12.2026 23:30",
+    "matchCode": "4585734",
     "odds": 1.23,
-    "patternScore": 70.44,
-    "patternText": "120.347/170.858",
-    "aiScore": 76,
-    "picks": 2
+    "patternScore": 68.82,
+    "patternText": "214.276/311.372",
+    "aiScore": 66,
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "Club Deportivo Guadalajara",
-      "away": "Cruz Azul",
-      "league": "MEK",
-      "date": "14.12.2026 02:07",
-      "matchCode": "4584550",
-      "odds": 1.23,
-      "patternScore": 70.44,
-      "patternText": "120.347/170.858",
-      "aiScore": 76,
-      "picks": 2
-    },
     {
       "home": "Independiente Santa Fe",
       "away": "Atletico Bucaramanga",
@@ -355,7 +343,7 @@
       "matchCode": "4585734",
       "odds": 1.23,
       "patternScore": 68.82,
-      "patternText": "214.270/311.362",
+      "patternText": "214.276/311.372",
       "aiScore": 66,
       "picks": 3
     },
@@ -372,16 +360,28 @@
       "picks": 1
     },
     {
-      "home": "Colo-Colo",
-      "away": "Universidad de Chile",
-      "league": "ŞİLİK",
-      "date": "13.12.2026 21:00",
-      "matchCode": "4585661",
-      "odds": 1.17,
-      "patternScore": 69.52,
-      "patternText": "215.892/310.531",
-      "aiScore": 73,
-      "picks": 2
+      "home": "Club Deportivo Guadalajara",
+      "away": "Cruz Azul",
+      "league": "MEK",
+      "date": "14.12.2026 02:07",
+      "matchCode": "4584550",
+      "odds": 1.19,
+      "patternScore": 70.3,
+      "patternText": "118.545/168.624",
+      "aiScore": 87,
+      "picks": 4
+    },
+    {
+      "home": "Universidad Catolica",
+      "away": "LDU Quito",
+      "league": "EKV1",
+      "date": "13.12.2026 21:30",
+      "matchCode": "4563419",
+      "odds": 1.1,
+      "patternScore": 72.0,
+      "patternText": "169.919/235.986",
+      "aiScore": 92,
+      "picks": 1
     },
     {
       "home": "Alianza Lima",
@@ -389,10 +389,10 @@
       "league": "PER",
       "date": "13.12.2026 22:00",
       "matchCode": "4584545",
-      "odds": 1.15,
-      "patternScore": 70.56,
-      "patternText": "276.832/392.359",
-      "aiScore": 83,
+      "odds": 1.08,
+      "patternScore": 70.01,
+      "patternText": "231.734/330.995",
+      "aiScore": 89,
       "picks": 1
     }
   ],
