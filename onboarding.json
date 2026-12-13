@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 06:27",
+  "updatedAt": "13.12.2026 06:36",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1267,
       "rate": 68.2
     },
-    "totalAnalyses": 1285090,
+    "totalAnalyses": 1285091,
     "leagues": 279,
     "pro": {
       "won": 1380,
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 23.5
     },
-    "analyses24h": 2362,
-    "analyses30d": 19287
+    "analyses24h": 2360,
+    "analyses30d": 19285
   },
   "recentWins": [
     {
@@ -235,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 00:34",
-      "home": "Tochigi SC",
-      "away": "FC Gifu"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 02:31",
       "home": "Kagoshima United",
       "away": "Matsumoto Yamag"
@@ -262,6 +256,12 @@
       "at": "13.12.2026 05:16",
       "home": "Nagoya Grampus",
       "away": "Mito HollyHock"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 02:34",
+      "home": "Avispa Fukuoka",
+      "away": "FC Tokyo"
     }
   ],
   "today": {
@@ -314,6 +314,18 @@
       "picks": 2
     },
     {
+      "home": "Sonnenhof Gros",
+      "away": "Alemannia Aachen",
+      "league": "AL3",
+      "date": "13.12.2026 12:30",
+      "matchCode": "4517759",
+      "odds": 1.35,
+      "patternScore": 67.87,
+      "patternText": "282.352/415.996",
+      "aiScore": 57,
+      "picks": 7
+    },
+    {
       "home": "Real Sociedad",
       "away": "Atletico Madrid Women",
       "league": "İSKPR",
@@ -324,18 +336,6 @@
       "patternText": "299.809/436.930",
       "aiScore": 59,
       "picks": 2
-    },
-    {
-      "home": "Wsc Hertha",
-      "away": "St. Polten",
-      "league": "AU2",
-      "date": "13.12.2026 09:30",
-      "matchCode": "4496745",
-      "odds": 1.31,
-      "patternScore": 68.1,
-      "patternText": "235.698/346.130",
-      "aiScore": 56,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
