@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 17:55",
+  "updatedAt": "13.12.2026 18:06",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 555,
-      "lost": 306,
-      "total": 861,
-      "rate": 64.5
+      "won": 548,
+      "lost": 297,
+      "total": 845,
+      "rate": 64.9
     },
-    "totalAnalyses": 1288516,
+    "totalAnalyses": 1288541,
     "leagues": 280,
     "pro": {
-      "won": 1311,
-      "lost": 588,
-      "total": 1899,
-      "rate": 69.0
+      "won": 1307,
+      "lost": 581,
+      "total": 1888,
+      "rate": 69.2
     },
     "insights": {
-      "won": 2117,
-      "lost": 993,
-      "total": 3110,
+      "won": 2111,
+      "lost": 987,
+      "total": 3098,
       "rate": 68.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 1444,
-    "analyses30d": 19385
+    "analyses24h": 1418,
+    "analyses30d": 19361
   },
   "recentWins": [
     {
@@ -270,12 +270,6 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 11:59",
-      "home": "Murcia",
-      "away": "Real Jaen"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 12:24",
       "home": "Goztepe",
       "away": "Konyaspor"
@@ -291,30 +285,36 @@
       "at": "13.12.2026 13:10",
       "home": "US Cremonese",
       "away": "Carrarese Calcio"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 13:09",
+      "home": "Brighton & Hove Albion",
+      "away": "Everton"
     }
   ],
   "today": {
-    "home": "Modena FC",
-    "away": "US Catanzaro",
-    "league": "İTB",
-    "date": "13.12.2026 18:30",
-    "matchCode": "4534842",
-    "odds": 1.34,
-    "patternScore": 67.32,
-    "patternText": "311.579/462.859",
+    "home": "Club Deportivo Maraton",
+    "away": "Club Deportivo Motagua",
+    "league": "HON",
+    "date": "13.12.2026 21:00",
+    "matchCode": "4584591",
+    "odds": 1.53,
+    "patternScore": 69.1,
+    "patternText": "110.856/160.435",
     "aiScore": 56,
     "picks": 3
   },
   "todayList": [
     {
-      "home": "Modena FC",
-      "away": "US Catanzaro",
-      "league": "İTB",
-      "date": "13.12.2026 18:30",
-      "matchCode": "4534842",
-      "odds": 1.34,
-      "patternScore": 67.32,
-      "patternText": "311.579/462.859",
+      "home": "Club Deportivo Maraton",
+      "away": "Club Deportivo Motagua",
+      "league": "HON",
+      "date": "13.12.2026 21:00",
+      "matchCode": "4584591",
+      "odds": 1.53,
+      "patternScore": 69.1,
+      "patternText": "110.856/160.435",
       "aiScore": 56,
       "picks": 3
     },
@@ -325,33 +325,21 @@
       "date": "13.12.2026 20:00",
       "matchCode": "4562949",
       "odds": 1.27,
-      "patternScore": 67.81,
-      "patternText": "290.899/428.991",
+      "patternScore": 67.8,
+      "patternText": "290.921/429.071",
       "aiScore": 64,
       "picks": 1
     },
     {
-      "home": "Club Deportivo Maraton",
-      "away": "Club Deportivo Motagua",
-      "league": "HON",
-      "date": "13.12.2026 21:00",
-      "matchCode": "4584591",
-      "odds": 1.26,
-      "patternScore": 68.31,
-      "patternText": "204.031/298.679",
-      "aiScore": 58,
-      "picks": 3
-    },
-    {
-      "home": "Rapid Bucharest",
-      "away": "UTA Arad",
-      "league": "ROM",
-      "date": "13.12.2026 18:30",
-      "matchCode": "4501683",
-      "odds": 1.25,
-      "patternScore": 68.0,
-      "patternText": "300.943/442.578",
-      "aiScore": 65,
+      "home": "Independiente Santa Fe",
+      "away": "Atletico Bucaramanga",
+      "league": "KOL",
+      "date": "13.12.2026 23:30",
+      "matchCode": "4585734",
+      "odds": 1.21,
+      "patternScore": 68.76,
+      "patternText": "119.510/173.796",
+      "aiScore": 72,
       "picks": 2
     },
     {
@@ -361,10 +349,22 @@
       "date": "13.12.2026 20:00",
       "matchCode": "4585565",
       "odds": 1.2,
-      "patternScore": 69.34,
-      "patternText": "360.894/520.462",
+      "patternScore": 69.33,
+      "patternText": "360.936/520.570",
       "aiScore": 69,
       "picks": 1
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "league": "İNP",
+      "date": "13.12.2026 19:00",
+      "matchCode": "4481154",
+      "odds": 1.17,
+      "patternScore": 67.75,
+      "patternText": "309.738/457.173",
+      "aiScore": 68,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
