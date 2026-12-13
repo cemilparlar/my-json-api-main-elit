@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 11:49",
+  "updatedAt": "13.12.2026 12:09",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 856,
-      "lost": 410,
-      "total": 1266,
-      "rate": 67.6
+      "won": 827,
+      "lost": 394,
+      "total": 1221,
+      "rate": 67.7
     },
-    "totalAnalyses": 1286521,
-    "leagues": 279,
+    "totalAnalyses": 1286609,
+    "leagues": 280,
     "pro": {
-      "won": 1346,
-      "lost": 593,
-      "total": 1939,
+      "won": 1338,
+      "lost": 589,
+      "total": 1927,
       "rate": 69.4
     },
     "insights": {
-      "won": 2198,
-      "lost": 989,
-      "total": 3187,
-      "rate": 69.0
+      "won": 2182,
+      "lost": 986,
+      "total": 3168,
+      "rate": 68.9
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2357,
-    "analyses30d": 19367
+    "analyses24h": 2298,
+    "analyses30d": 19366
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 2.82,
       "probability": 100.0,
       "patternScore": 58.07,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": false
@@ -219,6 +219,12 @@
       "type": "coupon",
       "size": 3,
       "odds": 1.51,
+      "at": "13.12.2026 12:09"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.51,
       "at": "13.12.2026 10:10"
     },
     {
@@ -226,12 +232,6 @@
       "size": 3,
       "odds": 1.51,
       "at": "13.12.2026 08:02"
-    },
-    {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.51,
-      "at": "13.12.2026 02:00"
     },
     {
       "type": "updated",
@@ -247,6 +247,12 @@
     },
     {
       "type": "updated",
+      "at": "13.12.2026 11:59",
+      "home": "Murcia",
+      "away": "Real Jaen"
+    },
+    {
+      "type": "updated",
       "at": "13.12.2026 07:02",
       "home": "Western Sydney Wanderers",
       "away": "Wellington Phoenix"
@@ -256,12 +262,6 @@
       "at": "13.12.2026 08:29",
       "home": "Asu Poli Timis",
       "away": "FC Slatina"
-    },
-    {
-      "type": "updated",
-      "at": "13.12.2026 06:37",
-      "home": "Deportiva Minero",
-      "away": "Atletico Baleares"
     }
   ],
   "today": {
@@ -290,16 +290,16 @@
       "picks": 2
     },
     {
-      "home": "Inter",
-      "away": "Torino FC",
-      "league": "İTA",
-      "date": "13.12.2026 14:00",
-      "matchCode": "4475185",
-      "odds": 1.79,
-      "patternScore": 66.69,
-      "patternText": "216.541/324.690",
+      "home": "Atletico Madrid",
+      "away": "Valencia CF",
+      "league": "İS1",
+      "date": "13.12.2026 13:00",
+      "matchCode": "4492409",
+      "odds": 1.76,
+      "patternScore": 67.13,
+      "patternText": "295.779/440.605",
       "aiScore": 53,
-      "picks": 4
+      "picks": 10
     },
     {
       "home": "Potenza Calcio",
@@ -339,6 +339,13 @@
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Hibernian",
+      "away": "Rangers FC",
+      "league": "İKLK",
+      "at": "13.12.2026 12:02",
+      "count": 3
+    },
     {
       "home": "FSV Mainz 05",
       "away": "SC Freiburg",
@@ -401,13 +408,6 @@
       "league": "TSL",
       "at": "13.12.2026 11:45",
       "count": 7
-    },
-    {
-      "home": "Rizespor",
-      "away": "Istanbul Basaksehir",
-      "league": "TSL",
-      "at": "13.12.2026 11:45",
-      "count": 6
     }
   ],
   "paywall": {
