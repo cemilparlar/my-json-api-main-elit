@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 18:15",
+  "updatedAt": "13.12.2026 18:31",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 591,
-      "lost": 320,
-      "total": 911,
-      "rate": 64.9
+      "won": 597,
+      "lost": 329,
+      "total": 926,
+      "rate": 64.5
     },
-    "totalAnalyses": 1288551,
+    "totalAnalyses": 1288583,
     "leagues": 280,
     "pro": {
-      "won": 1331,
-      "lost": 593,
-      "total": 1924,
-      "rate": 69.2
+      "won": 1339,
+      "lost": 599,
+      "total": 1938,
+      "rate": 69.1
     },
     "insights": {
-      "won": 2147,
-      "lost": 1004,
-      "total": 3151,
+      "won": 2154,
+      "lost": 1009,
+      "total": 3163,
       "rate": 68.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 1418,
-    "analyses30d": 19361
+    "analyses24h": 1419,
+    "analyses30d": 19380
   },
   "recentWins": [
     {
@@ -264,21 +264,9 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 17:38",
+      "at": "13.12.2026 18:23",
       "home": "Olympique Lyonnais",
       "away": "Marseille"
-    },
-    {
-      "type": "updated",
-      "at": "13.12.2026 12:24",
-      "home": "Goztepe",
-      "away": "Konyaspor"
-    },
-    {
-      "type": "updated",
-      "at": "13.12.2026 12:25",
-      "home": "AS Gubbio",
-      "away": "SS Sambenedettese"
     },
     {
       "type": "updated",
@@ -291,6 +279,18 @@
       "at": "13.12.2026 13:09",
       "home": "Brighton & Hove Albion",
       "away": "Everton"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 13:11",
+      "home": "Sunderland",
+      "away": "Nottingham Forest"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 13:51",
+      "home": "FSV Mainz 05",
+      "away": "SC Freiburg"
     }
   ],
   "today": {
@@ -300,8 +300,8 @@
     "date": "13.12.2026 21:00",
     "matchCode": "4584591",
     "odds": 1.53,
-    "patternScore": 69.1,
-    "patternText": "110.860/160.439",
+    "patternScore": 69.11,
+    "patternText": "110.934/160.525",
     "aiScore": 56,
     "picks": 3
   },
@@ -313,8 +313,8 @@
       "date": "13.12.2026 21:00",
       "matchCode": "4584591",
       "odds": 1.53,
-      "patternScore": 69.1,
-      "patternText": "110.860/160.439",
+      "patternScore": 69.11,
+      "patternText": "110.934/160.525",
       "aiScore": 56,
       "picks": 3
     },
@@ -326,8 +326,8 @@
       "matchCode": "4562949",
       "odds": 1.27,
       "patternScore": 67.8,
-      "patternText": "290.935/429.085",
-      "aiScore": 64,
+      "patternText": "291.125/429.381",
+      "aiScore": 63,
       "picks": 1
     },
     {
@@ -337,8 +337,8 @@
       "date": "13.12.2026 23:30",
       "matchCode": "4585734",
       "odds": 1.21,
-      "patternScore": 68.76,
-      "patternText": "119.512/173.798",
+      "patternScore": 68.77,
+      "patternText": "119.550/173.842",
       "aiScore": 72,
       "picks": 2
     },
@@ -349,45 +349,45 @@
       "date": "13.12.2026 20:00",
       "matchCode": "4585565",
       "odds": 1.2,
-      "patternScore": 69.34,
-      "patternText": "360.962/520.596",
+      "patternScore": 69.33,
+      "patternText": "361.172/520.940",
       "aiScore": 69,
       "picks": 1
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "league": "İNP",
-      "date": "13.12.2026 19:00",
-      "matchCode": "4481154",
-      "odds": 1.17,
-      "patternScore": 67.75,
-      "patternText": "309.760/457.195",
-      "aiScore": 68,
-      "picks": 3
-    }
-  ],
-  "recentAnalyzed": [
-    {
-      "home": "SSC Napoli",
-      "away": "AC Milan",
-      "league": "İTA",
-      "at": "13.12.2026 17:40",
-      "count": 5
     },
     {
       "home": "Olympique Lyonnais",
       "away": "Marseille",
       "league": "FR1",
-      "at": "13.12.2026 17:38",
+      "date": "13.12.2026 19:45",
+      "matchCode": "4476629",
+      "odds": 1.17,
+      "patternScore": 68.48,
+      "patternText": "303.030/442.482",
+      "aiScore": 70,
+      "picks": 3
+    }
+  ],
+  "recentAnalyzed": [
+    {
+      "home": "Olympique Lyonnais",
+      "away": "Marseille",
+      "league": "FR1",
+      "at": "13.12.2026 18:23",
       "count": 3
+    },
+    {
+      "home": "SSC Napoli",
+      "away": "AC Milan",
+      "league": "İTA",
+      "at": "13.12.2026 18:22",
+      "count": 5
     },
     {
       "home": "Crystal Palace",
       "away": "Manchester United",
       "league": "İNP",
-      "at": "13.12.2026 17:38",
-      "count": 9
+      "at": "13.12.2026 18:21",
+      "count": 6
     },
     {
       "home": "Werder Bremen",
