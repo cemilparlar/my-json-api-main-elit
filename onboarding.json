@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 06:51",
+  "updatedAt": "13.12.2026 07:00",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 864,
-      "lost": 404,
-      "total": 1268,
-      "rate": 68.1
+      "won": 871,
+      "lost": 410,
+      "total": 1281,
+      "rate": 68.0
     },
-    "totalAnalyses": 1285140,
+    "totalAnalyses": 1285246,
     "leagues": 279,
     "pro": {
-      "won": 1380,
-      "lost": 604,
-      "total": 1984,
-      "rate": 69.6
+      "won": 1386,
+      "lost": 609,
+      "total": 1995,
+      "rate": 69.5
     },
     "insights": {
-      "won": 2262,
-      "lost": 1010,
-      "total": 3272,
+      "won": 2269,
+      "lost": 1016,
+      "total": 3285,
       "rate": 69.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 23.5
     },
-    "analyses24h": 2367,
-    "analyses30d": 19292
+    "analyses24h": 2357,
+    "analyses30d": 19291
   },
   "recentWins": [
     {
@@ -297,8 +297,20 @@
       "matchCode": "4527611",
       "odds": 1.41,
       "patternScore": 68.1,
-      "patternText": "298.097/437.716",
+      "patternText": "298.097/437.718",
       "aiScore": 56,
+      "picks": 1
+    },
+    {
+      "home": "Huelva",
+      "away": "CD Tenerife B",
+      "league": "İS4",
+      "date": "13.12.2026 11:00",
+      "matchCode": "4494951",
+      "odds": 1.36,
+      "patternScore": 67.23,
+      "patternText": "317.054/471.564",
+      "aiScore": 60,
       "picks": 1
     },
     {
@@ -324,18 +336,6 @@
       "patternText": "299.809/436.930",
       "aiScore": 59,
       "picks": 2
-    },
-    {
-      "home": "Wsc Hertha",
-      "away": "St. Polten",
-      "league": "AU2",
-      "date": "13.12.2026 09:30",
-      "matchCode": "4496745",
-      "odds": 1.31,
-      "patternScore": 68.1,
-      "patternText": "235.698/346.130",
-      "aiScore": 56,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
