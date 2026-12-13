@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 20:55",
+  "updatedAt": "13.12.2026 21:05",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 626,
-      "lost": 341,
-      "total": 967,
+      "won": 641,
+      "lost": 350,
+      "total": 991,
       "rate": 64.7
     },
     "totalAnalyses": 1288755,
     "leagues": 280,
     "pro": {
-      "won": 1365,
-      "lost": 614,
-      "total": 1979,
-      "rate": 69.0
+      "won": 1374,
+      "lost": 615,
+      "total": 1989,
+      "rate": 69.1
     },
     "insights": {
-      "won": 2210,
-      "lost": 1038,
-      "total": 3248,
+      "won": 2217,
+      "lost": 1042,
+      "total": 3259,
       "rate": 68.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 1314,
-    "analyses30d": 19239
+    "analyses24h": 1309,
+    "analyses30d": 19234
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 2.46,
       "probability": 100.0,
       "patternScore": 58.04,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": false
@@ -360,18 +360,6 @@
       "picks": 4
     },
     {
-      "home": "Universidad Catolica",
-      "away": "LDU Quito",
-      "league": "EKV1",
-      "date": "13.12.2026 21:30",
-      "matchCode": "4563419",
-      "odds": 1.1,
-      "patternScore": 72.0,
-      "patternText": "169.927/235.998",
-      "aiScore": 92,
-      "picks": 1
-    },
-    {
       "home": "Alianza Lima",
       "away": "Universitario de Deportes",
       "league": "PER",
@@ -393,6 +381,18 @@
       "patternScore": 68.14,
       "patternText": "198.967/292.007",
       "aiScore": 60,
+      "picks": 2
+    },
+    {
+      "home": "Persita Tangerang",
+      "away": "Bhayangkara Presisi Indonesia FC",
+      "league": "ENDL1",
+      "date": "14.12.2026 08:30",
+      "matchCode": "4550441",
+      "odds": 1.14,
+      "patternScore": 69.62,
+      "patternText": "214.162/307.618",
+      "aiScore": 93,
       "picks": 2
     }
   ],
