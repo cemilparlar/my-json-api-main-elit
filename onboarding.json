@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 14:56",
+  "updatedAt": "13.12.2026 15:08",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 726,
-      "lost": 339,
-      "total": 1065,
-      "rate": 68.2
+      "won": 549,
+      "lost": 270,
+      "total": 819,
+      "rate": 67.0
     },
-    "totalAnalyses": 1287739,
+    "totalAnalyses": 1287760,
     "leagues": 280,
     "pro": {
-      "won": 1315,
-      "lost": 565,
-      "total": 1880,
-      "rate": 69.9
+      "won": 1320,
+      "lost": 574,
+      "total": 1894,
+      "rate": 69.7
     },
     "insights": {
-      "won": 2134,
-      "lost": 965,
-      "total": 3099,
-      "rate": 68.9
+      "won": 2151,
+      "lost": 980,
+      "total": 3131,
+      "rate": 68.7
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1968,
-    "analyses30d": 19396
+    "analyses24h": 1633,
+    "analyses30d": 19386
   },
   "recentWins": [
     {
@@ -218,6 +218,12 @@
     {
       "type": "coupon",
       "size": 3,
+      "odds": 1.52,
+      "at": "13.12.2026 15:08"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
       "odds": 1.51,
       "at": "13.12.2026 14:12"
     },
@@ -226,12 +232,6 @@
       "size": 3,
       "odds": 1.51,
       "at": "13.12.2026 12:09"
-    },
-    {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.51,
-      "at": "13.12.2026 10:10"
     },
     {
       "type": "updated",
@@ -265,30 +265,18 @@
     }
   ],
   "today": {
-    "home": "Parma Calcio",
-    "away": "ACF Fiorentina",
-    "league": "İTA",
-    "date": "13.12.2026 17:00",
-    "matchCode": "4475190",
-    "odds": 1.76,
-    "patternScore": 67.47,
-    "patternText": "287.697/426.411",
-    "aiScore": 51,
-    "picks": 3
+    "home": "Fenerbahce",
+    "away": "Trabzonspor",
+    "league": "TSL",
+    "date": "13.12.2026 16:00",
+    "matchCode": "4542785",
+    "odds": 1.53,
+    "patternScore": 67.09,
+    "patternText": "216.103/322.128",
+    "aiScore": 54,
+    "picks": 8
   },
   "todayList": [
-    {
-      "home": "Parma Calcio",
-      "away": "ACF Fiorentina",
-      "league": "İTA",
-      "date": "13.12.2026 17:00",
-      "matchCode": "4475190",
-      "odds": 1.76,
-      "patternScore": 67.47,
-      "patternText": "287.697/426.411",
-      "aiScore": 51,
-      "picks": 3
-    },
     {
       "home": "Fenerbahce",
       "away": "Trabzonspor",
@@ -297,21 +285,9 @@
       "matchCode": "4542785",
       "odds": 1.53,
       "patternScore": 67.09,
-      "patternText": "216.037/322.016",
+      "patternText": "216.103/322.128",
       "aiScore": 54,
       "picks": 8
-    },
-    {
-      "home": "KV Mechelen",
-      "away": "Union St.G",
-      "league": "BEL",
-      "date": "13.12.2026 17:30",
-      "matchCode": "4480797",
-      "odds": 1.45,
-      "patternScore": 67.13,
-      "patternText": "205.994/306.841",
-      "aiScore": 56,
-      "picks": 1
     },
     {
       "home": "Ittihad Tanger",
@@ -320,25 +296,63 @@
       "date": "13.12.2026 16:00",
       "matchCode": "4582808",
       "odds": 1.43,
-      "patternScore": 68.1,
-      "patternText": "287.090/421.594",
+      "patternScore": 68.09,
+      "patternText": "287.196/421.762",
       "aiScore": 55,
       "picks": 2
     },
     {
-      "home": "SD Guijuelo",
-      "away": "Ud Santa Marta",
-      "league": "İSTL",
-      "date": "13.12.2026 15:30",
-      "matchCode": "4530449",
-      "odds": 1.39,
-      "patternScore": 68.29,
-      "patternText": "175.892/257.552",
+      "home": "Voluntari",
+      "away": "Dinamo Bucharest",
+      "league": "ROM",
+      "date": "13.12.2026 15:45",
+      "matchCode": "4501684",
+      "odds": 1.42,
+      "patternScore": 67.52,
+      "patternText": "308.391/456.727",
       "aiScore": 56,
-      "picks": 3
+      "picks": 1
+    },
+    {
+      "home": "Stuttgart Women",
+      "away": "RB Leipzig Women",
+      "league": "ALKB",
+      "date": "13.12.2026 17:30",
+      "matchCode": "4523521",
+      "odds": 1.39,
+      "patternScore": 68.5,
+      "patternText": "301.255/439.779",
+      "aiScore": 57,
+      "picks": 4
+    },
+    {
+      "home": "Haro",
+      "away": "Pradejon",
+      "league": "İSTL",
+      "date": "13.12.2026 16:00",
+      "matchCode": "4532286",
+      "odds": 1.36,
+      "patternScore": 68.11,
+      "patternText": "190.066/279.066",
+      "aiScore": 55,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Ajax",
+      "away": "SC Cambuur",
+      "league": "HOL",
+      "at": "13.12.2026 15:05",
+      "count": 3
+    },
+    {
+      "home": "Werder Bremen",
+      "away": "Bayer Leverkusen",
+      "league": "AL1",
+      "at": "13.12.2026 15:04",
+      "count": 11
+    },
     {
       "home": "KAA Gent",
       "away": "Sint-Truidense VV",
@@ -394,20 +408,6 @@
       "league": "İNP",
       "at": "13.12.2026 14:47",
       "count": 6
-    },
-    {
-      "home": "Stade Rennais",
-      "away": "AS Monaco",
-      "league": "FR1",
-      "at": "13.12.2026 14:44",
-      "count": 7
-    },
-    {
-      "home": "Deportivo La Coruna",
-      "away": "Athletic Bilbao",
-      "league": "İS1",
-      "at": "13.12.2026 14:35",
-      "count": 8
     }
   ],
   "paywall": {
