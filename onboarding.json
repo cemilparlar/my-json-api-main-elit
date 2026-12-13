@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 20:04",
+  "updatedAt": "13.12.2026 20:14",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 590,
-      "lost": 320,
-      "total": 910,
-      "rate": 64.8
+      "won": 604,
+      "lost": 325,
+      "total": 929,
+      "rate": 65.0
     },
-    "totalAnalyses": 1288720,
+    "totalAnalyses": 1288728,
     "leagues": 280,
     "pro": {
-      "won": 1356,
-      "lost": 607,
-      "total": 1963,
-      "rate": 69.1
+      "won": 1360,
+      "lost": 610,
+      "total": 1970,
+      "rate": 69.0
     },
     "insights": {
-      "won": 2186,
-      "lost": 1021,
-      "total": 3207,
+      "won": 2196,
+      "lost": 1024,
+      "total": 3220,
       "rate": 68.2
     },
     "coupons": {
-      "won": 4,
+      "won": 5,
       "lost": 11,
-      "total": 15,
-      "rate": 26.7
+      "total": 16,
+      "rate": 31.2
     },
-    "analyses24h": 1319,
-    "analyses30d": 19242
+    "analyses24h": 1318,
+    "analyses30d": 19241
   },
   "recentWins": [
     {
@@ -123,6 +123,35 @@
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.52,
+      "winChance": 51.67,
+      "completedAt": "13.12.2026 20:14",
+      "legs": [
+        {
+          "home": "Bollullos",
+          "away": "Racing Portuens",
+          "prediction": "Double Chance 12",
+          "odds": 1.15,
+          "finalScore": "2 - 3"
+        },
+        {
+          "home": "Ajel",
+          "away": "Teungueth",
+          "prediction": "Double Chance 1X",
+          "odds": 1.14,
+          "finalScore": "1 - 1"
+        },
+        {
+          "home": "Vitoria Guimaraes",
+          "away": "FC Alverca",
+          "prediction": "Under 3.5 Goals",
+          "odds": 1.16,
+          "finalScore": "2 - 1"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.51,
@@ -294,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Independiente Santa Fe",
-    "away": "Atletico Bucaramanga",
-    "league": "KOL",
-    "date": "13.12.2026 23:30",
-    "matchCode": "4585734",
+    "home": "Club Deportivo Guadalajara",
+    "away": "Cruz Azul",
+    "league": "MEK",
+    "date": "14.12.2026 02:07",
+    "matchCode": "4584550",
     "odds": 1.23,
-    "patternScore": 68.82,
-    "patternText": "214.238/311.312",
-    "aiScore": 66,
-    "picks": 3
+    "patternScore": 70.44,
+    "patternText": "120.327/170.832",
+    "aiScore": 76,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Club Deportivo Guadalajara",
+      "away": "Cruz Azul",
+      "league": "MEK",
+      "date": "14.12.2026 02:07",
+      "matchCode": "4584550",
+      "odds": 1.23,
+      "patternScore": 70.44,
+      "patternText": "120.327/170.832",
+      "aiScore": 76,
+      "picks": 2
+    },
     {
       "home": "Independiente Santa Fe",
       "away": "Atletico Bucaramanga",
@@ -314,9 +355,21 @@
       "matchCode": "4585734",
       "odds": 1.23,
       "patternScore": 68.82,
-      "patternText": "214.238/311.312",
+      "patternText": "214.250/311.330",
       "aiScore": 66,
       "picks": 3
+    },
+    {
+      "home": "Macara",
+      "away": "Sociedad Deportiva Aucas",
+      "league": "EKV1",
+      "date": "13.12.2026 21:30",
+      "matchCode": "4563418",
+      "odds": 1.2,
+      "patternScore": 67.13,
+      "patternText": "78.421/116.822",
+      "aiScore": 79,
+      "picks": 1
     },
     {
       "home": "Colo-Colo",
@@ -326,7 +379,7 @@
       "matchCode": "4585661",
       "odds": 1.17,
       "patternScore": 69.52,
-      "patternText": "215.862/310.487",
+      "patternText": "215.868/310.495",
       "aiScore": 73,
       "picks": 2
     },
@@ -337,33 +390,9 @@
       "date": "13.12.2026 22:00",
       "matchCode": "4584545",
       "odds": 1.15,
-      "patternScore": 70.55,
-      "patternText": "276.792/392.307",
+      "patternScore": 70.56,
+      "patternText": "276.804/392.321",
       "aiScore": 83,
-      "picks": 1
-    },
-    {
-      "home": "Universidad Catolica",
-      "away": "LDU Quito",
-      "league": "EKV1",
-      "date": "13.12.2026 21:30",
-      "matchCode": "4563419",
-      "odds": 1.1,
-      "patternScore": 72.0,
-      "patternText": "169.901/235.960",
-      "aiScore": 92,
-      "picks": 1
-    },
-    {
-      "home": "Club Deportivo Maraton",
-      "away": "Club Deportivo Motagua",
-      "league": "HON",
-      "date": "13.12.2026 21:00",
-      "matchCode": "4584591",
-      "odds": 1.09,
-      "patternScore": 71.27,
-      "patternText": "291.061/408.413",
-      "aiScore": 90,
       "picks": 1
     }
   ],
