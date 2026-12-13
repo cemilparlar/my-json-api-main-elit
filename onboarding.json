@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 16:32",
+  "updatedAt": "13.12.2026 16:47",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 533,
-      "lost": 278,
-      "total": 811,
+      "won": 539,
+      "lost": 282,
+      "total": 821,
       "rate": 65.7
     },
-    "totalAnalyses": 1288240,
+    "totalAnalyses": 1288308,
     "leagues": 280,
     "pro": {
       "won": 1287,
-      "lost": 574,
-      "total": 1861,
-      "rate": 69.2
+      "lost": 576,
+      "total": 1863,
+      "rate": 69.1
     },
     "insights": {
-      "won": 2086,
-      "lost": 965,
-      "total": 3051,
-      "rate": 68.4
+      "won": 2088,
+      "lost": 970,
+      "total": 3058,
+      "rate": 68.3
     },
     "coupons": {
       "won": 4,
@@ -48,7 +48,7 @@
       "rate": 25.0
     },
     "analyses24h": 1524,
-    "analyses30d": 19384
+    "analyses30d": 19386
   },
   "recentWins": [
     {
@@ -241,12 +241,6 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 10:36",
-      "home": "SS Lazio",
-      "away": "AS Roma"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 10:58",
       "home": "FC Sudtirol",
       "away": "Verona"
@@ -259,9 +253,15 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 10:35",
-      "home": "Mumbai City FC",
-      "away": "East Bengal FC"
+      "at": "13.12.2026 11:38",
+      "home": "Sonnenhof Gros",
+      "away": "Alemannia Aachen"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 11:37",
+      "home": "RSC Anderlecht",
+      "away": "Sporting Charleroi"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4492868",
     "odds": 1.42,
     "patternScore": 67.75,
-    "patternText": "307.681/454.115",
+    "patternText": "307.709/454.189",
     "aiScore": 55,
     "picks": 3
   },
@@ -285,21 +285,9 @@
       "matchCode": "4492868",
       "odds": 1.42,
       "patternScore": 67.75,
-      "patternText": "307.681/454.115",
+      "patternText": "307.709/454.189",
       "aiScore": 55,
       "picks": 3
-    },
-    {
-      "home": "SSC Napoli",
-      "away": "AC Milan",
-      "league": "İTA",
-      "date": "13.12.2026 19:45",
-      "matchCode": "4475189",
-      "odds": 1.41,
-      "patternScore": 67.58,
-      "patternText": "279.691/413.872",
-      "aiScore": 53,
-      "picks": 5
     },
     {
       "home": "Stuttgart Women",
@@ -309,7 +297,7 @@
       "matchCode": "4523521",
       "odds": 1.39,
       "patternScore": 68.49,
-      "patternText": "301.779/440.597",
+      "patternText": "301.807/440.675",
       "aiScore": 57,
       "picks": 4
     },
@@ -320,22 +308,34 @@
       "date": "13.12.2026 18:30",
       "matchCode": "4534842",
       "odds": 1.34,
-      "patternScore": 67.33,
-      "patternText": "311.165/462.175",
+      "patternScore": 67.32,
+      "patternText": "311.193/462.241",
       "aiScore": 56,
       "picks": 3
     },
     {
-      "home": "Real Sociedad",
-      "away": "Getafe CF",
-      "league": "İS1",
-      "date": "13.12.2026 17:30",
-      "matchCode": "4492417",
-      "odds": 1.33,
-      "patternScore": 67.85,
-      "patternText": "294.300/433.761",
-      "aiScore": 63,
-      "picks": 4
+      "home": "Tivoli Gardens",
+      "away": "Portmore United",
+      "league": "JAM",
+      "date": "13.12.2026 20:00",
+      "matchCode": "4562949",
+      "odds": 1.27,
+      "patternScore": 67.81,
+      "patternText": "290.401/428.249",
+      "aiScore": 64,
+      "picks": 1
+    },
+    {
+      "home": "Vitoria Guimaraes",
+      "away": "FC Alverca",
+      "league": "POR",
+      "date": "13.12.2026 18:00",
+      "matchCode": "4517080",
+      "odds": 1.24,
+      "patternScore": 67.91,
+      "patternText": "304.673/448.675",
+      "aiScore": 65,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
