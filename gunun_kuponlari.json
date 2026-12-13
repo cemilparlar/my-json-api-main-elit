@@ -3,115 +3,26 @@
   "stats7": {
     "multi": {
       "won": 4,
-      "lost": 12
+      "lost": 13
     },
     "cyz_3": {
       "won": 4,
-      "lost": 12
+      "lost": 13
     }
   },
   "stats30": {
     "multi": {
       "won": 18,
-      "lost": 36
+      "lost": 37
     },
     "cyz_3": {
       "won": 18,
-      "lost": 36
+      "lost": 37
     }
   },
-  "updatedAt": "13.12.2026 13:03",
-  "updatedAtUtc": "2026-12-13T13:03:00Z",
+  "updatedAt": "13.12.2026 13:15",
+  "updatedAtUtc": "2026-12-13T13:15:00Z",
   "upcoming": [
-    {
-      "id": "20261213-11-1",
-      "createdAt": "13.12.2026 08:02",
-      "createdAtUtc": "2026-12-13T08:02:00Z",
-      "size": 3,
-      "mbs": 1,
-      "totalOdds": 1.51,
-      "winChance": 52.6,
-      "firstKickoff": "13.12.2026 11:00",
-      "lastKickoff": "13.12.2026 11:00",
-      "status": "live",
-      "completedAt": null,
-      "kind": "cyz_3",
-      "group": "multi",
-      "formula": "3",
-      "multiScore": 86,
-      "effectiveOdds": 1.51,
-      "legs": [
-        {
-          "matchCode": "4494947",
-          "nesine": null,
-          "date": "13.12.2026 11:00",
-          "kickoffUtc": "2026-12-13T11:00:00Z",
-          "league": "İS4",
-          "home": "Atletico Centr",
-          "away": "Cd Badajoz",
-          "league_tr": "İS4",
-          "home_tr": "Atletico Centr",
-          "away_tr": "Cd Badajoz",
-          "prediction": "1st Half Double Chance 1X",
-          "prediction_tr": "1. Yarı Çifte Şans 1-X",
-          "odds": 1.11,
-          "probability": 86.96,
-          "patternScore": 70.33,
-          "patternText": "218.556/310.736",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 96
-        },
-        {
-          "matchCode": "4554620",
-          "nesine": null,
-          "date": "13.12.2026 11:00",
-          "kickoffUtc": "2026-12-13T11:00:00Z",
-          "league": "ISPU18",
-          "home": "Villarreal U19",
-          "away": "Ucam Murcia U18",
-          "league_tr": "ISPU18",
-          "home_tr": "Villarreal U19",
-          "away_tr": "Ucam Murcia U18",
-          "prediction": "Match Result 1",
-          "prediction_tr": "Maç Sonucu 1",
-          "odds": 1.16,
-          "probability": 90.0,
-          "patternScore": 67.45,
-          "patternText": "130.745/193.831",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 83
-        },
-        {
-          "matchCode": "4477305",
-          "nesine": null,
-          "date": "13.12.2026 11:00",
-          "kickoffUtc": "2026-12-13T11:00:00Z",
-          "league": "MAKE1",
-          "home": "Fk Sileks",
-          "away": "Aresimi",
-          "league_tr": "MAKE1",
-          "home_tr": "Fk Sileks",
-          "away_tr": "Aresimi",
-          "prediction": "Match Result 1",
-          "prediction_tr": "Maç Sonucu 1",
-          "odds": 1.17,
-          "probability": 88.24,
-          "patternScore": 68.78,
-          "patternText": "188.709/274.386",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 81
-        }
-      ]
-    },
     {
       "id": "20261213-13-1",
       "createdAt": "13.12.2026 10:10",
@@ -292,6 +203,95 @@
     }
   ],
   "completed": [
+    {
+      "id": "20261213-11-1",
+      "createdAt": "13.12.2026 08:02",
+      "createdAtUtc": "2026-12-13T08:02:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.51,
+      "winChance": 52.6,
+      "firstKickoff": "13.12.2026 11:00",
+      "lastKickoff": "13.12.2026 11:00",
+      "status": "lost",
+      "completedAt": "13.12.2026 13:15",
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 86,
+      "effectiveOdds": 1.51,
+      "legs": [
+        {
+          "matchCode": "4494947",
+          "nesine": null,
+          "date": "13.12.2026 11:00",
+          "kickoffUtc": "2026-12-13T11:00:00Z",
+          "league": "İS4",
+          "home": "Atletico Centr",
+          "away": "Cd Badajoz",
+          "league_tr": "İS4",
+          "home_tr": "Atletico Centr",
+          "away_tr": "Cd Badajoz",
+          "prediction": "1st Half Double Chance 1X",
+          "prediction_tr": "1. Yarı Çifte Şans 1-X",
+          "odds": 1.11,
+          "probability": 86.96,
+          "patternScore": 70.33,
+          "patternText": "218.556/310.736",
+          "mbs": 1,
+          "firstHalf": "2 - 0",
+          "finalScore": "3 - 4",
+          "status": "won",
+          "aiScore": 96
+        },
+        {
+          "matchCode": "4554620",
+          "nesine": null,
+          "date": "13.12.2026 11:00",
+          "kickoffUtc": "2026-12-13T11:00:00Z",
+          "league": "ISPU18",
+          "home": "Villarreal U19",
+          "away": "Ucam Murcia U18",
+          "league_tr": "ISPU18",
+          "home_tr": "Villarreal U19",
+          "away_tr": "Ucam Murcia U18",
+          "prediction": "Match Result 1",
+          "prediction_tr": "Maç Sonucu 1",
+          "odds": 1.16,
+          "probability": 90.0,
+          "patternScore": 67.45,
+          "patternText": "130.745/193.831",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "live",
+          "aiScore": 83
+        },
+        {
+          "matchCode": "4477305",
+          "nesine": null,
+          "date": "13.12.2026 11:00",
+          "kickoffUtc": "2026-12-13T11:00:00Z",
+          "league": "MAKE1",
+          "home": "Fk Sileks",
+          "away": "Aresimi",
+          "league_tr": "MAKE1",
+          "home_tr": "Fk Sileks",
+          "away_tr": "Aresimi",
+          "prediction": "Match Result 1",
+          "prediction_tr": "Maç Sonucu 1",
+          "odds": 1.17,
+          "probability": 88.24,
+          "patternScore": 68.78,
+          "patternText": "188.709/274.386",
+          "mbs": 1,
+          "firstHalf": "0 - 1",
+          "finalScore": "0 - 3",
+          "status": "lost",
+          "aiScore": 81
+        }
+      ]
+    },
     {
       "id": "20261213-05-1",
       "createdAt": "13.12.2026 02:00",
