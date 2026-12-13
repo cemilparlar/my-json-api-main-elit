@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 12:34",
+  "updatedAt": "13.12.2026 12:54",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 798,
-      "lost": 377,
-      "total": 1175,
-      "rate": 67.9
+      "won": 802,
+      "lost": 381,
+      "total": 1183,
+      "rate": 67.8
     },
-    "totalAnalyses": 1286778,
+    "totalAnalyses": 1286871,
     "leagues": 280,
     "pro": {
-      "won": 1330,
-      "lost": 585,
-      "total": 1915,
-      "rate": 69.5
+      "won": 1341,
+      "lost": 587,
+      "total": 1928,
+      "rate": 69.6
     },
     "insights": {
-      "won": 2167,
-      "lost": 980,
-      "total": 3147,
+      "won": 2185,
+      "lost": 986,
+      "total": 3171,
       "rate": 68.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2248,
-    "analyses30d": 19368
+    "analyses24h": 2240,
+    "analyses30d": 19381
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 2.82,
       "probability": 100.0,
       "patternScore": 58.07,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": false
@@ -272,7 +272,7 @@
     "matchCode": "4535994",
     "odds": 1.75,
     "patternScore": 67.66,
-    "patternText": "288.190/425.963",
+    "patternText": "288.204/425.983",
     "aiScore": 52,
     "picks": 3
   },
@@ -285,7 +285,7 @@
       "matchCode": "4535994",
       "odds": 1.75,
       "patternScore": 67.66,
-      "patternText": "288.190/425.963",
+      "patternText": "288.204/425.983",
       "aiScore": 52,
       "picks": 3
     },
@@ -297,8 +297,8 @@
       "matchCode": "4498913",
       "odds": 1.6,
       "patternScore": 66.83,
-      "patternText": "298.388/446.497",
-      "aiScore": 54,
+      "patternText": "298.402/446.517",
+      "aiScore": 53,
       "picks": 3
     },
     {
@@ -309,8 +309,8 @@
       "matchCode": "4528042",
       "odds": 1.56,
       "patternScore": 68.05,
-      "patternText": "283.163/416.130",
-      "aiScore": 53,
+      "patternText": "283.171/416.144",
+      "aiScore": 52,
       "picks": 5
     },
     {
@@ -321,7 +321,7 @@
       "matchCode": "4542785",
       "odds": 1.53,
       "patternScore": 67.08,
-      "patternText": "215.491/321.246",
+      "patternText": "215.501/321.258",
       "aiScore": 55,
       "picks": 8
     },
@@ -333,12 +333,40 @@
       "matchCode": "4493677",
       "odds": 1.53,
       "patternScore": 68.33,
-      "patternText": "292.955/428.752",
+      "patternText": "292.963/428.766",
       "aiScore": 55,
       "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AZ Alkmaar",
+      "away": "NEC Nijmegen",
+      "league": "HOL",
+      "at": "13.12.2026 12:49",
+      "count": 8
+    },
+    {
+      "home": "Moreirense FC",
+      "away": "FC Famalicao",
+      "league": "POR",
+      "at": "13.12.2026 12:46",
+      "count": 6
+    },
+    {
+      "home": "Deportivo La Coruna",
+      "away": "Athletic Bilbao",
+      "league": "İS1",
+      "at": "13.12.2026 12:42",
+      "count": 8
+    },
+    {
+      "home": "FSV Mainz 05",
+      "away": "SC Freiburg",
+      "league": "AL1",
+      "at": "13.12.2026 12:38",
+      "count": 4
+    },
     {
       "home": "Brighton & Hove Albion",
       "away": "Everton",
@@ -368,13 +396,6 @@
       "count": 3
     },
     {
-      "home": "FSV Mainz 05",
-      "away": "SC Freiburg",
-      "league": "AL1",
-      "at": "13.12.2026 11:50",
-      "count": 4
-    },
-    {
       "home": "Arsenal",
       "away": "AFC Bournemouth",
       "league": "İNP",
@@ -387,27 +408,6 @@
       "league": "FR1",
       "at": "13.12.2026 11:49",
       "count": 7
-    },
-    {
-      "home": "Virtus Entella",
-      "away": "SS Arezzo",
-      "league": "İTB",
-      "at": "13.12.2026 11:48",
-      "count": 10
-    },
-    {
-      "home": "Atletico Madrid",
-      "away": "Valencia CF",
-      "league": "İS1",
-      "at": "13.12.2026 11:46",
-      "count": 10
-    },
-    {
-      "home": "Umraniyespor",
-      "away": "Batman Petrolspor",
-      "league": "T1L",
-      "at": "13.12.2026 11:46",
-      "count": 2
     }
   ],
   "paywall": {
