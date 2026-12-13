@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 14:12",
+  "updatedAt": "13.12.2026 14:26",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 738,
-      "lost": 358,
-      "total": 1096,
-      "rate": 67.3
+      "won": 742,
+      "lost": 357,
+      "total": 1099,
+      "rate": 67.5
     },
-    "totalAnalyses": 1287365,
+    "totalAnalyses": 1287382,
     "leagues": 280,
     "pro": {
-      "won": 1305,
-      "lost": 562,
-      "total": 1867,
+      "won": 1304,
+      "lost": 561,
+      "total": 1865,
       "rate": 69.9
     },
     "insights": {
-      "won": 2115,
+      "won": 2118,
       "lost": 960,
-      "total": 3075,
+      "total": 3078,
       "rate": 68.8
     },
     "coupons": {
       "won": 4,
-      "lost": 13,
-      "total": 17,
-      "rate": 23.5
+      "lost": 12,
+      "total": 16,
+      "rate": 25.0
     },
-    "analyses24h": 2032,
-    "analyses30d": 19380
+    "analyses24h": 2023,
+    "analyses30d": 19378
   },
   "recentWins": [
     {
@@ -265,29 +265,29 @@
     }
   ],
   "today": {
-    "home": "UD Andratx",
-    "away": "Constancia",
-    "league": "İSTL",
-    "date": "13.12.2026 16:30",
-    "matchCode": "4531365",
+    "home": "Parma Calcio",
+    "away": "ACF Fiorentina",
+    "league": "İTA",
+    "date": "13.12.2026 17:00",
+    "matchCode": "4475190",
     "odds": 1.76,
-    "patternScore": 67.62,
-    "patternText": "280.381/414.671",
+    "patternScore": 67.47,
+    "patternText": "287.519/426.163",
     "aiScore": 51,
-    "picks": 2
+    "picks": 3
   },
   "todayList": [
     {
-      "home": "UD Andratx",
-      "away": "Constancia",
-      "league": "İSTL",
-      "date": "13.12.2026 16:30",
-      "matchCode": "4531365",
+      "home": "Parma Calcio",
+      "away": "ACF Fiorentina",
+      "league": "İTA",
+      "date": "13.12.2026 17:00",
+      "matchCode": "4475190",
       "odds": 1.76,
-      "patternScore": 67.62,
-      "patternText": "280.381/414.671",
+      "patternScore": 67.47,
+      "patternText": "287.519/426.163",
       "aiScore": 51,
-      "picks": 2
+      "picks": 3
     },
     {
       "home": "Espanyol Women",
@@ -296,8 +296,8 @@
       "date": "13.12.2026 15:00",
       "matchCode": "4528042",
       "odds": 1.56,
-      "patternScore": 68.05,
-      "patternText": "283.693/416.876",
+      "patternScore": 68.06,
+      "patternText": "283.761/416.954",
       "aiScore": 52,
       "picks": 5
     },
@@ -309,7 +309,7 @@
       "matchCode": "4542785",
       "odds": 1.53,
       "patternScore": 67.09,
-      "patternText": "215.875/321.774",
+      "patternText": "215.911/321.824",
       "aiScore": 54,
       "picks": 8
     },
@@ -321,24 +321,38 @@
       "matchCode": "4493677",
       "odds": 1.53,
       "patternScore": 68.34,
-      "patternText": "293.539/429.544",
+      "patternText": "293.607/429.622",
       "aiScore": 55,
       "picks": 3
     },
     {
-      "home": "Ravenna FC",
-      "away": "Grosseto",
-      "league": "İTC",
-      "date": "13.12.2026 16:30",
-      "matchCode": "4535612",
-      "odds": 1.52,
-      "patternScore": 66.99,
-      "patternText": "308.579/460.613",
-      "aiScore": 53,
-      "picks": 3
+      "home": "KV Mechelen",
+      "away": "Union St.G",
+      "league": "BEL",
+      "date": "13.12.2026 17:30",
+      "matchCode": "4480797",
+      "odds": 1.45,
+      "patternScore": 67.13,
+      "patternText": "205.848/306.629",
+      "aiScore": 56,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "RCD Mallorca",
+      "away": "Burgos CF",
+      "league": "İS2",
+      "at": "13.12.2026 14:17",
+      "count": 4
+    },
+    {
+      "home": "Parma Calcio",
+      "away": "ACF Fiorentina",
+      "league": "İTA",
+      "at": "13.12.2026 14:13",
+      "count": 5
+    },
     {
       "home": "Coventry City",
       "away": "Aston Villa",
@@ -394,20 +408,6 @@
       "league": "İTA",
       "at": "13.12.2026 13:11",
       "count": 5
-    },
-    {
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "at": "13.12.2026 13:11",
-      "count": 7
-    },
-    {
-      "home": "US Cremonese",
-      "away": "Carrarese Calcio",
-      "league": "İTB",
-      "at": "13.12.2026 13:10",
-      "count": 8
     }
   ],
   "paywall": {
