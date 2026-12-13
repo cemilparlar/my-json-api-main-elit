@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 00:55",
+  "updatedAt": "13.12.2026 01:06",
   "config": {
     "pages": [
       "engine",
@@ -22,32 +22,32 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 866,
-      "lost": 414,
-      "total": 1280,
-      "rate": 67.7
+      "won": 864,
+      "lost": 411,
+      "total": 1275,
+      "rate": 67.8
     },
-    "totalAnalyses": 1284595,
+    "totalAnalyses": 1284601,
     "leagues": 279,
     "pro": {
-      "won": 1389,
+      "won": 1390,
       "lost": 612,
-      "total": 2001,
+      "total": 2002,
       "rate": 69.4
     },
     "insights": {
-      "won": 2276,
-      "lost": 1013,
-      "total": 3289,
+      "won": 2277,
+      "lost": 1015,
+      "total": 3292,
       "rate": 69.2
     },
     "coupons": {
-      "won": 6,
+      "won": 5,
       "lost": 12,
-      "total": 18,
-      "rate": 33.3
+      "total": 17,
+      "rate": 29.4
     },
-    "analyses24h": 2424,
+    "analyses24h": 2415,
     "analyses30d": 19269
   },
   "recentWins": [
@@ -229,39 +229,39 @@
     },
     {
       "type": "updated",
-      "at": "12.12.2026 18:55",
-      "home": "Angers SCO",
-      "away": "RC Strasbourg"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 18:56",
-      "home": "Stade Brest",
-      "away": "ESTAC Troyes"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 18:55",
-      "home": "Le Havre AC",
-      "away": "Le Mans FC"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 18:57",
-      "home": "Real Madrid Castilla",
-      "away": "Real Zaragoza"
-    },
-    {
-      "type": "updated",
-      "at": "12.12.2026 18:57",
-      "home": "Real Betis",
-      "away": "Racing Santander"
+      "at": "12.12.2026 20:44",
+      "home": "Carabobo FC",
+      "away": "Deportivo Tachira"
     },
     {
       "type": "updated",
       "at": "12.12.2026 20:44",
-      "home": "Carabobo FC",
-      "away": "Deportivo Tachira"
+      "home": "Rosario Central",
+      "away": "River Plate"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 22:14",
+      "home": "Maruyasu Indus",
+      "away": "Vonds Ichihara"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 22:42",
+      "home": "Yokohama F. Marinos",
+      "away": "V-Varen Nagasaki"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 23:03",
+      "home": "Sanfrecce Hiroshima",
+      "away": "Kashima Antlers"
+    },
+    {
+      "type": "updated",
+      "at": "12.12.2026 23:05",
+      "home": "Kyoto Sanga FC",
+      "away": "JEF United Chiba"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4551587",
     "odds": 1.44,
     "patternScore": 68.12,
-    "patternText": "250.077/367.111",
+    "patternText": "250.079/367.117",
     "aiScore": 55,
     "picks": 1
   },
@@ -285,7 +285,7 @@
       "matchCode": "4551587",
       "odds": 1.44,
       "patternScore": 68.12,
-      "patternText": "250.077/367.111",
+      "patternText": "250.079/367.117",
       "aiScore": 55,
       "picks": 1
     },
@@ -297,7 +297,7 @@
       "matchCode": "4487305",
       "odds": 1.38,
       "patternScore": 68.11,
-      "patternText": "262.848/385.937",
+      "patternText": "262.850/385.943",
       "aiScore": 58,
       "picks": 2
     },
@@ -309,9 +309,21 @@
       "matchCode": "4584548",
       "odds": 1.37,
       "patternScore": 68.88,
-      "patternText": "254.078/368.892",
+      "patternText": "254.084/368.902",
       "aiScore": 61,
       "picks": 2
+    },
+    {
+      "home": "Air Source",
+      "away": "Kaohsiung Attac",
+      "league": "TAYV",
+      "date": "13.12.2026 07:00",
+      "matchCode": "4564449",
+      "odds": 1.29,
+      "patternScore": 68.18,
+      "patternText": "268.817/394.271",
+      "aiScore": 61,
+      "picks": 1
     },
     {
       "home": "Nagoya Grampus",
@@ -323,18 +335,6 @@
       "patternScore": 68.6,
       "patternText": "166.789/243.123",
       "aiScore": 68,
-      "picks": 3
-    },
-    {
-      "home": "Kyoto Sanga FC",
-      "away": "JEF United Chiba",
-      "league": "JAP",
-      "date": "13.12.2026 05:00",
-      "matchCode": "4487308",
-      "odds": 1.24,
-      "patternScore": 68.28,
-      "patternText": "271.196/397.194",
-      "aiScore": 62,
       "picks": 3
     }
   ],
