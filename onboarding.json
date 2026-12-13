@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 06:36",
+  "updatedAt": "13.12.2026 06:51",
   "config": {
     "pages": [
       "engine",
@@ -23,23 +23,23 @@
     "days": 7,
     "last24h": {
       "won": 864,
-      "lost": 403,
-      "total": 1267,
-      "rate": 68.2
+      "lost": 404,
+      "total": 1268,
+      "rate": 68.1
     },
-    "totalAnalyses": 1285091,
+    "totalAnalyses": 1285140,
     "leagues": 279,
     "pro": {
       "won": 1380,
-      "lost": 603,
-      "total": 1983,
+      "lost": 604,
+      "total": 1984,
       "rate": 69.6
     },
     "insights": {
       "won": 2262,
-      "lost": 1009,
-      "total": 3271,
-      "rate": 69.2
+      "lost": 1010,
+      "total": 3272,
+      "rate": 69.1
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 23.5
     },
-    "analyses24h": 2360,
-    "analyses30d": 19285
+    "analyses24h": 2367,
+    "analyses30d": 19292
   },
   "recentWins": [
     {
@@ -302,18 +302,6 @@
       "picks": 1
     },
     {
-      "home": "Hong Kong FC",
-      "away": "Kowloon City FC",
-      "league": "HK1",
-      "date": "13.12.2026 08:30",
-      "matchCode": "4527610",
-      "odds": 1.36,
-      "patternScore": 69.1,
-      "patternText": "177.059/256.248",
-      "aiScore": 62,
-      "picks": 2
-    },
-    {
       "home": "Sonnenhof Gros",
       "away": "Alemannia Aachen",
       "league": "AL3",
@@ -322,7 +310,7 @@
       "odds": 1.35,
       "patternScore": 67.87,
       "patternText": "282.352/415.996",
-      "aiScore": 57,
+      "aiScore": 56,
       "picks": 7
     },
     {
@@ -336,6 +324,18 @@
       "patternText": "299.809/436.930",
       "aiScore": 59,
       "picks": 2
+    },
+    {
+      "home": "Wsc Hertha",
+      "away": "St. Polten",
+      "league": "AU2",
+      "date": "13.12.2026 09:30",
+      "matchCode": "4496745",
+      "odds": 1.31,
+      "patternScore": 68.1,
+      "patternText": "235.698/346.130",
+      "aiScore": 56,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
