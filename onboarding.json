@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 10:10",
+  "updatedAt": "13.12.2026 10:24",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 880,
-      "lost": 421,
-      "total": 1301,
-      "rate": 67.6
+      "won": 887,
+      "lost": 422,
+      "total": 1309,
+      "rate": 67.8
     },
-    "totalAnalyses": 1286131,
+    "totalAnalyses": 1286298,
     "leagues": 279,
     "pro": {
-      "won": 1385,
-      "lost": 606,
-      "total": 1991,
+      "won": 1392,
+      "lost": 607,
+      "total": 1999,
       "rate": 69.6
     },
     "insights": {
-      "won": 2272,
-      "lost": 1019,
-      "total": 3291,
-      "rate": 69.0
+      "won": 2279,
+      "lost": 1020,
+      "total": 3299,
+      "rate": 69.1
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2400,
-    "analyses30d": 19357
+    "analyses24h": 2423,
+    "analyses30d": 19380
   },
   "recentWins": [
     {
@@ -272,7 +272,7 @@
     "matchCode": "4583686",
     "odds": 2.2,
     "patternScore": 66.88,
-    "patternText": "210.597/314.884",
+    "patternText": "210.611/314.900",
     "aiScore": 51,
     "picks": 2
   },
@@ -285,7 +285,7 @@
       "matchCode": "4583686",
       "odds": 2.2,
       "patternScore": 66.88,
-      "patternText": "210.597/314.884",
+      "patternText": "210.611/314.900",
       "aiScore": 51,
       "picks": 2
     },
@@ -297,7 +297,7 @@
       "matchCode": "4535994",
       "odds": 1.75,
       "patternScore": 67.66,
-      "patternText": "288.090/425.795",
+      "patternText": "288.100/425.811",
       "aiScore": 52,
       "picks": 3
     },
@@ -309,9 +309,21 @@
       "matchCode": "4498913",
       "odds": 1.6,
       "patternScore": 66.83,
-      "patternText": "298.260/446.301",
-      "aiScore": 53,
+      "patternText": "298.270/446.317",
+      "aiScore": 54,
       "picks": 3
+    },
+    {
+      "home": "Taichung Rock FC",
+      "away": "AC Taipei",
+      "league": "TAYV",
+      "date": "13.12.2026 11:00",
+      "matchCode": "4564452",
+      "odds": 1.6,
+      "patternScore": 66.91,
+      "patternText": "287.731/430.053",
+      "aiScore": 53,
+      "picks": 1
     },
     {
       "home": "Fenerbahce",
@@ -321,24 +333,54 @@
       "matchCode": "4542785",
       "odds": 1.53,
       "patternScore": 67.08,
-      "patternText": "215.415/321.130",
+      "patternText": "215.429/321.146",
       "aiScore": 55,
       "picks": 8
-    },
-    {
-      "home": "AS Cittadella",
-      "away": "Alcione",
-      "league": "İTC",
-      "date": "13.12.2026 13:30",
-      "matchCode": "4535230",
-      "odds": 1.52,
-      "patternScore": 67.88,
-      "patternText": "279.997/412.475",
-      "aiScore": 54,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "US Cremonese",
+      "away": "Carrarese Calcio",
+      "league": "İTB",
+      "at": "13.12.2026 10:22",
+      "count": 7
+    },
+    {
+      "home": "FC Lorient",
+      "away": "LOSC Lille",
+      "league": "FR1",
+      "at": "13.12.2026 10:22",
+      "count": 6
+    },
+    {
+      "home": "Virtus Entella",
+      "away": "SS Arezzo",
+      "league": "İTB",
+      "at": "13.12.2026 10:19",
+      "count": 8
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Everton",
+      "league": "İNP",
+      "at": "13.12.2026 10:18",
+      "count": 4
+    },
+    {
+      "home": "FC Groningen",
+      "away": "Feyenoord",
+      "league": "HOL",
+      "at": "13.12.2026 10:15",
+      "count": 10
+    },
+    {
+      "home": "Atletico Madrid",
+      "away": "Valencia CF",
+      "league": "İS1",
+      "at": "13.12.2026 10:13",
+      "count": 7
+    },
     {
       "home": "SS Lazio",
       "away": "AS Roma",
@@ -361,53 +403,11 @@
       "count": 5
     },
     {
-      "home": "Atletico Madrid",
-      "away": "Valencia CF",
-      "league": "İS1",
-      "at": "13.12.2026 09:34",
-      "count": 3
-    },
-    {
       "home": "Osnabruck",
       "away": "St Pauli",
       "league": "AL2",
       "at": "13.12.2026 09:33",
       "count": 9
-    },
-    {
-      "home": "Kocaelispor",
-      "away": "Genclerbirligi",
-      "league": "TSL",
-      "at": "13.12.2026 09:18",
-      "count": 7
-    },
-    {
-      "home": "FC Groningen",
-      "away": "Feyenoord",
-      "league": "HOL",
-      "at": "13.12.2026 08:58",
-      "count": 6
-    },
-    {
-      "home": "Goztepe",
-      "away": "Konyaspor",
-      "league": "TSL",
-      "at": "13.12.2026 08:54",
-      "count": 8
-    },
-    {
-      "home": "RSC Anderlecht",
-      "away": "Sporting Charleroi",
-      "league": "BEL",
-      "at": "13.12.2026 08:52",
-      "count": 9
-    },
-    {
-      "home": "SpVgg Greuther Furth",
-      "away": "VfL Wolfsburg",
-      "league": "AL2",
-      "at": "13.12.2026 08:51",
-      "count": 6
     }
   ],
   "paywall": {
