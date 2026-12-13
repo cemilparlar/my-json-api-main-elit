@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 11:12",
+  "updatedAt": "13.12.2026 11:20",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 1277,
       "rate": 67.6
     },
-    "totalAnalyses": 1286369,
+    "totalAnalyses": 1286466,
     "leagues": 279,
     "pro": {
-      "won": 1365,
-      "lost": 600,
-      "total": 1965,
-      "rate": 69.5
+      "won": 1360,
+      "lost": 599,
+      "total": 1959,
+      "rate": 69.4
     },
     "insights": {
-      "won": 2227,
-      "lost": 1002,
-      "total": 3229,
+      "won": 2219,
+      "lost": 999,
+      "total": 3218,
       "rate": 69.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2368,
-    "analyses30d": 19367
+    "analyses24h": 2364,
+    "analyses30d": 19363
   },
   "recentWins": [
     {
@@ -247,12 +247,6 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 05:16",
-      "home": "Urawa Red Diamonds",
-      "away": "Kawasaki Frontale"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 07:02",
       "home": "Western Sydney Wanderers",
       "away": "Wellington Phoenix"
@@ -262,6 +256,12 @@
       "at": "13.12.2026 08:29",
       "home": "Asu Poli Timis",
       "away": "FC Slatina"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 06:37",
+      "home": "Deportiva Minero",
+      "away": "Atletico Baleares"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4583686",
     "odds": 2.2,
     "patternScore": 66.88,
-    "patternText": "210.635/314.938",
+    "patternText": "210.647/314.950",
     "aiScore": 51,
     "picks": 2
   },
@@ -285,9 +285,21 @@
       "matchCode": "4583686",
       "odds": 2.2,
       "patternScore": 66.88,
-      "patternText": "210.635/314.938",
+      "patternText": "210.647/314.950",
       "aiScore": 51,
       "picks": 2
+    },
+    {
+      "home": "Inter",
+      "away": "Torino FC",
+      "league": "İTA",
+      "date": "13.12.2026 14:00",
+      "matchCode": "4475185",
+      "odds": 1.79,
+      "patternScore": 66.69,
+      "patternText": "216.541/324.690",
+      "aiScore": 53,
+      "picks": 4
     },
     {
       "home": "Potenza Calcio",
@@ -297,7 +309,7 @@
       "matchCode": "4535994",
       "odds": 1.75,
       "patternScore": 67.66,
-      "patternText": "288.128/425.849",
+      "patternText": "288.148/425.869",
       "aiScore": 52,
       "picks": 3
     },
@@ -309,7 +321,7 @@
       "matchCode": "4498913",
       "odds": 1.6,
       "patternScore": 66.83,
-      "patternText": "298.326/446.383",
+      "patternText": "298.346/446.403",
       "aiScore": 54,
       "picks": 3
     },
@@ -321,21 +333,9 @@
       "matchCode": "4542785",
       "odds": 1.53,
       "patternScore": 67.08,
-      "patternText": "215.453/321.188",
+      "patternText": "215.469/321.204",
       "aiScore": 55,
       "picks": 8
-    },
-    {
-      "home": "Ravenna FC",
-      "away": "Grosseto",
-      "league": "İTC",
-      "date": "13.12.2026 16:30",
-      "matchCode": "4535612",
-      "odds": 1.52,
-      "patternScore": 66.98,
-      "patternText": "307.921/459.715",
-      "aiScore": 54,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
