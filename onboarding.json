@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 22:16",
+  "updatedAt": "13.12.2026 22:24",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 668,
-      "lost": 353,
-      "total": 1021,
-      "rate": 65.4
+      "won": 669,
+      "lost": 355,
+      "total": 1024,
+      "rate": 65.3
     },
     "totalAnalyses": 1288763,
     "leagues": 280,
     "pro": {
-      "won": 1396,
+      "won": 1397,
       "lost": 615,
-      "total": 2011,
+      "total": 2012,
       "rate": 69.4
     },
     "insights": {
-      "won": 2241,
+      "won": 2242,
       "lost": 1040,
-      "total": 3281,
+      "total": 3282,
       "rate": 68.3
     },
     "coupons": {
-      "won": 5,
+      "won": 6,
       "lost": 11,
-      "total": 16,
-      "rate": 31.2
+      "total": 17,
+      "rate": 35.3
     },
-    "analyses24h": 1298,
-    "analyses30d": 19241
+    "analyses24h": 1291,
+    "analyses30d": 19234
   },
   "recentWins": [
     {
@@ -123,6 +123,35 @@
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 52.75,
+      "completedAt": "13.12.2026 22:24",
+      "legs": [
+        {
+          "home": "Stade Rennais",
+          "away": "AS Monaco",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.16,
+          "finalScore": "4 - 2"
+        },
+        {
+          "home": "Caudal Deporti",
+          "away": "Gijon Industria",
+          "prediction": "Match Result 1",
+          "odds": 1.14,
+          "finalScore": "2 - 1"
+        },
+        {
+          "home": "Badalona",
+          "away": "Grama",
+          "prediction": "Double Chance 12",
+          "odds": 1.14,
+          "finalScore": "1 - 0"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.52,
@@ -270,27 +299,27 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 16:16",
-      "home": "Parma Calcio",
-      "away": "ACF Fiorentina"
-    },
-    {
-      "type": "updated",
-      "at": "13.12.2026 16:16",
-      "home": "Portugalete",
-      "away": "Llanera"
-    },
-    {
-      "type": "updated",
-      "at": "13.12.2026 16:16",
-      "home": "Real Sociedad",
-      "away": "Getafe CF"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 17:36",
       "home": "Werder Bremen",
       "away": "Bayer Leverkusen"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 18:21",
+      "home": "Crystal Palace",
+      "away": "Manchester United"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 18:21",
+      "home": "Hercules CF",
+      "away": "UD Ibiza"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 18:41",
+      "home": "SSC Napoli",
+      "away": "AC Milan"
     }
   ],
   "today": {
@@ -301,7 +330,7 @@
     "matchCode": "4585734",
     "odds": 1.21,
     "patternScore": 68.07,
-    "patternText": "210.380/309.056",
+    "patternText": "210.390/309.066",
     "aiScore": 64,
     "picks": 2
   },
@@ -314,7 +343,7 @@
       "matchCode": "4585734",
       "odds": 1.21,
       "patternScore": 68.07,
-      "patternText": "210.380/309.056",
+      "patternText": "210.390/309.066",
       "aiScore": 64,
       "picks": 2
     },
@@ -326,7 +355,7 @@
       "matchCode": "4584550",
       "odds": 1.16,
       "patternScore": 70.41,
-      "patternText": "260.768/370.380",
+      "patternText": "260.782/370.394",
       "aiScore": 79,
       "picks": 5
     },
@@ -338,7 +367,7 @@
       "matchCode": "4550440",
       "odds": 1.29,
       "patternScore": 68.14,
-      "patternText": "199.067/292.141",
+      "patternText": "199.081/292.155",
       "aiScore": 60,
       "picks": 2
     },
@@ -350,7 +379,7 @@
       "matchCode": "4550441",
       "odds": 1.14,
       "patternScore": 69.62,
-      "patternText": "214.226/307.696",
+      "patternText": "214.236/307.706",
       "aiScore": 93,
       "picks": 2
     },
@@ -362,7 +391,7 @@
       "matchCode": "4503921",
       "odds": 1.56,
       "patternScore": 66.6,
-      "patternText": "238.673/358.383",
+      "patternText": "238.683/358.393",
       "aiScore": 52,
       "picks": 1
     }
