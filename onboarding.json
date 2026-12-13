@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 14:26",
+  "updatedAt": "13.12.2026 14:35",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 742,
-      "lost": 357,
-      "total": 1099,
-      "rate": 67.5
+      "won": 721,
+      "lost": 337,
+      "total": 1058,
+      "rate": 68.1
     },
-    "totalAnalyses": 1287382,
+    "totalAnalyses": 1287647,
     "leagues": 280,
     "pro": {
-      "won": 1304,
-      "lost": 561,
-      "total": 1865,
+      "won": 1309,
+      "lost": 563,
+      "total": 1872,
       "rate": 69.9
     },
     "insights": {
-      "won": 2118,
-      "lost": 960,
-      "total": 3078,
+      "won": 2128,
+      "lost": 963,
+      "total": 3091,
       "rate": 68.8
     },
     "coupons": {
@@ -47,7 +47,7 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 2023,
+    "analyses24h": 1950,
     "analyses30d": 19378
   },
   "recentWins": [
@@ -253,15 +253,15 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 08:29",
-      "home": "Asu Poli Timis",
-      "away": "FC Slatina"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 09:53",
       "home": "Eibar Ii",
       "away": "Sestao River Club"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 09:18",
+      "home": "Kocaelispor",
+      "away": "Genclerbirligi"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4475190",
     "odds": 1.76,
     "patternScore": 67.47,
-    "patternText": "287.519/426.163",
+    "patternText": "287.577/426.227",
     "aiScore": 51,
     "picks": 3
   },
@@ -285,21 +285,9 @@
       "matchCode": "4475190",
       "odds": 1.76,
       "patternScore": 67.47,
-      "patternText": "287.519/426.163",
+      "patternText": "287.577/426.227",
       "aiScore": 51,
       "picks": 3
-    },
-    {
-      "home": "Espanyol Women",
-      "away": "Sevilla Women",
-      "league": "İSKPR",
-      "date": "13.12.2026 15:00",
-      "matchCode": "4528042",
-      "odds": 1.56,
-      "patternScore": 68.06,
-      "patternText": "283.761/416.954",
-      "aiScore": 52,
-      "picks": 5
     },
     {
       "home": "Fenerbahce",
@@ -309,21 +297,9 @@
       "matchCode": "4542785",
       "odds": 1.53,
       "patternScore": 67.09,
-      "patternText": "215.911/321.824",
+      "patternText": "215.937/321.852",
       "aiScore": 54,
       "picks": 8
-    },
-    {
-      "home": "Murcia",
-      "away": "Real Jaen",
-      "league": "İS3",
-      "date": "13.12.2026 15:00",
-      "matchCode": "4493677",
-      "odds": 1.53,
-      "patternScore": 68.34,
-      "patternText": "293.607/429.622",
-      "aiScore": 55,
-      "picks": 3
     },
     {
       "home": "KV Mechelen",
@@ -333,12 +309,50 @@
       "matchCode": "4480797",
       "odds": 1.45,
       "patternScore": 67.13,
-      "patternText": "205.848/306.629",
+      "patternText": "205.870/306.653",
       "aiScore": 56,
       "picks": 1
+    },
+    {
+      "home": "Ittihad Tanger",
+      "away": "RSB Berkane",
+      "league": "FAS",
+      "date": "13.12.2026 16:00",
+      "matchCode": "4582808",
+      "odds": 1.43,
+      "patternScore": 68.1,
+      "patternText": "287.006/421.474",
+      "aiScore": 55,
+      "picks": 2
+    },
+    {
+      "home": "Voluntari",
+      "away": "Dinamo Bucharest",
+      "league": "ROM",
+      "date": "13.12.2026 15:45",
+      "matchCode": "4501684",
+      "odds": 1.42,
+      "patternScore": 69.02,
+      "patternText": "332.583/481.897",
+      "aiScore": 57,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Deportivo La Coruna",
+      "away": "Athletic Bilbao",
+      "league": "İS1",
+      "at": "13.12.2026 14:35",
+      "count": 8
+    },
+    {
+      "home": "Granada CF",
+      "away": "Girona FC",
+      "league": "İS2",
+      "at": "13.12.2026 14:35",
+      "count": 5
+    },
     {
       "home": "RCD Mallorca",
       "away": "Burgos CF",
@@ -368,13 +382,6 @@
       "count": 8
     },
     {
-      "home": "Granada CF",
-      "away": "Girona FC",
-      "league": "İS2",
-      "at": "13.12.2026 13:52",
-      "count": 5
-    },
-    {
       "home": "FSV Mainz 05",
       "away": "SC Freiburg",
       "league": "AL1",
@@ -401,13 +408,6 @@
       "league": "İNCL",
       "at": "13.12.2026 13:11",
       "count": 4
-    },
-    {
-      "home": "Inter",
-      "away": "Torino FC",
-      "league": "İTA",
-      "at": "13.12.2026 13:11",
-      "count": 5
     }
   ],
   "paywall": {
