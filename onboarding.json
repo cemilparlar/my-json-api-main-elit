@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 15:08",
+  "updatedAt": "13.12.2026 15:19",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 549,
-      "lost": 270,
-      "total": 819,
+      "won": 543,
+      "lost": 268,
+      "total": 811,
       "rate": 67.0
     },
-    "totalAnalyses": 1287760,
+    "totalAnalyses": 1287859,
     "leagues": 280,
     "pro": {
-      "won": 1320,
-      "lost": 574,
-      "total": 1894,
-      "rate": 69.7
+      "won": 1319,
+      "lost": 571,
+      "total": 1890,
+      "rate": 69.8
     },
     "insights": {
-      "won": 2151,
-      "lost": 980,
-      "total": 3131,
-      "rate": 68.7
+      "won": 2150,
+      "lost": 974,
+      "total": 3124,
+      "rate": 68.8
     },
     "coupons": {
       "won": 4,
@@ -47,7 +47,7 @@
       "total": 16,
       "rate": 25.0
     },
-    "analyses24h": 1633,
+    "analyses24h": 1622,
     "analyses30d": 19386
   },
   "recentWins": [
@@ -259,9 +259,9 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 09:18",
-      "home": "Kocaelispor",
-      "away": "Genclerbirligi"
+      "at": "13.12.2026 09:54",
+      "home": "Bandirmaspor",
+      "away": "Kayserispor"
     }
   ],
   "today": {
@@ -271,8 +271,8 @@
     "date": "13.12.2026 16:00",
     "matchCode": "4542785",
     "odds": 1.53,
-    "patternScore": 67.09,
-    "patternText": "216.103/322.128",
+    "patternScore": 67.08,
+    "patternText": "216.297/322.424",
     "aiScore": 54,
     "picks": 8
   },
@@ -284,8 +284,8 @@
       "date": "13.12.2026 16:00",
       "matchCode": "4542785",
       "odds": 1.53,
-      "patternScore": 67.09,
-      "patternText": "216.103/322.128",
+      "patternScore": 67.08,
+      "patternText": "216.297/322.424",
       "aiScore": 54,
       "picks": 8
     },
@@ -297,21 +297,9 @@
       "matchCode": "4582808",
       "odds": 1.43,
       "patternScore": 68.09,
-      "patternText": "287.196/421.762",
+      "patternText": "287.378/422.026",
       "aiScore": 55,
       "picks": 2
-    },
-    {
-      "home": "Voluntari",
-      "away": "Dinamo Bucharest",
-      "league": "ROM",
-      "date": "13.12.2026 15:45",
-      "matchCode": "4501684",
-      "odds": 1.42,
-      "patternScore": 67.52,
-      "patternText": "308.391/456.727",
-      "aiScore": 56,
-      "picks": 1
     },
     {
       "home": "Stuttgart Women",
@@ -321,7 +309,7 @@
       "matchCode": "4523521",
       "odds": 1.39,
       "patternScore": 68.5,
-      "patternText": "301.255/439.779",
+      "patternText": "301.401/440.023",
       "aiScore": 57,
       "picks": 4
     },
@@ -333,12 +321,45 @@
       "matchCode": "4532286",
       "odds": 1.36,
       "patternScore": 68.11,
-      "patternText": "190.066/279.066",
+      "patternText": "190.200/279.254",
       "aiScore": 55,
       "picks": 2
+    },
+    {
+      "home": "RCD Mallorca",
+      "away": "Burgos CF",
+      "league": "İS2",
+      "date": "13.12.2026 17:30",
+      "matchCode": "4492874",
+      "odds": 1.35,
+      "patternScore": 67.12,
+      "patternText": "219.252/326.662",
+      "aiScore": 58,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Parma Calcio",
+      "away": "ACF Fiorentina",
+      "league": "İTA",
+      "at": "13.12.2026 15:18",
+      "count": 4
+    },
+    {
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "at": "13.12.2026 15:17",
+      "count": 5
+    },
+    {
+      "home": "TSG Hoffenheim",
+      "away": "Bayern Munich",
+      "league": "AL1",
+      "at": "13.12.2026 15:16",
+      "count": 17
+    },
     {
       "home": "Ajax",
       "away": "SC Cambuur",
@@ -387,27 +408,6 @@
       "league": "İS2",
       "at": "13.12.2026 14:53",
       "count": 3
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "Getafe CF",
-      "league": "İS1",
-      "at": "13.12.2026 14:53",
-      "count": 4
-    },
-    {
-      "home": "Parma Calcio",
-      "away": "ACF Fiorentina",
-      "league": "İTA",
-      "at": "13.12.2026 14:50",
-      "count": 6
-    },
-    {
-      "home": "Coventry City",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "13.12.2026 14:47",
-      "count": 6
     }
   ],
   "paywall": {
