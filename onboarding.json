@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "14.12.2026 05:25",
+  "updatedAt": "14.12.2026 05:34",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 660,
+      "won": 656,
       "lost": 342,
-      "total": 1002,
-      "rate": 65.9
+      "total": 998,
+      "rate": 65.7
     },
     "totalAnalyses": 1288767,
     "leagues": 280,
@@ -47,7 +47,7 @@
       "total": 17,
       "rate": 35.3
     },
-    "analyses24h": 1218,
+    "analyses24h": 1214,
     "analyses30d": 19202
   },
   "recentWins": [
@@ -286,14 +286,20 @@
       "away": "Arema FC"
     },
     {
-      "type": "updated",
-      "at": "13.12.2026 23:25",
-      "home": "Club Deportivo Guadalajara",
-      "away": "Cruz Azul"
+      "type": "kickoff",
+      "home": "PSIM Yogyakarta",
+      "away": "Arema FC",
+      "at": "14.12.2026 08:30"
+    },
+    {
+      "type": "kickoff",
+      "home": "Persita Tangerang",
+      "away": "Bhayangkara Presisi Indonesia FC",
+      "at": "14.12.2026 08:30"
     },
     {
       "type": "analysis",
-      "count": 1218
+      "count": 1214
     }
   ],
   "today": {
@@ -342,7 +348,7 @@
       "odds": 1.1,
       "patternScore": 70.56,
       "patternText": "440.941/624.931",
-      "aiScore": 86,
+      "aiScore": 87,
       "picks": 2
     },
     {
