@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "14.12.2026 05:00",
+  "updatedAt": "14.12.2026 05:11",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 675,
-      "lost": 358,
-      "total": 1033,
-      "rate": 65.3
+      "won": 660,
+      "lost": 343,
+      "total": 1003,
+      "rate": 65.8
     },
     "totalAnalyses": 1288767,
     "leagues": 280,
@@ -303,18 +303,30 @@
     }
   ],
   "today": {
-    "home": "Persita Tangerang",
-    "away": "Bhayangkara Presisi Indonesia FC",
-    "league": "ENDL1",
-    "date": "14.12.2026 08:30",
-    "matchCode": "4550441",
-    "odds": 1.11,
-    "patternScore": 70.71,
-    "patternText": "264.172/373.618",
-    "aiScore": 87,
+    "home": "Obolon-Brovar Kyiv",
+    "away": "Epitsentr Dunay",
+    "league": "UKR",
+    "date": "14.12.2026 11:00",
+    "matchCode": "4508239",
+    "odds": 1.17,
+    "patternScore": 70.97,
+    "patternText": "189.808/267.466",
+    "aiScore": 81,
     "picks": 2
   },
   "todayList": [
+    {
+      "home": "Obolon-Brovar Kyiv",
+      "away": "Epitsentr Dunay",
+      "league": "UKR",
+      "date": "14.12.2026 11:00",
+      "matchCode": "4508239",
+      "odds": 1.17,
+      "patternScore": 70.97,
+      "patternText": "189.808/267.466",
+      "aiScore": 81,
+      "picks": 2
+    },
     {
       "home": "Persita Tangerang",
       "away": "Bhayangkara Presisi Indonesia FC",
@@ -362,18 +374,6 @@
       "patternText": "124.398/181.894",
       "aiScore": 54,
       "picks": 2
-    },
-    {
-      "home": "Smouha SC",
-      "away": "Zamalek SC",
-      "league": "MSR",
-      "date": "14.12.2026 15:00",
-      "matchCode": "4537906",
-      "odds": 1.42,
-      "patternScore": 68.24,
-      "patternText": "147.990/216.855",
-      "aiScore": 55,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
