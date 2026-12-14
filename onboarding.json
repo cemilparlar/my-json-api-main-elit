@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "13.12.2026 23:58",
+  "updatedAt": "14.12.2026 00:11",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 681,
-      "lost": 359,
-      "total": 1040,
+      "won": 678,
+      "lost": 357,
+      "total": 1035,
       "rate": 65.5
     },
-    "totalAnalyses": 1288763,
+    "totalAnalyses": 1288765,
     "leagues": 280,
     "pro": {
-      "won": 1399,
-      "lost": 614,
-      "total": 2013,
+      "won": 1396,
+      "lost": 612,
+      "total": 2008,
       "rate": 69.5
     },
     "insights": {
-      "won": 2246,
-      "lost": 1042,
-      "total": 3288,
+      "won": 2241,
+      "lost": 1038,
+      "total": 3279,
       "rate": 68.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 35.3
     },
-    "analyses24h": 1285,
-    "analyses30d": 19232
+    "analyses24h": 1281,
+    "analyses30d": 19231
   },
   "recentWins": [
     {
@@ -286,12 +286,6 @@
       "at": "13.12.2026 14:12"
     },
     {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.51,
-      "at": "13.12.2026 12:09"
-    },
-    {
       "type": "updated",
       "at": "13.12.2026 18:23",
       "home": "Olympique Lyonnais",
@@ -320,6 +314,12 @@
       "at": "13.12.2026 19:47",
       "home": "Universidad Catolica",
       "away": "LDU Quito"
+    },
+    {
+      "type": "updated",
+      "at": "13.12.2026 20:22",
+      "home": "Alianza Lima",
+      "away": "Universitario de Deportes"
     }
   ],
   "today": {
@@ -346,6 +346,18 @@
       "patternText": "260.830/370.464",
       "aiScore": 79,
       "picks": 5
+    },
+    {
+      "home": "Persik Kediri",
+      "away": "PSIM Yogyakarta",
+      "league": "ENDL1",
+      "date": "14.12.2026 12:00",
+      "matchCode": "4550442",
+      "odds": 1.53,
+      "patternScore": 68.39,
+      "patternText": "124.370/181.848",
+      "aiScore": 54,
+      "picks": 2
     },
     {
       "home": "PSIM Yogyakarta",
@@ -382,18 +394,6 @@
       "patternText": "214.280/307.768",
       "aiScore": 93,
       "picks": 2
-    },
-    {
-      "home": "Al Taraji",
-      "away": "Hottain",
-      "league": "SUUD2",
-      "date": "14.12.2026 11:50",
-      "matchCode": "4572711",
-      "odds": 1.11,
-      "patternScore": 70.61,
-      "patternText": "296.788/420.332",
-      "aiScore": 85,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
