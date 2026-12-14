@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "14.12.2026 23:24",
+  "updatedAt": "14.12.2026 23:32",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 107,
+      "won": 105,
       "lost": 53,
-      "total": 160,
-      "rate": 66.9
+      "total": 158,
+      "rate": 66.5
     },
     "totalAnalyses": 1288935,
     "leagues": 280,
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 35.3
     },
-    "analyses24h": 322,
-    "analyses30d": 18807
+    "analyses24h": 321,
+    "analyses30d": 18808
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Orense",
-      "away": "Manta",
-      "league": "EKV1",
-      "date": "12.12.2026 21:30",
-      "prediction": "Handicap (0:2) 1",
-      "odds": 2.05,
-      "probability": 100.0,
-      "patternScore": 56.68,
-      "aiScore": 50,
-      "firstHalf": "2 - 0",
-      "finalScore": "4 - 0",
-      "pro": true
-    },
-    {
       "home": "FK Neftchi Baku",
       "away": "Imisli Fk",
       "league": "AZERPL",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "1 - 0",
+      "pro": false
+    },
+    {
+      "home": "Derby County U21",
+      "away": "Fulham U21",
+      "league": "INGPL2",
+      "date": "14.12.2026 19:00",
+      "prediction": "Match Result 2",
+      "odds": 1.91,
+      "probability": 100.0,
+      "patternScore": 56.2,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 4",
       "pro": false
     }
   ],
@@ -238,15 +238,15 @@
     },
     {
       "type": "won",
-      "home": "Orense",
-      "away": "Manta",
-      "prediction": "Handicap (0:2) 1",
-      "odds": 2.05,
-      "at": "12.12.2026 21:30"
+      "home": "FK Neftchi Baku",
+      "away": "Imisli Fk",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.95,
+      "at": "14.12.2026 15:15"
     },
     {
       "type": "analysis",
-      "count": 322
+      "count": 321
     }
   ],
   "today": {
@@ -258,7 +258,7 @@
     "odds": 1.23,
     "patternScore": 69.63,
     "patternText": "209.253/300.519",
-    "aiScore": 77,
+    "aiScore": 76,
     "picks": 1
   },
   "todayList": [
@@ -271,7 +271,7 @@
       "odds": 1.23,
       "patternScore": 69.63,
       "patternText": "209.253/300.519",
-      "aiScore": 77,
+      "aiScore": 76,
       "picks": 1
     },
     {
@@ -283,7 +283,7 @@
       "odds": 1.2,
       "patternScore": 68.48,
       "patternText": "229.447/335.052",
-      "aiScore": 65,
+      "aiScore": 64,
       "picks": 4
     }
   ],
