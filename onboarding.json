@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "14.12.2026 04:00",
+  "updatedAt": "14.12.2026 04:15",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 688,
-      "lost": 360,
-      "total": 1048,
-      "rate": 65.6
+      "won": 675,
+      "lost": 358,
+      "total": 1033,
+      "rate": 65.3
     },
     "totalAnalyses": 1288767,
     "leagues": 280,
@@ -287,12 +287,6 @@
     },
     {
       "type": "updated",
-      "at": "13.12.2026 22:04",
-      "home": "Independiente Santa Fe",
-      "away": "Atletico Bucaramanga"
-    },
-    {
-      "type": "updated",
       "at": "13.12.2026 23:25",
       "home": "Club Deportivo Guadalajara",
       "away": "Cruz Azul"
@@ -346,6 +340,18 @@
       "picks": 2
     },
     {
+      "home": "FC Zlin",
+      "away": "FC Viktoria Plzen",
+      "league": "ÇEK",
+      "date": "14.12.2026 16:00",
+      "matchCode": "4503921",
+      "odds": 1.56,
+      "patternScore": 66.6,
+      "patternText": "238.821/358.609",
+      "aiScore": 52,
+      "picks": 1
+    },
+    {
       "home": "Persik Kediri",
       "away": "PSIM Yogyakarta",
       "league": "ENDL1",
@@ -368,18 +374,6 @@
       "patternText": "147.990/216.855",
       "aiScore": 55,
       "picks": 4
-    },
-    {
-      "home": "Obolon-Brovar Kyiv",
-      "away": "Epitsentr Dunay",
-      "league": "UKR",
-      "date": "14.12.2026 11:00",
-      "matchCode": "4508239",
-      "odds": 1.17,
-      "patternScore": 70.97,
-      "patternText": "189.808/267.466",
-      "aiScore": 81,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
