@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "14.12.2026 01:55",
+  "updatedAt": "14.12.2026 02:11",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 684,
-      "lost": 360,
-      "total": 1044,
+      "won": 682,
+      "lost": 359,
+      "total": 1041,
       "rate": 65.5
     },
     "totalAnalyses": 1288765,
     "leagues": 280,
     "pro": {
-      "won": 1401,
+      "won": 1396,
       "lost": 611,
-      "total": 2012,
+      "total": 2007,
       "rate": 69.6
     },
     "insights": {
-      "won": 2248,
+      "won": 2244,
       "lost": 1037,
-      "total": 3285,
+      "total": 3281,
       "rate": 68.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 35.3
     },
-    "analyses24h": 1269,
-    "analyses30d": 19229
+    "analyses24h": 1264,
+    "analyses30d": 19225
   },
   "recentWins": [
     {
@@ -310,14 +310,8 @@
       "away": "Xelaju MC"
     },
     {
-      "type": "kickoff",
-      "home": "Club Deportivo Guadalajara",
-      "away": "Cruz Azul",
-      "at": "14.12.2026 02:07"
-    },
-    {
       "type": "analysis",
-      "count": 1269
+      "count": 1264
     }
   ],
   "today": {
@@ -370,6 +364,18 @@
       "picks": 2
     },
     {
+      "home": "Kerala Blasters",
+      "away": "Punjab FC",
+      "league": "HİNSL",
+      "date": "14.12.2026 14:00",
+      "matchCode": "4572371",
+      "odds": 1.16,
+      "patternScore": 69.38,
+      "patternText": "317.864/458.132",
+      "aiScore": 85,
+      "picks": 3
+    },
+    {
       "home": "Persita Tangerang",
       "away": "Bhayangkara Presisi Indonesia FC",
       "league": "ENDL1",
@@ -380,18 +386,6 @@
       "patternText": "214.316/307.820",
       "aiScore": 93,
       "picks": 2
-    },
-    {
-      "home": "Police Fc",
-      "away": "Gasogi United",
-      "league": "RUA",
-      "date": "14.12.2026 13:00",
-      "matchCode": "4556557",
-      "odds": 1.14,
-      "patternScore": 69.9,
-      "patternText": "317.632/454.394",
-      "aiScore": 74,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
