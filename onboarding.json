@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "14.12.2026 06:24",
+  "updatedAt": "14.12.2026 06:38",
   "config": {
     "pages": [
       "engine",
@@ -22,9 +22,9 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 642,
+      "won": 643,
       "lost": 335,
-      "total": 977,
+      "total": 978,
       "rate": 65.7
     },
     "totalAnalyses": 1288768,
@@ -36,9 +36,9 @@
       "rate": 69.6
     },
     "insights": {
-      "won": 2250,
+      "won": 2251,
       "lost": 1038,
-      "total": 3288,
+      "total": 3289,
       "rate": 68.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 17,
       "rate": 35.3
     },
-    "analyses24h": 1195,
-    "analyses30d": 19202
+    "analyses24h": 1194,
+    "analyses30d": 19201
   },
   "recentWins": [
     {
@@ -287,19 +287,19 @@
     },
     {
       "type": "kickoff",
-      "home": "PSIM Yogyakarta",
-      "away": "Arema FC",
-      "at": "14.12.2026 08:30"
-    },
-    {
-      "type": "kickoff",
       "home": "Persita Tangerang",
       "away": "Bhayangkara Presisi Indonesia FC",
       "at": "14.12.2026 08:30"
     },
     {
+      "type": "kickoff",
+      "home": "PSIM Yogyakarta",
+      "away": "Arema FC",
+      "at": "14.12.2026 08:30"
+    },
+    {
       "type": "analysis",
-      "count": 1195
+      "count": 1194
     }
   ],
   "today": {
@@ -340,6 +340,18 @@
       "picks": 2
     },
     {
+      "home": "Baish",
+      "away": "Al Nairyah",
+      "league": "SUUD2",
+      "date": "14.12.2026 12:35",
+      "matchCode": "4581271",
+      "odds": 1.12,
+      "patternScore": 67.6,
+      "patternText": "358.780/530.724",
+      "aiScore": 80,
+      "picks": 1
+    },
+    {
       "home": "Al Taraji",
       "away": "Hottain",
       "league": "SUUD2",
@@ -352,28 +364,16 @@
       "picks": 1
     },
     {
-      "home": "Persita Tangerang",
-      "away": "Bhayangkara Presisi Indonesia FC",
-      "league": "ENDL1",
-      "date": "14.12.2026 08:30",
-      "matchCode": "4550441",
+      "home": "Al-Rayyan",
+      "away": "Al-Qwarah",
+      "league": "SUUD2",
+      "date": "14.12.2026 12:25",
+      "matchCode": "4581270",
       "odds": 1.11,
-      "patternScore": 70.71,
-      "patternText": "264.172/373.618",
-      "aiScore": 87,
-      "picks": 2
-    },
-    {
-      "home": "PSIM Yogyakarta",
-      "away": "Arema FC",
-      "league": "ENDL1",
-      "date": "14.12.2026 08:30",
-      "matchCode": "4550440",
-      "odds": 1.1,
-      "patternScore": 70.56,
-      "patternText": "440.941/624.931",
-      "aiScore": 87,
-      "picks": 2
+      "patternScore": 70.7,
+      "patternText": "301.860/426.978",
+      "aiScore": 88,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
