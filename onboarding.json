@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 21:33",
+  "updatedAt": "15.12.2026 21:41",
   "config": {
     "pages": [
       "engine",
@@ -43,12 +43,12 @@
     },
     "coupons": {
       "won": 5,
-      "lost": 11,
-      "total": 16,
-      "rate": 31.2
+      "lost": 10,
+      "total": 15,
+      "rate": 33.3
     },
-    "analyses24h": 400,
-    "analyses30d": 18735
+    "analyses24h": 399,
+    "analyses30d": 18734
   },
   "recentWins": [
     {
@@ -236,30 +236,18 @@
     }
   ],
   "today": {
-    "home": "America de Cali",
-    "away": "Once Caldas",
-    "league": "KOLK",
-    "date": "16.12.2026 00:30",
-    "matchCode": "4585736",
-    "odds": 1.16,
-    "patternScore": 70.43,
-    "patternText": "257.864/366.127",
-    "aiScore": 78,
-    "picks": 1
+    "home": "Alcorcon U19",
+    "away": "Getafe U18",
+    "league": "ISPU18",
+    "date": "16.12.2026 11:00",
+    "matchCode": "4554142",
+    "odds": 1.39,
+    "patternScore": 66.74,
+    "patternText": "145.868/218.554",
+    "aiScore": 59,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "America de Cali",
-      "away": "Once Caldas",
-      "league": "KOLK",
-      "date": "16.12.2026 00:30",
-      "matchCode": "4585736",
-      "odds": 1.16,
-      "patternScore": 70.43,
-      "patternText": "257.864/366.127",
-      "aiScore": 78,
-      "picks": 1
-    },
     {
       "home": "Alcorcon U19",
       "away": "Getafe U18",
@@ -307,6 +295,18 @@
       "patternText": "138.685/199.395",
       "aiScore": 73,
       "picks": 2
+    },
+    {
+      "home": "Racing Santand",
+      "away": "Val Minor U18",
+      "league": "ISPU18",
+      "date": "16.12.2026 11:00",
+      "matchCode": "4553120",
+      "odds": 1.21,
+      "patternScore": 68.62,
+      "patternText": "215.486/314.032",
+      "aiScore": 66,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
