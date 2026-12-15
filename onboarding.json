@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 05:41",
+  "updatedAt": "15.12.2026 05:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 161,
       "rate": 64.6
     },
-    "totalAnalyses": 1291356,
+    "totalAnalyses": 1291358,
     "leagues": 280,
     "pro": {
       "won": 1415,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 335,
-    "analyses30d": 18764
+    "analyses24h": 333,
+    "analyses30d": 18762
   },
   "recentWins": [
     {
@@ -258,34 +258,22 @@
     },
     {
       "type": "analysis",
-      "count": 335
+      "count": 333
     }
   ],
   "today": {
-    "home": "Adelaide United",
-    "away": "Brisbane Roar",
-    "league": "AVUS",
-    "date": "15.12.2026 08:30",
-    "matchCode": "4546739",
-    "odds": 1.25,
-    "patternScore": 69.58,
-    "patternText": "138.625/199.239",
-    "aiScore": 76,
-    "picks": 4
+    "home": "Mes Rafsanjan",
+    "away": "Saipa",
+    "league": "IRANAZ",
+    "date": "15.12.2026 11:30",
+    "matchCode": "4586504",
+    "odds": 1.23,
+    "patternScore": 69.62,
+    "patternText": "209.313/300.657",
+    "aiScore": 74,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Adelaide United",
-      "away": "Brisbane Roar",
-      "league": "AVUS",
-      "date": "15.12.2026 08:30",
-      "matchCode": "4546739",
-      "odds": 1.25,
-      "patternScore": 69.58,
-      "patternText": "138.625/199.239",
-      "aiScore": 76,
-      "picks": 4
-    },
     {
       "home": "Mes Rafsanjan",
       "away": "Saipa",
@@ -297,6 +285,18 @@
       "patternText": "209.313/300.657",
       "aiScore": 74,
       "picks": 1
+    },
+    {
+      "home": "Adelaide United",
+      "away": "Brisbane Roar",
+      "league": "AVUS",
+      "date": "15.12.2026 08:30",
+      "matchCode": "4546739",
+      "odds": 1.17,
+      "patternScore": 69.18,
+      "patternText": "233.960/338.198",
+      "aiScore": 77,
+      "picks": 3
     },
     {
       "home": "SC Farense U23",
@@ -319,7 +319,7 @@
       "odds": 1.2,
       "patternScore": 68.48,
       "patternText": "229.467/335.092",
-      "aiScore": 64,
+      "aiScore": 63,
       "picks": 4
     }
   ],
