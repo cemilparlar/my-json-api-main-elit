@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 18:00",
+  "updatedAt": "15.12.2026 18:08",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 97,
-      "lost": 58,
-      "total": 155,
-      "rate": 62.6
+      "won": 89,
+      "lost": 54,
+      "total": 143,
+      "rate": 62.2
     },
-    "totalAnalyses": 1293056,
+    "totalAnalyses": 1293065,
     "leagues": 280,
     "pro": {
       "won": 1386,
@@ -36,9 +36,9 @@
       "rate": 69.8
     },
     "insights": {
-      "won": 2208,
-      "lost": 1012,
-      "total": 3220,
+      "won": 2204,
+      "lost": 1011,
+      "total": 3215,
       "rate": 68.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 465,
-    "analyses30d": 18777
+    "analyses24h": 464,
+    "analyses30d": 18776
   },
   "recentWins": [
     {
@@ -108,18 +108,18 @@
       "pro": false
     },
     {
-      "home": "CE Terrassa",
-      "away": "Naxara",
-      "league": "İS4",
-      "date": "13.12.2026 16:00",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 1.83,
-      "probability": 75.0,
-      "patternScore": 64.24,
-      "aiScore": 51,
-      "firstHalf": "1 - 0",
-      "finalScore": "3 - 0",
-      "pro": false
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "league": "İNP",
+      "date": "14.12.2026 20:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.75,
+      "probability": 70.58823529411765,
+      "patternScore": 67.85,
+      "aiScore": 52,
+      "firstHalf": "2 - 0",
+      "finalScore": "2 - 0",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -229,12 +229,6 @@
     },
     {
       "type": "updated",
-      "at": "15.12.2026 12:07",
-      "home": "Peterborough United",
-      "away": "Barnsley U21"
-    },
-    {
-      "type": "updated",
       "at": "15.12.2026 13:17",
       "home": "SL Benfica U23",
       "away": "Portimonense U23"
@@ -262,6 +256,12 @@
       "at": "15.12.2026 15:06",
       "home": "Chippa United",
       "away": "AmaZulu FC"
+    },
+    {
+      "type": "updated",
+      "at": "15.12.2026 17:22",
+      "home": "Torquay",
+      "away": "Dover Athletic"
     }
   ],
   "today": {
@@ -272,8 +272,8 @@
     "matchCode": "4574114",
     "odds": 1.46,
     "patternScore": 68.01,
-    "patternText": "206.582/303.773",
-    "aiScore": 56,
+    "patternText": "206.600/303.791",
+    "aiScore": 57,
     "picks": 4
   },
   "todayList": [
@@ -285,8 +285,8 @@
       "matchCode": "4574114",
       "odds": 1.46,
       "patternScore": 68.01,
-      "patternText": "206.582/303.773",
-      "aiScore": 56,
+      "patternText": "206.600/303.791",
+      "aiScore": 57,
       "picks": 4
     },
     {
@@ -297,7 +297,7 @@
       "matchCode": "4519230",
       "odds": 1.45,
       "patternScore": 67.06,
-      "patternText": "172.312/256.939",
+      "patternText": "172.318/256.945",
       "aiScore": 58,
       "picks": 2
     },
@@ -308,9 +308,21 @@
       "date": "15.12.2026 20:00",
       "matchCode": "4584431",
       "odds": 1.43,
-      "patternScore": 67.96,
-      "patternText": "214.262/315.257",
+      "patternScore": 67.97,
+      "patternText": "214.280/315.275",
       "aiScore": 54,
+      "picks": 1
+    },
+    {
+      "home": "Cray Wanderers",
+      "away": "Leatherhead",
+      "league": "İNGNLP",
+      "date": "15.12.2026 19:45",
+      "matchCode": "4518278",
+      "odds": 1.33,
+      "patternScore": 68.47,
+      "patternText": "152.671/222.987",
+      "aiScore": 64,
       "picks": 1
     },
     {
@@ -320,21 +332,9 @@
       "date": "15.12.2026 19:45",
       "matchCode": "4516127",
       "odds": 1.31,
-      "patternScore": 67.74,
-      "patternText": "250.907/370.378",
+      "patternScore": 67.75,
+      "patternText": "250.925/370.396",
       "aiScore": 61,
-      "picks": 1
-    },
-    {
-      "home": "Peterborough United",
-      "away": "Notts County",
-      "league": "İN1",
-      "date": "15.12.2026 19:45",
-      "matchCode": "4489337",
-      "odds": 1.13,
-      "patternScore": 69.54,
-      "patternText": "161.577/232.366",
-      "aiScore": 86,
       "picks": 1
     }
   ],
