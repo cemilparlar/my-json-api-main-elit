@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 05:25",
+  "updatedAt": "15.12.2026 05:33",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 337,
-    "analyses30d": 18766
+    "analyses24h": 334,
+    "analyses30d": 18763
   },
   "recentWins": [
     {
@@ -251,8 +251,14 @@
       "away": "Brisbane Roar"
     },
     {
+      "type": "kickoff",
+      "home": "Adelaide United",
+      "away": "Brisbane Roar",
+      "at": "15.12.2026 08:30"
+    },
+    {
       "type": "analysis",
-      "count": 337
+      "count": 334
     }
   ],
   "today": {
@@ -261,10 +267,10 @@
     "league": "AVUS",
     "date": "15.12.2026 08:30",
     "matchCode": "4546739",
-    "odds": 1.36,
-    "patternScore": 68.0,
-    "patternText": "193.520/284.572",
-    "aiScore": 55,
+    "odds": 1.25,
+    "patternScore": 69.58,
+    "patternText": "138.625/199.239",
+    "aiScore": 76,
     "picks": 4
   },
   "todayList": [
@@ -274,10 +280,10 @@
       "league": "AVUS",
       "date": "15.12.2026 08:30",
       "matchCode": "4546739",
-      "odds": 1.36,
-      "patternScore": 68.0,
-      "patternText": "193.520/284.572",
-      "aiScore": 55,
+      "odds": 1.25,
+      "patternScore": 69.58,
+      "patternText": "138.625/199.239",
+      "aiScore": 76,
       "picks": 4
     },
     {
@@ -289,7 +295,19 @@
       "odds": 1.23,
       "patternScore": 69.62,
       "patternText": "209.313/300.657",
-      "aiScore": 75,
+      "aiScore": 74,
+      "picks": 1
+    },
+    {
+      "home": "SC Farense U23",
+      "away": "Felgueiras U23",
+      "league": "PORU23",
+      "date": "15.12.2026 11:00",
+      "matchCode": "4523213",
+      "odds": 1.09,
+      "patternScore": 72.32,
+      "patternText": "207.739/287.262",
+      "aiScore": 96,
       "picks": 1
     },
     {
