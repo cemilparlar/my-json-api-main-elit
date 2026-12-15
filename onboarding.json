@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 12:30",
+  "updatedAt": "15.12.2026 12:38",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 92,
+      "won": 89,
       "lost": 57,
-      "total": 149,
-      "rate": 61.7
+      "total": 146,
+      "rate": 61.0
     },
-    "totalAnalyses": 1292033,
+    "totalAnalyses": 1292058,
     "leagues": 279,
     "pro": {
       "won": 1402,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 437,
-    "analyses30d": 18806
+    "analyses24h": 435,
+    "analyses30d": 18805
   },
   "recentWins": [
     {
@@ -319,18 +319,6 @@
       "picks": 2
     },
     {
-      "home": "Zamora FC",
-      "away": "Real Betis",
-      "league": "İSPK",
-      "date": "15.12.2026 18:00",
-      "matchCode": "4584434",
-      "odds": 1.4,
-      "patternScore": 66.9,
-      "patternText": "269.397/402.673",
-      "aiScore": 55,
-      "picks": 2
-    },
-    {
       "home": "Penafiel U23",
       "away": "Torreense U23",
       "league": "PORU23",
@@ -339,7 +327,7 @@
       "odds": 1.35,
       "patternScore": 69.12,
       "patternText": "142.472/206.136",
-      "aiScore": 64,
+      "aiScore": 63,
       "picks": 2
     },
     {
@@ -365,6 +353,18 @@
       "patternText": "248.874/362.136",
       "aiScore": 60,
       "picks": 1
+    },
+    {
+      "home": "Durban City",
+      "away": "Marumo Gallants",
+      "league": "GAFPSL",
+      "date": "15.12.2026 17:30",
+      "matchCode": "4510627",
+      "odds": 1.27,
+      "patternScore": 67.96,
+      "patternText": "214.487/315.614",
+      "aiScore": 58,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
