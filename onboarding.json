@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 12:13",
+  "updatedAt": "15.12.2026 12:21",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 94,
-      "lost": 58,
-      "total": 152,
-      "rate": 61.8
+      "won": 93,
+      "lost": 57,
+      "total": 150,
+      "rate": 62.0
     },
-    "totalAnalyses": 1292003,
+    "totalAnalyses": 1292023,
     "leagues": 279,
     "pro": {
-      "won": 1405,
-      "lost": 606,
-      "total": 2011,
+      "won": 1402,
+      "lost": 605,
+      "total": 2007,
       "rate": 69.9
     },
     "insights": {
-      "won": 2243,
-      "lost": 1032,
-      "total": 3275,
+      "won": 2240,
+      "lost": 1031,
+      "total": 3271,
       "rate": 68.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 445,
-    "analyses30d": 18819
+    "analyses24h": 438,
+    "analyses30d": 18814
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 2.55,
       "probability": 100.0,
       "patternScore": 57.08,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "2 - 1",
       "pro": false
@@ -319,16 +319,28 @@
       "picks": 2
     },
     {
-      "home": "Peterborough United",
-      "away": "Barnsley U21",
-      "league": "INGPDL",
-      "date": "15.12.2026 13:00",
-      "matchCode": "4540697",
+      "home": "Zamora FC",
+      "away": "Real Betis",
+      "league": "İSPK",
+      "date": "15.12.2026 18:00",
+      "matchCode": "4584434",
       "odds": 1.4,
-      "patternScore": 66.54,
-      "patternText": "152.331/228.926",
-      "aiScore": 53,
-      "picks": 4
+      "patternScore": 66.9,
+      "patternText": "269.397/402.673",
+      "aiScore": 55,
+      "picks": 2
+    },
+    {
+      "home": "Penafiel U23",
+      "away": "Torreense U23",
+      "league": "PORU23",
+      "date": "15.12.2026 17:00",
+      "matchCode": "4523210",
+      "odds": 1.35,
+      "patternScore": 69.12,
+      "patternText": "142.472/206.136",
+      "aiScore": 64,
+      "picks": 2
     },
     {
       "home": "Concordia Chia",
@@ -353,18 +365,6 @@
       "patternText": "248.874/362.136",
       "aiScore": 60,
       "picks": 1
-    },
-    {
-      "home": "Durban City",
-      "away": "Marumo Gallants",
-      "league": "GAFPSL",
-      "date": "15.12.2026 17:30",
-      "matchCode": "4510627",
-      "odds": 1.27,
-      "patternScore": 67.96,
-      "patternText": "214.487/315.614",
-      "aiScore": 58,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
