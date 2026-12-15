@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 16:55",
+  "updatedAt": "15.12.2026 17:03",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 108,
-      "lost": 70,
-      "total": 178,
-      "rate": 60.7
+      "won": 98,
+      "lost": 56,
+      "total": 154,
+      "rate": 63.6
     },
-    "totalAnalyses": 1292934,
+    "totalAnalyses": 1292935,
     "leagues": 280,
     "pro": {
-      "won": 1387,
-      "lost": 600,
+      "won": 1388,
+      "lost": 599,
       "total": 1987,
-      "rate": 69.8
+      "rate": 69.9
     },
     "insights": {
-      "won": 2207,
-      "lost": 1015,
-      "total": 3222,
+      "won": 2209,
+      "lost": 1014,
+      "total": 3223,
       "rate": 68.5
     },
     "coupons": {
@@ -47,24 +47,10 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 492,
-    "analyses30d": 18771
+    "analyses24h": 462,
+    "analyses30d": 18763
   },
   "recentWins": [
-    {
-      "home": "Karela",
-      "away": "Debibi United",
-      "league": "GANA",
-      "date": "13.12.2026 15:00",
-      "prediction": "Handicap (0:1) X",
-      "odds": 2.98,
-      "probability": 100.0,
-      "patternScore": 57.17,
-      "aiScore": 50,
-      "firstHalf": "1 - 0",
-      "finalScore": "2 - 1",
-      "pro": true
-    },
     {
       "home": "FC Lugano",
       "away": "FC Thun",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "0 - 1",
       "finalScore": "0 - 1",
+      "pro": false
+    },
+    {
+      "home": "Real Potosi",
+      "away": "Always Ready",
+      "league": "BOLİ",
+      "date": "13.12.2026 20:00",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.84,
+      "probability": 100.0,
+      "patternScore": 56.57,
+      "aiScore": 51,
+      "firstHalf": "1 - 2",
+      "finalScore": "1 - 3",
       "pro": false
     }
   ],
@@ -214,14 +214,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "Karela",
-      "away": "Debibi United",
-      "prediction": "Handicap (0:1) X",
-      "odds": 2.98,
-      "at": "13.12.2026 15:00"
-    },
-    {
-      "type": "won",
       "home": "FC Lugano",
       "away": "FC Thun",
       "prediction": "1st Half Result X",
@@ -245,6 +237,14 @@
       "at": "14.12.2026 19:00"
     },
     {
+      "type": "won",
+      "home": "Camioneros Luj",
+      "away": "Arsenal Sarandi",
+      "prediction": "Under 1.5 Goals",
+      "odds": 1.9,
+      "at": "13.12.2026 20:00"
+    },
+    {
       "type": "updated",
       "at": "15.12.2026 15:30",
       "home": "Spartans FC",
@@ -264,21 +264,9 @@
     },
     {
       "type": "updated",
-      "at": "15.12.2026 10:55",
-      "home": "Damak",
-      "away": "Al Raed"
-    },
-    {
-      "type": "updated",
       "at": "15.12.2026 12:07",
       "home": "Peterborough United",
       "away": "Barnsley U21"
-    },
-    {
-      "type": "updated",
-      "at": "15.12.2026 10:58",
-      "home": "Magesi FC",
-      "away": "Real Native"
     },
     {
       "type": "updated",
@@ -288,9 +276,21 @@
     },
     {
       "type": "updated",
-      "at": "15.12.2026 10:58",
-      "home": "Wigan Athletic",
-      "away": "Sheffield Wednesday"
+      "at": "15.12.2026 12:28",
+      "home": "Leixoes SC U23",
+      "away": "CD Santa Clara U23"
+    },
+    {
+      "type": "updated",
+      "at": "15.12.2026 15:29",
+      "home": "PFC Levski Sofia",
+      "away": "PFC Ludogorets Razgrad"
+    },
+    {
+      "type": "updated",
+      "at": "15.12.2026 16:24",
+      "home": "Concordia Chia",
+      "away": "Csa Steaua Bucu"
     }
   ],
   "today": {
@@ -316,18 +316,6 @@
       "patternScore": 67.06,
       "patternText": "172.270/256.889",
       "aiScore": 57,
-      "picks": 2
-    },
-    {
-      "home": "Durban City",
-      "away": "Marumo Gallants",
-      "league": "GAFPSL",
-      "date": "15.12.2026 17:30",
-      "matchCode": "4510627",
-      "odds": 1.27,
-      "patternScore": 67.96,
-      "patternText": "214.665/315.856",
-      "aiScore": 58,
       "picks": 2
     },
     {
@@ -365,6 +353,18 @@
       "patternText": "219.550/327.305",
       "aiScore": 65,
       "picks": 1
+    },
+    {
+      "home": "Wadi Degla",
+      "away": "Ceramica Cleopatra",
+      "league": "MSR",
+      "date": "15.12.2026 18:00",
+      "matchCode": "4537912",
+      "odds": 1.21,
+      "patternScore": 69.92,
+      "patternText": "166.022/237.431",
+      "aiScore": 76,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
