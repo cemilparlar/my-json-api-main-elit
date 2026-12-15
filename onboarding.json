@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 08:32",
+  "updatedAt": "15.12.2026 08:40",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 375,
-    "analyses30d": 18805
+    "analyses24h": 374,
+    "analyses30d": 18804
   },
   "recentWins": [
     {
@@ -252,6 +252,12 @@
     },
     {
       "type": "updated",
+      "at": "15.12.2026 08:27",
+      "home": "Genoa U20",
+      "away": "Cagliari U20"
+    },
+    {
+      "type": "updated",
       "at": "15.12.2026 07:52",
       "home": "Magesi FC",
       "away": "Real Native"
@@ -276,28 +282,42 @@
     },
     {
       "type": "kickoff",
+      "home": "Genoa U20",
+      "away": "Cagliari U20",
+      "at": "15.12.2026 11:00"
+    },
+    {
+      "type": "kickoff",
       "home": "Mes Rafsanjan",
       "away": "Saipa",
       "at": "15.12.2026 11:30"
-    },
-    {
-      "type": "analysis",
-      "count": 375
     }
   ],
   "today": {
-    "home": "Magesi FC",
-    "away": "Real Native",
-    "league": "GAF1",
-    "date": "15.12.2026 13:30",
-    "matchCode": "4547379",
-    "odds": 1.3,
-    "patternScore": 68.73,
-    "patternText": "248.868/362.116",
+    "home": "Genoa U20",
+    "away": "Cagliari U20",
+    "league": "İTAPŞ1",
+    "date": "15.12.2026 11:00",
+    "matchCode": "4544794",
+    "odds": 1.36,
+    "patternScore": 68.21,
+    "patternText": "223.319/327.396",
     "aiScore": 60,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Genoa U20",
+      "away": "Cagliari U20",
+      "league": "İTAPŞ1",
+      "date": "15.12.2026 11:00",
+      "matchCode": "4544794",
+      "odds": 1.36,
+      "patternScore": 68.21,
+      "patternText": "223.319/327.396",
+      "aiScore": 60,
+      "picks": 1
+    },
     {
       "home": "Magesi FC",
       "away": "Real Native",
@@ -345,18 +365,6 @@
       "patternText": "230.425/337.403",
       "aiScore": 72,
       "picks": 2
-    },
-    {
-      "home": "KCB FC",
-      "away": "Police",
-      "league": "KEN",
-      "date": "15.12.2026 12:00",
-      "matchCode": "4581450",
-      "odds": 1.17,
-      "patternScore": 70.13,
-      "patternText": "306.155/436.575",
-      "aiScore": 76,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
