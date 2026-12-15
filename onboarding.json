@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 10:57",
+  "updatedAt": "15.12.2026 11:07",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 100,
-      "lost": 61,
-      "total": 161,
-      "rate": 62.1
+      "won": 99,
+      "lost": 60,
+      "total": 159,
+      "rate": 62.3
     },
-    "totalAnalyses": 1291834,
+    "totalAnalyses": 1291835,
     "leagues": 281,
     "pro": {
-      "won": 1416,
-      "lost": 613,
-      "total": 2029,
-      "rate": 69.8
+      "won": 1409,
+      "lost": 608,
+      "total": 2017,
+      "rate": 69.9
     },
     "insights": {
-      "won": 2267,
-      "lost": 1041,
-      "total": 3308,
+      "won": 2251,
+      "lost": 1034,
+      "total": 3285,
       "rate": 68.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 410,
-    "analyses30d": 18828
+    "analyses24h": 408,
+    "analyses30d": 18798
   },
   "recentWins": [
     {
@@ -264,13 +264,13 @@
     },
     {
       "type": "updated",
-      "at": "15.12.2026 09:29",
+      "at": "15.12.2026 10:57",
       "home": "Peterborough United",
       "away": "Barnsley U21"
     },
     {
       "type": "updated",
-      "at": "15.12.2026 10:38",
+      "at": "15.12.2026 10:58",
       "home": "Magesi FC",
       "away": "Real Native"
     },
@@ -282,9 +282,9 @@
     },
     {
       "type": "updated",
-      "at": "15.12.2026 10:53",
-      "home": "Al-Kawkab",
-      "away": "Al Shoalah"
+      "at": "15.12.2026 10:58",
+      "home": "Wigan Athletic",
+      "away": "Sheffield Wednesday"
     },
     {
       "type": "updated",
@@ -319,6 +319,30 @@
       "picks": 2
     },
     {
+      "home": "Peterborough United",
+      "away": "Barnsley U21",
+      "league": "INGPDL",
+      "date": "15.12.2026 13:00",
+      "matchCode": "4540697",
+      "odds": 1.4,
+      "patternScore": 66.54,
+      "patternText": "152.331/228.926",
+      "aiScore": 53,
+      "picks": 4
+    },
+    {
+      "home": "Magesi FC",
+      "away": "Real Native",
+      "league": "GAF1",
+      "date": "15.12.2026 13:30",
+      "matchCode": "4547379",
+      "odds": 1.3,
+      "patternScore": 68.72,
+      "patternText": "248.874/362.136",
+      "aiScore": 60,
+      "picks": 1
+    },
+    {
       "home": "Al-Hada",
       "away": "Jerash Fc",
       "league": "SUUD2",
@@ -327,20 +351,8 @@
       "odds": 1.25,
       "patternScore": 68.69,
       "patternText": "209.020/304.316",
-      "aiScore": 62,
+      "aiScore": 63,
       "picks": 2
-    },
-    {
-      "home": "Mes Rafsanjan",
-      "away": "Saipa",
-      "league": "IRANAZ",
-      "date": "15.12.2026 11:30",
-      "matchCode": "4586504",
-      "odds": 1.23,
-      "patternScore": 69.61,
-      "patternText": "209.319/300.693",
-      "aiScore": 75,
-      "picks": 1
     },
     {
       "home": "Leixoes SC U23",
@@ -351,19 +363,7 @@
       "odds": 1.23,
       "patternScore": 68.12,
       "patternText": "233.335/342.555",
-      "aiScore": 63,
-      "picks": 2
-    },
-    {
-      "home": "Peterborough United",
-      "away": "Barnsley U21",
-      "league": "INGPDL",
-      "date": "15.12.2026 13:00",
-      "matchCode": "4540697",
-      "odds": 1.23,
-      "patternScore": 67.83,
-      "patternText": "174.863/257.792",
-      "aiScore": 67,
+      "aiScore": 64,
       "picks": 2
     }
   ],
