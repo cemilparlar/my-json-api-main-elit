@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "15.12.2026 07:49",
+  "updatedAt": "15.12.2026 08:00",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 161,
       "rate": 64.6
     },
-    "totalAnalyses": 1291481,
+    "totalAnalyses": 1291510,
     "leagues": 280,
     "pro": {
       "won": 1417,
@@ -47,8 +47,8 @@
       "total": 16,
       "rate": 31.2
     },
-    "analyses24h": 367,
-    "analyses30d": 18791
+    "analyses24h": 380,
+    "analyses30d": 18804
   },
   "recentWins": [
     {
@@ -252,6 +252,12 @@
     },
     {
       "type": "updated",
+      "at": "15.12.2026 07:51",
+      "home": "UPDF FC",
+      "away": "Kigezi Home Boy"
+    },
+    {
+      "type": "updated",
       "at": "15.12.2026 05:55",
       "home": "Al-Hada",
       "away": "Jerash Fc"
@@ -263,8 +269,14 @@
       "at": "15.12.2026 08:30"
     },
     {
+      "type": "kickoff",
+      "home": "SC Farense U23",
+      "away": "Felgueiras U23",
+      "at": "15.12.2026 11:00"
+    },
+    {
       "type": "analysis",
-      "count": 367
+      "count": 380
     }
   ],
   "today": {
@@ -291,18 +303,6 @@
       "patternText": "209.014/304.288",
       "aiScore": 62,
       "picks": 2
-    },
-    {
-      "home": "Adelaide United",
-      "away": "Brisbane Roar",
-      "league": "AVUS",
-      "date": "15.12.2026 08:30",
-      "matchCode": "4546739",
-      "odds": 1.25,
-      "patternScore": 69.58,
-      "patternText": "138.627/199.241",
-      "aiScore": 76,
-      "picks": 3
     },
     {
       "home": "Mes Rafsanjan",
@@ -338,6 +338,18 @@
       "patternScore": 70.13,
       "patternText": "306.155/436.575",
       "aiScore": 75,
+      "picks": 1
+    },
+    {
+      "home": "Reyady Abaseya",
+      "away": "Tadamon Sour",
+      "league": "LUBN",
+      "date": "15.12.2026 12:15",
+      "matchCode": "4571259",
+      "odds": 1.15,
+      "patternScore": 70.65,
+      "patternText": "304.700/431.290",
+      "aiScore": 90,
       "picks": 1
     }
   ],
