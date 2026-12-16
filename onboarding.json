@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 15:29",
+  "updatedAt": "16.12.2026 15:38",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 115,
+      "won": 114,
       "lost": 55,
-      "total": 170,
-      "rate": 67.6
+      "total": 169,
+      "rate": 67.5
     },
-    "totalAnalyses": 1436538,
+    "totalAnalyses": 1436637,
     "leagues": 280,
     "pro": {
-      "won": 1300,
+      "won": 1299,
       "lost": 570,
-      "total": 1870,
+      "total": 1869,
       "rate": 69.5
     },
     "insights": {
-      "won": 2084,
+      "won": 2083,
       "lost": 965,
-      "total": 3049,
-      "rate": 68.4
+      "total": 3048,
+      "rate": 68.3
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 505,
-    "analyses30d": 18882
+    "analyses24h": 499,
+    "analyses30d": 18877
   },
   "recentWins": [
     {
@@ -348,30 +348,6 @@
       "picks": 2
     },
     {
-      "home": "Polokwane City",
-      "away": "Golden Arrows",
-      "league": "GAFPSL",
-      "date": "16.12.2026 16:00",
-      "matchCode": "4510630",
-      "odds": 1.63,
-      "patternScore": 68.05,
-      "patternText": "207.724/305.263",
-      "aiScore": 51,
-      "picks": 3
-    },
-    {
-      "home": "Osasuna U19",
-      "away": "Damm U18",
-      "league": "ISPU18",
-      "date": "16.12.2026 16:00",
-      "matchCode": "4553600",
-      "odds": 1.54,
-      "patternScore": 69.16,
-      "patternText": "237.678/343.648",
-      "aiScore": 53,
-      "picks": 1
-    },
-    {
       "home": "ENPPI",
       "away": "El Geish",
       "league": "MSR",
@@ -392,8 +368,32 @@
       "odds": 1.42,
       "patternScore": 68.0,
       "patternText": "138.057/203.024",
-      "aiScore": 62,
+      "aiScore": 63,
       "picks": 4
+    },
+    {
+      "home": "PSG Women",
+      "away": "Juventus Women",
+      "league": "ŞMP-K",
+      "date": "16.12.2026 20:00",
+      "matchCode": "4560879",
+      "odds": 1.36,
+      "patternScore": 67.97,
+      "patternText": "208.563/306.832",
+      "aiScore": 58,
+      "picks": 2
+    },
+    {
+      "home": "Vipers SC",
+      "away": "SC Villa",
+      "league": "UGA",
+      "date": "16.12.2026 17:00",
+      "matchCode": "4547743",
+      "odds": 1.33,
+      "patternScore": 68.38,
+      "patternText": "237.683/347.607",
+      "aiScore": 58,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
