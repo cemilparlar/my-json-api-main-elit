@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 17:00",
+  "updatedAt": "16.12.2026 17:09",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 131,
+      "won": 127,
       "lost": 62,
-      "total": 193,
-      "rate": 67.9
+      "total": 189,
+      "rate": 67.2
     },
-    "totalAnalyses": 1436810,
+    "totalAnalyses": 1436829,
     "leagues": 279,
     "pro": {
-      "won": 1306,
-      "lost": 566,
-      "total": 1872,
-      "rate": 69.8
+      "won": 1297,
+      "lost": 565,
+      "total": 1862,
+      "rate": 69.7
     },
     "insights": {
-      "won": 2095,
-      "lost": 959,
-      "total": 3054,
+      "won": 2082,
+      "lost": 955,
+      "total": 3037,
       "rate": 68.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 491,
-    "analyses30d": 18857
+    "analyses24h": 485,
+    "analyses30d": 18851
   },
   "recentWins": [
     {
@@ -293,12 +293,6 @@
     },
     {
       "type": "updated",
-      "at": "16.12.2026 11:03",
-      "home": "Al Mokawloon A",
-      "away": "Modern Sc"
-    },
-    {
-      "type": "updated",
       "at": "16.12.2026 12:33",
       "home": "Polokwane City",
       "away": "Golden Arrows"
@@ -317,9 +311,15 @@
     },
     {
       "type": "updated",
-      "at": "16.12.2026 15:58",
+      "at": "16.12.2026 17:07",
       "home": "Al Masry",
       "away": "Ghazl El Mahalla"
+    },
+    {
+      "type": "updated",
+      "at": "16.12.2026 11:20",
+      "home": "Al Anwar",
+      "away": "Al Jabalain"
     }
   ],
   "today": {
@@ -372,6 +372,18 @@
       "picks": 2
     },
     {
+      "home": "Mineros Potosí",
+      "away": "Academia Del Ba",
+      "league": "BOLİ",
+      "date": "16.12.2026 23:00",
+      "matchCode": "4586769",
+      "odds": 1.27,
+      "patternScore": 68.53,
+      "patternText": "186.156/271.644",
+      "aiScore": 61,
+      "picks": 2
+    },
+    {
       "home": "Inter Milan",
       "away": "Arsenal Women",
       "league": "ŞMP-K",
@@ -382,18 +394,6 @@
       "patternText": "142.919/214.416",
       "aiScore": 78,
       "picks": 1
-    },
-    {
-      "home": "Reddis",
-      "away": "Real Sociedad",
-      "league": "İSPK",
-      "date": "16.12.2026 18:00",
-      "matchCode": "4584425",
-      "odds": 1.15,
-      "patternScore": 67.6,
-      "patternText": "261.066/386.169",
-      "aiScore": 63,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
@@ -401,8 +401,8 @@
       "home": "SSC Napoli",
       "away": "ACF Fiorentina",
       "league": "İTK",
-      "at": "16.12.2026 16:50",
-      "count": 8
+      "at": "16.12.2026 17:08",
+      "count": 6
     },
     {
       "home": "Liverpool",
