@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 12:29",
+  "updatedAt": "16.12.2026 12:38",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 129,
-      "lost": 55,
-      "total": 184,
-      "rate": 70.1
+      "won": 126,
+      "lost": 54,
+      "total": 180,
+      "rate": 70.0
     },
-    "totalAnalyses": 1435788,
+    "totalAnalyses": 1435888,
     "leagues": 280,
     "pro": {
-      "won": 1304,
+      "won": 1303,
       "lost": 573,
-      "total": 1877,
+      "total": 1876,
       "rate": 69.5
     },
     "insights": {
-      "won": 2089,
+      "won": 2088,
       "lost": 965,
-      "total": 3054,
+      "total": 3053,
       "rate": 68.4
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 35.7
     },
     "analyses24h": 529,
-    "analyses30d": 18886
+    "analyses30d": 18891
   },
   "recentWins": [
     {
@@ -317,7 +317,7 @@
     },
     {
       "type": "updated",
-      "at": "16.12.2026 10:48",
+      "at": "16.12.2026 12:33",
       "home": "Polokwane City",
       "away": "Golden Arrows"
     }
@@ -372,18 +372,6 @@
       "picks": 2
     },
     {
-      "home": "Welwalo Adigrat University",
-      "away": "Fasil Kenema",
-      "league": "ETH",
-      "date": "16.12.2026 13:00",
-      "matchCode": "4572208",
-      "odds": 1.45,
-      "patternScore": 67.96,
-      "patternText": "253.674/373.253",
-      "aiScore": 56,
-      "picks": 3
-    },
-    {
       "home": "Rayo Vallecano",
       "away": "Rayo Alcobendas",
       "league": "ISPU18",
@@ -393,6 +381,18 @@
       "patternScore": 68.23,
       "patternText": "262.022/384.042",
       "aiScore": 60,
+      "picks": 2
+    },
+    {
+      "home": "Apr Kigali",
+      "away": "Kiyovu",
+      "league": "RUA",
+      "date": "16.12.2026 16:00",
+      "matchCode": "4556483",
+      "odds": 1.33,
+      "patternScore": 68.17,
+      "patternText": "224.845/329.826",
+      "aiScore": 68,
       "picks": 2
     }
   ],
