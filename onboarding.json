@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 17:09",
+  "updatedAt": "16.12.2026 17:17",
   "config": {
     "pages": [
       "engine",
@@ -47,24 +47,10 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 485,
-    "analyses30d": 18851
+    "analyses24h": 484,
+    "analyses30d": 18846
   },
   "recentWins": [
-    {
-      "home": "FK Neftchi Baku",
-      "away": "Imisli Fk",
-      "league": "AZERPL",
-      "date": "14.12.2026 15:15",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.95,
-      "probability": 100.0,
-      "patternScore": 56.23,
-      "aiScore": 50,
-      "firstHalf": "1 - 0",
-      "finalScore": "1 - 0",
-      "pro": false
-    },
     {
       "home": "Derby County U21",
       "away": "Fulham U21",
@@ -102,7 +88,7 @@
       "odds": 1.75,
       "probability": 70.58823529411765,
       "patternScore": 67.85,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "2 - 0",
       "pro": true
@@ -116,10 +102,24 @@
       "odds": 1.71,
       "probability": 77.78,
       "patternScore": 66.92,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
+    },
+    {
+      "home": "Zamora FC",
+      "away": "Real Betis",
+      "league": "İSPK",
+      "date": "15.12.2026 18:00",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.68,
+      "probability": 87.5,
+      "patternScore": 66.34,
+      "aiScore": 51,
+      "firstHalf": "0 - 1",
+      "finalScore": "0 - 3",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -243,14 +243,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "FK Neftchi Baku",
-      "away": "Imisli Fk",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.95,
-      "at": "14.12.2026 15:15"
-    },
-    {
-      "type": "won",
       "home": "Derby County U21",
       "away": "Fulham U21",
       "prediction": "Match Result 2",
@@ -272,6 +264,14 @@
       "prediction": "Total Goals 2-3",
       "odds": 1.75,
       "at": "14.12.2026 20:00"
+    },
+    {
+      "type": "won",
+      "home": "Ballymena",
+      "away": "Linfield",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.71,
+      "at": "15.12.2026 19:45"
     },
     {
       "type": "coupon",
@@ -330,7 +330,7 @@
     "matchCode": "4560879",
     "odds": 1.36,
     "patternScore": 67.98,
-    "patternText": "208.683/306.978",
+    "patternText": "208.695/306.992",
     "aiScore": 58,
     "picks": 2
   },
@@ -343,21 +343,9 @@
       "matchCode": "4560879",
       "odds": 1.36,
       "patternScore": 67.98,
-      "patternText": "208.683/306.978",
+      "patternText": "208.695/306.992",
       "aiScore": 58,
       "picks": 2
-    },
-    {
-      "home": "SSC Napoli",
-      "away": "ACF Fiorentina",
-      "league": "İTK",
-      "date": "16.12.2026 20:00",
-      "matchCode": "4574115",
-      "odds": 1.36,
-      "patternScore": 67.56,
-      "patternText": "122.671/181.574",
-      "aiScore": 62,
-      "picks": 5
     },
     {
       "home": "AS Roma Women",
@@ -367,20 +355,8 @@
       "matchCode": "4560875",
       "odds": 1.28,
       "patternScore": 67.27,
-      "patternText": "211.983/315.109",
+      "patternText": "211.999/315.131",
       "aiScore": 66,
-      "picks": 2
-    },
-    {
-      "home": "Mineros Potosí",
-      "away": "Academia Del Ba",
-      "league": "BOLİ",
-      "date": "16.12.2026 23:00",
-      "matchCode": "4586769",
-      "odds": 1.27,
-      "patternScore": 68.53,
-      "patternText": "186.156/271.644",
-      "aiScore": 61,
       "picks": 2
     },
     {
@@ -390,10 +366,34 @@
       "date": "16.12.2026 20:00",
       "matchCode": "4560873",
       "odds": 1.2,
-      "patternScore": 66.66,
-      "patternText": "142.919/214.416",
+      "patternScore": 66.65,
+      "patternText": "142.927/214.430",
       "aiScore": 78,
       "picks": 1
+    },
+    {
+      "home": "Reddis",
+      "away": "Real Sociedad",
+      "league": "İSPK",
+      "date": "16.12.2026 18:00",
+      "matchCode": "4584425",
+      "odds": 1.15,
+      "patternScore": 67.6,
+      "patternText": "261.074/386.179",
+      "aiScore": 63,
+      "picks": 1
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "league": "İNLK",
+      "date": "16.12.2026 19:30",
+      "matchCode": "4578092",
+      "odds": 1.14,
+      "patternScore": 69.12,
+      "patternText": "141.922/205.319",
+      "aiScore": 86,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
