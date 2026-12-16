@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 22:02",
+  "updatedAt": "16.12.2026 22:10",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 153,
-      "lost": 70,
-      "total": 223,
-      "rate": 68.6
+      "won": 159,
+      "lost": 74,
+      "total": 233,
+      "rate": 68.2
     },
     "totalAnalyses": 1437758,
     "leagues": 279,
     "pro": {
-      "won": 1292,
-      "lost": 557,
-      "total": 1849,
-      "rate": 69.9
+      "won": 1295,
+      "lost": 559,
+      "total": 1854,
+      "rate": 69.8
     },
     "insights": {
-      "won": 2082,
-      "lost": 947,
-      "total": 3029,
+      "won": 2088,
+      "lost": 951,
+      "total": 3039,
       "rate": 68.7
     },
     "coupons": {
@@ -64,6 +64,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "3 - 0",
       "pro": false
+    },
+    {
+      "home": "Inter Milan",
+      "away": "Arsenal Women",
+      "league": "ŞMP-K",
+      "date": "16.12.2026 20:00",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.71,
+      "probability": 71.43,
+      "patternScore": 66.82,
+      "aiScore": 51,
+      "firstHalf": "0 - 3",
+      "finalScore": "1 - 6",
+      "pro": true
     },
     {
       "home": "Ballymena",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "0 - 1",
       "finalScore": "0 - 2",
-      "pro": true
-    },
-    {
-      "home": "Polokwane City",
-      "away": "Golden Arrows",
-      "league": "GAFPSL",
-      "date": "16.12.2026 16:00",
-      "prediction": "1st Half Result X",
-      "odds": 1.63,
-      "probability": 76.92,
-      "patternScore": 68.05,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 1",
       "pro": true
     }
   ],
@@ -164,6 +164,14 @@
     },
     {
       "type": "won",
+      "home": "Inter Milan",
+      "away": "Arsenal Women",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.71,
+      "at": "16.12.2026 20:00"
+    },
+    {
+      "type": "won",
       "home": "Ballymena",
       "away": "Linfield",
       "prediction": "Under 2.5 Goals",
@@ -177,14 +185,6 @@
       "prediction": "Both Teams to Score - No",
       "odds": 1.68,
       "at": "15.12.2026 18:00"
-    },
-    {
-      "type": "won",
-      "home": "Las Rozas U18",
-      "away": "Atl Madrid U19",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.65,
-      "at": "16.12.2026 16:30"
     },
     {
       "type": "coupon",
@@ -206,6 +206,18 @@
     },
     {
       "type": "updated",
+      "at": "16.12.2026 17:43",
+      "home": "AS Roma Women",
+      "away": "Real Madrid Women"
+    },
+    {
+      "type": "updated",
+      "at": "16.12.2026 19:17",
+      "home": "Bayern Munich",
+      "away": "Barcelona Women"
+    },
+    {
+      "type": "updated",
       "at": "16.12.2026 19:15",
       "home": "SSC Napoli",
       "away": "ACF Fiorentina"
@@ -221,18 +233,6 @@
       "at": "16.12.2026 19:01",
       "home": "PSG Women",
       "away": "Juventus Women"
-    },
-    {
-      "type": "updated",
-      "at": "16.12.2026 19:00",
-      "home": "Liverpool",
-      "away": "AFC Bournemouth"
-    },
-    {
-      "type": "updated",
-      "at": "16.12.2026 17:25",
-      "home": "Reddis",
-      "away": "Real Sociedad"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4585735",
     "odds": 1.23,
     "patternScore": 68.79,
-    "patternText": "201.704/293.230",
+    "patternText": "201.728/293.256",
     "aiScore": 63,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4585735",
       "odds": 1.23,
       "patternScore": 68.79,
-      "patternText": "201.704/293.230",
+      "patternText": "201.728/293.256",
       "aiScore": 63,
       "picks": 1
     },
@@ -268,7 +268,7 @@
       "matchCode": "4586769",
       "odds": 1.15,
       "patternScore": 71.08,
-      "patternText": "138.542/194.918",
+      "patternText": "138.556/194.936",
       "aiScore": 91,
       "picks": 1
     },
@@ -280,7 +280,7 @@
       "matchCode": "4550445",
       "odds": 1.11,
       "patternScore": 70.75,
-      "patternText": "264.800/374.279",
+      "patternText": "264.828/374.309",
       "aiScore": 89,
       "picks": 2
     },
@@ -292,7 +292,7 @@
       "matchCode": "4577314",
       "odds": 1.73,
       "patternScore": 68.33,
-      "patternText": "243.037/355.690",
+      "patternText": "243.073/355.732",
       "aiScore": 53,
       "picks": 1
     },
@@ -304,7 +304,7 @@
       "matchCode": "4478186",
       "odds": 1.41,
       "patternScore": 68.47,
-      "patternText": "219.097/319.971",
+      "patternText": "219.115/319.995",
       "aiScore": 57,
       "picks": 2
     }
