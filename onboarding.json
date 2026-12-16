@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 20:11",
+  "updatedAt": "16.12.2026 20:19",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 114,
-      "lost": 62,
-      "total": 176,
-      "rate": 64.8
+      "lost": 61,
+      "total": 175,
+      "rate": 65.1
     },
-    "totalAnalyses": 1437312,
+    "totalAnalyses": 1437324,
     "leagues": 279,
     "pro": {
       "won": 1273,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 42.9
     },
-    "analyses24h": 411,
-    "analyses30d": 18810
+    "analyses24h": 410,
+    "analyses30d": 18807
   },
   "recentWins": [
     {
@@ -119,7 +119,7 @@
       "aiScore": 51,
       "firstHalf": "0 - 1",
       "finalScore": "0 - 3",
-      "pro": false
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -206,12 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "16.12.2026 17:07",
-      "home": "Al Masry",
-      "away": "Ghazl El Mahalla"
-    },
-    {
-      "type": "updated",
       "at": "16.12.2026 18:24",
       "home": "Crystal Palace",
       "away": "Sunderland"
@@ -233,6 +227,12 @@
       "at": "16.12.2026 15:59",
       "home": "Inter Milan",
       "away": "Arsenal Women"
+    },
+    {
+      "type": "updated",
+      "at": "16.12.2026 19:01",
+      "home": "PSG Women",
+      "away": "Juventus Women"
     }
   ],
   "today": {
@@ -243,8 +243,8 @@
     "matchCode": "4585735",
     "odds": 1.23,
     "patternScore": 68.78,
-    "patternText": "201.650/293.166",
-    "aiScore": 63,
+    "patternText": "201.664/293.184",
+    "aiScore": 62,
     "picks": 1
   },
   "todayList": [
@@ -256,8 +256,8 @@
       "matchCode": "4585735",
       "odds": 1.23,
       "patternScore": 68.78,
-      "patternText": "201.650/293.166",
-      "aiScore": 63,
+      "patternText": "201.664/293.184",
+      "aiScore": 62,
       "picks": 1
     },
     {
@@ -268,7 +268,7 @@
       "matchCode": "4586769",
       "odds": 1.14,
       "patternScore": 69.86,
-      "patternText": "218.144/312.278",
+      "patternText": "218.156/312.294",
       "aiScore": 89,
       "picks": 1
     },
@@ -280,8 +280,8 @@
       "matchCode": "4554383",
       "odds": 1.09,
       "patternScore": 72.48,
-      "patternText": "177.880/245.426",
-      "aiScore": 95,
+      "patternText": "177.886/245.434",
+      "aiScore": 94,
       "picks": 1
     },
     {
@@ -291,9 +291,9 @@
       "date": "17.12.2026 11:30",
       "matchCode": "4577314",
       "odds": 1.73,
-      "patternScore": 68.32,
-      "patternText": "242.977/355.620",
-      "aiScore": 53,
+      "patternScore": 68.33,
+      "patternText": "242.989/355.636",
+      "aiScore": 52,
       "picks": 1
     },
     {
@@ -304,7 +304,7 @@
       "matchCode": "4478186",
       "odds": 1.41,
       "patternScore": 68.47,
-      "patternText": "219.039/319.897",
+      "patternText": "219.057/319.921",
       "aiScore": 57,
       "picks": 2
     }
