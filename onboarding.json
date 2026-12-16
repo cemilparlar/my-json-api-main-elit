@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 18:30",
+  "updatedAt": "16.12.2026 18:39",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 124,
+      "won": 128,
       "lost": 57,
-      "total": 181,
-      "rate": 68.5
+      "total": 185,
+      "rate": 69.2
     },
-    "totalAnalyses": 1436919,
+    "totalAnalyses": 1436922,
     "leagues": 279,
     "pro": {
-      "won": 1303,
+      "won": 1304,
       "lost": 563,
-      "total": 1866,
+      "total": 1867,
       "rate": 69.8
     },
     "insights": {
-      "won": 2088,
+      "won": 2090,
       "lost": 954,
-      "total": 3042,
-      "rate": 68.6
+      "total": 3044,
+      "rate": 68.7
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 42.9
     },
-    "analyses24h": 466,
-    "analyses30d": 18860
+    "analyses24h": 463,
+    "analyses30d": 18857
   },
   "recentWins": [
     {
@@ -200,12 +200,6 @@
     },
     {
       "type": "updated",
-      "at": "16.12.2026 12:33",
-      "home": "Polokwane City",
-      "away": "Golden Arrows"
-    },
-    {
-      "type": "updated",
       "at": "16.12.2026 16:15",
       "home": "Atromitos",
       "away": "Aek"
@@ -233,21 +227,39 @@
       "at": "16.12.2026 14:03",
       "home": "Beerschot",
       "away": "Club NXT"
+    },
+    {
+      "type": "updated",
+      "at": "16.12.2026 18:24",
+      "home": "Crystal Palace",
+      "away": "Sunderland"
     }
   ],
   "today": {
-    "home": "PSG Women",
-    "away": "Juventus Women",
-    "league": "ŞMP-K",
-    "date": "16.12.2026 20:00",
-    "matchCode": "4560879",
-    "odds": 1.36,
-    "patternScore": 67.99,
-    "patternText": "208.797/307.116",
-    "aiScore": 59,
-    "picks": 2
+    "home": "Crystal Palace",
+    "away": "Sunderland",
+    "league": "İNLK",
+    "date": "16.12.2026 19:30",
+    "matchCode": "4578092",
+    "odds": 1.5,
+    "patternScore": 67.85,
+    "patternText": "215.874/318.148",
+    "aiScore": 53,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "league": "İNLK",
+      "date": "16.12.2026 19:30",
+      "matchCode": "4578092",
+      "odds": 1.5,
+      "patternScore": 67.85,
+      "patternText": "215.874/318.148",
+      "aiScore": 53,
+      "picks": 6
+    },
     {
       "home": "PSG Women",
       "away": "Juventus Women",
@@ -259,18 +271,6 @@
       "patternText": "208.797/307.116",
       "aiScore": 59,
       "picks": 2
-    },
-    {
-      "home": "Liverpool",
-      "away": "AFC Bournemouth",
-      "league": "İNLK",
-      "date": "16.12.2026 20:00",
-      "matchCode": "4578093",
-      "odds": 1.36,
-      "patternScore": 67.22,
-      "patternText": "209.694/311.945",
-      "aiScore": 60,
-      "picks": 4
     },
     {
       "home": "Inter Milan",
@@ -290,23 +290,23 @@
       "league": "BOLİ",
       "date": "16.12.2026 23:00",
       "matchCode": "4586769",
-      "odds": 1.11,
-      "patternScore": 70.66,
-      "patternText": "269.114/380.884",
-      "aiScore": 81,
-      "picks": 2
+      "odds": 1.14,
+      "patternScore": 69.86,
+      "patternText": "218.124/312.248",
+      "aiScore": 89,
+      "picks": 1
     },
     {
-      "home": "Acodetti U18",
-      "away": "Union Viera U19",
-      "league": "ISPU18",
-      "date": "16.12.2026 21:00",
-      "matchCode": "4554383",
-      "odds": 1.08,
-      "patternScore": 70.9,
-      "patternText": "263.546/371.696",
-      "aiScore": 96,
-      "picks": 1
+      "home": "Liverpool",
+      "away": "AFC Bournemouth",
+      "league": "İNLK",
+      "date": "16.12.2026 20:00",
+      "matchCode": "4578093",
+      "odds": 1.09,
+      "patternScore": 65.12,
+      "patternText": "276.192/424.135",
+      "aiScore": 79,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
