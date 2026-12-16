@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 20:59",
+  "updatedAt": "16.12.2026 21:06",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 184,
       "rate": 66.8
     },
-    "totalAnalyses": 1437545,
+    "totalAnalyses": 1437556,
     "leagues": 279,
     "pro": {
       "won": 1277,
@@ -51,20 +51,6 @@
     "analyses30d": 18807
   },
   "recentWins": [
-    {
-      "home": "Derby County U21",
-      "away": "Fulham U21",
-      "league": "INGPL2",
-      "date": "14.12.2026 19:00",
-      "prediction": "Match Result 2",
-      "odds": 1.91,
-      "probability": 100.0,
-      "patternScore": 56.2,
-      "aiScore": 50,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 4",
-      "pro": false
-    },
     {
       "home": "Real Bedford",
       "away": "Kettering",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 1",
       "finalScore": "0 - 3",
       "pro": true
+    },
+    {
+      "home": "Las Rozas U18",
+      "away": "Atl Madrid U19",
+      "league": "ISPU18",
+      "date": "16.12.2026 16:30",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.65,
+      "probability": 71.43,
+      "patternScore": 66.73,
+      "aiScore": 51,
+      "firstHalf": "0 - 1",
+      "finalScore": "0 - 2",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -156,14 +156,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "Derby County U21",
-      "away": "Fulham U21",
-      "prediction": "Match Result 2",
-      "odds": 1.91,
-      "at": "14.12.2026 19:00"
-    },
-    {
-      "type": "won",
       "home": "Real Bedford",
       "away": "Kettering",
       "prediction": "Under 3.5 Goals",
@@ -185,6 +177,14 @@
       "prediction": "Under 2.5 Goals",
       "odds": 1.71,
       "at": "15.12.2026 19:45"
+    },
+    {
+      "type": "won",
+      "home": "Zamora FC",
+      "away": "Real Betis",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.68,
+      "at": "15.12.2026 18:00"
     },
     {
       "type": "coupon",
@@ -242,8 +242,8 @@
     "date": "17.12.2026 00:30",
     "matchCode": "4585735",
     "odds": 1.23,
-    "patternScore": 68.78,
-    "patternText": "201.668/293.188",
+    "patternScore": 68.79,
+    "patternText": "201.684/293.204",
     "aiScore": 62,
     "picks": 1
   },
@@ -255,8 +255,8 @@
       "date": "17.12.2026 00:30",
       "matchCode": "4585735",
       "odds": 1.23,
-      "patternScore": 68.78,
-      "patternText": "201.668/293.188",
+      "patternScore": 68.79,
+      "patternText": "201.684/293.204",
       "aiScore": 62,
       "picks": 1
     },
@@ -268,7 +268,7 @@
       "matchCode": "4586769",
       "odds": 1.14,
       "patternScore": 69.86,
-      "patternText": "218.160/312.298",
+      "patternText": "218.176/312.314",
       "aiScore": 89,
       "picks": 1
     },
@@ -280,7 +280,7 @@
       "matchCode": "4550445",
       "odds": 1.11,
       "patternScore": 70.75,
-      "patternText": "264.756/374.229",
+      "patternText": "264.774/374.247",
       "aiScore": 89,
       "picks": 2
     },
@@ -292,7 +292,7 @@
       "matchCode": "4577314",
       "odds": 1.73,
       "patternScore": 68.33,
-      "patternText": "242.993/355.640",
+      "patternText": "243.009/355.656",
       "aiScore": 52,
       "picks": 1
     },
@@ -304,7 +304,7 @@
       "matchCode": "4478186",
       "odds": 1.41,
       "patternScore": 68.47,
-      "patternText": "219.069/319.933",
+      "patternText": "219.081/319.945",
       "aiScore": 57,
       "picks": 2
     }
