@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "16.12.2026 17:25",
+  "updatedAt": "16.12.2026 17:35",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 131,
-      "lost": 65,
-      "total": 196,
-      "rate": 66.8
+      "won": 122,
+      "lost": 62,
+      "total": 184,
+      "rate": 66.3
     },
-    "totalAnalyses": 1436842,
+    "totalAnalyses": 1436866,
     "leagues": 279,
     "pro": {
       "won": 1300,
@@ -36,9 +36,9 @@
       "rate": 69.6
     },
     "insights": {
-      "won": 2086,
+      "won": 2087,
       "lost": 957,
-      "total": 3043,
+      "total": 3044,
       "rate": 68.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 14,
       "rate": 42.9
     },
-    "analyses24h": 488,
-    "analyses30d": 18850
+    "analyses24h": 476,
+    "analyses30d": 18853
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 1.91,
       "probability": 100.0,
       "patternScore": 56.2,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 4",
       "pro": false
@@ -224,15 +224,15 @@
     },
     {
       "type": "updated",
-      "at": "16.12.2026 17:07",
-      "home": "Al Masry",
-      "away": "Ghazl El Mahalla"
+      "at": "16.12.2026 17:25",
+      "home": "Girona FC",
+      "away": "Deportivo Alaves"
     },
     {
       "type": "updated",
-      "at": "16.12.2026 14:03",
-      "home": "Beerschot",
-      "away": "Club NXT"
+      "at": "16.12.2026 17:07",
+      "home": "Al Masry",
+      "away": "Ghazl El Mahalla"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4560879",
     "odds": 1.36,
     "patternScore": 67.98,
-    "patternText": "208.695/306.992",
+    "patternText": "208.707/307.018",
     "aiScore": 58,
     "picks": 2
   },
@@ -256,9 +256,21 @@
       "matchCode": "4560879",
       "odds": 1.36,
       "patternScore": 67.98,
-      "patternText": "208.695/306.992",
+      "patternText": "208.707/307.018",
       "aiScore": 58,
       "picks": 2
+    },
+    {
+      "home": "Liverpool",
+      "away": "AFC Bournemouth",
+      "league": "İNLK",
+      "date": "16.12.2026 20:00",
+      "matchCode": "4578093",
+      "odds": 1.36,
+      "patternScore": 66.56,
+      "patternText": "216.583/325.373",
+      "aiScore": 53,
+      "picks": 4
     },
     {
       "home": "AS Roma Women",
@@ -268,8 +280,8 @@
       "matchCode": "4560875",
       "odds": 1.28,
       "patternScore": 67.27,
-      "patternText": "211.999/315.131",
-      "aiScore": 66,
+      "patternText": "212.011/315.169",
+      "aiScore": 67,
       "picks": 2
     },
     {
@@ -279,21 +291,9 @@
       "date": "16.12.2026 20:00",
       "matchCode": "4560873",
       "odds": 1.2,
-      "patternScore": 66.65,
-      "patternText": "142.927/214.430",
+      "patternScore": 66.66,
+      "patternText": "142.971/214.488",
       "aiScore": 78,
-      "picks": 1
-    },
-    {
-      "home": "Reddis",
-      "away": "Real Sociedad",
-      "league": "İSPK",
-      "date": "16.12.2026 18:00",
-      "matchCode": "4584425",
-      "odds": 1.15,
-      "patternScore": 67.6,
-      "patternText": "261.074/386.179",
-      "aiScore": 63,
       "picks": 1
     },
     {
@@ -304,25 +304,25 @@
       "matchCode": "4578092",
       "odds": 1.14,
       "patternScore": 69.12,
-      "patternText": "141.922/205.319",
+      "patternText": "141.942/205.349",
       "aiScore": 86,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "Liverpool",
+      "away": "AFC Bournemouth",
+      "league": "İNLK",
+      "at": "16.12.2026 17:26",
+      "count": 10
+    },
+    {
       "home": "SSC Napoli",
       "away": "ACF Fiorentina",
       "league": "İTK",
       "at": "16.12.2026 17:08",
       "count": 6
-    },
-    {
-      "home": "Liverpool",
-      "away": "AFC Bournemouth",
-      "league": "İNLK",
-      "at": "16.12.2026 16:50",
-      "count": 8
     },
     {
       "home": "Crystal Palace",
