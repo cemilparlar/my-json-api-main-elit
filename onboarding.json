@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 16:23",
+  "updatedAt": "17.12.2026 16:32",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 116,
-      "lost": 63,
-      "total": 179,
-      "rate": 64.8
+      "won": 113,
+      "lost": 64,
+      "total": 177,
+      "rate": 63.8
     },
-    "totalAnalyses": 1446646,
+    "totalAnalyses": 1446891,
     "leagues": 278,
     "pro": {
       "won": 1295,
-      "lost": 558,
-      "total": 1853,
-      "rate": 69.9
+      "lost": 559,
+      "total": 1854,
+      "rate": 69.8
     },
     "insights": {
-      "won": 2081,
-      "lost": 948,
-      "total": 3029,
+      "won": 2082,
+      "lost": 949,
+      "total": 3031,
       "rate": 68.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2033,
-    "analyses30d": 20396
+    "analyses24h": 2050,
+    "analyses30d": 20415
   },
   "recentWins": [
     {
@@ -218,7 +218,7 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 14:46",
+      "at": "17.12.2026 16:31",
       "home": "Crewe",
       "away": "Salford City"
     },
@@ -293,7 +293,7 @@
       "odds": 1.23,
       "patternScore": 68.39,
       "patternText": "211.333/309.026",
-      "aiScore": 66,
+      "aiScore": 67,
       "picks": 3
     },
     {
@@ -310,6 +310,20 @@
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league": "AL1",
+      "at": "17.12.2026 16:31",
+      "count": 13
+    },
+    {
+      "home": "SC Braga",
+      "away": "Egnatia",
+      "league": "AVKL",
+      "at": "17.12.2026 16:29",
+      "count": 12
+    },
     {
       "home": "FC Famalicao",
       "away": "FC Porto",
@@ -365,20 +379,6 @@
       "league": "İS2",
       "at": "17.12.2026 16:16",
       "count": 6
-    },
-    {
-      "home": "Deportivo La Coruna",
-      "away": "Real Madrid",
-      "league": "İS1",
-      "at": "17.12.2026 16:15",
-      "count": 13
-    },
-    {
-      "home": "FK Crvena zvezda",
-      "away": "Trabzonspor",
-      "league": "AVKL",
-      "at": "17.12.2026 16:13",
-      "count": 5
     }
   ],
   "paywall": {
