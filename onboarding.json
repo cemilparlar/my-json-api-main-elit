@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 16:14",
+  "updatedAt": "17.12.2026 16:23",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 179,
       "rate": 64.8
     },
-    "totalAnalyses": 1446505,
+    "totalAnalyses": 1446646,
     "leagues": 278,
     "pro": {
       "won": 1295,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1966,
-    "analyses30d": 20329
+    "analyses24h": 2033,
+    "analyses30d": 20396
   },
   "recentWins": [
     {
@@ -236,18 +236,30 @@
     }
   ],
   "today": {
-    "home": "Pamplona",
-    "away": "Cantolagua",
-    "league": "İSTL",
-    "date": "17.12.2026 18:00",
-    "matchCode": "4532596",
-    "odds": 1.59,
-    "patternScore": 67.11,
-    "patternText": "158.799/236.626",
-    "aiScore": 54,
-    "picks": 1
+    "home": "Panathinaikos",
+    "away": "Brighton & Hove Albion",
+    "league": "AVKL",
+    "date": "17.12.2026 20:00",
+    "matchCode": "4549694",
+    "odds": 1.62,
+    "patternScore": 67.94,
+    "patternText": "202.961/298.738",
+    "aiScore": 53,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "league": "AVKL",
+      "date": "17.12.2026 20:00",
+      "matchCode": "4549694",
+      "odds": 1.62,
+      "patternScore": 67.94,
+      "patternText": "202.961/298.738",
+      "aiScore": 53,
+      "picks": 6
+    },
     {
       "home": "Pamplona",
       "away": "Cantolagua",
@@ -256,7 +268,7 @@
       "matchCode": "4532596",
       "odds": 1.59,
       "patternScore": 67.11,
-      "patternText": "158.799/236.626",
+      "patternText": "158.799/236.638",
       "aiScore": 54,
       "picks": 1
     },
@@ -268,7 +280,7 @@
       "matchCode": "4549695",
       "odds": 1.41,
       "patternScore": 67.46,
-      "patternText": "201.765/299.092",
+      "patternText": "201.765/299.108",
       "aiScore": 54,
       "picks": 5
     },
@@ -280,7 +292,7 @@
       "matchCode": "4549691",
       "odds": 1.23,
       "patternScore": 68.39,
-      "patternText": "211.333/309.006",
+      "patternText": "211.333/309.026",
       "aiScore": 66,
       "picks": 3
     },
@@ -292,93 +304,81 @@
       "matchCode": "4584437",
       "odds": 1.21,
       "patternScore": 67.89,
-      "patternText": "238.330/351.056",
+      "patternText": "238.330/351.068",
       "aiScore": 63,
       "picks": 1
-    },
-    {
-      "home": "FC Lugano",
-      "away": "Sint-Truidense VV",
-      "league": "AVKL",
-      "date": "17.12.2026 20:00",
-      "matchCode": "4549696",
-      "odds": 1.21,
-      "patternScore": 68.23,
-      "patternText": "208.986/306.299",
-      "aiScore": 67,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Famalicao",
+      "away": "FC Porto",
+      "league": "POR",
+      "at": "17.12.2026 16:20",
+      "count": 8
+    },
+    {
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "at": "17.12.2026 16:19",
+      "count": 6
+    },
+    {
+      "home": "Celta Vigo B",
+      "away": "CD Eldense",
+      "league": "İS2",
+      "at": "17.12.2026 16:19",
+      "count": 7
+    },
+    {
+      "home": "Manisa FK",
+      "away": "Sariyer",
+      "league": "T1L",
+      "at": "17.12.2026 16:18",
+      "count": 3
+    },
+    {
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "league": "TSL",
+      "at": "17.12.2026 16:18",
+      "count": 8
+    },
+    {
+      "home": "Mardin 1969",
+      "away": "Pendikspor",
+      "league": "T1L",
+      "at": "17.12.2026 16:17",
+      "count": 3
+    },
+    {
+      "home": "CD Santa Clara",
+      "away": "Vitoria Guimaraes",
+      "league": "POR",
+      "at": "17.12.2026 16:16",
+      "count": 4
+    },
+    {
+      "home": "Castellon",
+      "away": "Granada CF",
+      "league": "İS2",
+      "at": "17.12.2026 16:16",
+      "count": 6
+    },
+    {
+      "home": "Deportivo La Coruna",
+      "away": "Real Madrid",
+      "league": "İS1",
+      "at": "17.12.2026 16:15",
+      "count": 13
+    },
     {
       "home": "FK Crvena zvezda",
       "away": "Trabzonspor",
       "league": "AVKL",
       "at": "17.12.2026 16:13",
       "count": 5
-    },
-    {
-      "home": "Panathinaikos",
-      "away": "Brighton & Hove Albion",
-      "league": "AVKL",
-      "at": "17.12.2026 16:13",
-      "count": 7
-    },
-    {
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "league": "İNLK",
-      "at": "17.12.2026 16:13",
-      "count": 14
-    },
-    {
-      "home": "Ajax",
-      "away": "Getafe CF",
-      "league": "AVKL",
-      "at": "17.12.2026 16:12",
-      "count": 3
-    },
-    {
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "league": "AVKL",
-      "at": "17.12.2026 16:12",
-      "count": 7
-    },
-    {
-      "home": "Atalanta",
-      "away": "SSC Napoli",
-      "league": "İTA",
-      "at": "17.12.2026 15:57",
-      "count": 5
-    },
-    {
-      "home": "FC Schalke 04",
-      "away": "Borussia Monchengladbach",
-      "league": "AL1",
-      "at": "17.12.2026 15:56",
-      "count": 6
-    },
-    {
-      "home": "KVC Westerlo",
-      "away": "KAA Gent",
-      "league": "BEL",
-      "at": "17.12.2026 15:55",
-      "count": 4
-    },
-    {
-      "home": "CF Estrela da Amadora",
-      "away": "CS Maritimo",
-      "league": "POR",
-      "at": "17.12.2026 15:54",
-      "count": 9
-    },
-    {
-      "home": "Union St.G",
-      "away": "Club Brugge",
-      "league": "BEL",
-      "at": "17.12.2026 15:53",
-      "count": 11
     }
   ],
   "paywall": {
