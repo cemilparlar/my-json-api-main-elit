@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 17:53",
+  "updatedAt": "17.12.2026 18:01",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 108,
-      "lost": 61,
-      "total": 169,
-      "rate": 63.9
+      "won": 94,
+      "lost": 46,
+      "total": 140,
+      "rate": 67.1
     },
-    "totalAnalyses": 1447553,
+    "totalAnalyses": 1447574,
     "leagues": 276,
     "pro": {
       "won": 1270,
-      "lost": 543,
-      "total": 1813,
-      "rate": 70.0
+      "lost": 542,
+      "total": 1812,
+      "rate": 70.1
     },
     "insights": {
       "won": 2040,
-      "lost": 935,
-      "total": 2975,
+      "lost": 932,
+      "total": 2972,
       "rate": 68.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2047,
-    "analyses30d": 20418
+    "analyses24h": 2013,
+    "analyses30d": 20414
   },
   "recentWins": [
     {
@@ -236,30 +236,18 @@
     }
   ],
   "today": {
-    "home": "KAA Gent",
-    "away": "SK Brann",
+    "home": "Pafos Fc",
+    "away": "Heart of Midlothian",
     "league": "AVKL",
     "date": "17.12.2026 20:00",
-    "matchCode": "4549693",
-    "odds": 1.42,
-    "patternScore": 67.52,
-    "patternText": "213.607/316.351",
+    "matchCode": "4549695",
+    "odds": 1.41,
+    "patternScore": 67.45,
+    "patternText": "201.813/299.226",
     "aiScore": 55,
-    "picks": 6
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "league": "AVKL",
-      "date": "17.12.2026 20:00",
-      "matchCode": "4549693",
-      "odds": 1.42,
-      "patternScore": 67.52,
-      "patternText": "213.607/316.351",
-      "aiScore": 55,
-      "picks": 6
-    },
     {
       "home": "Pafos Fc",
       "away": "Heart of Midlothian",
@@ -305,8 +293,20 @@
       "odds": 1.14,
       "patternScore": 69.26,
       "patternText": "270.572/390.680",
-      "aiScore": 83,
+      "aiScore": 82,
       "picks": 1
+    },
+    {
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "league": "AVKL",
+      "date": "17.12.2026 20:00",
+      "matchCode": "4549694",
+      "odds": 1.14,
+      "patternScore": 67.71,
+      "patternText": "88.682/130.973",
+      "aiScore": 86,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
