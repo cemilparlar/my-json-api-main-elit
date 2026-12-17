@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 18:54",
+  "updatedAt": "17.12.2026 19:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 95,
-      "lost": 47,
-      "total": 142,
-      "rate": 66.9
+      "won": 82,
+      "lost": 46,
+      "total": 128,
+      "rate": 64.1
     },
-    "totalAnalyses": 1448001,
-    "leagues": 276,
+    "totalAnalyses": 1448214,
+    "leagues": 275,
     "pro": {
-      "won": 1271,
+      "won": 1270,
       "lost": 542,
-      "total": 1813,
+      "total": 1812,
       "rate": 70.1
     },
     "insights": {
-      "won": 2042,
-      "lost": 933,
-      "total": 2975,
-      "rate": 68.6
+      "won": 2041,
+      "lost": 931,
+      "total": 2972,
+      "rate": 68.7
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2021,
-    "analyses30d": 20423
+    "analyses24h": 2006,
+    "analyses30d": 20395
   },
   "recentWins": [
     {
@@ -236,18 +236,30 @@
     }
   ],
   "today": {
-    "home": "Pafos Fc",
-    "away": "Heart of Midlothian",
+    "home": "KAA Gent",
+    "away": "SK Brann",
     "league": "AVKL",
     "date": "17.12.2026 20:00",
-    "matchCode": "4549695",
-    "odds": 1.41,
-    "patternScore": 67.45,
-    "patternText": "201.837/299.250",
-    "aiScore": 54,
-    "picks": 5
+    "matchCode": "4549693",
+    "odds": 1.42,
+    "patternScore": 67.57,
+    "patternText": "217.400/321.718",
+    "aiScore": 55,
+    "picks": 7
   },
   "todayList": [
+    {
+      "home": "KAA Gent",
+      "away": "SK Brann",
+      "league": "AVKL",
+      "date": "17.12.2026 20:00",
+      "matchCode": "4549693",
+      "odds": 1.42,
+      "patternScore": 67.57,
+      "patternText": "217.400/321.718",
+      "aiScore": 55,
+      "picks": 7
+    },
     {
       "home": "Pafos Fc",
       "away": "Heart of Midlothian",
@@ -256,21 +268,9 @@
       "matchCode": "4549695",
       "odds": 1.41,
       "patternScore": 67.45,
-      "patternText": "201.837/299.250",
+      "patternText": "201.857/299.284",
       "aiScore": 54,
       "picks": 5
-    },
-    {
-      "home": "Granada CF",
-      "away": "Athletic Bilbao",
-      "league": "İSPK",
-      "date": "17.12.2026 20:00",
-      "matchCode": "4584435",
-      "odds": 1.29,
-      "patternScore": 66.73,
-      "patternText": "230.588/345.558",
-      "aiScore": 58,
-      "picks": 2
     },
     {
       "home": "Universitatea Craiova",
@@ -280,7 +280,7 @@
       "matchCode": "4549691",
       "odds": 1.23,
       "patternScore": 68.39,
-      "patternText": "211.445/309.168",
+      "patternText": "211.453/309.182",
       "aiScore": 67,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4549696",
       "odds": 1.21,
       "patternScore": 68.23,
-      "patternText": "209.054/306.409",
+      "patternText": "209.062/306.423",
       "aiScore": 68,
       "picks": 5
     },
@@ -302,11 +302,11 @@
       "league": "AVKL",
       "date": "17.12.2026 20:00",
       "matchCode": "4549554",
-      "odds": 1.18,
-      "patternScore": 68.31,
-      "patternText": "194.872/285.273",
-      "aiScore": 68,
-      "picks": 6
+      "odds": 1.15,
+      "patternScore": 71.1,
+      "patternText": "173.577/244.119",
+      "aiScore": 90,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
