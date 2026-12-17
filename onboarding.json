@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 15:49",
+  "updatedAt": "17.12.2026 15:58",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 184,
       "rate": 68.5
     },
-    "totalAnalyses": 1446203,
+    "totalAnalyses": 1446342,
     "leagues": 278,
     "pro": {
       "won": 1295,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1904,
-    "analyses30d": 20286
+    "analyses24h": 1980,
+    "analyses30d": 20362
   },
   "recentWins": [
     {
@@ -74,7 +74,7 @@
       "odds": 1.76,
       "probability": 80.0,
       "patternScore": 67.44,
-      "aiScore": 52,
+      "aiScore": 53,
       "firstHalf": "0 - 0",
       "finalScore": "3 - 0",
       "pro": false
@@ -102,7 +102,7 @@
       "odds": 1.71,
       "probability": 77.78,
       "patternScore": 66.92,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
@@ -188,18 +188,6 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 09:57",
-      "home": "Mardin 1969",
-      "away": "Sariyer"
-    },
-    {
-      "type": "updated",
-      "at": "17.12.2026 09:52",
-      "home": "Mumbai City FC",
-      "away": "Atk Mohun Bagan"
-    },
-    {
-      "type": "updated",
       "at": "17.12.2026 13:57",
       "home": "Al Riyadh",
       "away": "Al Ittihad Jeddah"
@@ -233,6 +221,18 @@
       "at": "17.12.2026 14:46",
       "home": "Crewe",
       "away": "Salford City"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 14:47",
+      "home": "FK Crvena zvezda",
+      "away": "Trabzonspor"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 15:28",
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion"
     }
   ],
   "today": {
@@ -311,6 +311,55 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Atalanta",
+      "away": "SSC Napoli",
+      "league": "İTA",
+      "at": "17.12.2026 15:57",
+      "count": 5
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "at": "17.12.2026 15:56",
+      "count": 6
+    },
+    {
+      "home": "KVC Westerlo",
+      "away": "KAA Gent",
+      "league": "BEL",
+      "at": "17.12.2026 15:55",
+      "count": 4
+    },
+    {
+      "home": "CF Estrela da Amadora",
+      "away": "CS Maritimo",
+      "league": "POR",
+      "at": "17.12.2026 15:54",
+      "count": 9
+    },
+    {
+      "home": "Union St.G",
+      "away": "Club Brugge",
+      "league": "BEL",
+      "at": "17.12.2026 15:53",
+      "count": 11
+    },
+    {
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "league": "İS1",
+      "at": "17.12.2026 15:53",
+      "count": 5
+    },
+    {
+      "home": "Sporting Gijon",
+      "away": "CD Leganes",
+      "league": "İS2",
+      "at": "17.12.2026 15:52",
+      "count": 7
+    },
+    {
       "home": "Arsenal",
       "away": "Manchester United",
       "league": "İNP",
@@ -330,55 +379,6 @@
       "league": "İTB",
       "at": "17.12.2026 15:41",
       "count": 4
-    },
-    {
-      "home": "Besiktas",
-      "away": "Rizespor",
-      "league": "TSL",
-      "at": "17.12.2026 15:40",
-      "count": 7
-    },
-    {
-      "home": "Muglaspor",
-      "away": "A. Keciorengucu",
-      "league": "T1L",
-      "at": "17.12.2026 15:38",
-      "count": 4
-    },
-    {
-      "home": "Panathinaikos",
-      "away": "Brighton & Hove Albion",
-      "league": "AVKL",
-      "at": "17.12.2026 15:28",
-      "count": 9
-    },
-    {
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "league": "AVKL",
-      "at": "17.12.2026 15:28",
-      "count": 4
-    },
-    {
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "league": "İNLK",
-      "at": "17.12.2026 15:28",
-      "count": 2
-    },
-    {
-      "home": "SC Braga",
-      "away": "Egnatia",
-      "league": "AVKL",
-      "at": "17.12.2026 15:27",
-      "count": 1
-    },
-    {
-      "home": "CD Nacional",
-      "away": "Moreirense FC",
-      "league": "POR",
-      "at": "17.12.2026 15:11",
-      "count": 6
     }
   ],
   "paywall": {
