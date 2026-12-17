@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 15:39",
+  "updatedAt": "17.12.2026 15:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 184,
       "rate": 68.5
     },
-    "totalAnalyses": 1446098,
+    "totalAnalyses": 1446203,
     "leagues": 278,
     "pro": {
       "won": 1295,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1816,
-    "analyses30d": 20198
+    "analyses24h": 1904,
+    "analyses30d": 20286
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 1.71,
       "probability": 77.78,
       "patternScore": 66.92,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
@@ -200,12 +200,6 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 09:41",
-      "home": "Black Aces",
-      "away": "Pretoria Univer"
-    },
-    {
-      "type": "updated",
       "at": "17.12.2026 13:57",
       "home": "Al Riyadh",
       "away": "Al Ittihad Jeddah"
@@ -233,6 +227,12 @@
       "at": "17.12.2026 14:44",
       "home": "FC Lugano",
       "away": "Sint-Truidense VV"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 14:46",
+      "home": "Crewe",
+      "away": "Salford City"
     }
   ],
   "today": {
@@ -311,6 +311,34 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "17.12.2026 15:44",
+      "count": 17
+    },
+    {
+      "home": "Union Berlin",
+      "away": "TSG Hoffenheim",
+      "league": "AL1",
+      "at": "17.12.2026 15:43",
+      "count": 4
+    },
+    {
+      "home": "Palermo FC",
+      "away": "Virtus Entella",
+      "league": "İTB",
+      "at": "17.12.2026 15:41",
+      "count": 4
+    },
+    {
+      "home": "Besiktas",
+      "away": "Rizespor",
+      "league": "TSL",
+      "at": "17.12.2026 15:40",
+      "count": 7
+    },
+    {
       "home": "Muglaspor",
       "away": "A. Keciorengucu",
       "league": "T1L",
@@ -351,34 +379,6 @@
       "league": "POR",
       "at": "17.12.2026 15:11",
       "count": 6
-    },
-    {
-      "home": "CD Tenerife",
-      "away": "Real Oviedo",
-      "league": "İS2",
-      "at": "17.12.2026 15:10",
-      "count": 6
-    },
-    {
-      "home": "Celta de Vigo",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "17.12.2026 15:09",
-      "count": 7
-    },
-    {
-      "home": "Sint-Truidense VV",
-      "away": "KV Kortrijk",
-      "league": "BEL",
-      "at": "17.12.2026 15:08",
-      "count": 9
-    },
-    {
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "league": "AL1",
-      "at": "17.12.2026 15:04",
-      "count": 8
     }
   ],
   "paywall": {
