@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 11:05",
+  "updatedAt": "17.12.2026 11:15",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 205,
       "rate": 71.2
     },
-    "totalAnalyses": 1441874,
+    "totalAnalyses": 1442042,
     "leagues": 280,
     "pro": {
       "won": 1301,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 880,
-    "analyses30d": 19290
+    "analyses24h": 951,
+    "analyses30d": 19361
   },
   "recentWins": [
     {
@@ -212,9 +212,15 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 09:58",
+      "at": "17.12.2026 11:06",
       "home": "Al Riyadh",
       "away": "Al Ittihad Jeddah"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 11:06",
+      "home": "Kongsvinger",
+      "away": "Ham-Kam"
     },
     {
       "type": "updated",
@@ -227,39 +233,21 @@
       "at": "17.12.2026 09:54",
       "home": "Maleyet Kafr El Dawar",
       "away": "El Harby"
-    },
-    {
-      "type": "updated",
-      "at": "17.12.2026 10:24",
-      "home": "Torino U20",
-      "away": "SS Lazio U20"
     }
   ],
   "today": {
-    "home": "Al Riyadh",
-    "away": "Al Ittihad Jeddah",
-    "league": "SUUD",
-    "date": "17.12.2026 14:45",
-    "matchCode": "4522654",
-    "odds": 1.41,
-    "patternScore": 68.5,
-    "patternText": "150.274/219.379",
-    "aiScore": 56,
-    "picks": 2
+    "home": "FK Qarabag",
+    "away": "FK Kapaz",
+    "league": "AZERPL",
+    "date": "17.12.2026 14:30",
+    "matchCode": "4523861",
+    "odds": 1.37,
+    "patternScore": 67.61,
+    "patternText": "236.867/350.349",
+    "aiScore": 55,
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "Al Riyadh",
-      "away": "Al Ittihad Jeddah",
-      "league": "SUUD",
-      "date": "17.12.2026 14:45",
-      "matchCode": "4522654",
-      "odds": 1.41,
-      "patternScore": 68.5,
-      "patternText": "150.274/219.379",
-      "aiScore": 56,
-      "picks": 2
-    },
     {
       "home": "FK Qarabag",
       "away": "FK Kapaz",
@@ -293,7 +281,7 @@
       "odds": 1.23,
       "patternScore": 68.42,
       "patternText": "222.104/324.620",
-      "aiScore": 68,
+      "aiScore": 67,
       "picks": 2
     },
     {
@@ -302,14 +290,54 @@
       "league": "MSR2",
       "date": "17.12.2026 12:30",
       "matchCode": "4538156",
-      "odds": 1.23,
-      "patternScore": 69.12,
-      "patternText": "306.893/444.001",
-      "aiScore": 66,
-      "picks": 1
+      "odds": 1.19,
+      "patternScore": 68.22,
+      "patternText": "220.777/323.625",
+      "aiScore": 62,
+      "picks": 2
+    },
+    {
+      "home": "Pkr Svay Rieng",
+      "away": "Lion City Sailors",
+      "league": "AFCAKŞ",
+      "date": "17.12.2026 12:00",
+      "matchCode": "4478185",
+      "odds": 1.13,
+      "patternScore": 69.49,
+      "patternText": "230.708/332.004",
+      "aiScore": 92,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Southam",
+      "away": "Blackburn",
+      "league": "İNCL",
+      "at": "17.12.2026 11:14",
+      "count": 3
+    },
+    {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "17.12.2026 11:10",
+      "count": 5
+    },
+    {
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "17.12.2026 11:10",
+      "count": 13
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "SC Paderborn",
+      "league": "AL1",
+      "at": "17.12.2026 11:07",
+      "count": 3
+    },
     {
       "home": "FSV Mainz 05",
       "away": "FC Koln",
@@ -351,34 +379,6 @@
       "league": "İTA",
       "at": "17.12.2026 10:46",
       "count": 7
-    },
-    {
-      "home": "Carrarese Calcio",
-      "away": "US Avellino",
-      "league": "İTB",
-      "at": "17.12.2026 10:46",
-      "count": 7
-    },
-    {
-      "home": "Benevento",
-      "away": "AC Pisa",
-      "league": "İTB",
-      "at": "17.12.2026 10:45",
-      "count": 6
-    },
-    {
-      "home": "Sevilla FC",
-      "away": "Racing Santander",
-      "league": "İS1",
-      "at": "17.12.2026 10:36",
-      "count": 5
-    },
-    {
-      "home": "CE Sabadell",
-      "away": "UD Las Palmas",
-      "league": "İS2",
-      "at": "17.12.2026 10:34",
-      "count": 5
     }
   ],
   "paywall": {
