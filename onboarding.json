@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 05:48",
+  "updatedAt": "17.12.2026 05:56",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 241,
       "rate": 68.5
     },
-    "totalAnalyses": 1438585,
+    "totalAnalyses": 1438590,
     "leagues": 279,
     "pro": {
       "won": 1299,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 412,
-    "analyses30d": 18799
+    "analyses24h": 411,
+    "analyses30d": 18798
   },
   "recentWins": [
     {
@@ -218,7 +218,7 @@
     },
     {
       "type": "analysis",
-      "count": 412
+      "count": 411
     }
   ],
   "today": {
@@ -247,6 +247,18 @@
       "picks": 1
     },
     {
+      "home": "PSM Makassar",
+      "away": "Garudayaksa",
+      "league": "ENDL1",
+      "date": "17.12.2026 08:30",
+      "matchCode": "4550445",
+      "odds": 1.27,
+      "patternScore": 68.24,
+      "patternText": "195.973/287.175",
+      "aiScore": 62,
+      "picks": 1
+    },
+    {
       "home": "Hong Linh Ha Tinh",
       "away": "Phu Dong FC",
       "league": "VİET",
@@ -265,9 +277,9 @@
       "date": "17.12.2026 11:00",
       "matchCode": "4544799",
       "odds": 1.12,
-      "patternScore": 70.63,
-      "patternText": "288.893/409.026",
-      "aiScore": 86,
+      "patternScore": 70.8,
+      "patternText": "357.443/504.892",
+      "aiScore": 87,
       "picks": 2
     },
     {
@@ -279,19 +291,7 @@
       "odds": 1.11,
       "patternScore": 70.86,
       "patternText": "360.041/508.113",
-      "aiScore": 92,
-      "picks": 1
-    },
-    {
-      "home": "PSM Makassar",
-      "away": "Garudayaksa",
-      "league": "ENDL1",
-      "date": "17.12.2026 08:30",
-      "matchCode": "4550445",
-      "odds": 1.1,
-      "patternScore": 70.8,
-      "patternText": "267.838/378.283",
-      "aiScore": 87,
+      "aiScore": 91,
       "picks": 1
     }
   ],
