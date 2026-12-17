@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 19:12",
+  "updatedAt": "17.12.2026 19:20",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 128,
       "rate": 64.1
     },
-    "totalAnalyses": 1448385,
+    "totalAnalyses": 1448411,
     "leagues": 275,
     "pro": {
       "won": 1270,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2019,
-    "analyses30d": 20408
+    "analyses24h": 2014,
+    "analyses30d": 20403
   },
   "recentWins": [
     {
@@ -236,30 +236,18 @@
     }
   ],
   "today": {
-    "home": "KAA Gent",
-    "away": "SK Brann",
+    "home": "Pafos Fc",
+    "away": "Heart of Midlothian",
     "league": "AVKL",
     "date": "17.12.2026 20:00",
-    "matchCode": "4549693",
-    "odds": 1.42,
-    "patternScore": 67.57,
-    "patternText": "217.400/321.718",
+    "matchCode": "4549695",
+    "odds": 1.41,
+    "patternScore": 67.45,
+    "patternText": "201.857/299.284",
     "aiScore": 55,
-    "picks": 7
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "league": "AVKL",
-      "date": "17.12.2026 20:00",
-      "matchCode": "4549693",
-      "odds": 1.42,
-      "patternScore": 67.57,
-      "patternText": "217.400/321.718",
-      "aiScore": 55,
-      "picks": 7
-    },
     {
       "home": "Pafos Fc",
       "away": "Heart of Midlothian",
@@ -269,8 +257,32 @@
       "odds": 1.41,
       "patternScore": 67.45,
       "patternText": "201.857/299.284",
-      "aiScore": 54,
+      "aiScore": 55,
       "picks": 5
+    },
+    {
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "league": "AVKL",
+      "date": "17.12.2026 20:00",
+      "matchCode": "4549694",
+      "odds": 1.32,
+      "patternScore": 67.78,
+      "patternText": "230.439/339.965",
+      "aiScore": 60,
+      "picks": 2
+    },
+    {
+      "home": "Xelaju MC",
+      "away": "CSD Municipal",
+      "league": "GUAT",
+      "date": "17.12.2026 21:00",
+      "matchCode": "4586948",
+      "odds": 1.31,
+      "patternScore": 68.69,
+      "patternText": "226.540/329.778",
+      "aiScore": 64,
+      "picks": 2
     },
     {
       "home": "Universitatea Craiova",
@@ -278,23 +290,11 @@
       "league": "AVKL",
       "date": "17.12.2026 20:00",
       "matchCode": "4549691",
-      "odds": 1.23,
-      "patternScore": 68.39,
-      "patternText": "211.453/309.182",
-      "aiScore": 67,
-      "picks": 3
-    },
-    {
-      "home": "FC Lugano",
-      "away": "Sint-Truidense VV",
-      "league": "AVKL",
-      "date": "17.12.2026 20:00",
-      "matchCode": "4549696",
-      "odds": 1.21,
-      "patternScore": 68.23,
-      "patternText": "209.062/306.423",
-      "aiScore": 68,
-      "picks": 5
+      "odds": 1.22,
+      "patternScore": 68.42,
+      "patternText": "208.433/304.644",
+      "aiScore": 77,
+      "picks": 2
     },
     {
       "home": "FK Crvena zvezda",
