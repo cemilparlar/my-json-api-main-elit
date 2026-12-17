@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 09:09",
+  "updatedAt": "17.12.2026 09:17",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 237,
       "rate": 69.6
     },
-    "totalAnalyses": 1439667,
+    "totalAnalyses": 1439993,
     "leagues": 279,
     "pro": {
       "won": 1300,
@@ -47,10 +47,24 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 686,
-    "analyses30d": 19078
+    "analyses24h": 703,
+    "analyses30d": 19095
   },
   "recentWins": [
+    {
+      "home": "Bansander U19",
+      "away": "Sporting Gijon",
+      "league": "ISPU18",
+      "date": "16.12.2026 17:00",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.93,
+      "probability": 83.33,
+      "patternScore": 66.48,
+      "aiScore": 51,
+      "firstHalf": "0 - 3",
+      "finalScore": "2 - 4",
+      "pro": false
+    },
     {
       "home": "Real Bedford",
       "away": "Kettering",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 1",
       "finalScore": "0 - 3",
       "pro": true
-    },
-    {
-      "home": "Las Rozas U18",
-      "away": "Atl Madrid U19",
-      "league": "ISPU18",
-      "date": "16.12.2026 16:30",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.65,
-      "probability": 71.43,
-      "patternScore": 66.73,
-      "aiScore": 51,
-      "firstHalf": "0 - 1",
-      "finalScore": "0 - 2",
-      "pro": true
     }
   ],
   "recentCoupons": [
@@ -156,6 +156,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Bansander U19",
+      "away": "Sporting Gijon",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.93,
+      "at": "16.12.2026 17:00"
+    },
+    {
+      "type": "won",
       "home": "Real Bedford",
       "away": "Kettering",
       "prediction": "Under 3.5 Goals",
@@ -177,14 +185,6 @@
       "prediction": "Under 2.5 Goals",
       "odds": 1.71,
       "at": "15.12.2026 19:45"
-    },
-    {
-      "type": "won",
-      "home": "Zamora FC",
-      "away": "Real Betis",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.68,
-      "at": "15.12.2026 18:00"
     },
     {
       "type": "updated",
@@ -243,7 +243,7 @@
     "matchCode": "4577314",
     "odds": 1.73,
     "patternScore": 68.33,
-    "patternText": "243.141/355.818",
+    "patternText": "243.143/355.820",
     "aiScore": 53,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4577314",
       "odds": 1.73,
       "patternScore": 68.33,
-      "patternText": "243.141/355.818",
+      "patternText": "243.143/355.820",
       "aiScore": 53,
       "picks": 1
     },
@@ -268,7 +268,7 @@
       "matchCode": "4585530",
       "odds": 1.66,
       "patternScore": 67.33,
-      "patternText": "220.454/327.427",
+      "patternText": "220.456/327.429",
       "aiScore": 51,
       "picks": 1
     },
@@ -292,7 +292,7 @@
       "matchCode": "4538160",
       "odds": 1.37,
       "patternScore": 68.05,
-      "patternText": "211.857/311.306",
+      "patternText": "211.859/311.308",
       "aiScore": 59,
       "picks": 1
     },
@@ -304,12 +304,26 @@
       "matchCode": "4523861",
       "odds": 1.37,
       "patternScore": 67.61,
-      "patternText": "236.853/350.329",
+      "patternText": "236.855/350.331",
       "aiScore": 55,
       "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Konyaspor",
+      "away": "Eyupspor",
+      "league": "TSL",
+      "at": "17.12.2026 09:16",
+      "count": 6
+    },
+    {
+      "home": "Batman Petrolspor",
+      "away": "Antalyaspor",
+      "league": "T1L",
+      "at": "17.12.2026 09:16",
+      "count": 6
+    },
     {
       "home": "Mardin 1969",
       "away": "Sariyer",
@@ -365,20 +379,6 @@
       "league": "T1L",
       "at": "17.12.2026 07:42",
       "count": 2
-    },
-    {
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "league": "TSL",
-      "at": "17.12.2026 07:40",
-      "count": 8
-    },
-    {
-      "home": "SC Telstar",
-      "away": "Willem",
-      "league": "HOL",
-      "at": "17.12.2026 07:15",
-      "count": 6
     }
   ],
   "paywall": {
