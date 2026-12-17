@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 21:40",
+  "updatedAt": "17.12.2026 21:48",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 105,
       "rate": 61.0
     },
-    "totalAnalyses": 1449265,
+    "totalAnalyses": 1449268,
     "leagues": 274,
     "pro": {
       "won": 1241,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1963,
-    "analyses30d": 20322
+    "analyses24h": 1966,
+    "analyses30d": 20325
   },
   "recentWins": [
     {
@@ -63,20 +63,6 @@
       "aiScore": 51,
       "firstHalf": "0 - 3",
       "finalScore": "2 - 4",
-      "pro": false
-    },
-    {
-      "home": "Real Bedford",
-      "away": "Kettering",
-      "league": "İNGNLP",
-      "date": "15.12.2026 19:45",
-      "prediction": "Under 3.5 Goals",
-      "odds": 1.76,
-      "probability": 80.0,
-      "patternScore": 67.44,
-      "aiScore": 53,
-      "firstHalf": "0 - 0",
-      "finalScore": "3 - 0",
       "pro": false
     },
     {
@@ -108,14 +94,28 @@
       "pro": false
     },
     {
-      "home": "Ballymena",
-      "away": "Linfield",
-      "league": "KİRLK",
-      "date": "15.12.2026 19:45",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.71,
-      "probability": 77.78,
-      "patternScore": 66.92,
+      "home": "Las Rozas U18",
+      "away": "Atl Madrid U19",
+      "league": "ISPU18",
+      "date": "16.12.2026 16:30",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.65,
+      "probability": 71.43,
+      "patternScore": 66.73,
+      "aiScore": 52,
+      "firstHalf": "0 - 1",
+      "finalScore": "0 - 2",
+      "pro": true
+    },
+    {
+      "home": "Polokwane City",
+      "away": "Golden Arrows",
+      "league": "GAFPSL",
+      "date": "16.12.2026 16:00",
+      "prediction": "1st Half Result X",
+      "odds": 1.63,
+      "probability": 76.92,
+      "patternScore": 68.05,
       "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
@@ -164,14 +164,6 @@
     },
     {
       "type": "won",
-      "home": "Real Bedford",
-      "away": "Kettering",
-      "prediction": "Under 3.5 Goals",
-      "odds": 1.76,
-      "at": "15.12.2026 19:45"
-    },
-    {
-      "type": "won",
       "home": "Leiria",
       "away": "FC Porto",
       "prediction": "1st Half Double Chance 1X",
@@ -185,6 +177,14 @@
       "prediction": "Over 3.5 Goals",
       "odds": 1.71,
       "at": "16.12.2026 20:00"
+    },
+    {
+      "type": "won",
+      "home": "Las Rozas U18",
+      "away": "Atl Madrid U19",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.65,
+      "at": "16.12.2026 16:30"
     },
     {
       "type": "updated",
