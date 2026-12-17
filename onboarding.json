@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 06:39",
+  "updatedAt": "17.12.2026 06:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 241,
       "rate": 68.5
     },
-    "totalAnalyses": 1438619,
+    "totalAnalyses": 1438653,
     "leagues": 279,
     "pro": {
       "won": 1299,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 414,
-    "analyses30d": 18801
+    "analyses24h": 417,
+    "analyses30d": 18804
   },
   "recentWins": [
     {
@@ -194,9 +194,15 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 06:23",
+      "at": "17.12.2026 06:39",
       "home": "Mumbai City FC",
       "away": "Atk Mohun Bagan"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 06:42",
+      "home": "Al Daklyeh",
+      "away": "La Viena Fc"
     },
     {
       "type": "updated",
@@ -212,25 +218,19 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 06:24",
-      "home": "Persib Bandung",
-      "away": "Johor Darul Tazim"
+      "at": "17.12.2026 06:40",
+      "home": "Aps Bomet",
+      "away": "AFC Leopards"
     },
     {
       "type": "updated",
-      "at": "17.12.2026 06:25",
-      "home": "Bandari FC",
-      "away": "Transmara Sugar"
-    },
-    {
-      "type": "updated",
-      "at": "17.12.2026 06:24",
+      "at": "17.12.2026 06:40",
       "home": "Pkr Svay Rieng",
       "away": "Lion City Sailors"
     },
     {
       "type": "updated",
-      "at": "17.12.2026 06:25",
+      "at": "17.12.2026 06:41",
       "home": "Cand",
       "away": "Van Hoa Hai Phong"
     }
@@ -266,34 +266,10 @@
       "league": "VİET",
       "date": "17.12.2026 11:00",
       "matchCode": "4551386",
-      "odds": 1.22,
-      "patternScore": 68.86,
-      "patternText": "363.040/527.236",
-      "aiScore": 69,
-      "picks": 2
-    },
-    {
-      "home": "Al Daklyeh",
-      "away": "La Viena Fc",
-      "league": "MSR2",
-      "date": "17.12.2026 12:30",
-      "matchCode": "4538156",
-      "odds": 1.18,
-      "patternScore": 70.14,
-      "patternText": "287.009/409.223",
-      "aiScore": 81,
-      "picks": 1
-    },
-    {
-      "home": "Bandari FC",
-      "away": "Transmara Sugar",
-      "league": "KEN",
-      "date": "17.12.2026 12:00",
-      "matchCode": "4581457",
-      "odds": 1.18,
-      "patternScore": 70.12,
-      "patternText": "280.906/400.607",
-      "aiScore": 74,
+      "odds": 1.23,
+      "patternScore": 69.55,
+      "patternText": "231.374/332.670",
+      "aiScore": 72,
       "picks": 1
     },
     {
@@ -302,10 +278,34 @@
       "league": "KEN",
       "date": "17.12.2026 12:00",
       "matchCode": "4581456",
-      "odds": 1.17,
+      "odds": 1.2,
       "patternScore": 70.05,
       "patternText": "293.958/419.648",
-      "aiScore": 74,
+      "aiScore": 70,
+      "picks": 1
+    },
+    {
+      "home": "Torino U20",
+      "away": "SS Lazio U20",
+      "league": "İTAPŞ1",
+      "date": "17.12.2026 11:00",
+      "matchCode": "4544799",
+      "odds": 1.13,
+      "patternScore": 69.99,
+      "patternText": "236.568/338.017",
+      "aiScore": 86,
+      "picks": 2
+    },
+    {
+      "home": "Pkr Svay Rieng",
+      "away": "Lion City Sailors",
+      "league": "AFCAKŞ",
+      "date": "17.12.2026 12:00",
+      "matchCode": "4478185",
+      "odds": 1.13,
+      "patternScore": 69.93,
+      "patternText": "243.814/348.646",
+      "aiScore": 87,
       "picks": 1
     }
   ],
