@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 07:40",
+  "updatedAt": "17.12.2026 07:51",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 241,
       "rate": 68.5
     },
-    "totalAnalyses": 1438820,
+    "totalAnalyses": 1438935,
     "leagues": 279,
     "pro": {
       "won": 1299,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 503,
-    "analyses30d": 18887
+    "analyses24h": 596,
+    "analyses30d": 18983
   },
   "recentWins": [
     {
@@ -261,6 +261,18 @@
       "picks": 1
     },
     {
+      "home": "3k",
+      "away": "Shabana",
+      "league": "KEN",
+      "date": "17.12.2026 13:00",
+      "matchCode": "4581455",
+      "odds": 1.23,
+      "patternScore": 68.42,
+      "patternText": "222.090/324.600",
+      "aiScore": 69,
+      "picks": 2
+    },
+    {
       "home": "Al Daklyeh",
       "away": "La Viena Fc",
       "league": "MSR2",
@@ -285,18 +297,6 @@
       "picks": 3
     },
     {
-      "home": "3k",
-      "away": "Shabana",
-      "league": "KEN",
-      "date": "17.12.2026 13:00",
-      "matchCode": "4581455",
-      "odds": 1.16,
-      "patternScore": 68.67,
-      "patternText": "224.546/327.012",
-      "aiScore": 74,
-      "picks": 1
-    },
-    {
       "home": "Pkr Svay Rieng",
       "away": "Lion City Sailors",
       "league": "AFCAKŞ",
@@ -305,11 +305,67 @@
       "odds": 1.13,
       "patternScore": 69.93,
       "patternText": "243.814/348.646",
-      "aiScore": 89,
+      "aiScore": 88,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Royal Antwerp",
+      "away": "OH Leuven",
+      "league": "BEL",
+      "at": "17.12.2026 07:50",
+      "count": 5
+    },
+    {
+      "home": "US Lecce",
+      "away": "Inter",
+      "league": "İTA",
+      "at": "17.12.2026 07:47",
+      "count": 4
+    },
+    {
+      "home": "Verona",
+      "away": "US Cremonese",
+      "league": "İTB",
+      "at": "17.12.2026 07:46",
+      "count": 6
+    },
+    {
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "league": "AL2",
+      "at": "17.12.2026 07:42",
+      "count": 11
+    },
+    {
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "league": "İTA",
+      "at": "17.12.2026 07:42",
+      "count": 9
+    },
+    {
+      "home": "Nuremberg",
+      "away": "Osnabruck",
+      "league": "AL2",
+      "at": "17.12.2026 07:42",
+      "count": 6
+    },
+    {
+      "home": "Bursaspor",
+      "away": "Umraniyespor",
+      "league": "T1L",
+      "at": "17.12.2026 07:42",
+      "count": 2
+    },
+    {
+      "home": "Kasimpasa",
+      "away": "Fenerbahce",
+      "league": "TSL",
+      "at": "17.12.2026 07:40",
+      "count": 8
+    },
     {
       "home": "SC Telstar",
       "away": "Willem",
@@ -323,62 +379,6 @@
       "league": "İTK",
       "at": "16.12.2026 19:15",
       "count": 5
-    },
-    {
-      "home": "Liverpool",
-      "away": "AFC Bournemouth",
-      "league": "İNLK",
-      "at": "16.12.2026 19:00",
-      "count": 9
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "Sunderland",
-      "league": "İNLK",
-      "at": "16.12.2026 18:24",
-      "count": 8
-    },
-    {
-      "home": "Bologna FC",
-      "away": "Palermo FC",
-      "league": "İTK",
-      "at": "15.12.2026 19:29",
-      "count": 3
-    },
-    {
-      "home": "SC Braga",
-      "away": "Egnatia",
-      "league": "AVKL",
-      "at": "14.12.2026 22:03",
-      "count": 13
-    },
-    {
-      "home": "Universitatea Craiova",
-      "away": "FC Copenhagen",
-      "league": "AVKL",
-      "at": "14.12.2026 22:02",
-      "count": 6
-    },
-    {
-      "home": "Borac Banja Lu",
-      "away": "Riga Fc",
-      "league": "AVKL",
-      "at": "14.12.2026 22:02",
-      "count": 5
-    },
-    {
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "league": "İNLK",
-      "at": "14.12.2026 22:02",
-      "count": 3
-    },
-    {
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "league": "AVKL",
-      "at": "14.12.2026 22:01",
-      "count": 1
     }
   ],
   "paywall": {
