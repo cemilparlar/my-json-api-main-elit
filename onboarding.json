@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 15:29",
+  "updatedAt": "17.12.2026 15:39",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 125,
-      "lost": 57,
-      "total": 182,
-      "rate": 68.7
+      "won": 126,
+      "lost": 58,
+      "total": 184,
+      "rate": 68.5
     },
-    "totalAnalyses": 1445947,
+    "totalAnalyses": 1446098,
     "leagues": 278,
     "pro": {
-      "won": 1293,
+      "won": 1295,
       "lost": 557,
-      "total": 1850,
+      "total": 1852,
       "rate": 69.9
     },
     "insights": {
-      "won": 2082,
-      "lost": 947,
-      "total": 3029,
+      "won": 2079,
+      "lost": 946,
+      "total": 3025,
       "rate": 68.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1762,
-    "analyses30d": 20144
+    "analyses24h": 1816,
+    "analyses30d": 20198
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 1.71,
       "probability": 77.78,
       "patternScore": 66.92,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
@@ -243,7 +243,7 @@
     "matchCode": "4532596",
     "odds": 1.59,
     "patternScore": 67.11,
-    "patternText": "158.787/236.610",
+    "patternText": "158.795/236.620",
     "aiScore": 54,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4532596",
       "odds": 1.59,
       "patternScore": 67.11,
-      "patternText": "158.787/236.610",
+      "patternText": "158.795/236.620",
       "aiScore": 54,
       "picks": 1
     },
@@ -268,21 +268,9 @@
       "matchCode": "4549695",
       "odds": 1.41,
       "patternScore": 67.46,
-      "patternText": "201.725/299.028",
+      "patternText": "201.745/299.062",
       "aiScore": 54,
       "picks": 5
-    },
-    {
-      "home": "Al Muharraq",
-      "away": "Khalidiya",
-      "league": "BAHSK",
-      "date": "17.12.2026 16:00",
-      "matchCode": "4586950",
-      "odds": 1.23,
-      "patternScore": 68.0,
-      "patternText": "230.540/339.026",
-      "aiScore": 60,
-      "picks": 2
     },
     {
       "home": "Universitatea Craiova",
@@ -292,7 +280,7 @@
       "matchCode": "4549691",
       "odds": 1.23,
       "patternScore": 68.39,
-      "patternText": "211.293/308.950",
+      "patternText": "211.313/308.976",
       "aiScore": 66,
       "picks": 3
     },
@@ -304,12 +292,31 @@
       "matchCode": "4584437",
       "odds": 1.21,
       "patternScore": 67.89,
-      "patternText": "238.290/351.000",
+      "patternText": "238.310/351.026",
       "aiScore": 63,
       "picks": 1
+    },
+    {
+      "home": "FC Lugano",
+      "away": "Sint-Truidense VV",
+      "league": "AVKL",
+      "date": "17.12.2026 20:00",
+      "matchCode": "4549696",
+      "odds": 1.21,
+      "patternScore": 68.23,
+      "patternText": "208.966/306.269",
+      "aiScore": 67,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Muglaspor",
+      "away": "A. Keciorengucu",
+      "league": "T1L",
+      "at": "17.12.2026 15:38",
+      "count": 4
+    },
     {
       "home": "Panathinaikos",
       "away": "Brighton & Hove Albion",
@@ -371,13 +378,6 @@
       "away": "VfB Stuttgart",
       "league": "AL1",
       "at": "17.12.2026 15:04",
-      "count": 8
-    },
-    {
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
-      "league": "İTA",
-      "at": "17.12.2026 15:03",
       "count": 8
     }
   ],
