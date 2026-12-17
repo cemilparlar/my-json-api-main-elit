@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 18:25",
+  "updatedAt": "17.12.2026 18:35",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 94,
+      "won": 93,
       "lost": 46,
-      "total": 140,
-      "rate": 67.1
+      "total": 139,
+      "rate": 66.9
     },
-    "totalAnalyses": 1447864,
+    "totalAnalyses": 1447911,
     "leagues": 276,
     "pro": {
       "won": 1270,
@@ -47,7 +47,7 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2022,
+    "analyses24h": 2021,
     "analyses30d": 20423
   },
   "recentWins": [
@@ -194,7 +194,7 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 13:14",
+      "at": "17.12.2026 18:30",
       "home": "Wisla Plock",
       "away": "Lech Poznan"
     },
@@ -218,7 +218,7 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 17:27",
+      "at": "17.12.2026 18:30",
       "home": "FK Crvena zvezda",
       "away": "Trabzonspor"
     },
@@ -311,24 +311,45 @@
   ],
   "recentAnalyzed": [
     {
-      "home": "Panathinaikos",
-      "away": "Brighton & Hove Albion",
-      "league": "AVKL",
-      "at": "17.12.2026 17:46",
-      "count": 6
-    },
-    {
       "home": "KAA Gent",
       "away": "SK Brann",
       "league": "AVKL",
-      "at": "17.12.2026 17:46",
+      "at": "17.12.2026 18:32",
+      "count": 8
+    },
+    {
+      "home": "Inter Escaldes",
+      "away": "AGF Aarhus",
+      "league": "AVKL",
+      "at": "17.12.2026 18:31",
+      "count": 2
+    },
+    {
+      "home": "SC Braga",
+      "away": "Egnatia",
+      "league": "AVKL",
+      "at": "17.12.2026 18:31",
       "count": 8
     },
     {
       "home": "FK Crvena zvezda",
       "away": "Trabzonspor",
       "league": "AVKL",
-      "at": "17.12.2026 17:27",
+      "at": "17.12.2026 18:30",
+      "count": 8
+    },
+    {
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "league": "İNLK",
+      "at": "17.12.2026 18:30",
+      "count": 14
+    },
+    {
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "league": "AVKL",
+      "at": "17.12.2026 17:46",
       "count": 6
     },
     {
@@ -346,13 +367,6 @@
       "count": 13
     },
     {
-      "home": "SC Braga",
-      "away": "Egnatia",
-      "league": "AVKL",
-      "at": "17.12.2026 16:29",
-      "count": 12
-    },
-    {
       "home": "FC Famalicao",
       "away": "FC Porto",
       "league": "POR",
@@ -365,20 +379,6 @@
       "league": "İNP",
       "at": "17.12.2026 16:19",
       "count": 6
-    },
-    {
-      "home": "Celta Vigo B",
-      "away": "CD Eldense",
-      "league": "İS2",
-      "at": "17.12.2026 16:19",
-      "count": 7
-    },
-    {
-      "home": "Manisa FK",
-      "away": "Sariyer",
-      "league": "T1L",
-      "at": "17.12.2026 16:18",
-      "count": 3
     }
   ],
   "paywall": {
