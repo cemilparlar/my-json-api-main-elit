@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 07:14",
+  "updatedAt": "17.12.2026 07:22",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 241,
       "rate": 68.5
     },
-    "totalAnalyses": 1438716,
+    "totalAnalyses": 1438758,
     "leagues": 279,
     "pro": {
       "won": 1299,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 440,
-    "analyses30d": 18827
+    "analyses24h": 480,
+    "analyses30d": 18867
   },
   "recentWins": [
     {
@@ -206,12 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 01:15",
-      "home": "Club Deportivo Maraton",
-      "away": "Deportivo Olimpia"
-    },
-    {
-      "type": "updated",
       "at": "17.12.2026 07:00",
       "home": "Torino U20",
       "away": "SS Lazio U20"
@@ -233,6 +227,12 @@
       "at": "17.12.2026 07:04",
       "home": "Cand",
       "away": "Van Hoa Hai Phong"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 07:01",
+      "home": "Hong Linh Ha Tinh",
+      "away": "Phu Dong FC"
     }
   ],
   "today": {
@@ -269,7 +269,7 @@
       "odds": 1.21,
       "patternScore": 67.04,
       "patternText": "155.726/232.303",
-      "aiScore": 66,
+      "aiScore": 65,
       "picks": 2
     },
     {
@@ -293,7 +293,7 @@
       "odds": 1.16,
       "patternScore": 68.67,
       "patternText": "224.546/327.012",
-      "aiScore": 74,
+      "aiScore": 73,
       "picks": 1
     },
     {
@@ -305,11 +305,18 @@
       "odds": 1.13,
       "patternScore": 69.93,
       "patternText": "243.814/348.646",
-      "aiScore": 90,
+      "aiScore": 88,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SC Telstar",
+      "away": "Willem",
+      "league": "HOL",
+      "at": "17.12.2026 07:15",
+      "count": 6
+    },
     {
       "home": "SSC Napoli",
       "away": "ACF Fiorentina",
@@ -372,13 +379,6 @@
       "league": "AVKL",
       "at": "14.12.2026 22:01",
       "count": 1
-    },
-    {
-      "home": "Ajax",
-      "away": "Getafe CF",
-      "league": "AVKL",
-      "at": "14.12.2026 22:01",
-      "count": 2
     }
   ],
   "paywall": {
