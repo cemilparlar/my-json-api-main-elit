@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 12:57",
+  "updatedAt": "17.12.2026 13:05",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 134,
-      "lost": 55,
-      "total": 189,
-      "rate": 70.9
+      "won": 130,
+      "lost": 51,
+      "total": 181,
+      "rate": 71.8
     },
-    "totalAnalyses": 1443365,
+    "totalAnalyses": 1443373,
     "leagues": 279,
     "pro": {
-      "won": 1289,
-      "lost": 554,
-      "total": 1843,
-      "rate": 69.9
+      "won": 1288,
+      "lost": 550,
+      "total": 1838,
+      "rate": 70.1
     },
     "insights": {
-      "won": 2073,
-      "lost": 942,
-      "total": 3015,
-      "rate": 68.8
+      "won": 2069,
+      "lost": 934,
+      "total": 3003,
+      "rate": 68.9
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1182,
-    "analyses30d": 19588
+    "analyses24h": 1176,
+    "analyses30d": 19546
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.68,
       "probability": 87.5,
       "patternScore": 66.34,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 1",
       "finalScore": "0 - 3",
       "pro": true
@@ -281,7 +281,7 @@
       "odds": 1.21,
       "patternScore": 67.9,
       "patternText": "238.174/350.782",
-      "aiScore": 63,
+      "aiScore": 64,
       "picks": 1
     },
     {
@@ -297,19 +297,26 @@
       "picks": 1
     },
     {
-      "home": "Nice U19",
-      "away": "AS Monaco U19",
-      "league": "FRU19",
-      "date": "17.12.2026 13:30",
-      "matchCode": "4562321",
+      "home": "Hellas Verona",
+      "away": "Sassuolo U20",
+      "league": "İTAPŞ1",
+      "date": "17.12.2026 15:00",
+      "matchCode": "4544800",
       "odds": 1.09,
-      "patternScore": 70.9,
-      "patternText": "316.492/446.394",
-      "aiScore": 93,
+      "patternScore": 70.42,
+      "patternText": "264.241/375.221",
+      "aiScore": 86,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AD Ceuta",
+      "away": "Eibar",
+      "league": "İS2",
+      "at": "17.12.2026 13:00",
+      "count": 8
+    },
     {
       "home": "Derby County",
       "away": "Lincoln City",
@@ -372,13 +379,6 @@
       "league": "AL1",
       "at": "17.12.2026 11:07",
       "count": 3
-    },
-    {
-      "home": "FSV Mainz 05",
-      "away": "FC Koln",
-      "league": "AL1",
-      "at": "17.12.2026 10:52",
-      "count": 8
     }
   ],
   "paywall": {
