@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 11:50",
+  "updatedAt": "17.12.2026 12:00",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 71.6
     },
-    "totalAnalyses": 1442511,
+    "totalAnalyses": 1442712,
     "leagues": 280,
     "pro": {
       "won": 1298,
@@ -36,9 +36,9 @@
       "rate": 69.9
     },
     "insights": {
-      "won": 2087,
+      "won": 2086,
       "lost": 950,
-      "total": 3037,
+      "total": 3036,
       "rate": 68.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 965,
-    "analyses30d": 19376
+    "analyses24h": 1011,
+    "analyses30d": 19413
   },
   "recentWins": [
     {
@@ -230,9 +230,9 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 11:48",
-      "home": "Maleyet Kafr El Dawar",
-      "away": "El Harby"
+      "at": "17.12.2026 10:24",
+      "home": "Torino U20",
+      "away": "SS Lazio U20"
     }
   ],
   "today": {
@@ -259,6 +259,18 @@
       "patternText": "236.867/350.349",
       "aiScore": 54,
       "picks": 3
+    },
+    {
+      "home": "Bengaluru FC",
+      "away": "East Bengal FC",
+      "league": "HİNSL",
+      "date": "17.12.2026 14:00",
+      "matchCode": "4572375",
+      "odds": 1.27,
+      "patternScore": 68.61,
+      "patternText": "220.971/322.084",
+      "aiScore": 62,
+      "picks": 2
     },
     {
       "home": "Bul",
@@ -295,21 +307,16 @@
       "patternText": "230.346/338.726",
       "aiScore": 60,
       "picks": 2
-    },
-    {
-      "home": "Al Daklyeh",
-      "away": "La Viena Fc",
-      "league": "MSR2",
-      "date": "17.12.2026 12:30",
-      "matchCode": "4538156",
-      "odds": 1.19,
-      "patternScore": 68.22,
-      "patternText": "220.777/323.625",
-      "aiScore": 62,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Waasland-Beveren",
+      "away": "KV Mechelen",
+      "league": "BEL",
+      "at": "17.12.2026 11:53",
+      "count": 6
+    },
     {
       "home": "Burnley",
       "away": "Stoke City",
@@ -372,13 +379,6 @@
       "league": "İTB",
       "at": "17.12.2026 10:47",
       "count": 4
-    },
-    {
-      "home": "Calcio Padova",
-      "away": "Cesena FC",
-      "league": "İTB",
-      "at": "17.12.2026 10:47",
-      "count": 6
     }
   ],
   "paywall": {
