@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 16:06",
+  "updatedAt": "17.12.2026 16:14",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 116,
-      "lost": 57,
-      "total": 173,
-      "rate": 67.1
+      "lost": 63,
+      "total": 179,
+      "rate": 64.8
     },
-    "totalAnalyses": 1446488,
+    "totalAnalyses": 1446505,
     "leagues": 278,
     "pro": {
       "won": 1295,
@@ -37,8 +37,8 @@
     },
     "insights": {
       "won": 2081,
-      "lost": 947,
-      "total": 3028,
+      "lost": 948,
+      "total": 3029,
       "rate": 68.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1957,
-    "analyses30d": 20320
+    "analyses24h": 1966,
+    "analyses30d": 20329
   },
   "recentWins": [
     {
@@ -224,13 +224,13 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 14:47",
+      "at": "17.12.2026 16:13",
       "home": "FK Crvena zvezda",
       "away": "Trabzonspor"
     },
     {
       "type": "updated",
-      "at": "17.12.2026 15:28",
+      "at": "17.12.2026 16:13",
       "home": "Panathinaikos",
       "away": "Brighton & Hove Albion"
     }
@@ -243,7 +243,7 @@
     "matchCode": "4532596",
     "odds": 1.59,
     "patternScore": 67.11,
-    "patternText": "158.795/236.620",
+    "patternText": "158.799/236.626",
     "aiScore": 54,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4532596",
       "odds": 1.59,
       "patternScore": 67.11,
-      "patternText": "158.795/236.620",
+      "patternText": "158.799/236.626",
       "aiScore": 54,
       "picks": 1
     },
@@ -268,7 +268,7 @@
       "matchCode": "4549695",
       "odds": 1.41,
       "patternScore": 67.46,
-      "patternText": "201.745/299.062",
+      "patternText": "201.765/299.092",
       "aiScore": 54,
       "picks": 5
     },
@@ -280,7 +280,7 @@
       "matchCode": "4549691",
       "odds": 1.23,
       "patternScore": 68.39,
-      "patternText": "211.313/308.976",
+      "patternText": "211.333/309.006",
       "aiScore": 66,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4584437",
       "odds": 1.21,
       "patternScore": 67.89,
-      "patternText": "238.310/351.026",
+      "patternText": "238.330/351.056",
       "aiScore": 63,
       "picks": 1
     },
@@ -304,12 +304,47 @@
       "matchCode": "4549696",
       "odds": 1.21,
       "patternScore": 68.23,
-      "patternText": "208.966/306.269",
+      "patternText": "208.986/306.299",
       "aiScore": 67,
       "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FK Crvena zvezda",
+      "away": "Trabzonspor",
+      "league": "AVKL",
+      "at": "17.12.2026 16:13",
+      "count": 5
+    },
+    {
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "league": "AVKL",
+      "at": "17.12.2026 16:13",
+      "count": 7
+    },
+    {
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "league": "İNLK",
+      "at": "17.12.2026 16:13",
+      "count": 14
+    },
+    {
+      "home": "Ajax",
+      "away": "Getafe CF",
+      "league": "AVKL",
+      "at": "17.12.2026 16:12",
+      "count": 3
+    },
+    {
+      "home": "KAA Gent",
+      "away": "SK Brann",
+      "league": "AVKL",
+      "at": "17.12.2026 16:12",
+      "count": 7
+    },
     {
       "home": "Atalanta",
       "away": "SSC Napoli",
@@ -344,41 +379,6 @@
       "league": "BEL",
       "at": "17.12.2026 15:53",
       "count": 11
-    },
-    {
-      "home": "Getafe CF",
-      "away": "Levante UD",
-      "league": "İS1",
-      "at": "17.12.2026 15:53",
-      "count": 5
-    },
-    {
-      "home": "Sporting Gijon",
-      "away": "CD Leganes",
-      "league": "İS2",
-      "at": "17.12.2026 15:52",
-      "count": 7
-    },
-    {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "17.12.2026 15:44",
-      "count": 17
-    },
-    {
-      "home": "Union Berlin",
-      "away": "TSG Hoffenheim",
-      "league": "AL1",
-      "at": "17.12.2026 15:43",
-      "count": 4
-    },
-    {
-      "home": "Palermo FC",
-      "away": "Virtus Entella",
-      "league": "İTB",
-      "at": "17.12.2026 15:41",
-      "count": 4
     }
   ],
   "paywall": {
