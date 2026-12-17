@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 08:35",
+  "updatedAt": "17.12.2026 08:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 236,
       "rate": 69.5
     },
-    "totalAnalyses": 1439167,
+    "totalAnalyses": 1439344,
     "leagues": 279,
     "pro": {
       "won": 1299,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 617,
-    "analyses30d": 19009
+    "analyses24h": 623,
+    "analyses30d": 19015
   },
   "recentWins": [
     {
@@ -188,6 +188,12 @@
     },
     {
       "type": "updated",
+      "at": "17.12.2026 08:36",
+      "home": "Mardin 1969",
+      "away": "Sariyer"
+    },
+    {
+      "type": "updated",
       "at": "17.12.2026 07:59",
       "home": "PSM Makassar",
       "away": "Garudayaksa"
@@ -207,6 +213,12 @@
     {
       "type": "updated",
       "at": "17.12.2026 08:33",
+      "home": "Pharco FC",
+      "away": "Tanta FC"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 08:33",
       "home": "Maleyet Kafr El Dawar",
       "away": "El Harby"
     },
@@ -218,21 +230,9 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 08:32",
-      "home": "Persib Bandung",
-      "away": "Johor Darul Tazim"
-    },
-    {
-      "type": "updated",
       "at": "17.12.2026 08:31",
-      "home": "Pkr Svay Rieng",
-      "away": "Lion City Sailors"
-    },
-    {
-      "type": "updated",
-      "at": "17.12.2026 08:01",
-      "home": "3k",
-      "away": "Shabana"
+      "home": "Aps Bomet",
+      "away": "AFC Leopards"
     }
   ],
   "today": {
@@ -244,7 +244,7 @@
     "odds": 1.73,
     "patternScore": 68.33,
     "patternText": "243.141/355.818",
-    "aiScore": 52,
+    "aiScore": 53,
     "picks": 1
   },
   "todayList": [
@@ -257,32 +257,32 @@
       "odds": 1.73,
       "patternScore": 68.33,
       "patternText": "243.141/355.818",
-      "aiScore": 52,
+      "aiScore": 53,
       "picks": 1
     },
     {
-      "home": "Bul",
-      "away": "Maroons",
-      "league": "UGA",
-      "date": "17.12.2026 13:00",
-      "matchCode": "4547713",
-      "odds": 1.36,
-      "patternScore": 66.06,
-      "patternText": "150.912/228.456",
-      "aiScore": 54,
-      "picks": 3
+      "home": "Al Nahda",
+      "away": "Sohar SC",
+      "league": "UMMSK",
+      "date": "17.12.2026 12:50",
+      "matchCode": "4585530",
+      "odds": 1.66,
+      "patternScore": 67.33,
+      "patternText": "220.454/327.427",
+      "aiScore": 51,
+      "picks": 1
     },
     {
-      "home": "3k",
-      "away": "Shabana",
-      "league": "KEN",
-      "date": "17.12.2026 13:00",
-      "matchCode": "4581455",
+      "home": "Hong Linh Ha Tinh",
+      "away": "Phu Dong FC",
+      "league": "VİET",
+      "date": "17.12.2026 11:00",
+      "matchCode": "4551386",
       "odds": 1.23,
-      "patternScore": 68.42,
-      "patternText": "222.090/324.600",
-      "aiScore": 68,
-      "picks": 2
+      "patternScore": 69.55,
+      "patternText": "231.374/332.670",
+      "aiScore": 71,
+      "picks": 1
     },
     {
       "home": "Al Daklyeh",
@@ -293,23 +293,30 @@
       "odds": 1.21,
       "patternScore": 67.04,
       "patternText": "155.726/232.303",
-      "aiScore": 65,
+      "aiScore": 64,
       "picks": 2
     },
     {
-      "home": "Pkr Svay Rieng",
-      "away": "Lion City Sailors",
-      "league": "AFCAKŞ",
+      "home": "Aps Bomet",
+      "away": "AFC Leopards",
+      "league": "KEN",
       "date": "17.12.2026 12:00",
-      "matchCode": "4478185",
-      "odds": 1.13,
-      "patternScore": 69.92,
-      "patternText": "239.820/343.014",
-      "aiScore": 90,
+      "matchCode": "4581456",
+      "odds": 1.2,
+      "patternScore": 69.95,
+      "patternText": "291.092/416.140",
+      "aiScore": 70,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Mardin 1969",
+      "away": "Sariyer",
+      "league": "T1L",
+      "at": "17.12.2026 08:36",
+      "count": 3
+    },
     {
       "home": "Royal Antwerp",
       "away": "OH Leuven",
@@ -372,13 +379,6 @@
       "league": "HOL",
       "at": "17.12.2026 07:15",
       "count": 6
-    },
-    {
-      "home": "SSC Napoli",
-      "away": "ACF Fiorentina",
-      "league": "İTK",
-      "at": "16.12.2026 19:15",
-      "count": 5
     }
   ],
   "paywall": {
