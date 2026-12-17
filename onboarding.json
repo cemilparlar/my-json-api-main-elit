@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 10:00",
+  "updatedAt": "17.12.2026 10:08",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 165,
-      "lost": 72,
-      "total": 237,
-      "rate": 69.6
+      "won": 156,
+      "lost": 66,
+      "total": 222,
+      "rate": 70.3
     },
-    "totalAnalyses": 1440864,
+    "totalAnalyses": 1440874,
     "leagues": 279,
     "pro": {
       "won": 1300,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 706,
-    "analyses30d": 19106
+    "analyses24h": 711,
+    "analyses30d": 19111
   },
   "recentWins": [
     {
@@ -224,15 +224,15 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 09:53",
-      "home": "Pharco FC",
-      "away": "Tanta FC"
-    },
-    {
-      "type": "updated",
       "at": "17.12.2026 09:54",
       "home": "Maleyet Kafr El Dawar",
       "away": "El Harby"
+    },
+    {
+      "type": "updated",
+      "at": "17.12.2026 09:51",
+      "home": "Torino U20",
+      "away": "SS Lazio U20"
     }
   ],
   "today": {
@@ -244,7 +244,7 @@
     "odds": 1.73,
     "patternScore": 68.33,
     "patternText": "243.143/355.820",
-    "aiScore": 52,
+    "aiScore": 53,
     "picks": 1
   },
   "todayList": [
@@ -257,32 +257,20 @@
       "odds": 1.73,
       "patternScore": 68.33,
       "patternText": "243.143/355.820",
-      "aiScore": 52,
+      "aiScore": 53,
       "picks": 1
     },
     {
-      "home": "Hellas Verona",
-      "away": "Sassuolo U20",
-      "league": "İTAPŞ1",
-      "date": "17.12.2026 15:00",
-      "matchCode": "4544800",
-      "odds": 1.39,
-      "patternScore": 68.3,
-      "patternText": "211.563/309.775",
-      "aiScore": 57,
-      "picks": 1
-    },
-    {
-      "home": "Maleyet Kafr El Dawar",
-      "away": "El Harby",
-      "league": "MSR2",
-      "date": "17.12.2026 12:30",
-      "matchCode": "4538160",
-      "odds": 1.37,
-      "patternScore": 68.05,
-      "patternText": "211.859/311.308",
-      "aiScore": 59,
-      "picks": 1
+      "home": "Al Riyadh",
+      "away": "Al Ittihad Jeddah",
+      "league": "SUUD",
+      "date": "17.12.2026 14:45",
+      "matchCode": "4522654",
+      "odds": 1.41,
+      "patternScore": 68.5,
+      "patternText": "150.266/219.369",
+      "aiScore": 56,
+      "picks": 2
     },
     {
       "home": "FK Qarabag",
@@ -297,15 +285,27 @@
       "picks": 3
     },
     {
+      "home": "Bul",
+      "away": "Maroons",
+      "league": "UGA",
+      "date": "17.12.2026 13:00",
+      "matchCode": "4547713",
+      "odds": 1.24,
+      "patternScore": 66.98,
+      "patternText": "160.274/239.282",
+      "aiScore": 68,
+      "picks": 2
+    },
+    {
       "home": "3k",
       "away": "Shabana",
       "league": "KEN",
       "date": "17.12.2026 13:00",
       "matchCode": "4581455",
-      "odds": 1.31,
-      "patternScore": 69.63,
-      "patternText": "130.002/186.714",
-      "aiScore": 70,
+      "odds": 1.23,
+      "patternScore": 68.42,
+      "patternText": "222.092/324.602",
+      "aiScore": 69,
       "picks": 2
     }
   ],
