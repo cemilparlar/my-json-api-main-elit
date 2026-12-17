@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 12:38",
+  "updatedAt": "17.12.2026 12:46",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 139,
+      "won": 134,
       "lost": 55,
-      "total": 194,
-      "rate": 71.6
+      "total": 189,
+      "rate": 70.9
     },
-    "totalAnalyses": 1443202,
+    "totalAnalyses": 1443263,
     "leagues": 279,
     "pro": {
       "won": 1289,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1095,
-    "analyses30d": 19496
+    "analyses24h": 1150,
+    "analyses30d": 19556
   },
   "recentWins": [
     {
@@ -261,18 +261,6 @@
       "picks": 3
     },
     {
-      "home": "Bengaluru FC",
-      "away": "East Bengal FC",
-      "league": "HİNSL",
-      "date": "17.12.2026 14:00",
-      "matchCode": "4572375",
-      "odds": 1.27,
-      "patternScore": 68.61,
-      "patternText": "220.985/322.098",
-      "aiScore": 62,
-      "picks": 2
-    },
-    {
       "home": "Al Muharraq",
       "away": "Khalidiya",
       "league": "BAHSK",
@@ -283,6 +271,18 @@
       "patternText": "230.360/338.740",
       "aiScore": 60,
       "picks": 2
+    },
+    {
+      "home": "Cadiz CF",
+      "away": "Sporting Gijon",
+      "league": "İSPK",
+      "date": "17.12.2026 18:00",
+      "matchCode": "4584437",
+      "odds": 1.21,
+      "patternScore": 67.9,
+      "patternText": "238.174/350.782",
+      "aiScore": 63,
+      "picks": 1
     },
     {
       "home": "Mardin 1969",
@@ -310,6 +310,13 @@
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Derby County",
+      "away": "Lincoln City",
+      "league": "İNCL",
+      "at": "17.12.2026 12:45",
+      "count": 6
+    },
     {
       "home": "AFC Bournemouth",
       "away": "Coventry City",
@@ -372,13 +379,6 @@
       "league": "AL1",
       "at": "17.12.2026 10:52",
       "count": 8
-    },
-    {
-      "home": "SV Elversberg",
-      "away": "Hamburger SV",
-      "league": "AL1",
-      "at": "17.12.2026 10:48",
-      "count": 4
     }
   ],
   "paywall": {
