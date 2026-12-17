@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 00:00",
+  "updatedAt": "17.12.2026 00:12",
   "config": {
     "pages": [
       "engine",
@@ -187,12 +187,6 @@
       "at": "15.12.2026 18:00"
     },
     {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.51,
-      "at": "16.12.2026 12:04"
-    },
-    {
       "type": "updated",
       "at": "16.12.2026 18:24",
       "home": "Crystal Palace",
@@ -233,6 +227,12 @@
       "at": "16.12.2026 18:59",
       "home": "Koge Women",
       "away": "Benfica Women"
+    },
+    {
+      "type": "updated",
+      "at": "16.12.2026 19:01",
+      "home": "PSG Women",
+      "away": "Juventus Women"
     }
   ],
   "today": {
@@ -261,6 +261,30 @@
       "picks": 1
     },
     {
+      "home": "Persib Bandung",
+      "away": "Johor Darul Tazim",
+      "league": "AFCAKŞ",
+      "date": "17.12.2026 12:00",
+      "matchCode": "4478186",
+      "odds": 1.41,
+      "patternScore": 68.47,
+      "patternText": "219.127/320.011",
+      "aiScore": 58,
+      "picks": 2
+    },
+    {
+      "home": "Aps Bomet",
+      "away": "AFC Leopards",
+      "league": "KEN",
+      "date": "17.12.2026 12:00",
+      "matchCode": "4581456",
+      "odds": 1.17,
+      "patternScore": 70.05,
+      "patternText": "293.918/419.600",
+      "aiScore": 74,
+      "picks": 1
+    },
+    {
       "home": "PSM Makassar",
       "away": "Garudayaksa",
       "league": "ENDL1",
@@ -283,30 +307,6 @@
       "patternText": "239.014/341.033",
       "aiScore": 84,
       "picks": 1
-    },
-    {
-      "home": "Shams Azar Qaz",
-      "away": "Mes Shahr-E Bab",
-      "league": "IRAN",
-      "date": "17.12.2026 11:30",
-      "matchCode": "4580260",
-      "odds": 1.11,
-      "patternScore": 70.86,
-      "patternText": "359.957/508.009",
-      "aiScore": 91,
-      "picks": 1
-    },
-    {
-      "home": "Persib Bandung",
-      "away": "Johor Darul Tazim",
-      "league": "AFCAKŞ",
-      "date": "17.12.2026 12:00",
-      "matchCode": "4478186",
-      "odds": 1.41,
-      "patternScore": 68.47,
-      "patternText": "219.127/320.011",
-      "aiScore": 57,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
