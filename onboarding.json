@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "17.12.2026 13:25",
+  "updatedAt": "17.12.2026 13:35",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 131,
-      "lost": 52,
-      "total": 183,
-      "rate": 71.6
+      "won": 120,
+      "lost": 46,
+      "total": 166,
+      "rate": 72.3
     },
-    "totalAnalyses": 1443680,
+    "totalAnalyses": 1443771,
     "leagues": 279,
     "pro": {
       "won": 1289,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1250,
-    "analyses30d": 19619
+    "analyses24h": 1315,
+    "analyses30d": 19701
   },
   "recentWins": [
     {
@@ -224,15 +224,15 @@
     },
     {
       "type": "updated",
-      "at": "17.12.2026 11:03",
-      "home": "Al Daklyeh",
-      "away": "La Viena Fc"
+      "at": "17.12.2026 13:14",
+      "home": "Wisla Plock",
+      "away": "Lech Poznan"
     },
     {
       "type": "updated",
-      "at": "17.12.2026 10:24",
-      "home": "Torino U20",
-      "away": "SS Lazio U20"
+      "at": "17.12.2026 11:03",
+      "home": "Al Daklyeh",
+      "away": "La Viena Fc"
     }
   ],
   "today": {
@@ -269,20 +269,20 @@
       "odds": 1.21,
       "patternScore": 67.9,
       "patternText": "238.180/350.794",
-      "aiScore": 64,
+      "aiScore": 63,
       "picks": 1
     },
     {
-      "home": "Mardin 1969",
-      "away": "Sariyer",
-      "league": "T1L",
-      "date": "17.12.2026 14:00",
-      "matchCode": "4579518",
+      "home": "Wisla Plock",
+      "away": "Lech Poznan",
+      "league": "POL",
+      "date": "17.12.2026 19:00",
+      "matchCode": "4484322",
       "odds": 1.11,
-      "patternScore": 70.5,
-      "patternText": "500.666/710.150",
-      "aiScore": 88,
-      "picks": 1
+      "patternScore": 69.53,
+      "patternText": "132.659/190.807",
+      "aiScore": 86,
+      "picks": 3
     },
     {
       "home": "Hellas Verona",
@@ -293,7 +293,7 @@
       "odds": 1.09,
       "patternScore": 70.42,
       "patternText": "264.271/375.269",
-      "aiScore": 86,
+      "aiScore": 85,
       "picks": 1
     },
     {
@@ -310,6 +310,34 @@
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AC Milan",
+      "away": "Como 1907",
+      "league": "İTA",
+      "at": "17.12.2026 13:32",
+      "count": 4
+    },
+    {
+      "home": "Empoli",
+      "away": "UC Sampdoria",
+      "league": "İTB",
+      "at": "17.12.2026 13:27",
+      "count": 6
+    },
+    {
+      "home": "Fatih Karagumruk",
+      "away": "Bodrum FK",
+      "league": "T1L",
+      "at": "17.12.2026 13:27",
+      "count": 3
+    },
+    {
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "league": "TSL",
+      "at": "17.12.2026 13:26",
+      "count": 13
+    },
     {
       "home": "Excelsior Rotterdam",
       "away": "AZ Alkmaar",
@@ -351,34 +379,6 @@
       "league": "BEL",
       "at": "17.12.2026 11:53",
       "count": 6
-    },
-    {
-      "home": "Burnley",
-      "away": "Stoke City",
-      "league": "İNCL",
-      "at": "17.12.2026 11:18",
-      "count": 2
-    },
-    {
-      "home": "Southam",
-      "away": "Blackburn",
-      "league": "İNCL",
-      "at": "17.12.2026 11:14",
-      "count": 3
-    },
-    {
-      "home": "Leeds United",
-      "away": "Fulham",
-      "league": "İNP",
-      "at": "17.12.2026 11:10",
-      "count": 5
-    },
-    {
-      "home": "Manchester City",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "17.12.2026 11:10",
-      "count": 13
     }
   ],
   "paywall": {
