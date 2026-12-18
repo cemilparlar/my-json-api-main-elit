@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 23:28",
+  "updatedAt": "18.12.2026 23:36",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2071,
-    "analyses30d": 20515
+    "analyses24h": 2066,
+    "analyses30d": 20490
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 7
     },
     {
-      "home": "Vancouver Whitecaps",
-      "away": "New England Revolution",
-      "league": "ABD",
-      "date": "19.12.2026 02:00",
-      "matchCode": "4586407",
-      "odds": 1.47,
-      "patternScore": 67.86,
-      "patternText": "293.022/431.777",
-      "aiScore": 53,
-      "picks": 5
-    },
-    {
       "home": "Vonds Ichihara",
       "away": "Honda Fc",
       "league": "JAPF",
@@ -372,27 +360,39 @@
       "picks": 3
     },
     {
-      "home": "Kyoto Sanga FC",
-      "away": "Fagiano Okayama",
-      "league": "JAP",
-      "date": "19.12.2026 04:00",
-      "matchCode": "4487319",
-      "odds": 1.17,
-      "patternScore": 68.49,
-      "patternText": "303.777/443.560",
-      "aiScore": 73,
-      "picks": 1
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
+      "league": "ABD",
+      "date": "19.12.2026 02:00",
+      "matchCode": "4586407",
+      "odds": 1.3,
+      "patternScore": 68.39,
+      "patternText": "213.988/312.907",
+      "aiScore": 64,
+      "picks": 3
     },
     {
-      "home": "Wellington Phoenix",
-      "away": "Auckland",
-      "league": "AVUS",
+      "home": "Yokogawa Musas",
+      "away": "J-Lease Fc",
+      "league": "JAPF",
       "date": "19.12.2026 04:00",
-      "matchCode": "4546775",
-      "odds": 1.11,
-      "patternScore": 69.61,
-      "patternText": "335.759/482.340",
-      "aiScore": 90,
+      "matchCode": "4536466",
+      "odds": 1.23,
+      "patternScore": 68.77,
+      "patternText": "302.977/440.563",
+      "aiScore": 67,
+      "picks": 2
+    },
+    {
+      "home": "Avispa Fukuoka",
+      "away": "Shimizu S-Pulse",
+      "league": "JAP",
+      "date": "19.12.2026 05:30",
+      "matchCode": "4487322",
+      "odds": 1.21,
+      "patternScore": 69.94,
+      "patternText": "402.964/576.164",
+      "aiScore": 69,
       "picks": 2
     }
   ],
