@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 07:49",
+  "updatedAt": "18.12.2026 07:57",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 59.8
     },
-    "totalAnalyses": 1450696,
+    "totalAnalyses": 1450706,
     "leagues": 273,
     "pro": {
       "won": 1260,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2020,
-    "analyses30d": 20369
+    "analyses24h": 2019,
+    "analyses30d": 20368
   },
   "recentWins": [
     {
@@ -206,12 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 07:44",
-      "home": "Imigresen",
-      "away": "DPMM FC"
-    },
-    {
-      "type": "updated",
       "at": "18.12.2026 07:28",
       "home": "Pss Sleman",
       "away": "PSIM Yogyakarta"
@@ -233,6 +227,12 @@
       "at": "18.12.2026 06:52",
       "home": "Al Hamriyah",
       "away": "Emirates Club"
+    },
+    {
+      "type": "kickoff",
+      "home": "Pss Sleman",
+      "away": "PSIM Yogyakarta",
+      "at": "18.12.2026 08:30"
     }
   ],
   "today": {
@@ -285,18 +285,6 @@
       "picks": 2
     },
     {
-      "home": "Imigresen",
-      "away": "DPMM FC",
-      "league": "MALES",
-      "date": "18.12.2026 13:00",
-      "matchCode": "4537670",
-      "odds": 1.21,
-      "patternScore": 69.28,
-      "patternText": "275.642/397.879",
-      "aiScore": 67,
-      "picks": 2
-    },
-    {
       "home": "Esteghlal",
       "away": "Fajr Sepasi",
       "league": "IRAN",
@@ -306,6 +294,18 @@
       "patternScore": 67.44,
       "patternText": "184.791/274.021",
       "aiScore": 71,
+      "picks": 1
+    },
+    {
+      "home": "Masar",
+      "away": "Nasr",
+      "league": "MSR2",
+      "date": "18.12.2026 12:30",
+      "matchCode": "4538164",
+      "odds": 1.12,
+      "patternScore": 70.25,
+      "patternText": "355.331/505.793",
+      "aiScore": 82,
       "picks": 1
     }
   ],
