@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 06:44",
+  "updatedAt": "18.12.2026 06:52",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 59.8
     },
-    "totalAnalyses": 1450570,
+    "totalAnalyses": 1450575,
     "leagues": 273,
     "pro": {
       "won": 1260,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2006,
-    "analyses30d": 20355
+    "analyses24h": 2010,
+    "analyses30d": 20359
   },
   "recentWins": [
     {
@@ -194,6 +194,12 @@
     },
     {
       "type": "updated",
+      "at": "18.12.2026 06:51",
+      "home": "Tersana SC",
+      "away": "Ismaily SC"
+    },
+    {
+      "type": "updated",
       "at": "18.12.2026 06:29",
       "home": "Viettel FC",
       "away": "Lg Hn Acb"
@@ -218,7 +224,7 @@
     },
     {
       "type": "analysis",
-      "count": 2006
+      "count": 2010
     }
   ],
   "today": {
@@ -259,6 +265,18 @@
       "picks": 2
     },
     {
+      "home": "Esteghlal",
+      "away": "Fajr Sepasi",
+      "league": "IRAN",
+      "date": "18.12.2026 12:45",
+      "matchCode": "4580264",
+      "odds": 1.18,
+      "patternScore": 67.44,
+      "patternText": "184.791/274.021",
+      "aiScore": 71,
+      "picks": 1
+    },
+    {
       "home": "Tersana SC",
       "away": "Ismaily SC",
       "league": "MSR2",
@@ -281,18 +299,6 @@
       "patternText": "250.316/358.168",
       "aiScore": 90,
       "picks": 2
-    },
-    {
-      "home": "Persita Tangerang",
-      "away": "Persebaya Surabaya",
-      "league": "ENDL1",
-      "date": "18.12.2026 12:00",
-      "matchCode": "4550449",
-      "odds": 1.08,
-      "patternScore": 71.0,
-      "patternText": "175.741/247.525",
-      "aiScore": 92,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
