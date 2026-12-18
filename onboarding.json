@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 07:33",
+  "updatedAt": "18.12.2026 07:41",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 59.8
     },
-    "totalAnalyses": 1450684,
+    "totalAnalyses": 1450696,
     "leagues": 273,
     "pro": {
       "won": 1260,
@@ -212,6 +212,12 @@
     },
     {
       "type": "updated",
+      "at": "18.12.2026 07:28",
+      "home": "Pss Sleman",
+      "away": "PSIM Yogyakarta"
+    },
+    {
+      "type": "updated",
       "at": "18.12.2026 06:50",
       "home": "Baladiyyat",
       "away": "El Saka El Hadi"
@@ -227,12 +233,6 @@
       "at": "18.12.2026 06:52",
       "home": "Al Hamriyah",
       "away": "Emirates Club"
-    },
-    {
-      "type": "kickoff",
-      "home": "Sydney FC",
-      "away": "Perth Glory",
-      "at": "18.12.2026 08:40"
     }
   ],
   "today": {
@@ -257,6 +257,18 @@
       "odds": 1.32,
       "patternScore": 70.08,
       "patternText": "309.426/441.528",
+      "aiScore": 64,
+      "picks": 1
+    },
+    {
+      "home": "Pss Sleman",
+      "away": "PSIM Yogyakarta",
+      "league": "ENDL1",
+      "date": "18.12.2026 08:30",
+      "matchCode": "4550448",
+      "odds": 1.27,
+      "patternScore": 68.46,
+      "patternText": "208.964/305.224",
       "aiScore": 64,
       "picks": 1
     },
@@ -294,18 +306,6 @@
       "patternScore": 67.44,
       "patternText": "184.791/274.021",
       "aiScore": 71,
-      "picks": 1
-    },
-    {
-      "home": "Masar",
-      "away": "Nasr",
-      "league": "MSR2",
-      "date": "18.12.2026 12:30",
-      "matchCode": "4538164",
-      "odds": 1.12,
-      "patternScore": 70.25,
-      "patternText": "355.331/505.793",
-      "aiScore": 82,
       "picks": 1
     }
   ],
