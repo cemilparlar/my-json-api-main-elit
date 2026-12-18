@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 15:13",
+  "updatedAt": "18.12.2026 15:21",
   "config": {
     "pages": [
       "engine",
@@ -23,23 +23,23 @@
     "days": 7,
     "last24h": {
       "won": 105,
-      "lost": 63,
-      "total": 168,
-      "rate": 62.5
+      "lost": 73,
+      "total": 178,
+      "rate": 59.0
     },
-    "totalAnalyses": 1453033,
+    "totalAnalyses": 1453040,
     "leagues": 274,
     "pro": {
       "won": 1243,
-      "lost": 530,
-      "total": 1773,
-      "rate": 70.1
+      "lost": 540,
+      "total": 1783,
+      "rate": 69.7
     },
     "insights": {
       "won": 2002,
-      "lost": 897,
-      "total": 2899,
-      "rate": 69.1
+      "lost": 907,
+      "total": 2909,
+      "rate": 68.8
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2129,
-    "analyses30d": 20519
+    "analyses24h": 2128,
+    "analyses30d": 20518
   },
   "recentWins": [
     {
@@ -261,18 +261,6 @@
       "picks": 5
     },
     {
-      "home": "Ammanford",
-      "away": "Barry Town United",
-      "league": "GAL",
-      "date": "18.12.2026 19:45",
-      "matchCode": "4508505",
-      "odds": 1.58,
-      "patternScore": 68.19,
-      "patternText": "213.211/312.693",
-      "aiScore": 54,
-      "picks": 1
-    },
-    {
       "home": "Flint Town",
       "away": "Trefelin",
       "league": "GAL",
@@ -297,16 +285,28 @@
       "picks": 3
     },
     {
-      "home": "FC Aarau",
-      "away": "FC Winterthur",
-      "league": "İSV2",
-      "date": "18.12.2026 19:15",
-      "matchCode": "4482268",
-      "odds": 1.39,
-      "patternScore": 67.95,
-      "patternText": "267.314/393.403",
+      "home": "Nuremberg",
+      "away": "Osnabruck",
+      "league": "AL2",
+      "date": "18.12.2026 17:30",
+      "matchCode": "4495878",
+      "odds": 1.38,
+      "patternScore": 68.24,
+      "patternText": "288.811/423.241",
       "aiScore": 56,
-      "picks": 2
+      "picks": 7
+    },
+    {
+      "home": "Baglan Dragons",
+      "away": "Cardiff Draconi",
+      "league": "GALFAW",
+      "date": "18.12.2026 19:30",
+      "matchCode": "4508967",
+      "odds": 1.36,
+      "patternScore": 67.69,
+      "patternText": "262.314/387.535",
+      "aiScore": 55,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
