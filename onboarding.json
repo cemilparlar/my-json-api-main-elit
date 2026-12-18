@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 11:46",
+  "updatedAt": "18.12.2026 11:56",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 193,
       "rate": 60.6
     },
-    "totalAnalyses": 1451713,
+    "totalAnalyses": 1451740,
     "leagues": 275,
     "pro": {
       "won": 1257,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2064,
-    "analyses30d": 20421
+    "analyses24h": 2067,
+    "analyses30d": 20424
   },
   "recentWins": [
     {
@@ -224,7 +224,7 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 11:15",
+      "at": "18.12.2026 11:47",
       "home": "Al Kuwait SC",
       "away": "Kazma SC"
     },
@@ -285,18 +285,6 @@
       "picks": 2
     },
     {
-      "home": "Al Kuwait SC",
-      "away": "Kazma SC",
-      "league": "KUV",
-      "date": "18.12.2026 16:40",
-      "matchCode": "4545732",
-      "odds": 1.35,
-      "patternScore": 68.23,
-      "patternText": "172.952/253.485",
-      "aiScore": 59,
-      "picks": 1
-    },
-    {
       "home": "Energie Cottbus",
       "away": "Holstein Kiel",
       "league": "AL2",
@@ -307,9 +295,42 @@
       "patternText": "298.625/435.666",
       "aiScore": 60,
       "picks": 5
+    },
+    {
+      "home": "Al Taawon",
+      "away": "Al Faisaly",
+      "league": "SUUD",
+      "date": "18.12.2026 14:45",
+      "matchCode": "4522656",
+      "odds": 1.18,
+      "patternScore": 68.84,
+      "patternText": "270.423/392.837",
+      "aiScore": 72,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "league": "AL2",
+      "at": "18.12.2026 11:48",
+      "count": 4
+    },
+    {
+      "home": "Nuremberg",
+      "away": "Osnabruck",
+      "league": "AL2",
+      "at": "18.12.2026 11:47",
+      "count": 9
+    },
+    {
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "league": "İTA",
+      "at": "18.12.2026 11:47",
+      "count": 9
+    },
     {
       "home": "Amed SK",
       "away": "Goztepe",
@@ -358,27 +379,6 @@
       "league": "İNLK",
       "at": "17.12.2026 19:28",
       "count": 5
-    },
-    {
-      "home": "Universitatea Craiova",
-      "away": "FC Copenhagen",
-      "league": "AVKL",
-      "at": "17.12.2026 19:28",
-      "count": 5
-    },
-    {
-      "home": "FC Midtjylland",
-      "away": "Hajduk Split",
-      "league": "AVKL",
-      "at": "17.12.2026 19:27",
-      "count": 5
-    },
-    {
-      "home": "Panathinaikos",
-      "away": "Brighton & Hove Albion",
-      "league": "AVKL",
-      "at": "17.12.2026 19:26",
-      "count": 6
     }
   ],
   "paywall": {
