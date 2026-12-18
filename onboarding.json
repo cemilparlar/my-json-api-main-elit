@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 16:58",
+  "updatedAt": "18.12.2026 17:06",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 124,
-      "lost": 80,
-      "total": 204,
-      "rate": 60.8
+      "won": 122,
+      "lost": 79,
+      "total": 201,
+      "rate": 60.7
     },
     "totalAnalyses": 1453584,
     "leagues": 274,
     "pro": {
-      "won": 1246,
-      "lost": 539,
-      "total": 1785,
-      "rate": 69.8
+      "won": 1234,
+      "lost": 537,
+      "total": 1771,
+      "rate": 69.7
     },
     "insights": {
-      "won": 2014,
-      "lost": 908,
-      "total": 2922,
-      "rate": 68.9
+      "won": 1999,
+      "lost": 905,
+      "total": 2904,
+      "rate": 68.8
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2141,
-    "analyses30d": 20524
+    "analyses24h": 2139,
+    "analyses30d": 20519
   },
   "recentWins": [
     {
@@ -187,6 +187,12 @@
       "at": "18.12.2026 14:00"
     },
     {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.51,
+      "at": "18.12.2026 17:06"
+    },
+    {
       "type": "updated",
       "at": "18.12.2026 12:06",
       "home": "Estoril Praia U23",
@@ -227,39 +233,21 @@
       "at": "18.12.2026 13:31",
       "home": "RKC Waalwijk",
       "away": "Jong Ajax"
-    },
-    {
-      "type": "updated",
-      "at": "18.12.2026 13:17",
-      "home": "Helmond Sport",
-      "away": "Jong AZ"
     }
   ],
   "today": {
-    "home": "E. Frankfurt (",
-    "away": "SC Freiburg Women",
-    "league": "ALKB",
-    "date": "18.12.2026 17:30",
-    "matchCode": "4523525",
-    "odds": 1.73,
-    "patternScore": 67.46,
-    "patternText": "271.247/402.081",
-    "aiScore": 52,
-    "picks": 4
+    "home": "Flint Town",
+    "away": "Trefelin",
+    "league": "GAL",
+    "date": "18.12.2026 19:45",
+    "matchCode": "4508510",
+    "odds": 1.56,
+    "patternScore": 67.17,
+    "patternText": "273.251/406.794",
+    "aiScore": 54,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "E. Frankfurt (",
-      "away": "SC Freiburg Women",
-      "league": "ALKB",
-      "date": "18.12.2026 17:30",
-      "matchCode": "4523525",
-      "odds": 1.73,
-      "patternScore": 67.46,
-      "patternText": "271.247/402.081",
-      "aiScore": 52,
-      "picks": 4
-    },
     {
       "home": "Flint Town",
       "away": "Trefelin",
@@ -306,6 +294,18 @@
       "patternScore": 68.42,
       "patternText": "270.633/395.518",
       "aiScore": 58,
+      "picks": 2
+    },
+    {
+      "home": "Ruthin Town",
+      "away": "Brickfield Rang",
+      "league": "GALFAW",
+      "date": "18.12.2026 19:45",
+      "matchCode": "4508730",
+      "odds": 1.33,
+      "patternScore": 69.15,
+      "patternText": "290.606/420.247",
+      "aiScore": 68,
       "picks": 2
     }
   ],
