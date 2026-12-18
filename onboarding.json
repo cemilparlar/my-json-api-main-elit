@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 05:48",
+  "updatedAt": "18.12.2026 05:56",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 204,
       "rate": 59.8
     },
-    "totalAnalyses": 1450547,
+    "totalAnalyses": 1450553,
     "leagues": 273,
     "pro": {
       "won": 1260,
-      "lost": 545,
-      "total": 1805,
+      "lost": 544,
+      "total": 1804,
       "rate": 69.8
     },
     "insights": {
-      "won": 2036,
-      "lost": 930,
-      "total": 2966,
-      "rate": 68.6
+      "won": 2035,
+      "lost": 929,
+      "total": 2964,
+      "rate": 68.7
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 1999,
-    "analyses30d": 20348
+    "analyses24h": 2002,
+    "analyses30d": 20351
   },
   "recentWins": [
     {
@@ -199,6 +199,12 @@
       "away": "PSIM Yogyakarta"
     },
     {
+      "type": "updated",
+      "at": "18.12.2026 05:48",
+      "home": "Kheybar Khorra",
+      "away": "Malavan Fc"
+    },
+    {
       "type": "kickoff",
       "home": "Persik Kediri",
       "away": "Malut United",
@@ -218,34 +224,22 @@
     },
     {
       "type": "analysis",
-      "count": 1999
+      "count": 2002
     }
   ],
   "today": {
-    "home": "Kheybar Khorra",
-    "away": "Malavan Fc",
-    "league": "IRAN",
-    "date": "18.12.2026 11:30",
-    "matchCode": "4580262",
-    "odds": 1.35,
-    "patternScore": 68.44,
-    "patternText": "234.082/342.002",
-    "aiScore": 60,
+    "home": "Sydney FC",
+    "away": "Perth Glory",
+    "league": "AVUS",
+    "date": "18.12.2026 08:40",
+    "matchCode": "4546774",
+    "odds": 1.23,
+    "patternScore": 69.76,
+    "patternText": "130.378/186.890",
+    "aiScore": 79,
     "picks": 2
   },
   "todayList": [
-    {
-      "home": "Kheybar Khorra",
-      "away": "Malavan Fc",
-      "league": "IRAN",
-      "date": "18.12.2026 11:30",
-      "matchCode": "4580262",
-      "odds": 1.35,
-      "patternScore": 68.44,
-      "patternText": "234.082/342.002",
-      "aiScore": 60,
-      "picks": 2
-    },
     {
       "home": "Sydney FC",
       "away": "Perth Glory",
@@ -269,6 +263,18 @@
       "patternText": "250.316/358.168",
       "aiScore": 90,
       "picks": 2
+    },
+    {
+      "home": "Kheybar Khorra",
+      "away": "Malavan Fc",
+      "league": "IRAN",
+      "date": "18.12.2026 11:30",
+      "matchCode": "4580262",
+      "odds": 1.06,
+      "patternScore": 70.8,
+      "patternText": "340.592/481.050",
+      "aiScore": 92,
+      "picks": 1
     },
     {
       "home": "Pss Sleman",
