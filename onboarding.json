@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 14:03",
+  "updatedAt": "18.12.2026 14:11",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 97,
-      "lost": 58,
-      "total": 155,
-      "rate": 62.6
+      "won": 99,
+      "lost": 59,
+      "total": 158,
+      "rate": 62.7
     },
-    "totalAnalyses": 1452387,
+    "totalAnalyses": 1452438,
     "leagues": 274,
     "pro": {
-      "won": 1242,
-      "lost": 530,
-      "total": 1772,
+      "won": 1244,
+      "lost": 531,
+      "total": 1775,
       "rate": 70.1
     },
     "insights": {
-      "won": 2000,
-      "lost": 901,
-      "total": 2901,
+      "won": 2002,
+      "lost": 902,
+      "total": 2904,
       "rate": 68.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2128,
-    "analyses30d": 20513
+    "analyses24h": 2122,
+    "analyses30d": 20507
   },
   "recentWins": [
     {
@@ -243,7 +243,7 @@
     "matchCode": "4523525",
     "odds": 1.68,
     "patternScore": 67.69,
-    "patternText": "287.089/424.107",
+    "patternText": "287.109/424.143",
     "aiScore": 53,
     "picks": 3
   },
@@ -256,9 +256,33 @@
       "matchCode": "4523525",
       "odds": 1.68,
       "patternScore": 67.69,
-      "patternText": "287.089/424.107",
+      "patternText": "287.109/424.143",
       "aiScore": 53,
       "picks": 3
+    },
+    {
+      "home": "Ammanford",
+      "away": "Barry Town United",
+      "league": "GAL",
+      "date": "18.12.2026 19:45",
+      "matchCode": "4508505",
+      "odds": 1.58,
+      "patternScore": 68.19,
+      "patternText": "213.157/312.609",
+      "aiScore": 54,
+      "picks": 1
+    },
+    {
+      "home": "Flint Town",
+      "away": "Trefelin",
+      "league": "GAL",
+      "date": "18.12.2026 19:45",
+      "matchCode": "4508510",
+      "odds": 1.56,
+      "patternScore": 67.17,
+      "patternText": "273.051/406.478",
+      "aiScore": 54,
+      "picks": 1
     },
     {
       "home": "JS Saoura",
@@ -268,7 +292,7 @@
       "matchCode": "4546191",
       "odds": 1.48,
       "patternScore": 67.21,
-      "patternText": "264.159/393.023",
+      "patternText": "264.179/393.051",
       "aiScore": 54,
       "picks": 3
     },
@@ -280,32 +304,8 @@
       "matchCode": "4482268",
       "odds": 1.39,
       "patternScore": 67.95,
-      "patternText": "267.232/393.251",
+      "patternText": "267.252/393.279",
       "aiScore": 56,
-      "picks": 2
-    },
-    {
-      "home": "Nuremberg",
-      "away": "Osnabruck",
-      "league": "AL2",
-      "date": "18.12.2026 17:30",
-      "matchCode": "4495878",
-      "odds": 1.38,
-      "patternScore": 68.24,
-      "patternText": "288.705/423.061",
-      "aiScore": 56,
-      "picks": 7
-    },
-    {
-      "home": "Viktoria Koln",
-      "away": "Waldhof Mannheim",
-      "league": "AL3",
-      "date": "18.12.2026 18:00",
-      "matchCode": "4517765",
-      "odds": 1.36,
-      "patternScore": 67.75,
-      "patternText": "284.839/420.408",
-      "aiScore": 58,
       "picks": 2
     }
   ],
