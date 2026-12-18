@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 07:57",
+  "updatedAt": "18.12.2026 08:05",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 204,
       "rate": 59.8
     },
-    "totalAnalyses": 1450706,
+    "totalAnalyses": 1450712,
     "leagues": 273,
     "pro": {
-      "won": 1260,
+      "won": 1258,
       "lost": 544,
-      "total": 1804,
+      "total": 1802,
       "rate": 69.8
     },
     "insights": {
-      "won": 2035,
+      "won": 2033,
       "lost": 929,
-      "total": 2964,
-      "rate": 68.7
+      "total": 2962,
+      "rate": 68.6
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2019,
-    "analyses30d": 20368
+    "analyses24h": 2023,
+    "analyses30d": 20372
   },
   "recentWins": [
     {
@@ -188,7 +188,7 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 06:09",
+      "at": "18.12.2026 08:00",
       "home": "Sydney FC",
       "away": "Perth Glory"
     },
@@ -218,6 +218,12 @@
     },
     {
       "type": "updated",
+      "at": "18.12.2026 08:00",
+      "home": "Bdf Xi",
+      "away": "Matebele"
+    },
+    {
+      "type": "updated",
       "at": "18.12.2026 05:48",
       "home": "Kheybar Khorra",
       "away": "Malavan Fc"
@@ -227,12 +233,6 @@
       "at": "18.12.2026 06:52",
       "home": "Al Hamriyah",
       "away": "Emirates Club"
-    },
-    {
-      "type": "kickoff",
-      "home": "Pss Sleman",
-      "away": "PSIM Yogyakarta",
-      "at": "18.12.2026 08:30"
     }
   ],
   "today": {
@@ -261,18 +261,6 @@
       "picks": 1
     },
     {
-      "home": "Pss Sleman",
-      "away": "PSIM Yogyakarta",
-      "league": "ENDL1",
-      "date": "18.12.2026 08:30",
-      "matchCode": "4550448",
-      "odds": 1.27,
-      "patternScore": 68.46,
-      "patternText": "208.964/305.224",
-      "aiScore": 64,
-      "picks": 1
-    },
-    {
       "home": "Sydney FC",
       "away": "Perth Glory",
       "league": "AVUS",
@@ -297,15 +285,27 @@
       "picks": 1
     },
     {
-      "home": "Masar",
-      "away": "Nasr",
-      "league": "MSR2",
-      "date": "18.12.2026 12:30",
-      "matchCode": "4538164",
-      "odds": 1.12,
-      "patternScore": 70.25,
-      "patternText": "355.331/505.793",
-      "aiScore": 82,
+      "home": "Bdf Xi",
+      "away": "Matebele",
+      "league": "BOTS",
+      "date": "18.12.2026 14:00",
+      "matchCode": "4552658",
+      "odds": 1.15,
+      "patternScore": 70.33,
+      "patternText": "357.168/507.816",
+      "aiScore": 76,
+      "picks": 1
+    },
+    {
+      "home": "Bristol City U21",
+      "away": "Cardiff City U21",
+      "league": "INGPDL",
+      "date": "18.12.2026 14:00",
+      "matchCode": "4540693",
+      "odds": 1.13,
+      "patternScore": 69.41,
+      "patternText": "138.345/199.324",
+      "aiScore": 87,
       "picks": 1
     }
   ],
