@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 17:22",
+  "updatedAt": "18.12.2026 17:30",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 60.3
     },
-    "totalAnalyses": 1453651,
+    "totalAnalyses": 1453675,
     "leagues": 274,
     "pro": {
       "won": 1235,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2140,
-    "analyses30d": 20520
+    "analyses24h": 2147,
+    "analyses30d": 20526
   },
   "recentWins": [
     {
@@ -151,6 +151,93 @@
           "finalScore": "4 - 2"
         }
       ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 52.75,
+      "completedAt": "13.12.2026 22:24",
+      "legs": [
+        {
+          "home": "Stade Rennais",
+          "away": "AS Monaco",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.16,
+          "finalScore": "4 - 2"
+        },
+        {
+          "home": "Caudal Deporti",
+          "away": "Gijon Industria",
+          "prediction": "Match Result 1",
+          "odds": 1.14,
+          "finalScore": "2 - 1"
+        },
+        {
+          "home": "Badalona",
+          "away": "Grama",
+          "prediction": "Double Chance 12",
+          "odds": 1.14,
+          "finalScore": "1 - 0"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.52,
+      "winChance": 51.67,
+      "completedAt": "13.12.2026 20:14",
+      "legs": [
+        {
+          "home": "Bollullos",
+          "away": "Racing Portuens",
+          "prediction": "Double Chance 12",
+          "odds": 1.15,
+          "finalScore": "2 - 3"
+        },
+        {
+          "home": "Ajel",
+          "away": "Teungueth",
+          "prediction": "Double Chance 1X",
+          "odds": 1.14,
+          "finalScore": "1 - 1"
+        },
+        {
+          "home": "Vitoria Guimaraes",
+          "away": "FC Alverca",
+          "prediction": "Under 3.5 Goals",
+          "odds": 1.16,
+          "finalScore": "2 - 1"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 53.76,
+      "completedAt": "13.12.2026 17:24",
+      "legs": [
+        {
+          "home": "Neuchatel Xamax",
+          "away": "FC Wil",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.14,
+          "finalScore": "1 - 1"
+        },
+        {
+          "home": "Al Sulaibikhat",
+          "away": "Al Tadhamon",
+          "prediction": "1st Half Double Chance 1X",
+          "odds": 1.15,
+          "finalScore": "0 - 0"
+        },
+        {
+          "home": "Getafe U18",
+          "away": "Rayo Alcobendas",
+          "prediction": "Match Result 1",
+          "odds": 1.15,
+          "finalScore": "3 - 1"
+        }
+      ]
     }
   ],
   "ticker": [
@@ -194,15 +281,9 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 12:06",
+      "at": "18.12.2026 17:29",
       "home": "Estoril Praia U23",
       "away": "SL Benfica U23"
-    },
-    {
-      "type": "updated",
-      "at": "18.12.2026 11:29",
-      "home": "Persita Tangerang",
-      "away": "Persebaya Surabaya"
     },
     {
       "type": "updated",
@@ -233,6 +314,12 @@
       "at": "18.12.2026 13:31",
       "home": "RKC Waalwijk",
       "away": "Jong Ajax"
+    },
+    {
+      "type": "updated",
+      "at": "18.12.2026 13:17",
+      "home": "Helmond Sport",
+      "away": "Jong AZ"
     }
   ],
   "today": {
