@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 11:21",
+  "updatedAt": "18.12.2026 11:29",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 203,
       "rate": 60.1
     },
-    "totalAnalyses": 1451586,
+    "totalAnalyses": 1451601,
     "leagues": 275,
     "pro": {
       "won": 1257,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2073,
-    "analyses30d": 20423
+    "analyses24h": 2071,
+    "analyses30d": 20421
   },
   "recentWins": [
     {
@@ -194,21 +194,9 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 10:49",
+      "at": "18.12.2026 11:29",
       "home": "Persita Tangerang",
       "away": "Persebaya Surabaya"
-    },
-    {
-      "type": "updated",
-      "at": "18.12.2026 11:12",
-      "home": "Masar",
-      "away": "Nasr"
-    },
-    {
-      "type": "updated",
-      "at": "18.12.2026 11:12",
-      "home": "Viettel FC",
-      "away": "Lg Hn Acb"
     },
     {
       "type": "updated",
@@ -233,6 +221,18 @@
       "at": "18.12.2026 11:15",
       "home": "Al Kuwait SC",
       "away": "Kazma SC"
+    },
+    {
+      "type": "updated",
+      "at": "18.12.2026 11:16",
+      "home": "Stade de Reims",
+      "away": "Rouen"
+    },
+    {
+      "type": "updated",
+      "at": "18.12.2026 11:16",
+      "home": "NK Istra 1961",
+      "away": "NK Osijek"
     }
   ],
   "today": {
@@ -241,11 +241,11 @@
     "league": "ENDL1",
     "date": "18.12.2026 12:00",
     "matchCode": "4550450",
-    "odds": 1.64,
-    "patternScore": 68.01,
-    "patternText": "238.891/351.239",
+    "odds": 1.57,
+    "patternScore": 68.4,
+    "patternText": "245.285/358.587",
     "aiScore": 53,
-    "picks": 2
+    "picks": 1
   },
   "todayList": [
     {
@@ -254,11 +254,23 @@
       "league": "ENDL1",
       "date": "18.12.2026 12:00",
       "matchCode": "4550450",
-      "odds": 1.64,
-      "patternScore": 68.01,
-      "patternText": "238.891/351.239",
+      "odds": 1.57,
+      "patternScore": 68.4,
+      "patternText": "245.285/358.587",
       "aiScore": 53,
-      "picks": 2
+      "picks": 1
+    },
+    {
+      "home": "JS Saoura",
+      "away": "GCR Temouchent",
+      "league": "CZYR",
+      "date": "18.12.2026 16:00",
+      "matchCode": "4546191",
+      "odds": 1.48,
+      "patternScore": 67.21,
+      "patternText": "264.159/393.023",
+      "aiScore": 54,
+      "picks": 3
     },
     {
       "home": "Al Salt",
@@ -273,6 +285,18 @@
       "picks": 2
     },
     {
+      "home": "Al Kuwait SC",
+      "away": "Kazma SC",
+      "league": "KUV",
+      "date": "18.12.2026 16:40",
+      "matchCode": "4545732",
+      "odds": 1.35,
+      "patternScore": 68.23,
+      "patternText": "172.952/253.485",
+      "aiScore": 59,
+      "picks": 1
+    },
+    {
       "home": "Esteghlal Khuz",
       "away": "Foolad Khuzesta",
       "league": "IRAN",
@@ -283,30 +307,6 @@
       "patternText": "309.468/441.576",
       "aiScore": 64,
       "picks": 1
-    },
-    {
-      "home": "Azazga",
-      "away": "Usm Annaba",
-      "league": "CZYR2",
-      "date": "18.12.2026 14:00",
-      "matchCode": "4587100",
-      "odds": 1.29,
-      "patternScore": 68.04,
-      "patternText": "258.438/379.828",
-      "aiScore": 56,
-      "picks": 2
-    },
-    {
-      "home": "NK Istra 1961",
-      "away": "NK Osijek",
-      "league": "HIR",
-      "date": "18.12.2026 17:00",
-      "matchCode": "4474345",
-      "odds": 1.25,
-      "patternScore": 68.84,
-      "patternText": "428.852/623.006",
-      "aiScore": 65,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
