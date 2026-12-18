@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 16:50",
+  "updatedAt": "18.12.2026 16:58",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 60.8
     },
-    "totalAnalyses": 1453562,
+    "totalAnalyses": 1453584,
     "leagues": 274,
     "pro": {
       "won": 1246,
@@ -47,10 +47,24 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2147,
-    "analyses30d": 20530
+    "analyses24h": 2141,
+    "analyses30d": 20524
   },
   "recentWins": [
+    {
+      "home": "Olympique Akbo",
+      "away": "ES Setif",
+      "league": "CZYR",
+      "date": "18.12.2026 14:15",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 2.29,
+      "probability": 100.0,
+      "patternScore": 57.19,
+      "aiScore": 50,
+      "firstHalf": "1 - 0",
+      "finalScore": "2 - 1",
+      "pro": true
+    },
     {
       "home": "JS Djijel",
       "away": "CA Batna",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": true
-    },
-    {
-      "home": "Leiria",
-      "away": "FC Porto",
-      "league": "POK",
-      "date": "17.12.2026 19:00",
-      "prediction": "1st Half Double Chance 1X",
-      "odds": 1.75,
-      "probability": 100.0,
-      "patternScore": 57.41,
-      "aiScore": 52,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 2",
-      "pro": true
     }
   ],
   "recentCoupons": [
@@ -156,6 +156,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Olympique Akbo",
+      "away": "ES Setif",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 2.29,
+      "at": "18.12.2026 14:15"
+    },
+    {
+      "type": "won",
       "home": "JS Djijel",
       "away": "CA Batna",
       "prediction": "Match Result X",
@@ -177,14 +185,6 @@
       "prediction": "Handicap (0:1) 2",
       "odds": 1.84,
       "at": "18.12.2026 14:00"
-    },
-    {
-      "type": "won",
-      "home": "FK Jablonec",
-      "away": "Fc Iberia",
-      "prediction": "1st Half Double Chance X2",
-      "odds": 1.76,
-      "at": "17.12.2026 20:00"
     },
     {
       "type": "updated",
@@ -236,18 +236,30 @@
     }
   ],
   "today": {
-    "home": "Flint Town",
-    "away": "Trefelin",
-    "league": "GAL",
-    "date": "18.12.2026 19:45",
-    "matchCode": "4508510",
-    "odds": 1.56,
-    "patternScore": 67.17,
-    "patternText": "273.239/406.782",
-    "aiScore": 54,
-    "picks": 1
+    "home": "E. Frankfurt (",
+    "away": "SC Freiburg Women",
+    "league": "ALKB",
+    "date": "18.12.2026 17:30",
+    "matchCode": "4523525",
+    "odds": 1.73,
+    "patternScore": 67.46,
+    "patternText": "271.247/402.081",
+    "aiScore": 52,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "E. Frankfurt (",
+      "away": "SC Freiburg Women",
+      "league": "ALKB",
+      "date": "18.12.2026 17:30",
+      "matchCode": "4523525",
+      "odds": 1.73,
+      "patternScore": 67.46,
+      "patternText": "271.247/402.081",
+      "aiScore": 52,
+      "picks": 4
+    },
     {
       "home": "Flint Town",
       "away": "Trefelin",
@@ -256,21 +268,9 @@
       "matchCode": "4508510",
       "odds": 1.56,
       "patternScore": 67.17,
-      "patternText": "273.239/406.782",
+      "patternText": "273.251/406.794",
       "aiScore": 54,
       "picks": 1
-    },
-    {
-      "home": "Nuremberg",
-      "away": "Osnabruck",
-      "league": "AL2",
-      "date": "18.12.2026 17:30",
-      "matchCode": "4495878",
-      "odds": 1.38,
-      "patternScore": 68.24,
-      "patternText": "288.929/423.417",
-      "aiScore": 56,
-      "picks": 7
     },
     {
       "home": "Baglan Dragons",
@@ -280,21 +280,9 @@
       "matchCode": "4508967",
       "odds": 1.36,
       "patternScore": 67.69,
-      "patternText": "262.400/387.675",
-      "aiScore": 56,
+      "patternText": "262.408/387.683",
+      "aiScore": 55,
       "picks": 4
-    },
-    {
-      "home": "ES Tunis",
-      "away": "Petro Atletico",
-      "league": "CAFŞL",
-      "date": "18.12.2026 19:00",
-      "matchCode": "4579812",
-      "odds": 1.35,
-      "patternScore": 66.75,
-      "patternText": "188.275/282.044",
-      "aiScore": 56,
-      "picks": 2
     },
     {
       "home": "FC Aarau",
@@ -304,8 +292,20 @@
       "matchCode": "4482268",
       "odds": 1.35,
       "patternScore": 69.14,
-      "patternText": "288.854/417.779",
+      "patternText": "288.862/417.787",
       "aiScore": 65,
+      "picks": 2
+    },
+    {
+      "home": "Welling Utd",
+      "away": "Brentwood Town",
+      "league": "İNGNLP",
+      "date": "18.12.2026 19:45",
+      "matchCode": "4518352",
+      "odds": 1.34,
+      "patternScore": 68.42,
+      "patternText": "270.633/395.518",
+      "aiScore": 58,
       "picks": 2
     }
   ],
