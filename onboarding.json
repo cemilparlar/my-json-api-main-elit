@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 14:28",
+  "updatedAt": "18.12.2026 14:37",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 102,
-      "lost": 59,
-      "total": 161,
-      "rate": 63.4
+      "lost": 57,
+      "total": 159,
+      "rate": 64.2
     },
-    "totalAnalyses": 1452534,
+    "totalAnalyses": 1452561,
     "leagues": 274,
     "pro": {
       "won": 1244,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2134,
-    "analyses30d": 20519
+    "analyses24h": 2145,
+    "analyses30d": 20530
   },
   "recentWins": [
     {
@@ -218,7 +218,7 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 13:18",
+      "at": "18.12.2026 14:34",
       "home": "FC Volendam",
       "away": "FC Emmen"
     },
@@ -243,7 +243,7 @@
     "matchCode": "4523525",
     "odds": 1.68,
     "patternScore": 67.69,
-    "patternText": "287.121/424.161",
+    "patternText": "287.139/424.179",
     "aiScore": 53,
     "picks": 3
   },
@@ -256,7 +256,7 @@
       "matchCode": "4523525",
       "odds": 1.68,
       "patternScore": 67.69,
-      "patternText": "287.121/424.161",
+      "patternText": "287.139/424.179",
       "aiScore": 53,
       "picks": 3
     },
@@ -268,7 +268,7 @@
       "matchCode": "4508505",
       "odds": 1.58,
       "patternScore": 68.19,
-      "patternText": "213.165/312.619",
+      "patternText": "213.171/312.625",
       "aiScore": 54,
       "picks": 1
     },
@@ -279,8 +279,8 @@
       "date": "18.12.2026 19:45",
       "matchCode": "4508510",
       "odds": 1.56,
-      "patternScore": 67.17,
-      "patternText": "273.059/406.492",
+      "patternScore": 67.18,
+      "patternText": "273.077/406.510",
       "aiScore": 54,
       "picks": 1
     },
@@ -292,7 +292,7 @@
       "matchCode": "4546191",
       "odds": 1.48,
       "patternScore": 67.21,
-      "patternText": "264.187/393.065",
+      "patternText": "264.205/393.083",
       "aiScore": 54,
       "picks": 3
     },
@@ -304,12 +304,33 @@
       "matchCode": "4482268",
       "odds": 1.39,
       "patternScore": 67.95,
-      "patternText": "267.260/393.301",
+      "patternText": "267.278/393.319",
       "aiScore": 56,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "US Lecce",
+      "away": "Inter",
+      "league": "İTA",
+      "at": "18.12.2026 14:34",
+      "count": 6
+    },
+    {
+      "home": "Kasimpasa",
+      "away": "Fenerbahce",
+      "league": "TSL",
+      "at": "18.12.2026 14:33",
+      "count": 5
+    },
+    {
+      "home": "Bursaspor",
+      "away": "Umraniyespor",
+      "league": "T1L",
+      "at": "18.12.2026 14:33",
+      "count": 4
+    },
     {
       "home": "Bayern Munich",
       "away": "Werder Bremen",
@@ -318,25 +339,11 @@
       "count": 15
     },
     {
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "league": "TSL",
-      "at": "18.12.2026 14:13",
-      "count": 5
-    },
-    {
       "home": "Royal Antwerp",
       "away": "OH Leuven",
       "league": "BEL",
       "at": "18.12.2026 13:57",
       "count": 8
-    },
-    {
-      "home": "US Lecce",
-      "away": "Inter",
-      "league": "İTA",
-      "at": "18.12.2026 13:55",
-      "count": 6
     },
     {
       "home": "Frosinone Calcio",
@@ -372,13 +379,6 @@
       "league": "AL2",
       "at": "18.12.2026 12:04",
       "count": 8
-    },
-    {
-      "home": "Amed SK",
-      "away": "Goztepe",
-      "league": "TSL",
-      "at": "18.12.2026 11:17",
-      "count": 6
     }
   ],
   "paywall": {
