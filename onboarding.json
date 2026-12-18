@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 12:04",
+  "updatedAt": "18.12.2026 12:14",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 186,
       "rate": 60.2
     },
-    "totalAnalyses": 1451790,
+    "totalAnalyses": 1451824,
     "leagues": 274,
     "pro": {
       "won": 1253,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2052,
-    "analyses30d": 20412
+    "analyses24h": 2066,
+    "analyses30d": 20426
   },
   "recentWins": [
     {
@@ -188,6 +188,12 @@
     },
     {
       "type": "updated",
+      "at": "18.12.2026 12:06",
+      "home": "Estoril Praia U23",
+      "away": "SL Benfica U23"
+    },
+    {
+      "type": "updated",
       "at": "18.12.2026 08:00",
       "home": "Sydney FC",
       "away": "Perth Glory"
@@ -227,39 +233,21 @@
       "at": "18.12.2026 11:47",
       "home": "Al Kuwait SC",
       "away": "Kazma SC"
-    },
-    {
-      "type": "updated",
-      "at": "18.12.2026 11:16",
-      "home": "Stade de Reims",
-      "away": "Rouen"
     }
   ],
   "today": {
-    "home": "Viktoria Koln",
-    "away": "Waldhof Mannheim",
-    "league": "AL3",
-    "date": "18.12.2026 18:00",
-    "matchCode": "4517765",
-    "odds": 1.63,
-    "patternScore": 67.82,
-    "patternText": "124.547/183.647",
-    "aiScore": 55,
+    "home": "JS Saoura",
+    "away": "GCR Temouchent",
+    "league": "CZYR",
+    "date": "18.12.2026 16:00",
+    "matchCode": "4546191",
+    "odds": 1.48,
+    "patternScore": 67.21,
+    "patternText": "264.159/393.023",
+    "aiScore": 54,
     "picks": 3
   },
   "todayList": [
-    {
-      "home": "Viktoria Koln",
-      "away": "Waldhof Mannheim",
-      "league": "AL3",
-      "date": "18.12.2026 18:00",
-      "matchCode": "4517765",
-      "odds": 1.63,
-      "patternScore": 67.82,
-      "patternText": "124.547/183.647",
-      "aiScore": 55,
-      "picks": 3
-    },
     {
       "home": "JS Saoura",
       "away": "GCR Temouchent",
@@ -278,11 +266,11 @@
       "league": "ÜRDK",
       "date": "18.12.2026 16:00",
       "matchCode": "4583901",
-      "odds": 1.38,
-      "patternScore": 66.51,
-      "patternText": "178.883/268.947",
-      "aiScore": 58,
-      "picks": 2
+      "odds": 1.42,
+      "patternScore": 67.99,
+      "patternText": "155.631/228.915",
+      "aiScore": 55,
+      "picks": 3
     },
     {
       "home": "Nuremberg",
@@ -290,11 +278,11 @@
       "league": "AL2",
       "date": "18.12.2026 17:30",
       "matchCode": "4495878",
-      "odds": 1.35,
-      "patternScore": 67.5,
-      "patternText": "261.968/388.101",
-      "aiScore": 60,
-      "picks": 3
+      "odds": 1.38,
+      "patternScore": 68.24,
+      "patternText": "288.705/423.061",
+      "aiScore": 56,
+      "picks": 7
     },
     {
       "home": "Al Taawon",
@@ -307,6 +295,18 @@
       "patternText": "270.423/392.837",
       "aiScore": 72,
       "picks": 4
+    },
+    {
+      "home": "CS Constantine",
+      "away": "MC Oran",
+      "league": "CZYR",
+      "date": "18.12.2026 16:00",
+      "matchCode": "4546194",
+      "odds": 1.17,
+      "patternScore": 68.8,
+      "patternText": "276.367/401.723",
+      "aiScore": 72,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
