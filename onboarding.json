@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 03:39",
+  "updatedAt": "18.12.2026 03:47",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 59.8
     },
-    "totalAnalyses": 1450304,
+    "totalAnalyses": 1450320,
     "leagues": 273,
     "pro": {
       "won": 1260,
@@ -193,6 +193,12 @@
       "away": "Perth Glory"
     },
     {
+      "type": "updated",
+      "at": "18.12.2026 03:33",
+      "home": "Pss Sleman",
+      "away": "PSIM Yogyakarta"
+    },
+    {
       "type": "analysis",
       "count": 1975
     }
@@ -223,6 +229,30 @@
       "picks": 5
     },
     {
+      "home": "Persik Kediri",
+      "away": "Malut United",
+      "league": "ENDL1",
+      "date": "18.12.2026 08:30",
+      "matchCode": "4550447",
+      "odds": 1.14,
+      "patternScore": 69.89,
+      "patternText": "250.316/358.168",
+      "aiScore": 90,
+      "picks": 2
+    },
+    {
+      "home": "Pss Sleman",
+      "away": "PSIM Yogyakarta",
+      "league": "ENDL1",
+      "date": "18.12.2026 08:30",
+      "matchCode": "4550448",
+      "odds": 1.06,
+      "patternScore": 70.94,
+      "patternText": "309.374/436.106",
+      "aiScore": 97,
+      "picks": 1
+    },
+    {
       "home": "Kheybar Khorra",
       "away": "Malavan Fc",
       "league": "IRAN",
@@ -244,30 +274,6 @@
       "patternScore": 70.08,
       "patternText": "309.426/441.528",
       "aiScore": 64,
-      "picks": 1
-    },
-    {
-      "home": "Al Taawon",
-      "away": "Al Faisaly",
-      "league": "SUUD",
-      "date": "18.12.2026 14:45",
-      "matchCode": "4522656",
-      "odds": 1.24,
-      "patternScore": 68.48,
-      "patternText": "271.161/395.967",
-      "aiScore": 65,
-      "picks": 2
-    },
-    {
-      "home": "Esteghlal",
-      "away": "Fajr Sepasi",
-      "league": "IRAN",
-      "date": "18.12.2026 12:45",
-      "matchCode": "4580264",
-      "odds": 1.18,
-      "patternScore": 67.44,
-      "patternText": "184.791/274.021",
-      "aiScore": 71,
       "picks": 1
     }
   ],
