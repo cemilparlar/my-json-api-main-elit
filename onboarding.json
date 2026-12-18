@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 08:23",
+  "updatedAt": "18.12.2026 08:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 122,
-      "lost": 82,
-      "total": 204,
-      "rate": 59.8
+      "won": 120,
+      "lost": 81,
+      "total": 201,
+      "rate": 59.7
     },
-    "totalAnalyses": 1450746,
+    "totalAnalyses": 1450808,
     "leagues": 273,
     "pro": {
       "won": 1258,
-      "lost": 544,
-      "total": 1802,
-      "rate": 69.8
+      "lost": 542,
+      "total": 1800,
+      "rate": 69.9
     },
     "insights": {
-      "won": 2033,
-      "lost": 929,
-      "total": 2962,
-      "rate": 68.6
+      "won": 2032,
+      "lost": 926,
+      "total": 2958,
+      "rate": 68.7
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2019,
-    "analyses30d": 20368
+    "analyses24h": 2031,
+    "analyses30d": 20383
   },
   "recentWins": [
     {
@@ -229,10 +229,10 @@
       "away": "Emirates Club"
     },
     {
-      "type": "updated",
-      "at": "18.12.2026 08:19",
-      "home": "Olympique Akbo",
-      "away": "ES Setif"
+      "type": "kickoff",
+      "home": "Sydney FC",
+      "away": "Perth Glory",
+      "at": "18.12.2026 08:40"
     }
   ],
   "today": {
@@ -285,18 +285,6 @@
       "picks": 1
     },
     {
-      "home": "Olympique Akbo",
-      "away": "ES Setif",
-      "league": "CZYR",
-      "date": "18.12.2026 14:15",
-      "matchCode": "4546189",
-      "odds": 1.16,
-      "patternScore": 67.54,
-      "patternText": "285.680/422.970",
-      "aiScore": 77,
-      "picks": 1
-    },
-    {
       "home": "Masar",
       "away": "Nasr",
       "league": "MSR2",
@@ -306,6 +294,18 @@
       "patternScore": 70.25,
       "patternText": "355.331/505.793",
       "aiScore": 82,
+      "picks": 1
+    },
+    {
+      "home": "Beni Oulbane",
+      "away": "Paradou AC",
+      "league": "CZYR2",
+      "date": "18.12.2026 14:00",
+      "matchCode": "4587101",
+      "odds": 1.11,
+      "patternScore": 69.91,
+      "patternText": "180.056/257.566",
+      "aiScore": 83,
       "picks": 1
     }
   ],
