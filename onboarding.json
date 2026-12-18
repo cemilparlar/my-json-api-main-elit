@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 18:57",
+  "updatedAt": "18.12.2026 19:06",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 137,
-      "lost": 83,
-      "total": 220,
-      "rate": 62.3
+      "won": 147,
+      "lost": 82,
+      "total": 229,
+      "rate": 64.2
     },
-    "totalAnalyses": 1454091,
+    "totalAnalyses": 1454092,
     "leagues": 274,
     "pro": {
-      "won": 1220,
-      "lost": 533,
-      "total": 1753,
-      "rate": 69.6
+      "won": 1196,
+      "lost": 518,
+      "total": 1714,
+      "rate": 69.8
     },
     "insights": {
-      "won": 1977,
-      "lost": 896,
-      "total": 2873,
-      "rate": 68.8
+      "won": 1941,
+      "lost": 871,
+      "total": 2812,
+      "rate": 69.0
     },
     "coupons": {
       "won": 6,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2161,
-    "analyses30d": 20527
+    "analyses24h": 2147,
+    "analyses30d": 20518
   },
   "recentWins": [
     {
@@ -80,20 +80,6 @@
       "pro": false
     },
     {
-      "home": "Bansander U19",
-      "away": "Sporting Gijon",
-      "league": "ISPU18",
-      "date": "16.12.2026 17:00",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.93,
-      "probability": 83.33,
-      "patternScore": 66.48,
-      "aiScore": 51,
-      "firstHalf": "0 - 3",
-      "finalScore": "2 - 4",
-      "pro": false
-    },
-    {
       "home": "Azazga",
       "away": "Usm Annaba",
       "league": "CZYR2",
@@ -119,6 +105,20 @@
       "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
+      "pro": true
+    },
+    {
+      "home": "Leiria",
+      "away": "FC Porto",
+      "league": "POK",
+      "date": "17.12.2026 19:00",
+      "prediction": "1st Half Double Chance 1X",
+      "odds": 1.75,
+      "probability": 100.0,
+      "patternScore": 57.41,
+      "aiScore": 52,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 2",
       "pro": true
     }
   ],
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
-      "home": "Bansander U19",
-      "away": "Sporting Gijon",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.93,
-      "at": "16.12.2026 17:00"
-    },
-    {
-      "type": "won",
       "home": "Azazga",
       "away": "Usm Annaba",
       "prediction": "Handicap (0:1) 2",
       "odds": 1.84,
       "at": "18.12.2026 14:00"
+    },
+    {
+      "type": "won",
+      "home": "FK Jablonec",
+      "away": "Fc Iberia",
+      "prediction": "1st Half Double Chance X2",
+      "odds": 1.76,
+      "at": "17.12.2026 20:00"
     },
     {
       "type": "coupon",
@@ -330,7 +330,7 @@
     "matchCode": "4519741",
     "odds": 1.52,
     "patternScore": 68.45,
-    "patternText": "272.322/397.818",
+    "patternText": "272.354/397.876",
     "aiScore": 54,
     "picks": 2
   },
@@ -343,21 +343,9 @@
       "matchCode": "4519741",
       "odds": 1.52,
       "patternScore": 68.45,
-      "patternText": "272.322/397.818",
+      "patternText": "272.354/397.876",
       "aiScore": 54,
       "picks": 2
-    },
-    {
-      "home": "Baglan Dragons",
-      "away": "Cardiff Draconi",
-      "league": "GALFAW",
-      "date": "18.12.2026 19:30",
-      "matchCode": "4508967",
-      "odds": 1.36,
-      "patternScore": 67.69,
-      "patternText": "262.474/387.773",
-      "aiScore": 55,
-      "picks": 4
     },
     {
       "home": "Flint Town",
@@ -367,7 +355,7 @@
       "matchCode": "4508510",
       "odds": 1.34,
       "patternScore": 67.84,
-      "patternText": "257.029/378.894",
+      "patternText": "257.061/378.944",
       "aiScore": 55,
       "picks": 3
     },
@@ -379,21 +367,33 @@
       "matchCode": "4508730",
       "odds": 1.33,
       "patternScore": 69.15,
-      "patternText": "290.676/420.333",
-      "aiScore": 68,
+      "patternText": "290.708/420.391",
+      "aiScore": 67,
       "picks": 2
     },
     {
-      "home": "UD Logrones",
-      "away": "Real Union Irun",
-      "league": "İS3",
-      "date": "18.12.2026 19:30",
-      "matchCode": "4493310",
-      "odds": 1.3,
-      "patternScore": 68.22,
-      "patternText": "164.736/241.472",
+      "home": "Royal Antwerp",
+      "away": "OH Leuven",
+      "league": "BEL",
+      "date": "18.12.2026 19:45",
+      "matchCode": "4480799",
+      "odds": 1.28,
+      "patternScore": 68.11,
+      "patternText": "269.505/395.666",
       "aiScore": 65,
       "picks": 4
+    },
+    {
+      "home": "Bangor",
+      "away": "Holyhead",
+      "league": "GALFAW",
+      "date": "18.12.2026 19:45",
+      "matchCode": "4508727",
+      "odds": 1.25,
+      "patternScore": 67.33,
+      "patternText": "287.460/426.973",
+      "aiScore": 60,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
