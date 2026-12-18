@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "18.12.2026 16:21",
+  "updatedAt": "18.12.2026 16:32",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 118,
+      "won": 120,
       "lost": 80,
-      "total": 198,
-      "rate": 59.6
+      "total": 200,
+      "rate": 60.0
     },
-    "totalAnalyses": 1453404,
+    "totalAnalyses": 1453427,
     "leagues": 274,
     "pro": {
       "won": 1245,
@@ -36,9 +36,9 @@
       "rate": 69.8
     },
     "insights": {
-      "won": 2009,
+      "won": 2010,
       "lost": 908,
-      "total": 2917,
+      "total": 2918,
       "rate": 68.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 46.2
     },
-    "analyses24h": 2125,
-    "analyses30d": 20517
+    "analyses24h": 2140,
+    "analyses30d": 20527
   },
   "recentWins": [
     {
@@ -212,7 +212,7 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 13:19",
+      "at": "18.12.2026 16:28",
       "home": "MVV Maastricht",
       "away": "TOP Oss"
     },
@@ -236,30 +236,18 @@
     }
   ],
   "today": {
-    "home": "Kasimpasa",
-    "away": "Fenerbahce",
-    "league": "TSL",
-    "date": "18.12.2026 17:00",
-    "matchCode": "4542789",
-    "odds": 1.69,
-    "patternScore": 68.2,
-    "patternText": "301.744/442.451",
-    "aiScore": 53,
-    "picks": 5
+    "home": "Flint Town",
+    "away": "Trefelin",
+    "league": "GAL",
+    "date": "18.12.2026 19:45",
+    "matchCode": "4508510",
+    "odds": 1.56,
+    "patternScore": 67.17,
+    "patternText": "273.235/406.778",
+    "aiScore": 54,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "league": "TSL",
-      "date": "18.12.2026 17:00",
-      "matchCode": "4542789",
-      "odds": 1.69,
-      "patternScore": 68.2,
-      "patternText": "301.744/442.451",
-      "aiScore": 53,
-      "picks": 5
-    },
     {
       "home": "Flint Town",
       "away": "Trefelin",
@@ -307,22 +295,62 @@
       "patternText": "188.271/282.040",
       "aiScore": 56,
       "picks": 2
+    },
+    {
+      "home": "Grosseto",
+      "away": "FC Forli",
+      "league": "İTC",
+      "date": "18.12.2026 19:30",
+      "matchCode": "4535618",
+      "odds": 1.31,
+      "patternScore": 68.1,
+      "patternText": "270.496/397.228",
+      "aiScore": 60,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "US Lecce",
+      "away": "Inter",
+      "league": "İTA",
+      "at": "18.12.2026 16:30",
+      "count": 8
+    },
+    {
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league": "AL1",
+      "at": "18.12.2026 16:29",
+      "count": 13
+    },
+    {
+      "home": "Amed SK",
+      "away": "Goztepe",
+      "league": "TSL",
+      "at": "18.12.2026 16:28",
+      "count": 5
+    },
+    {
+      "home": "Kasimpasa",
+      "away": "Fenerbahce",
+      "league": "TSL",
+      "at": "18.12.2026 16:28",
+      "count": 4
+    },
+    {
+      "home": "Bursaspor",
+      "away": "Umraniyespor",
+      "league": "T1L",
+      "at": "18.12.2026 16:27",
+      "count": 4
+    },
     {
       "home": "West Bromwich Albion",
       "away": "Sheffield United",
       "league": "İNCL",
       "at": "18.12.2026 16:08",
       "count": 5
-    },
-    {
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "league": "AL1",
-      "at": "18.12.2026 15:48",
-      "count": 9
     },
     {
       "home": "Frosinone Calcio",
@@ -332,32 +360,11 @@
       "count": 7
     },
     {
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "league": "TSL",
-      "at": "18.12.2026 15:46",
-      "count": 5
-    },
-    {
       "home": "Energie Cottbus",
       "away": "Holstein Kiel",
       "league": "AL2",
       "at": "18.12.2026 15:46",
       "count": 6
-    },
-    {
-      "home": "US Lecce",
-      "away": "Inter",
-      "league": "İTA",
-      "at": "18.12.2026 15:29",
-      "count": 2
-    },
-    {
-      "home": "Bursaspor",
-      "away": "Umraniyespor",
-      "league": "T1L",
-      "at": "18.12.2026 14:33",
-      "count": 4
     },
     {
       "home": "Royal Antwerp",
@@ -372,13 +379,6 @@
       "league": "İTB",
       "at": "18.12.2026 13:37",
       "count": 6
-    },
-    {
-      "home": "SC Telstar",
-      "away": "Willem",
-      "league": "HOL",
-      "at": "18.12.2026 13:16",
-      "count": 3
     }
   ],
   "paywall": {
