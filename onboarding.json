@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 15:22",
+  "updatedAt": "19.12.2026 15:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 461,
+      "won": 462,
       "lost": 203,
-      "total": 664,
-      "rate": 69.4
+      "total": 665,
+      "rate": 69.5
     },
-    "totalAnalyses": 1459387,
+    "totalAnalyses": 1459625,
     "leagues": 276,
     "pro": {
-      "won": 1059,
-      "lost": 424,
-      "total": 1483,
-      "rate": 71.4
+      "won": 1043,
+      "lost": 420,
+      "total": 1463,
+      "rate": 71.3
     },
     "insights": {
-      "won": 1723,
-      "lost": 757,
-      "total": 2480,
-      "rate": 69.5
+      "won": 1695,
+      "lost": 750,
+      "total": 2445,
+      "rate": 69.3
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 2406,
-    "analyses30d": 20849
+    "analyses24h": 2411,
+    "analyses30d": 20844
   },
   "recentWins": [
     {
@@ -108,18 +108,18 @@
       "pro": false
     },
     {
-      "home": "Azazga",
-      "away": "Usm Annaba",
+      "home": "MO Bejaia",
+      "away": "Skikda",
       "league": "CZYR2",
-      "date": "18.12.2026 14:00",
+      "date": "19.12.2026 13:00",
       "prediction": "Handicap (0:1) 2",
-      "odds": 1.84,
-      "probability": 72.22222222222221,
-      "patternScore": 68.25,
+      "odds": 2.13,
+      "probability": 75.0,
+      "patternScore": 64.73,
       "aiScore": 51,
-      "firstHalf": "1 - 1",
+      "firstHalf": "0 - 1",
       "finalScore": "1 - 1",
-      "pro": true
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -242,8 +242,8 @@
     "date": "19.12.2026 17:30",
     "matchCode": "4515103",
     "odds": 1.5,
-    "patternScore": 68.18,
-    "patternText": "358.674/526.034",
+    "patternScore": 68.19,
+    "patternText": "358.746/526.124",
     "aiScore": 55,
     "picks": 2
   },
@@ -255,8 +255,8 @@
       "date": "19.12.2026 17:30",
       "matchCode": "4515103",
       "odds": 1.5,
-      "patternScore": 68.18,
-      "patternText": "358.674/526.034",
+      "patternScore": 68.19,
+      "patternText": "358.746/526.124",
       "aiScore": 55,
       "picks": 2
     },
@@ -268,7 +268,7 @@
       "matchCode": "4526306",
       "odds": 1.47,
       "patternScore": 66.49,
-      "patternText": "241.047/362.553",
+      "patternText": "241.087/362.603",
       "aiScore": 54,
       "picks": 2
     },
@@ -280,7 +280,7 @@
       "matchCode": "4481628",
       "odds": 1.41,
       "patternScore": 67.89,
-      "patternText": "200.075/294.722",
+      "patternText": "200.095/294.748",
       "aiScore": 54,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4515102",
       "odds": 1.39,
       "patternScore": 68.61,
-      "patternText": "376.384/548.560",
+      "patternText": "376.448/548.642",
       "aiScore": 59,
       "picks": 4
     },
@@ -304,12 +304,26 @@
       "matchCode": "4540196",
       "odds": 1.37,
       "patternScore": 68.05,
-      "patternText": "218.008/320.382",
+      "patternText": "218.028/320.408",
       "aiScore": 55,
       "picks": 6
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "league": "İNP",
+      "at": "19.12.2026 15:27",
+      "count": 6
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "league": "AL1",
+      "at": "19.12.2026 15:27",
+      "count": 7
+    },
     {
       "home": "Cercle Brugge",
       "away": "Zulte Waregem",
@@ -344,20 +358,6 @@
       "league": "HOL",
       "at": "19.12.2026 14:54",
       "count": 3
-    },
-    {
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "league": "İNP",
-      "at": "19.12.2026 14:53",
-      "count": 6
-    },
-    {
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "league": "AL1",
-      "at": "19.12.2026 14:53",
-      "count": 6
     },
     {
       "home": "Real Sociedad",
