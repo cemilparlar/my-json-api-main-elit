@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 10:40",
+  "updatedAt": "19.12.2026 10:52",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 330,
-      "lost": 152,
-      "total": 482,
-      "rate": 68.5
+      "won": 333,
+      "lost": 154,
+      "total": 487,
+      "rate": 68.4
     },
-    "totalAnalyses": 1457301,
+    "totalAnalyses": 1457335,
     "leagues": 275,
     "pro": {
-      "won": 1249,
-      "lost": 513,
-      "total": 1762,
+      "won": 1252,
+      "lost": 515,
+      "total": 1767,
       "rate": 70.9
     },
     "insights": {
-      "won": 2030,
-      "lost": 883,
-      "total": 2913,
+      "won": 2033,
+      "lost": 885,
+      "total": 2918,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2285,
-    "analyses30d": 20699
+    "analyses24h": 2314,
+    "analyses30d": 20728
   },
   "recentWins": [
     {
@@ -305,12 +305,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 04:45",
-      "home": "Vissel Kobe",
-      "away": "Yokohama F. Marinos"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 05:22",
       "home": "Gamba Osaka",
       "away": "FC Machida Zelvia"
@@ -320,6 +314,12 @@
       "at": "19.12.2026 05:22",
       "home": "Kawasaki Frontale",
       "away": "Kashiwa Reysol"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 07:55",
+      "home": "Melbourne City FC",
+      "away": "Melbourne Victory"
     }
   ],
   "today": {
@@ -398,6 +398,55 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "19.12.2026 10:47",
+      "count": 7
+    },
+    {
+      "home": "SV Elversberg",
+      "away": "Hamburger SV",
+      "league": "AL1",
+      "at": "19.12.2026 10:46",
+      "count": 7
+    },
+    {
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "league": "AL1",
+      "at": "19.12.2026 10:46",
+      "count": 12
+    },
+    {
+      "home": "Calcio Padova",
+      "away": "Cesena FC",
+      "league": "İTB",
+      "at": "19.12.2026 10:45",
+      "count": 6
+    },
+    {
+      "home": "LR Vicenza",
+      "away": "FC Sudtirol",
+      "league": "İTB",
+      "at": "19.12.2026 10:45",
+      "count": 5
+    },
+    {
+      "home": "Sevilla FC",
+      "away": "Racing Santander",
+      "league": "İS1",
+      "at": "19.12.2026 10:44",
+      "count": 5
+    },
+    {
+      "home": "Istanbul Basaksehir",
+      "away": "Erzurumspor FK",
+      "league": "TSL",
+      "at": "19.12.2026 10:43",
+      "count": 7
+    },
+    {
       "home": "Derby County",
       "away": "Lincoln City",
       "league": "İNCL",
@@ -417,55 +466,6 @@
       "league": "İNCL",
       "at": "19.12.2026 10:18",
       "count": 5
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
-      "league": "İNP",
-      "at": "19.12.2026 10:18",
-      "count": 5
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Queens Park Rangers",
-      "league": "İNCL",
-      "at": "19.12.2026 10:11",
-      "count": 7
-    },
-    {
-      "home": "Calcio Padova",
-      "away": "Cesena FC",
-      "league": "İTB",
-      "at": "19.12.2026 10:10",
-      "count": 4
-    },
-    {
-      "home": "Sevilla FC",
-      "away": "Racing Santander",
-      "league": "İS1",
-      "at": "19.12.2026 10:07",
-      "count": 4
-    },
-    {
-      "home": "St Pauli",
-      "away": "Hertha BSC",
-      "league": "AL2",
-      "at": "19.12.2026 10:02",
-      "count": 9
-    },
-    {
-      "home": "Southam",
-      "away": "Blackburn",
-      "league": "İNCL",
-      "at": "19.12.2026 09:42",
-      "count": 3
-    },
-    {
-      "home": "Manchester City",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "19.12.2026 09:28",
-      "count": 14
     }
   ],
   "paywall": {
