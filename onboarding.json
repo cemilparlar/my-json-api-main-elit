@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 08:28",
+  "updatedAt": "19.12.2026 08:36",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 312,
+      "won": 310,
       "lost": 149,
-      "total": 461,
-      "rate": 67.7
+      "total": 459,
+      "rate": 67.5
     },
-    "totalAnalyses": 1456177,
+    "totalAnalyses": 1456212,
     "leagues": 274,
     "pro": {
-      "won": 1248,
-      "lost": 515,
+      "won": 1249,
+      "lost": 514,
       "total": 1763,
       "rate": 70.8
     },
     "insights": {
-      "won": 2031,
+      "won": 2032,
       "lost": 886,
-      "total": 2917,
+      "total": 2918,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2226,
-    "analyses30d": 20633
+    "analyses24h": 2217,
+    "analyses30d": 20628
   },
   "recentWins": [
     {
@@ -348,6 +348,18 @@
       "picks": 2
     },
     {
+      "home": "Thaon",
+      "away": "Quevilly-Rouen Metropolitains",
+      "league": "FRK",
+      "date": "19.12.2026 14:30",
+      "matchCode": "4586357",
+      "odds": 1.72,
+      "patternScore": 67.18,
+      "patternText": "250.628/373.078",
+      "aiScore": 52,
+      "picks": 2
+    },
+    {
       "home": "Swansea",
       "away": "Preston North End",
       "league": "İNCL",
@@ -382,18 +394,6 @@
       "patternText": "225.885/332.538",
       "aiScore": 58,
       "picks": 4
-    },
-    {
-      "home": "TSG Hoffenheim II",
-      "away": "SV Wehen Wiesbaden",
-      "league": "AL3",
-      "date": "19.12.2026 13:00",
-      "matchCode": "4517760",
-      "odds": 1.38,
-      "patternScore": 67.95,
-      "patternText": "331.936/488.529",
-      "aiScore": 56,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
