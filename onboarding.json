@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 19:10",
+  "updatedAt": "19.12.2026 19:20",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 662,
-      "lost": 307,
-      "total": 969,
+      "won": 665,
+      "lost": 308,
+      "total": 973,
       "rate": 68.3
     },
-    "totalAnalyses": 1461384,
+    "totalAnalyses": 1461396,
     "leagues": 276,
     "pro": {
-      "won": 1095,
-      "lost": 441,
-      "total": 1536,
+      "won": 1099,
+      "lost": 443,
+      "total": 1542,
       "rate": 71.3
     },
     "insights": {
-      "won": 1807,
-      "lost": 787,
-      "total": 2594,
+      "won": 1812,
+      "lost": 788,
+      "total": 2600,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2254,
-    "analyses30d": 20815
+    "analyses24h": 2264,
+    "analyses30d": 20829
   },
   "recentWins": [
     {
@@ -261,18 +261,6 @@
       "picks": 3
     },
     {
-      "home": "AS Roma",
-      "away": "Juventus",
-      "league": "İTA",
-      "date": "19.12.2026 19:45",
-      "matchCode": "4475198",
-      "odds": 1.36,
-      "patternScore": 67.79,
-      "patternText": "337.702/498.170",
-      "aiScore": 58,
-      "picks": 2
-    },
-    {
       "home": "CD Lugo",
       "away": "Barakaldo CF",
       "league": "İS3",
@@ -285,18 +273,6 @@
       "picks": 4
     },
     {
-      "home": "Tamworth",
-      "away": "Hartlepool United",
-      "league": "İBSL",
-      "date": "19.12.2026 19:45",
-      "matchCode": "4515105",
-      "odds": 1.17,
-      "patternScore": 69.26,
-      "patternText": "361.980/522.652",
-      "aiScore": 75,
-      "picks": 2
-    },
-    {
       "home": "Managua FC",
       "away": "Real Esteli FC",
       "league": "NİK",
@@ -307,9 +283,47 @@
       "patternText": "346.543/491.866",
       "aiScore": 96,
       "picks": 2
+    },
+    {
+      "home": "FC Arouca",
+      "away": "Casa Pia AC",
+      "league": "POR",
+      "date": "19.12.2026 20:30",
+      "matchCode": "4517083",
+      "odds": 1.11,
+      "patternScore": 68.91,
+      "patternText": "340.216/493.726",
+      "aiScore": 78,
+      "picks": 1
+    },
+    {
+      "home": "UD Almeria",
+      "away": "Real Valladolid",
+      "league": "İS2",
+      "date": "19.12.2026 20:00",
+      "matchCode": "4492878",
+      "odds": 1.11,
+      "patternScore": 70.82,
+      "patternText": "282.554/398.974",
+      "aiScore": 92,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "UD Almeria",
+      "away": "Real Valladolid",
+      "league": "İS2",
+      "at": "19.12.2026 19:15",
+      "count": 6
+    },
+    {
+      "home": "Sporting Charleroi",
+      "away": "KRC Genk",
+      "league": "BEL",
+      "at": "19.12.2026 19:14",
+      "count": 8
+    },
     {
       "home": "AS Roma",
       "away": "Juventus",
@@ -323,13 +337,6 @@
       "league": "AL2",
       "at": "19.12.2026 17:47",
       "count": 5
-    },
-    {
-      "home": "UD Almeria",
-      "away": "Real Valladolid",
-      "league": "İS2",
-      "at": "19.12.2026 17:28",
-      "count": 4
     },
     {
       "home": "FC Arouca",
@@ -372,13 +379,6 @@
       "league": "İS1",
       "at": "19.12.2026 16:33",
       "count": 3
-    },
-    {
-      "home": "Burgos CF",
-      "away": "Girona FC",
-      "league": "İS2",
-      "at": "19.12.2026 16:18",
-      "count": 6
     }
   ],
   "paywall": {
