@@ -4977,7 +4977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "19.12.2026 15:00",
@@ -10557,7 +10557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "19.12.2026 17:00",
@@ -20667,7 +20667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "20.12.2026 16:30",
@@ -29577,7 +29577,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "18.12.2026 17:00",
@@ -32430,66 +32430,6 @@
         "aiScore": 67
     },
     {
-        "date": "19.12.2026 02:00",
-        "league": "MEKKA",
-        "matchCode": "4587787",
-        "home": "Monterrey Women",
-        "away": "America Women",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "77.42",
-        "odds": "1.09",
-        "matchCount": "31",
-        "matchLink": "4587787",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "4/31",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "18.12.2026 23:37",
-        "patternScore": 70.83,
-        "patternText": "417.610/589.603",
-        "patternInfo": {
-            "m": 55,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 85
-    },
-    {
-        "date": "19.12.2026 02:00",
-        "league": "MEKKA",
-        "matchCode": "4587787",
-        "home": "Monterrey Women",
-        "away": "America Women",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "74.19",
-        "odds": "1.09",
-        "matchCount": "31",
-        "matchLink": "4587787",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "4/31",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "18.12.2026 23:37",
-        "patternScore": 69.91,
-        "patternText": "337.800/483.193",
-        "patternInfo": {
-            "m": 53,
-            "s": 9,
-            "f": 6,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 90
-    },
-    {
         "date": "19.12.2026 04:00",
         "league": "JAPF",
         "matchCode": "4536464",
@@ -32788,5 +32728,65 @@
             "b": 100.0
         },
         "aiScore": 97
+    },
+    {
+        "date": "19.12.2026 02:00",
+        "league": "MEKKA",
+        "matchCode": "4587787",
+        "home": "Monterrey Women",
+        "away": "America Women",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "80.65",
+        "odds": "1.09",
+        "matchCount": "31",
+        "matchLink": "4587787",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "5/31",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "19.12.2026 00:35",
+        "patternScore": 71.63,
+        "patternText": "282.656/394.613",
+        "patternInfo": {
+            "m": 53,
+            "s": 6,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 91
+    },
+    {
+        "date": "19.12.2026 02:00",
+        "league": "MEKKA",
+        "matchCode": "4587787",
+        "home": "Monterrey Women",
+        "away": "America Women",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "74.19",
+        "odds": "1.09",
+        "matchCount": "31",
+        "matchLink": "4587787",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "5/31",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "19.12.2026 00:35",
+        "patternScore": 69.91,
+        "patternText": "337.800/483.193",
+        "patternInfo": {
+            "m": 53,
+            "s": 9,
+            "f": 6,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 90
     }
 ]
