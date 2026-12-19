@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 12:52",
+  "updatedAt": "19.12.2026 13:08",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 334,
+      "won": 339,
       "lost": 141,
-      "total": 475,
-      "rate": 70.3
+      "total": 480,
+      "rate": 70.6
     },
-    "totalAnalyses": 1458155,
+    "totalAnalyses": 1458251,
     "leagues": 276,
     "pro": {
-      "won": 1198,
-      "lost": 490,
-      "total": 1688,
+      "won": 1167,
+      "lost": 477,
+      "total": 1644,
       "rate": 71.0
     },
     "insights": {
-      "won": 1951,
-      "lost": 851,
-      "total": 2802,
-      "rate": 69.6
+      "won": 1900,
+      "lost": 834,
+      "total": 2734,
+      "rate": 69.5
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2329,
-    "analyses30d": 20757
+    "analyses24h": 2361,
+    "analyses30d": 20774
   },
   "recentWins": [
     {
@@ -360,30 +360,6 @@
       "picks": 2
     },
     {
-      "home": "Leeds United",
-      "away": "Fulham",
-      "league": "İNP",
-      "date": "19.12.2026 15:00",
-      "matchCode": "4481166",
-      "odds": 1.65,
-      "patternScore": 68.54,
-      "patternText": "229.645/335.043",
-      "aiScore": 53,
-      "picks": 3
-    },
-    {
-      "home": "ASD Pianese",
-      "away": "Spezia Calcio",
-      "league": "İTC",
-      "date": "19.12.2026 13:30",
-      "matchCode": "4535623",
-      "odds": 1.61,
-      "patternScore": 67.93,
-      "patternText": "335.503/493.884",
-      "aiScore": 53,
-      "picks": 1
-    },
-    {
       "home": "",
       "away": "Oh Leuven Women",
       "league": "BELKSL",
@@ -392,80 +368,104 @@
       "odds": 1.55,
       "patternScore": 67.36,
       "patternText": "249.554/370.476",
-      "aiScore": 56,
+      "aiScore": 55,
+      "picks": 3
+    },
+    {
+      "home": "Forest Green Rovers",
+      "away": "Scunthorpe United",
+      "league": "İBSL",
+      "date": "19.12.2026 17:30",
+      "matchCode": "4515103",
+      "odds": 1.5,
+      "patternScore": 68.18,
+      "patternText": "357.752/524.710",
+      "aiScore": 55,
+      "picks": 2
+    },
+    {
+      "home": "Thaon",
+      "away": "Quevilly-Rouen Metropolitains",
+      "league": "FRK",
+      "date": "19.12.2026 14:30",
+      "matchCode": "4586357",
+      "odds": 1.47,
+      "patternScore": 67.8,
+      "patternText": "362.680/534.922",
+      "aiScore": 52,
       "picks": 3
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Real Sociedad",
-      "away": "Cordoba CF",
-      "league": "İS2",
-      "at": "19.12.2026 12:36",
-      "count": 11
+      "home": "FC Alverca",
+      "away": "Gil Vicente FC",
+      "league": "POR",
+      "at": "19.12.2026 13:06",
+      "count": 5
     },
     {
-      "home": "Burgos CF",
-      "away": "Girona FC",
-      "league": "İS2",
-      "at": "19.12.2026 12:35",
-      "count": 6
-    },
-    {
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "league": "İNP",
-      "at": "19.12.2026 12:35",
-      "count": 7
-    },
-    {
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "league": "AL1",
-      "at": "19.12.2026 12:35",
-      "count": 17
+      "home": "Fortuna Sittar",
+      "away": "Sparta Rotterdam",
+      "league": "HOL",
+      "at": "19.12.2026 13:02",
+      "count": 4
     },
     {
       "home": "CA Osasuna",
       "away": "Villarreal CF",
       "league": "İS1",
-      "at": "19.12.2026 12:34",
-      "count": 8
+      "at": "19.12.2026 13:00",
+      "count": 7
     },
     {
-      "home": "Cercle Brugge",
-      "away": "Zulte Waregem",
-      "league": "BEL",
-      "at": "19.12.2026 12:32",
-      "count": 4
-    },
-    {
-      "home": "Burnley",
-      "away": "Stoke City",
-      "league": "İNCL",
-      "at": "19.12.2026 12:25",
-      "count": 3
-    },
-    {
-      "home": "Manchester City",
-      "away": "Hull City",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
       "league": "İNP",
-      "at": "19.12.2026 12:22",
-      "count": 1
+      "at": "19.12.2026 12:59",
+      "count": 5
+    },
+    {
+      "home": "Excelsior Rotterdam",
+      "away": "AZ Alkmaar",
+      "league": "HOL",
+      "at": "19.12.2026 12:58",
+      "count": 6
+    },
+    {
+      "home": "AC Milan",
+      "away": "Como 1907",
+      "league": "İTA",
+      "at": "19.12.2026 12:58",
+      "count": 6
     },
     {
       "home": "AFC Bournemouth",
       "away": "Coventry City",
       "league": "İNP",
-      "at": "19.12.2026 12:20",
-      "count": 2
+      "at": "19.12.2026 12:56",
+      "count": 1
     },
     {
-      "home": "SV Elversberg",
-      "away": "Hamburger SV",
-      "league": "AL1",
-      "at": "19.12.2026 12:12",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "19.12.2026 12:55",
+      "count": 4
+    },
+    {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "19.12.2026 12:55",
       "count": 7
+    },
+    {
+      "home": "Southam",
+      "away": "Blackburn",
+      "league": "İNCL",
+      "at": "19.12.2026 12:55",
+      "count": 6
     }
   ],
   "paywall": {
