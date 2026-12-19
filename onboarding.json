@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 15:04",
+  "updatedAt": "19.12.2026 15:14",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 447,
-      "lost": 199,
-      "total": 646,
-      "rate": 69.2
+      "won": 453,
+      "lost": 200,
+      "total": 653,
+      "rate": 69.4
     },
-    "totalAnalyses": 1459368,
+    "totalAnalyses": 1459387,
     "leagues": 276,
     "pro": {
-      "won": 1060,
+      "won": 1062,
       "lost": 426,
-      "total": 1486,
-      "rate": 71.3
+      "total": 1488,
+      "rate": 71.4
     },
     "insights": {
-      "won": 1717,
-      "lost": 756,
-      "total": 2473,
-      "rate": 69.4
+      "won": 1721,
+      "lost": 757,
+      "total": 2478,
+      "rate": 69.5
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2398,
-    "analyses30d": 20841
+    "analyses24h": 2410,
+    "analyses30d": 20853
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 2.29,
       "probability": 100.0,
       "patternScore": 57.19,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 1",
       "pro": true
@@ -243,7 +243,7 @@
     "matchCode": "4515103",
     "odds": 1.5,
     "patternScore": 68.18,
-    "patternText": "358.300/525.504",
+    "patternText": "358.582/525.928",
     "aiScore": 55,
     "picks": 2
   },
@@ -256,7 +256,7 @@
       "matchCode": "4515103",
       "odds": 1.5,
       "patternScore": 68.18,
-      "patternText": "358.300/525.504",
+      "patternText": "358.582/525.928",
       "aiScore": 55,
       "picks": 2
     },
@@ -268,7 +268,7 @@
       "matchCode": "4526306",
       "odds": 1.47,
       "patternScore": 66.49,
-      "patternText": "240.873/362.279",
+      "patternText": "241.035/362.539",
       "aiScore": 54,
       "picks": 2
     },
@@ -279,8 +279,8 @@
       "date": "19.12.2026 20:00",
       "matchCode": "4481628",
       "odds": 1.41,
-      "patternScore": 67.88,
-      "patternText": "199.825/294.372",
+      "patternScore": 67.89,
+      "patternText": "200.063/294.708",
       "aiScore": 54,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4515102",
       "odds": 1.39,
       "patternScore": 68.61,
-      "patternText": "375.978/547.994",
+      "patternText": "376.308/548.470",
       "aiScore": 59,
       "picks": 4
     },
@@ -303,13 +303,20 @@
       "date": "19.12.2026 17:30",
       "matchCode": "4540196",
       "odds": 1.37,
-      "patternScore": 68.04,
-      "patternText": "217.774/320.052",
+      "patternScore": 68.05,
+      "patternText": "217.996/320.368",
       "aiScore": 55,
       "picks": 6
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Cercle Brugge",
+      "away": "Zulte Waregem",
+      "league": "BEL",
+      "at": "19.12.2026 15:06",
+      "count": 4
+    },
     {
       "home": "FC Arouca",
       "away": "Casa Pia AC",
@@ -372,13 +379,6 @@
       "league": "HOL",
       "at": "19.12.2026 14:47",
       "count": 6
-    },
-    {
-      "home": "Middlesbrough",
-      "away": "Portsmouth",
-      "league": "İNCL",
-      "at": "19.12.2026 14:20",
-      "count": 5
     }
   ],
   "paywall": {
