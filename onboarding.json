@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 12:20",
+  "updatedAt": "19.12.2026 12:33",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 330,
-      "lost": 152,
-      "total": 482,
-      "rate": 68.5
+      "won": 336,
+      "lost": 151,
+      "total": 487,
+      "rate": 69.0
     },
-    "totalAnalyses": 1457961,
+    "totalAnalyses": 1458046,
     "leagues": 276,
     "pro": {
-      "won": 1216,
-      "lost": 499,
-      "total": 1715,
-      "rate": 70.9
+      "won": 1205,
+      "lost": 491,
+      "total": 1696,
+      "rate": 71.0
     },
     "insights": {
-      "won": 1977,
-      "lost": 862,
-      "total": 2839,
-      "rate": 69.6
+      "won": 1962,
+      "lost": 853,
+      "total": 2815,
+      "rate": 69.7
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2349,
-    "analyses30d": 20772
+    "analyses24h": 2327,
+    "analyses30d": 20743
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "Limavady Unite",
-    "away": "Larne Fc",
-    "league": "KİRL",
-    "date": "19.12.2026 15:00",
-    "matchCode": "4486956",
-    "odds": 1.97,
-    "patternScore": 66.97,
-    "patternText": "247.207/369.152",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "league": "AL1",
+    "date": "19.12.2026 17:30",
+    "matchCode": "4495549",
+    "odds": 1.95,
+    "patternScore": 67.24,
+    "patternText": "350.420/521.133",
     "aiScore": 51,
-    "picks": 2
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Limavady Unite",
-      "away": "Larne Fc",
-      "league": "KİRL",
-      "date": "19.12.2026 15:00",
-      "matchCode": "4486956",
-      "odds": 1.97,
-      "patternScore": 66.97,
-      "patternText": "247.207/369.152",
-      "aiScore": 51,
-      "picks": 2
-    },
     {
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
@@ -355,8 +343,8 @@
       "matchCode": "4495549",
       "odds": 1.95,
       "patternScore": 67.24,
-      "patternText": "350.400/521.107",
-      "aiScore": 52,
+      "patternText": "350.420/521.133",
+      "aiScore": 51,
       "picks": 4
     },
     {
@@ -367,21 +355,9 @@
       "matchCode": "4530152",
       "odds": 1.84,
       "patternScore": 68.11,
-      "patternText": "345.561/507.339",
+      "patternText": "345.581/507.365",
       "aiScore": 52,
       "picks": 2
-    },
-    {
-      "home": "Marines",
-      "away": "Sunrise",
-      "league": "RUA",
-      "date": "19.12.2026 13:00",
-      "matchCode": "4556561",
-      "odds": 1.7,
-      "patternScore": 67.58,
-      "patternText": "329.565/487.678",
-      "aiScore": 51,
-      "picks": 3
     },
     {
       "home": "Leeds United",
@@ -391,12 +367,57 @@
       "matchCode": "4481166",
       "odds": 1.65,
       "patternScore": 68.54,
-      "patternText": "229.609/334.983",
+      "patternText": "229.613/335.001",
       "aiScore": 53,
+      "picks": 3
+    },
+    {
+      "home": "ASD Pianese",
+      "away": "Spezia Calcio",
+      "league": "İTC",
+      "date": "19.12.2026 13:30",
+      "matchCode": "4535623",
+      "odds": 1.61,
+      "patternScore": 67.93,
+      "patternText": "335.471/493.838",
+      "aiScore": 53,
+      "picks": 1
+    },
+    {
+      "home": "",
+      "away": "Oh Leuven Women",
+      "league": "BELKSL",
+      "date": "19.12.2026 15:00",
+      "matchCode": "4491210",
+      "odds": 1.55,
+      "patternScore": 67.36,
+      "patternText": "249.526/370.438",
+      "aiScore": 56,
       "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Cercle Brugge",
+      "away": "Zulte Waregem",
+      "league": "BEL",
+      "at": "19.12.2026 12:32",
+      "count": 4
+    },
+    {
+      "home": "Burnley",
+      "away": "Stoke City",
+      "league": "İNCL",
+      "at": "19.12.2026 12:25",
+      "count": 3
+    },
+    {
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "19.12.2026 12:22",
+      "count": 1
+    },
     {
       "home": "AFC Bournemouth",
       "away": "Coventry City",
@@ -444,27 +465,6 @@
       "away": "Parma Calcio",
       "league": "İTA",
       "at": "19.12.2026 12:10",
-      "count": 4
-    },
-    {
-      "home": "CE Sabadell",
-      "away": "UD Las Palmas",
-      "league": "İS2",
-      "at": "19.12.2026 12:08",
-      "count": 6
-    },
-    {
-      "home": "Sevilla FC",
-      "away": "Racing Santander",
-      "league": "İS1",
-      "at": "19.12.2026 12:08",
-      "count": 9
-    },
-    {
-      "home": "AC Milan",
-      "away": "Como 1907",
-      "league": "İTA",
-      "at": "19.12.2026 11:48",
       "count": 4
     }
   ],
