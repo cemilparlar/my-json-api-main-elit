@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 04:23",
+  "updatedAt": "19.12.2026 04:31",
   "config": {
     "pages": [
       "engine",
@@ -31,15 +31,15 @@
     "leagues": 274,
     "pro": {
       "won": 1249,
-      "lost": 522,
-      "total": 1771,
-      "rate": 70.5
+      "lost": 521,
+      "total": 1770,
+      "rate": 70.6
     },
     "insights": {
       "won": 2029,
-      "lost": 885,
-      "total": 2914,
-      "rate": 69.6
+      "lost": 883,
+      "total": 2912,
+      "rate": 69.7
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2096,
-    "analyses30d": 20503
+    "analyses24h": 2094,
+    "analyses30d": 20501
   },
   "recentWins": [
     {
@@ -360,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Batman Petrolspor",
+      "away": "Antalyaspor",
+      "league": "T1L",
+      "date": "19.12.2026 10:30",
+      "matchCode": "4498926",
+      "odds": 1.29,
+      "patternScore": 68.13,
+      "patternText": "194.270/285.163",
+      "aiScore": 61,
+      "picks": 3
+    },
+    {
       "home": "Melbourne City FC",
       "away": "Melbourne Victory",
       "league": "AVUSTW",
@@ -382,18 +394,6 @@
       "patternText": "180.298/261.769",
       "aiScore": 66,
       "picks": 4
-    },
-    {
-      "home": "Gamba Osaka",
-      "away": "FC Machida Zelvia",
-      "league": "JAP",
-      "date": "19.12.2026 07:00",
-      "matchCode": "4487320",
-      "odds": 1.16,
-      "patternScore": 70.79,
-      "patternText": "254.246/359.157",
-      "aiScore": 81,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
