@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 17:32",
+  "updatedAt": "19.12.2026 17:40",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 611,
-      "lost": 268,
-      "total": 879,
-      "rate": 69.5
+      "won": 628,
+      "lost": 273,
+      "total": 901,
+      "rate": 69.7
     },
-    "totalAnalyses": 1460535,
+    "totalAnalyses": 1460640,
     "leagues": 276,
     "pro": {
-      "won": 1070,
-      "lost": 434,
-      "total": 1504,
-      "rate": 71.1
+      "won": 1081,
+      "lost": 435,
+      "total": 1516,
+      "rate": 71.3
     },
     "insights": {
-      "won": 1762,
-      "lost": 779,
-      "total": 2541,
-      "rate": 69.3
+      "won": 1777,
+      "lost": 783,
+      "total": 2560,
+      "rate": 69.4
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 2342,
-    "analyses30d": 20830
+    "analyses24h": 2341,
+    "analyses30d": 20829
   },
   "recentWins": [
     {
@@ -261,18 +261,6 @@
       "picks": 3
     },
     {
-      "home": "UD Almeria",
-      "away": "Real Valladolid",
-      "league": "İS2",
-      "date": "19.12.2026 20:00",
-      "matchCode": "4492878",
-      "odds": 1.25,
-      "patternScore": 68.56,
-      "patternText": "334.136/487.369",
-      "aiScore": 66,
-      "picks": 4
-    },
-    {
       "home": "Cala Pozuelo",
       "away": "Pozuelo Alarcon",
       "league": "İSTL",
@@ -307,6 +295,18 @@
       "patternText": "361.298/521.624",
       "aiScore": 75,
       "picks": 2
+    },
+    {
+      "home": "FC Basel",
+      "away": "FC Zurich",
+      "league": "İSV",
+      "date": "19.12.2026 19:30",
+      "matchCode": "4482373",
+      "odds": 1.17,
+      "patternScore": 68.35,
+      "patternText": "183.714/268.773",
+      "aiScore": 79,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
