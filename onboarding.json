@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 05:03",
+  "updatedAt": "19.12.2026 05:11",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 265,
+      "won": 267,
       "lost": 124,
-      "total": 389,
-      "rate": 68.1
+      "total": 391,
+      "rate": 68.3
     },
-    "totalAnalyses": 1455451,
+    "totalAnalyses": 1455457,
     "leagues": 274,
     "pro": {
       "won": 1233,
@@ -36,10 +36,10 @@
       "rate": 70.6
     },
     "insights": {
-      "won": 2005,
+      "won": 2007,
       "lost": 874,
-      "total": 2879,
-      "rate": 69.6
+      "total": 2881,
+      "rate": 69.7
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2091,
-    "analyses30d": 20498
+    "analyses24h": 2089,
+    "analyses30d": 20496
   },
   "recentWins": [
     {
@@ -274,12 +274,6 @@
       "at": "18.12.2026 14:00"
     },
     {
-      "type": "coupon",
-      "size": 3,
-      "odds": 1.51,
-      "at": "18.12.2026 17:06"
-    },
-    {
       "type": "updated",
       "at": "19.12.2026 00:56",
       "home": "Vancouver Whitecaps",
@@ -320,33 +314,27 @@
       "at": "19.12.2026 03:50",
       "home": "Avispa Fukuoka",
       "away": "Shimizu S-Pulse"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 03:51",
+      "home": "Kashima Antlers",
+      "away": "Tokyo Verdy"
     }
   ],
   "today": {
-    "home": "Kawasaki Frontale",
-    "away": "Kashiwa Reysol",
-    "league": "JAP",
-    "date": "19.12.2026 07:00",
-    "matchCode": "4487317",
-    "odds": 1.4,
-    "patternScore": 67.98,
-    "patternText": "319.375/469.797",
-    "aiScore": 54,
-    "picks": 6
+    "home": "Brisbane Roar",
+    "away": "Western Sydney Wanderers",
+    "league": "AVUS",
+    "date": "19.12.2026 06:00",
+    "matchCode": "4546776",
+    "odds": 1.38,
+    "patternScore": 67.19,
+    "patternText": "215.110/320.136",
+    "aiScore": 58,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "Kawasaki Frontale",
-      "away": "Kashiwa Reysol",
-      "league": "JAP",
-      "date": "19.12.2026 07:00",
-      "matchCode": "4487317",
-      "odds": 1.4,
-      "patternScore": 67.98,
-      "patternText": "319.375/469.797",
-      "aiScore": 54,
-      "picks": 6
-    },
     {
       "home": "Brisbane Roar",
       "away": "Western Sydney Wanderers",
@@ -386,14 +374,26 @@
     {
       "home": "Melbourne City FC",
       "away": "Melbourne Victory",
-      "league": "AVUSTW",
-      "date": "19.12.2026 05:55",
-      "matchCode": "4551588",
-      "odds": 1.21,
-      "patternScore": 68.75,
-      "patternText": "320.859/466.691",
-      "aiScore": 70,
-      "picks": 2
+      "league": "AVUS",
+      "date": "19.12.2026 08:40",
+      "matchCode": "4546777",
+      "odds": 1.2,
+      "patternScore": 68.88,
+      "patternText": "180.298/261.769",
+      "aiScore": 66,
+      "picks": 4
+    },
+    {
+      "home": "Gamba Osaka",
+      "away": "FC Machida Zelvia",
+      "league": "JAP",
+      "date": "19.12.2026 07:00",
+      "matchCode": "4487320",
+      "odds": 1.16,
+      "patternScore": 70.79,
+      "patternText": "254.246/359.157",
+      "aiScore": 81,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
