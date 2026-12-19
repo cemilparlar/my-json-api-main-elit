@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 14:18",
+  "updatedAt": "19.12.2026 14:35",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 356,
-      "lost": 157,
-      "total": 513,
-      "rate": 69.4
+      "won": 390,
+      "lost": 171,
+      "total": 561,
+      "rate": 69.5
     },
-    "totalAnalyses": 1458858,
+    "totalAnalyses": 1459079,
     "leagues": 276,
     "pro": {
-      "won": 1127,
-      "lost": 471,
-      "total": 1598,
-      "rate": 70.5
+      "won": 1128,
+      "lost": 461,
+      "total": 1589,
+      "rate": 71.0
     },
     "insights": {
-      "won": 1852,
-      "lost": 822,
-      "total": 2674,
-      "rate": 69.3
+      "won": 1845,
+      "lost": 814,
+      "total": 2659,
+      "rate": 69.4
     },
     "coupons": {
       "won": 4,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 36.4
     },
-    "analyses24h": 2424,
-    "analyses30d": 20858
+    "analyses24h": 2420,
+    "analyses30d": 20856
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4492884",
     "odds": 1.98,
     "patternScore": 67.14,
-    "patternText": "342.060/509.445",
+    "patternText": "342.190/509.639",
     "aiScore": 51,
     "picks": 10
   },
@@ -343,7 +343,7 @@
       "matchCode": "4492884",
       "odds": 1.98,
       "patternScore": 67.14,
-      "patternText": "342.060/509.445",
+      "patternText": "342.190/509.639",
       "aiScore": 51,
       "picks": 10
     },
@@ -354,22 +354,10 @@
       "date": "19.12.2026 15:30",
       "matchCode": "4530152",
       "odds": 1.84,
-      "patternScore": 68.12,
-      "patternText": "345.767/507.619",
+      "patternScore": 68.11,
+      "patternText": "345.901/507.825",
       "aiScore": 51,
       "picks": 2
-    },
-    {
-      "home": "",
-      "away": "Oh Leuven Women",
-      "league": "BELKSL",
-      "date": "19.12.2026 15:00",
-      "matchCode": "4491210",
-      "odds": 1.55,
-      "patternScore": 67.36,
-      "patternText": "249.606/370.560",
-      "aiScore": 56,
-      "picks": 3
     },
     {
       "home": "Forest Green Rovers",
@@ -379,24 +367,50 @@
       "matchCode": "4515103",
       "odds": 1.5,
       "patternScore": 68.18,
-      "patternText": "357.860/524.870",
+      "patternText": "358.006/525.108",
       "aiScore": 55,
       "picks": 2
     },
     {
-      "home": "FC Lausanne-Sport",
-      "away": "FC St Gallen",
-      "league": "İSV",
+      "home": "RC Strasbourg Women",
+      "away": "PSG Women",
+      "league": "FRK1",
       "date": "19.12.2026 17:00",
-      "matchCode": "4482375",
+      "matchCode": "4526306",
       "odds": 1.47,
-      "patternScore": 66.78,
-      "patternText": "260.821/390.554",
+      "patternScore": 66.48,
+      "patternText": "240.719/362.071",
       "aiScore": 54,
-      "picks": 5
+      "picks": 2
+    },
+    {
+      "home": "Altrincham",
+      "away": "Boreham Wood",
+      "league": "İBSL",
+      "date": "19.12.2026 17:30",
+      "matchCode": "4515102",
+      "odds": 1.39,
+      "patternScore": 68.61,
+      "patternText": "375.652/547.554",
+      "aiScore": 58,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "league": "İNCL",
+      "at": "19.12.2026 14:20",
+      "count": 5
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "league": "İNP",
+      "at": "19.12.2026 14:20",
+      "count": 6
+    },
     {
       "home": "Southam",
       "away": "Blackburn",
@@ -452,20 +466,6 @@
       "league": "İNP",
       "at": "19.12.2026 14:07",
       "count": 4
-    },
-    {
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "league": "AL1",
-      "at": "19.12.2026 14:06",
-      "count": 17
-    },
-    {
-      "home": "Derby County",
-      "away": "Lincoln City",
-      "league": "İNCL",
-      "at": "19.12.2026 14:04",
-      "count": 7
     }
   ],
   "paywall": {
