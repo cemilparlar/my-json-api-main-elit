@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 03:25",
+  "updatedAt": "19.12.2026 03:34",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 389,
       "rate": 68.1
     },
-    "totalAnalyses": 1455343,
+    "totalAnalyses": 1455366,
     "leagues": 274,
     "pro": {
       "won": 1251,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2095,
-    "analyses30d": 20509
+    "analyses24h": 2100,
+    "analyses30d": 20514
   },
   "recentWins": [
     {
@@ -305,6 +305,12 @@
     },
     {
       "type": "updated",
+      "at": "19.12.2026 03:32",
+      "home": "Avispa Fukuoka",
+      "away": "Shimizu S-Pulse"
+    },
+    {
+      "type": "updated",
       "at": "19.12.2026 03:12",
       "home": "Melbourne City FC",
       "away": "Melbourne Victory"
@@ -314,12 +320,6 @@
       "at": "19.12.2026 02:17",
       "home": "Brisbane Roar",
       "away": "Western Sydney Wanderers"
-    },
-    {
-      "type": "updated",
-      "at": "19.12.2026 01:37",
-      "home": "Vissel Kobe",
-      "away": "Yokohama F. Marinos"
     }
   ],
   "today": {
@@ -372,18 +372,6 @@
       "picks": 2
     },
     {
-      "home": "Vonds Ichihara",
-      "away": "Honda Fc",
-      "league": "JAPF",
-      "date": "19.12.2026 04:00",
-      "matchCode": "4536467",
-      "odds": 1.32,
-      "patternScore": 68.44,
-      "patternText": "273.832/400.090",
-      "aiScore": 58,
-      "picks": 3
-    },
-    {
       "home": "Avispa Fukuoka",
       "away": "Shimizu S-Pulse",
       "league": "JAP",
@@ -392,6 +380,18 @@
       "odds": 1.21,
       "patternScore": 69.94,
       "patternText": "403.020/576.234",
+      "aiScore": 70,
+      "picks": 2
+    },
+    {
+      "home": "Melbourne City FC",
+      "away": "Melbourne Victory",
+      "league": "AVUSTW",
+      "date": "19.12.2026 05:55",
+      "matchCode": "4551588",
+      "odds": 1.21,
+      "patternScore": 68.75,
+      "patternText": "320.859/466.691",
       "aiScore": 70,
       "picks": 2
     }
