@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 19:53",
+  "updatedAt": "19.12.2026 20:01",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 597,
-      "lost": 283,
-      "total": 880,
-      "rate": 67.8
+      "won": 593,
+      "lost": 286,
+      "total": 879,
+      "rate": 67.5
     },
-    "totalAnalyses": 1461586,
+    "totalAnalyses": 1461592,
     "leagues": 276,
     "pro": {
-      "won": 1106,
+      "won": 1099,
       "lost": 448,
-      "total": 1554,
-      "rate": 71.2
+      "total": 1547,
+      "rate": 71.0
     },
     "insights": {
-      "won": 1815,
-      "lost": 793,
-      "total": 2608,
-      "rate": 69.6
+      "won": 1806,
+      "lost": 792,
+      "total": 2598,
+      "rate": 69.5
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2111,
-    "analyses30d": 20816
+    "analyses24h": 2100,
+    "analyses30d": 20810
   },
   "recentWins": [
     {
@@ -261,18 +261,6 @@
       "picks": 1
     },
     {
-      "home": "FC Arouca",
-      "away": "Casa Pia AC",
-      "league": "POR",
-      "date": "19.12.2026 20:30",
-      "matchCode": "4517083",
-      "odds": 1.17,
-      "patternScore": 69.33,
-      "patternText": "210.120/303.074",
-      "aiScore": 82,
-      "picks": 2
-    },
-    {
       "home": "Deportivo Olimpia",
       "away": "Club Deportivo Maraton",
       "league": "HON",
@@ -305,8 +293,20 @@
       "odds": 1.38,
       "patternScore": 69.08,
       "patternText": "161.234/233.400",
-      "aiScore": 58,
+      "aiScore": 57,
       "picks": 2
+    },
+    {
+      "home": "Adelaide United",
+      "away": "Newcastle Jets",
+      "league": "AVUS",
+      "date": "20.12.2026 08:00",
+      "matchCode": "4546778",
+      "odds": 1.07,
+      "patternScore": 65.23,
+      "patternText": "314.404/481.995",
+      "aiScore": 80,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
