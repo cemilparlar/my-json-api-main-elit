@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 10:18",
+  "updatedAt": "19.12.2026 10:32",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 482,
       "rate": 68.5
     },
-    "totalAnalyses": 1457140,
+    "totalAnalyses": 1457222,
     "leagues": 275,
     "pro": {
-      "won": 1255,
-      "lost": 515,
-      "total": 1770,
+      "won": 1249,
+      "lost": 513,
+      "total": 1762,
       "rate": 70.9
     },
     "insights": {
-      "won": 2039,
-      "lost": 885,
-      "total": 2924,
+      "won": 2030,
+      "lost": 883,
+      "total": 2913,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2292,
-    "analyses30d": 20706
+    "analyses24h": 2298,
+    "analyses30d": 20712
   },
   "recentWins": [
     {
@@ -293,12 +293,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 04:22",
-      "home": "Nagoya Grampus",
-      "away": "Sanfrecce Hiroshima"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 05:21",
       "home": "Kashima Antlers",
       "away": "Tokyo Verdy"
@@ -320,6 +314,12 @@
       "at": "19.12.2026 05:22",
       "home": "Gamba Osaka",
       "away": "FC Machida Zelvia"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 05:22",
+      "home": "Kawasaki Frontale",
+      "away": "Kashiwa Reysol"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4486956",
     "odds": 1.97,
     "patternScore": 66.97,
-    "patternText": "247.183/369.118",
+    "patternText": "247.185/369.120",
     "aiScore": 51,
     "picks": 2
   },
@@ -343,7 +343,7 @@
       "matchCode": "4486956",
       "odds": 1.97,
       "patternScore": 66.97,
-      "patternText": "247.183/369.118",
+      "patternText": "247.185/369.120",
       "aiScore": 51,
       "picks": 2
     },
@@ -355,7 +355,7 @@
       "matchCode": "4586361",
       "odds": 1.66,
       "patternScore": 68.02,
-      "patternText": "239.690/352.400",
+      "patternText": "239.692/352.402",
       "aiScore": 52,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4488941",
       "odds": 1.58,
       "patternScore": 67.81,
-      "patternText": "331.099/488.257",
+      "patternText": "331.107/488.265",
       "aiScore": 52,
       "picks": 3
     },
@@ -379,24 +379,31 @@
       "matchCode": "4587114",
       "odds": 1.56,
       "patternScore": 68.86,
-      "patternText": "344.358/500.104",
+      "patternText": "344.360/500.106",
       "aiScore": 54,
       "picks": 4
     },
     {
-      "home": "Stenhousemuir",
-      "away": "Inverness CT",
-      "league": "İKCL",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "league": "İNP",
       "date": "19.12.2026 15:00",
-      "matchCode": "4480388",
-      "odds": 1.49,
-      "patternScore": 67.65,
-      "patternText": "351.354/519.385",
-      "aiScore": 53,
-      "picks": 3
+      "matchCode": "4481161",
+      "odds": 1.56,
+      "patternScore": 67.61,
+      "patternText": "361.608/534.870",
+      "aiScore": 52,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Derby County",
+      "away": "Lincoln City",
+      "league": "İNCL",
+      "at": "19.12.2026 10:29",
+      "count": 5
+    },
     {
       "home": "Norwich City",
       "away": "Wolverhampton Wanderers",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "19.12.2026 09:28",
       "count": 14
-    },
-    {
-      "home": "Leeds United",
-      "away": "Fulham",
-      "league": "İNP",
-      "at": "19.12.2026 09:28",
-      "count": 4
     }
   ],
   "paywall": {
