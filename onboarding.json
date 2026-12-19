@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 06:17",
+  "updatedAt": "19.12.2026 06:26",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 414,
       "rate": 68.1
     },
-    "totalAnalyses": 1455641,
+    "totalAnalyses": 1455657,
     "leagues": 274,
     "pro": {
       "won": 1236,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2116,
-    "analyses30d": 20523
+    "analyses24h": 2123,
+    "analyses30d": 20530
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 5
     },
     {
-      "home": "Karlsruher SC",
-      "away": "Dynamo Dresden",
-      "league": "AL2",
-      "date": "19.12.2026 12:00",
-      "matchCode": "4495880",
-      "odds": 1.41,
-      "patternScore": 67.1,
-      "patternText": "166.276/247.797",
-      "aiScore": 62,
-      "picks": 4
-    },
-    {
       "home": "Eastern AA",
       "away": "Lee Man FC",
       "league": "HK1",
@@ -394,9 +382,35 @@
       "patternText": "312.412/457.076",
       "aiScore": 58,
       "picks": 1
+    },
+    {
+      "home": "Ucam Murcia",
+      "away": "Deportiva Minero",
+      "league": "İS4",
+      "date": "19.12.2026 11:00",
+      "matchCode": "4551988",
+      "odds": 1.26,
+      "patternScore": 69.0,
+      "patternText": "517.595/750.087",
+      "aiScore": 66,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "VfL Wolfsburg",
+      "away": "Arminia Bielefe",
+      "league": "AL2",
+      "at": "19.12.2026 06:20",
+      "count": 5
+    },
+    {
+      "home": "St Pauli",
+      "away": "Hertha BSC",
+      "league": "AL2",
+      "at": "19.12.2026 06:18",
+      "count": 4
+    },
     {
       "home": "Karlsruher SC",
       "away": "Dynamo Dresden",
@@ -452,20 +466,6 @@
       "league": "AL2",
       "at": "18.12.2026 16:46",
       "count": 8
-    },
-    {
-      "home": "Frosinone Calcio",
-      "away": "SS Lazio",
-      "league": "İTA",
-      "at": "18.12.2026 16:46",
-      "count": 13
-    },
-    {
-      "home": "Amed SK",
-      "away": "Goztepe",
-      "league": "TSL",
-      "at": "18.12.2026 16:28",
-      "count": 5
     }
   ],
   "paywall": {
