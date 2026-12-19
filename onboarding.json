@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 17:05",
+  "updatedAt": "19.12.2026 17:15",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 592,
-      "lost": 265,
-      "total": 857,
-      "rate": 69.1
+      "won": 620,
+      "lost": 274,
+      "total": 894,
+      "rate": 69.4
     },
-    "totalAnalyses": 1460372,
+    "totalAnalyses": 1460412,
     "leagues": 276,
     "pro": {
-      "won": 1068,
-      "lost": 429,
-      "total": 1497,
-      "rate": 71.3
+      "won": 1082,
+      "lost": 433,
+      "total": 1515,
+      "rate": 71.4
     },
     "insights": {
-      "won": 1758,
-      "lost": 776,
-      "total": 2534,
-      "rate": 69.4
+      "won": 1785,
+      "lost": 782,
+      "total": 2567,
+      "rate": 69.5
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 2362,
-    "analyses30d": 20824
+    "analyses24h": 2367,
+    "analyses30d": 20829
   },
   "recentWins": [
     {
@@ -243,7 +243,7 @@
     "matchCode": "4481628",
     "odds": 1.41,
     "patternScore": 67.89,
-    "patternText": "200.531/295.370",
+    "patternText": "200.685/295.608",
     "aiScore": 54,
     "picks": 3
   },
@@ -256,20 +256,8 @@
       "matchCode": "4481628",
       "odds": 1.41,
       "patternScore": 67.89,
-      "patternText": "200.531/295.370",
+      "patternText": "200.685/295.608",
       "aiScore": 54,
-      "picks": 3
-    },
-    {
-      "home": "Ud Ourense",
-      "away": "Fabril do Barreiro",
-      "league": "İS3",
-      "date": "19.12.2026 17:45",
-      "matchCode": "4493307",
-      "odds": 1.25,
-      "patternScore": 68.26,
-      "patternText": "320.214/469.077",
-      "aiScore": 66,
       "picks": 3
     },
     {
@@ -280,7 +268,7 @@
       "matchCode": "4492878",
       "odds": 1.25,
       "patternScore": 68.55,
-      "patternText": "333.630/486.691",
+      "patternText": "333.860/487.037",
       "aiScore": 66,
       "picks": 4
     },
@@ -292,7 +280,7 @@
       "matchCode": "4530150",
       "odds": 1.24,
       "patternScore": 68.42,
-      "patternText": "352.296/514.868",
+      "patternText": "352.510/515.202",
       "aiScore": 65,
       "picks": 1
     },
@@ -304,12 +292,38 @@
       "matchCode": "4534847",
       "odds": 1.21,
       "patternScore": 68.92,
-      "patternText": "248.885/361.129",
+      "patternText": "249.075/361.407",
       "aiScore": 75,
       "picks": 3
+    },
+    {
+      "home": "Tamworth",
+      "away": "Hartlepool United",
+      "league": "İBSL",
+      "date": "19.12.2026 19:45",
+      "matchCode": "4515105",
+      "odds": 1.17,
+      "patternScore": 69.26,
+      "patternText": "361.074/521.332",
+      "aiScore": 75,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Arouca",
+      "away": "Casa Pia AC",
+      "league": "POR",
+      "at": "19.12.2026 17:10",
+      "count": 6
+    },
+    {
+      "home": "Fortuna Sittar",
+      "away": "Sparta Rotterdam",
+      "league": "HOL",
+      "at": "19.12.2026 17:08",
+      "count": 4
+    },
     {
       "home": "AS Roma",
       "away": "Juventus",
@@ -323,13 +337,6 @@
       "league": "AL1",
       "at": "19.12.2026 16:53",
       "count": 7
-    },
-    {
-      "home": "Fortuna Sittar",
-      "away": "Sparta Rotterdam",
-      "league": "HOL",
-      "at": "19.12.2026 16:53",
-      "count": 4
     },
     {
       "home": "Liverpool",
@@ -372,13 +379,6 @@
       "league": "İTB",
       "at": "19.12.2026 15:41",
       "count": 7
-    },
-    {
-      "home": "Cercle Brugge",
-      "away": "Zulte Waregem",
-      "league": "BEL",
-      "at": "19.12.2026 15:06",
-      "count": 4
     }
   ],
   "paywall": {
