@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 07:10",
+  "updatedAt": "19.12.2026 07:18",
   "config": {
     "pages": [
       "engine",
@@ -23,32 +23,32 @@
     "days": 7,
     "last24h": {
       "won": 289,
-      "lost": 133,
-      "total": 422,
-      "rate": 68.5
+      "lost": 138,
+      "total": 427,
+      "rate": 67.7
     },
-    "totalAnalyses": 1455789,
+    "totalAnalyses": 1455857,
     "leagues": 274,
     "pro": {
       "won": 1237,
-      "lost": 509,
-      "total": 1746,
+      "lost": 511,
+      "total": 1748,
       "rate": 70.8
     },
     "insights": {
       "won": 2012,
-      "lost": 873,
-      "total": 2885,
-      "rate": 69.7
+      "lost": 878,
+      "total": 2890,
+      "rate": 69.6
     },
     "coupons": {
       "won": 5,
-      "lost": 8,
-      "total": 13,
-      "rate": 38.5
+      "lost": 7,
+      "total": 12,
+      "rate": 41.7
     },
-    "analyses24h": 2153,
-    "analyses30d": 20560
+    "analyses24h": 2152,
+    "analyses30d": 20559
   },
   "recentWins": [
     {
@@ -293,12 +293,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 04:07",
-      "home": "Mito HollyHock",
-      "away": "FC Tokyo"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 04:22",
       "home": "Nagoya Grampus",
       "away": "Sanfrecce Hiroshima"
@@ -320,6 +314,12 @@
       "at": "19.12.2026 05:21",
       "home": "Kashima Antlers",
       "away": "Tokyo Verdy"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 05:21",
+      "home": "Brisbane Roar",
+      "away": "Western Sydney Wanderers"
     }
   ],
   "today": {
@@ -329,8 +329,8 @@
     "date": "19.12.2026 12:45",
     "matchCode": "4550713",
     "odds": 1.76,
-    "patternScore": 68.15,
-    "patternText": "212.071/311.196",
+    "patternScore": 68.14,
+    "patternText": "212.109/311.262",
     "aiScore": 52,
     "picks": 2
   },
@@ -342,8 +342,8 @@
       "date": "19.12.2026 12:45",
       "matchCode": "4550713",
       "odds": 1.76,
-      "patternScore": 68.15,
-      "patternText": "212.071/311.196",
+      "patternScore": 68.14,
+      "patternText": "212.109/311.262",
       "aiScore": 52,
       "picks": 2
     },
@@ -354,8 +354,8 @@
       "date": "19.12.2026 12:30",
       "matchCode": "4488941",
       "odds": 1.58,
-      "patternScore": 67.82,
-      "patternText": "330.885/487.917",
+      "patternScore": 67.81,
+      "patternText": "330.899/487.955",
       "aiScore": 52,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4539142",
       "odds": 1.5,
       "patternScore": 66.73,
-      "patternText": "248.267/372.039",
+      "patternText": "248.357/372.197",
       "aiScore": 53,
       "picks": 5
     },
@@ -379,7 +379,7 @@
       "matchCode": "4542790",
       "odds": 1.38,
       "patternScore": 67.89,
-      "patternText": "355.212/523.229",
+      "patternText": "355.226/523.267",
       "aiScore": 55,
       "picks": 4
     },
@@ -390,13 +390,34 @@
       "date": "19.12.2026 13:00",
       "matchCode": "4517760",
       "odds": 1.37,
-      "patternScore": 67.08,
-      "patternText": "358.652/534.676",
+      "patternScore": 67.07,
+      "patternText": "358.702/534.778",
       "aiScore": 54,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Istanbul Basaksehir",
+      "away": "Erzurumspor FK",
+      "league": "TSL",
+      "at": "19.12.2026 07:18",
+      "count": 3
+    },
+    {
+      "home": "Sevilla FC",
+      "away": "Racing Santander",
+      "league": "İS1",
+      "at": "19.12.2026 07:17",
+      "count": 6
+    },
+    {
+      "home": "CE Sabadell",
+      "away": "UD Las Palmas",
+      "league": "İS2",
+      "at": "19.12.2026 07:16",
+      "count": 6
+    },
     {
       "home": "Brentford",
       "away": "Newcastle United",
@@ -445,27 +466,6 @@
       "league": "TSL",
       "at": "19.12.2026 06:16",
       "count": 13
-    },
-    {
-      "home": "Batman Petrolspor",
-      "away": "Antalyaspor",
-      "league": "T1L",
-      "at": "19.12.2026 04:45",
-      "count": 3
-    },
-    {
-      "home": "Vancouver Whitecaps",
-      "away": "New England Revolution",
-      "league": "ABD",
-      "at": "19.12.2026 00:56",
-      "count": 3
-    },
-    {
-      "home": "US Lecce",
-      "away": "Inter",
-      "league": "İTA",
-      "at": "18.12.2026 18:46",
-      "count": 14
     }
   ],
   "paywall": {
