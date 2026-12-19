@@ -2,27 +2,118 @@
   "version": 1,
   "stats7": {
     "multi": {
-      "won": 4,
+      "won": 5,
       "lost": 7
     },
     "cyz_3": {
-      "won": 4,
+      "won": 5,
       "lost": 7
     }
   },
   "stats30": {
     "multi": {
-      "won": 22,
+      "won": 23,
       "lost": 39
     },
     "cyz_3": {
-      "won": 22,
+      "won": 23,
       "lost": 39
     }
   },
-  "updatedAt": "19.12.2026 14:55",
-  "updatedAtUtc": "2026-12-19T14:55:00Z",
+  "updatedAt": "19.12.2026 15:04",
+  "updatedAtUtc": "2026-12-19T15:04:00Z",
   "upcoming": [
+    {
+      "id": "20261219-18-1",
+      "createdAt": "19.12.2026 15:04",
+      "createdAtUtc": "2026-12-19T15:04:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.51,
+      "winChance": 54.35,
+      "firstKickoff": "19.12.2026 16:00",
+      "lastKickoff": "19.12.2026 17:30",
+      "status": "upcoming",
+      "completedAt": null,
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 88,
+      "effectiveOdds": 1.51,
+      "legs": [
+        {
+          "matchCode": "4529845",
+          "nesine": null,
+          "date": "19.12.2026 16:00",
+          "kickoffUtc": "2026-12-19T16:00:00Z",
+          "league": "İSTL",
+          "home": "Roda JC Kerkrade",
+          "away": "Saguntino",
+          "league_tr": "İSTL",
+          "home_tr": "Roda",
+          "away_tr": "Saguntino",
+          "prediction": "Double Chance X2",
+          "prediction_tr": "Çifte Şans X-2",
+          "odds": 1.16,
+          "probability": 79.73,
+          "patternScore": 68.86,
+          "patternText": "538.181/781.512",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 88
+        },
+        {
+          "matchCode": "4530776",
+          "nesine": null,
+          "date": "19.12.2026 16:00",
+          "kickoffUtc": "2026-12-19T16:00:00Z",
+          "league": "İSTL",
+          "home": "Cantoria 2017",
+          "away": "Ud San Pedro",
+          "league_tr": "İSTL",
+          "home_tr": "Cantoria 2017",
+          "away_tr": "Ud San Pedro",
+          "prediction": "Double Chance 12",
+          "prediction_tr": "Çifte Şans 1-2",
+          "odds": 1.15,
+          "probability": 76.12,
+          "patternScore": 70.19,
+          "patternText": "442.570/630.538",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 87
+        },
+        {
+          "matchCode": "4492425",
+          "nesine": null,
+          "date": "19.12.2026 17:30",
+          "kickoffUtc": "2026-12-19T17:30:00Z",
+          "league": "İS1",
+          "home": "CA Osasuna",
+          "away": "Villarreal CF",
+          "league_tr": "İS1",
+          "home_tr": "Osasuna",
+          "away_tr": "Villarreal",
+          "prediction": "Double Chance 12",
+          "prediction_tr": "Çifte Şans 1-2",
+          "odds": 1.13,
+          "probability": 86.96,
+          "patternScore": 70.44,
+          "patternText": "310.698/441.107",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "pending",
+          "aiScore": 97
+        }
+      ]
+    }
+  ],
+  "completed": [
     {
       "id": "20261219-13-1",
       "createdAt": "19.12.2026 10:04",
@@ -33,8 +124,8 @@
       "winChance": 51.73,
       "firstKickoff": "19.12.2026 12:30",
       "lastKickoff": "19.12.2026 13:00",
-      "status": "live",
-      "completedAt": null,
+      "status": "won",
+      "completedAt": "19.12.2026 15:04",
       "kind": "cyz_3",
       "group": "multi",
       "formula": "3",
@@ -105,15 +196,13 @@
           "patternScore": 70.64,
           "patternText": "305.044/431.857",
           "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
+          "firstHalf": "0 - 0",
+          "finalScore": "2 - 1",
+          "status": "won",
           "aiScore": 86
         }
       ]
-    }
-  ],
-  "completed": [
+    },
     {
       "id": "20261218-20-1",
       "createdAt": "18.12.2026 17:06",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 14:55",
+  "updatedAt": "19.12.2026 15:04",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 393,
-      "lost": 176,
-      "total": 569,
-      "rate": 69.1
+      "won": 447,
+      "lost": 199,
+      "total": 646,
+      "rate": 69.2
     },
-    "totalAnalyses": 1459283,
+    "totalAnalyses": 1459368,
     "leagues": 276,
     "pro": {
-      "won": 1128,
-      "lost": 462,
-      "total": 1590,
-      "rate": 70.9
+      "won": 1060,
+      "lost": 426,
+      "total": 1486,
+      "rate": 71.3
     },
     "insights": {
-      "won": 1847,
-      "lost": 817,
-      "total": 2664,
-      "rate": 69.3
+      "won": 1717,
+      "lost": 756,
+      "total": 2473,
+      "rate": 69.4
     },
     "coupons": {
-      "won": 4,
+      "won": 5,
       "lost": 7,
-      "total": 11,
-      "rate": 36.4
+      "total": 12,
+      "rate": 41.7
     },
-    "analyses24h": 2403,
-    "analyses30d": 20845
+    "analyses24h": 2398,
+    "analyses30d": 20841
   },
   "recentWins": [
     {
@@ -126,116 +126,29 @@
     {
       "size": 3,
       "totalOdds": 1.51,
-      "winChance": 52.41,
-      "completedAt": "16.12.2026 17:25",
+      "winChance": 51.73,
+      "completedAt": "19.12.2026 15:04",
       "legs": [
         {
-          "home": "Makeni All Sta",
-          "away": "Zanaco",
+          "home": "Watford",
+          "away": "Bolton Wanderers",
           "prediction": "Double Chance 12",
-          "odds": 1.11,
-          "finalScore": "1 - 4"
+          "odds": 1.15,
+          "finalScore": "3 - 2"
         },
         {
-          "home": "Welwalo Adigrat University",
-          "away": "Fasil Kenema",
-          "prediction": "Double Chance X2",
+          "home": "Boston United",
+          "away": "Yeovil Town",
+          "prediction": "1st Half Double Chance X2",
           "odds": 1.14,
-          "finalScore": "0 - 0"
+          "finalScore": "1 - 3"
         },
         {
-          "home": "Al Shabab",
-          "away": "NEOM SC",
-          "prediction": "Double Chance 1X",
-          "odds": 1.19,
-          "finalScore": "4 - 2"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.51,
-      "winChance": 52.75,
-      "completedAt": "13.12.2026 22:24",
-      "legs": [
-        {
-          "home": "Stade Rennais",
-          "away": "AS Monaco",
-          "prediction": "1st Half Double Chance 1X",
-          "odds": 1.16,
-          "finalScore": "4 - 2"
-        },
-        {
-          "home": "Caudal Deporti",
-          "away": "Gijon Industria",
-          "prediction": "Match Result 1",
-          "odds": 1.14,
+          "home": "CE Sabadell",
+          "away": "UD Las Palmas",
+          "prediction": "Double Chance 12",
+          "odds": 1.15,
           "finalScore": "2 - 1"
-        },
-        {
-          "home": "Badalona",
-          "away": "Grama",
-          "prediction": "Double Chance 12",
-          "odds": 1.14,
-          "finalScore": "1 - 0"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.52,
-      "winChance": 51.67,
-      "completedAt": "13.12.2026 20:14",
-      "legs": [
-        {
-          "home": "Bollullos",
-          "away": "Racing Portuens",
-          "prediction": "Double Chance 12",
-          "odds": 1.15,
-          "finalScore": "2 - 3"
-        },
-        {
-          "home": "Ajel",
-          "away": "Teungueth",
-          "prediction": "Double Chance 1X",
-          "odds": 1.14,
-          "finalScore": "1 - 1"
-        },
-        {
-          "home": "Vitoria Guimaraes",
-          "away": "FC Alverca",
-          "prediction": "Under 3.5 Goals",
-          "odds": 1.16,
-          "finalScore": "2 - 1"
-        }
-      ]
-    },
-    {
-      "size": 3,
-      "totalOdds": 1.51,
-      "winChance": 53.76,
-      "completedAt": "13.12.2026 17:24",
-      "legs": [
-        {
-          "home": "Neuchatel Xamax",
-          "away": "FC Wil",
-          "prediction": "1st Half Double Chance 1X",
-          "odds": 1.14,
-          "finalScore": "1 - 1"
-        },
-        {
-          "home": "Al Sulaibikhat",
-          "away": "Al Tadhamon",
-          "prediction": "1st Half Double Chance 1X",
-          "odds": 1.15,
-          "finalScore": "0 - 0"
-        },
-        {
-          "home": "Getafe U18",
-          "away": "Rayo Alcobendas",
-          "prediction": "Match Result 1",
-          "odds": 1.15,
-          "finalScore": "3 - 1"
         }
       ]
     }
@@ -277,6 +190,12 @@
       "type": "coupon",
       "size": 3,
       "odds": 1.51,
+      "at": "19.12.2026 15:04"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.51,
       "at": "19.12.2026 10:04"
     },
     {
@@ -311,54 +230,24 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 08:59",
-      "home": "SD Ponferradina",
-      "away": "Athletic Bilbao B"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 10:02",
       "home": "St Pauli",
       "away": "Hertha BSC"
     }
   ],
   "today": {
-    "home": "Real Sociedad",
-    "away": "Cordoba CF",
-    "league": "İS2",
+    "home": "Forest Green Rovers",
+    "away": "Scunthorpe United",
+    "league": "İBSL",
     "date": "19.12.2026 17:30",
-    "matchCode": "4492884",
-    "odds": 1.98,
-    "patternScore": 67.14,
-    "patternText": "342.404/509.951",
-    "aiScore": 51,
-    "picks": 10
+    "matchCode": "4515103",
+    "odds": 1.5,
+    "patternScore": 68.18,
+    "patternText": "358.300/525.504",
+    "aiScore": 55,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "Real Sociedad",
-      "away": "Cordoba CF",
-      "league": "İS2",
-      "date": "19.12.2026 17:30",
-      "matchCode": "4492884",
-      "odds": 1.98,
-      "patternScore": 67.14,
-      "patternText": "342.404/509.951",
-      "aiScore": 51,
-      "picks": 10
-    },
-    {
-      "home": "Galapagar",
-      "away": "Siello Nuevo Bo",
-      "league": "İSTL",
-      "date": "19.12.2026 15:30",
-      "matchCode": "4530152",
-      "odds": 1.84,
-      "patternScore": 68.11,
-      "patternText": "346.099/508.113",
-      "aiScore": 51,
-      "picks": 2
-    },
     {
       "home": "Forest Green Rovers",
       "away": "Scunthorpe United",
@@ -384,19 +273,50 @@
       "picks": 2
     },
     {
-      "home": "Al Wakrah",
-      "away": "Al Khor",
-      "league": "KATYK",
-      "date": "19.12.2026 15:30",
-      "matchCode": "4564564",
-      "odds": 1.44,
-      "patternScore": 68.51,
-      "patternText": "359.642/524.936",
+      "home": "FC Utrecht",
+      "away": "SC Heerenveen",
+      "league": "HOL",
+      "date": "19.12.2026 20:00",
+      "matchCode": "4481628",
+      "odds": 1.41,
+      "patternScore": 67.88,
+      "patternText": "199.825/294.372",
       "aiScore": 54,
+      "picks": 3
+    },
+    {
+      "home": "Altrincham",
+      "away": "Boreham Wood",
+      "league": "İBSL",
+      "date": "19.12.2026 17:30",
+      "matchCode": "4515102",
+      "odds": 1.39,
+      "patternScore": 68.61,
+      "patternText": "375.978/547.994",
+      "aiScore": 59,
       "picks": 4
+    },
+    {
+      "home": "Asteras Tripol",
+      "away": "Paok",
+      "league": "YUN",
+      "date": "19.12.2026 17:30",
+      "matchCode": "4540196",
+      "odds": 1.37,
+      "patternScore": 68.04,
+      "patternText": "217.774/320.052",
+      "aiScore": 55,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Arouca",
+      "away": "Casa Pia AC",
+      "league": "POR",
+      "at": "19.12.2026 14:55",
+      "count": 7
+    },
     {
       "home": "AS Roma",
       "away": "Juventus",
@@ -459,13 +379,6 @@
       "league": "İNCL",
       "at": "19.12.2026 14:20",
       "count": 5
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
-      "league": "İNP",
-      "at": "19.12.2026 14:20",
-      "count": 6
     }
   ],
   "paywall": {
