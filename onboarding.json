@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 13:28",
+  "updatedAt": "19.12.2026 13:38",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 339,
-      "lost": 141,
-      "total": 480,
-      "rate": 70.6
+      "won": 350,
+      "lost": 147,
+      "total": 497,
+      "rate": 70.4
     },
-    "totalAnalyses": 1458484,
+    "totalAnalyses": 1458570,
     "leagues": 276,
     "pro": {
-      "won": 1166,
+      "won": 1147,
       "lost": 477,
-      "total": 1643,
-      "rate": 71.0
+      "total": 1624,
+      "rate": 70.6
     },
     "insights": {
-      "won": 1899,
+      "won": 1877,
       "lost": 833,
-      "total": 2732,
-      "rate": 69.5
+      "total": 2710,
+      "rate": 69.3
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2369,
-    "analyses30d": 20782
+    "analyses24h": 2363,
+    "analyses30d": 20776
   },
   "recentWins": [
     {
@@ -281,21 +281,9 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 07:36",
-      "home": "Rijnsburgse Boys",
-      "away": "SV Spakenburg"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 10:09",
       "home": "Hhc",
       "away": "VV Katwijk"
-    },
-    {
-      "type": "updated",
-      "at": "19.12.2026 07:33",
-      "home": "Penang FC",
-      "away": "Negeri Sembilan FC"
     },
     {
       "type": "updated",
@@ -320,6 +308,18 @@
       "at": "19.12.2026 10:41",
       "home": "Rudes",
       "away": "HNK Gorica"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 11:23",
+      "home": "VfL Wolfsburg",
+      "away": "Arminia Bielefe"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 11:23",
+      "home": "Karlsruher SC",
+      "away": "Dynamo Dresden"
     }
   ],
   "today": {
@@ -398,6 +398,34 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "19.12.2026 13:37",
+      "count": 2
+    },
+    {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "19.12.2026 13:37",
+      "count": 4
+    },
+    {
+      "home": "Waasland-Beveren",
+      "away": "KV Mechelen",
+      "league": "BEL",
+      "at": "19.12.2026 13:37",
+      "count": 7
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "SC Paderborn",
+      "league": "AL1",
+      "at": "19.12.2026 13:35",
+      "count": 3
+    },
+    {
       "home": "Ascoli Calcio",
       "away": "Modena FC",
       "league": "İTB",
@@ -438,34 +466,6 @@
       "league": "HOL",
       "at": "19.12.2026 12:58",
       "count": 6
-    },
-    {
-      "home": "AC Milan",
-      "away": "Como 1907",
-      "league": "İTA",
-      "at": "19.12.2026 12:58",
-      "count": 6
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
-      "league": "İNP",
-      "at": "19.12.2026 12:56",
-      "count": 1
-    },
-    {
-      "home": "Manchester City",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "19.12.2026 12:55",
-      "count": 4
-    },
-    {
-      "home": "Leeds United",
-      "away": "Fulham",
-      "league": "İNP",
-      "at": "19.12.2026 12:55",
-      "count": 7
     }
   ],
   "paywall": {
