@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 08:46",
+  "updatedAt": "19.12.2026 08:56",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 457,
       "rate": 67.4
     },
-    "totalAnalyses": 1456298,
+    "totalAnalyses": 1456319,
     "leagues": 274,
     "pro": {
       "won": 1248,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2226,
-    "analyses30d": 20641
+    "analyses24h": 2214,
+    "analyses30d": 20629
   },
   "recentWins": [
     {
@@ -287,18 +287,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 02:53",
-      "home": "JEF United Chiba",
-      "away": "Cerezo Osaka"
-    },
-    {
-      "type": "updated",
-      "at": "19.12.2026 02:53",
-      "home": "Kyoto Sanga FC",
-      "away": "Fagiano Okayama"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 03:12",
       "home": "Wellington Phoenix",
       "away": "Auckland"
@@ -320,6 +308,18 @@
       "at": "19.12.2026 05:21",
       "home": "Kashima Antlers",
       "away": "Tokyo Verdy"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 05:21",
+      "home": "Brisbane Roar",
+      "away": "Western Sydney Wanderers"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 04:45",
+      "home": "Vissel Kobe",
+      "away": "Yokohama F. Marinos"
     }
   ],
   "today": {
@@ -329,8 +329,8 @@
     "date": "19.12.2026 12:45",
     "matchCode": "4550713",
     "odds": 1.76,
-    "patternScore": 68.14,
-    "patternText": "212.177/311.362",
+    "patternScore": 68.15,
+    "patternText": "212.181/311.366",
     "aiScore": 52,
     "picks": 2
   },
@@ -342,22 +342,22 @@
       "date": "19.12.2026 12:45",
       "matchCode": "4550713",
       "odds": 1.76,
-      "patternScore": 68.14,
-      "patternText": "212.177/311.362",
+      "patternScore": 68.15,
+      "patternText": "212.181/311.366",
       "aiScore": 52,
       "picks": 2
     },
     {
-      "home": "Thaon",
-      "away": "Quevilly-Rouen Metropolitains",
+      "home": "St-Pryve St-Hi",
+      "away": "US Orleans",
       "league": "FRK",
       "date": "19.12.2026 14:30",
-      "matchCode": "4586357",
-      "odds": 1.72,
-      "patternScore": 67.18,
-      "patternText": "250.634/373.090",
+      "matchCode": "4586361",
+      "odds": 1.66,
+      "patternScore": 68.01,
+      "patternText": "239.656/352.360",
       "aiScore": 52,
-      "picks": 2
+      "picks": 3
     },
     {
       "home": "Swansea",
@@ -379,7 +379,7 @@
       "matchCode": "4587103",
       "odds": 1.45,
       "patternScore": 67.35,
-      "patternText": "355.978/528.538",
+      "patternText": "355.982/528.542",
       "aiScore": 54,
       "picks": 2
     },
@@ -397,6 +397,20 @@
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "league": "AL1",
+      "at": "19.12.2026 08:47",
+      "count": 15
+    },
+    {
+      "home": "SV Elversberg",
+      "away": "Hamburger SV",
+      "league": "AL1",
+      "at": "19.12.2026 08:46",
+      "count": 7
+    },
     {
       "home": "US Sassuolo",
       "away": "Parma Calcio",
@@ -452,20 +466,6 @@
       "league": "İS1",
       "at": "19.12.2026 07:57",
       "count": 2
-    },
-    {
-      "home": "Bristol City",
-      "away": "Cardiff City",
-      "league": "İNCL",
-      "at": "19.12.2026 07:34",
-      "count": 4
-    },
-    {
-      "home": "Istanbul Basaksehir",
-      "away": "Erzurumspor FK",
-      "league": "TSL",
-      "at": "19.12.2026 07:18",
-      "count": 3
     }
   ],
   "paywall": {
