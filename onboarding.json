@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 09:06",
+  "updatedAt": "19.12.2026 09:14",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 312,
+      "won": 318,
       "lost": 151,
-      "total": 463,
-      "rate": 67.4
+      "total": 469,
+      "rate": 67.8
     },
     "totalAnalyses": 1456412,
     "leagues": 274,
     "pro": {
-      "won": 1245,
+      "won": 1246,
       "lost": 514,
-      "total": 1759,
+      "total": 1760,
       "rate": 70.8
     },
     "insights": {
-      "won": 2023,
+      "won": 2029,
       "lost": 884,
-      "total": 2907,
-      "rate": 69.6
+      "total": 2913,
+      "rate": 69.7
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2236,
-    "analyses30d": 20650
+    "analyses24h": 2229,
+    "analyses30d": 20643
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 2.18,
       "probability": 75.0,
       "patternScore": 64.23,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": false
@@ -287,12 +287,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 03:12",
-      "home": "Wellington Phoenix",
-      "away": "Auckland"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 04:22",
       "home": "Nagoya Grampus",
       "away": "Sanfrecce Hiroshima"
@@ -320,6 +314,12 @@
       "at": "19.12.2026 04:45",
       "home": "Vissel Kobe",
       "away": "Yokohama F. Marinos"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 05:22",
+      "home": "Gamba Osaka",
+      "away": "FC Machida Zelvia"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4486956",
     "odds": 1.97,
     "patternScore": 66.96,
-    "patternText": "247.125/369.054",
+    "patternText": "247.135/369.068",
     "aiScore": 51,
     "picks": 2
   },
@@ -343,20 +343,8 @@
       "matchCode": "4486956",
       "odds": 1.97,
       "patternScore": 66.96,
-      "patternText": "247.125/369.054",
+      "patternText": "247.135/369.068",
       "aiScore": 51,
-      "picks": 2
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Chelsea Women",
-      "league": "İNKPL",
-      "date": "19.12.2026 12:45",
-      "matchCode": "4550713",
-      "odds": 1.76,
-      "patternScore": 68.15,
-      "patternText": "212.181/311.366",
-      "aiScore": 52,
       "picks": 2
     },
     {
@@ -367,7 +355,7 @@
       "matchCode": "4586361",
       "odds": 1.66,
       "patternScore": 68.01,
-      "patternText": "239.656/352.360",
+      "patternText": "239.666/352.374",
       "aiScore": 52,
       "picks": 3
     },
@@ -379,7 +367,7 @@
       "matchCode": "4488941",
       "odds": 1.58,
       "patternScore": 67.81,
-      "patternText": "331.033/488.163",
+      "patternText": "331.061/488.219",
       "aiScore": 52,
       "picks": 3
     },
@@ -391,9 +379,21 @@
       "matchCode": "4480388",
       "odds": 1.49,
       "patternScore": 67.65,
-      "patternText": "351.302/519.321",
+      "patternText": "351.318/519.349",
       "aiScore": 53,
       "picks": 3
+    },
+    {
+      "home": "Real Bedford",
+      "away": "Anstey Nomads",
+      "league": "İNGNLP",
+      "date": "19.12.2026 15:00",
+      "matchCode": "4519287",
+      "odds": 1.45,
+      "patternScore": 68.2,
+      "patternText": "241.856/354.625",
+      "aiScore": 58,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
