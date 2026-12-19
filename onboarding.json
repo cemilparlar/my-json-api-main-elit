@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 00:18",
+  "updatedAt": "19.12.2026 00:26",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 368,
       "rate": 67.1
     },
-    "totalAnalyses": 1455018,
+    "totalAnalyses": 1455045,
     "leagues": 274,
     "pro": {
       "won": 1244,
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2067,
-    "analyses30d": 20491
+    "analyses24h": 2065,
+    "analyses30d": 20489
   },
   "recentWins": [
     {
@@ -287,12 +287,6 @@
     },
     {
       "type": "updated",
-      "at": "18.12.2026 18:25",
-      "home": "NAC Breda",
-      "away": "Roda JC Kerkrade"
-    },
-    {
-      "type": "updated",
       "at": "18.12.2026 18:45",
       "home": "Briton Ferry",
       "away": "Caernarfon Town"
@@ -320,6 +314,12 @@
       "at": "18.12.2026 18:44",
       "home": "UD Logrones",
       "away": "Real Union Irun"
+    },
+    {
+      "type": "updated",
+      "at": "18.12.2026 18:43",
+      "home": "Queens Park FC",
+      "away": "Raith Rovers"
     }
   ],
   "today": {
@@ -348,18 +348,6 @@
       "picks": 7
     },
     {
-      "home": "Brisbane Roar",
-      "away": "Western Sydney Wanderers",
-      "league": "AVUS",
-      "date": "19.12.2026 06:00",
-      "matchCode": "4546776",
-      "odds": 1.44,
-      "patternScore": 67.83,
-      "patternText": "295.353/435.403",
-      "aiScore": 54,
-      "picks": 4
-    },
-    {
       "home": "Vonds Ichihara",
       "away": "Honda Fc",
       "league": "JAPF",
@@ -372,18 +360,6 @@
       "picks": 3
     },
     {
-      "home": "Kashima Antlers",
-      "away": "Tokyo Verdy",
-      "league": "JAP",
-      "date": "19.12.2026 06:00",
-      "matchCode": "4487314",
-      "odds": 1.25,
-      "patternScore": 68.4,
-      "patternText": "299.160/437.375",
-      "aiScore": 69,
-      "picks": 2
-    },
-    {
       "home": "Avispa Fukuoka",
       "away": "Shimizu S-Pulse",
       "league": "JAP",
@@ -394,6 +370,30 @@
       "patternText": "402.964/576.164",
       "aiScore": 69,
       "picks": 2
+    },
+    {
+      "home": "Kyoto Sanga FC",
+      "away": "Fagiano Okayama",
+      "league": "JAP",
+      "date": "19.12.2026 04:00",
+      "matchCode": "4487319",
+      "odds": 1.17,
+      "patternScore": 68.49,
+      "patternText": "303.777/443.560",
+      "aiScore": 73,
+      "picks": 1
+    },
+    {
+      "home": "Vissel Kobe",
+      "away": "Yokohama F. Marinos",
+      "league": "JAP",
+      "date": "19.12.2026 06:00",
+      "matchCode": "4487321",
+      "odds": 1.14,
+      "patternScore": 70.13,
+      "patternText": "396.802/565.772",
+      "aiScore": 81,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
