@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 09:23",
+  "updatedAt": "19.12.2026 09:34",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 318,
+      "won": 320,
       "lost": 151,
-      "total": 469,
-      "rate": 67.8
+      "total": 471,
+      "rate": 67.9
     },
-    "totalAnalyses": 1456874,
+    "totalAnalyses": 1456958,
     "leagues": 274,
     "pro": {
-      "won": 1246,
+      "won": 1247,
       "lost": 514,
-      "total": 1760,
+      "total": 1761,
       "rate": 70.8
     },
     "insights": {
-      "won": 2029,
+      "won": 2030,
       "lost": 884,
-      "total": 2913,
+      "total": 2914,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2238,
-    "analyses30d": 20652
+    "analyses24h": 2265,
+    "analyses30d": 20679
   },
   "recentWins": [
     {
@@ -348,6 +348,18 @@
       "picks": 2
     },
     {
+      "home": "Sevilla FC",
+      "away": "Racing Santander",
+      "league": "İS1",
+      "date": "19.12.2026 13:00",
+      "matchCode": "4492427",
+      "odds": 1.7,
+      "patternScore": 67.23,
+      "patternText": "340.339/506.217",
+      "aiScore": 51,
+      "picks": 8
+    },
+    {
       "home": "St-Pryve St-Hi",
       "away": "US Orleans",
       "league": "FRK",
@@ -368,7 +380,7 @@
       "odds": 1.58,
       "patternScore": 67.81,
       "patternText": "331.083/488.241",
-      "aiScore": 52,
+      "aiScore": 53,
       "picks": 3
     },
     {
@@ -382,21 +394,30 @@
       "patternText": "351.340/519.371",
       "aiScore": 53,
       "picks": 3
-    },
-    {
-      "home": "Real Bedford",
-      "away": "Anstey Nomads",
-      "league": "İNGNLP",
-      "date": "19.12.2026 15:00",
-      "matchCode": "4519287",
-      "odds": 1.45,
-      "patternScore": 68.2,
-      "patternText": "241.872/354.641",
-      "aiScore": 58,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "19.12.2026 09:28",
+      "count": 14
+    },
+    {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "19.12.2026 09:28",
+      "count": 4
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "SC Paderborn",
+      "league": "AL1",
+      "at": "19.12.2026 09:23",
+      "count": 13
+    },
     {
       "home": "Sevilla FC",
       "away": "Racing Santander",
@@ -410,13 +431,6 @@
       "league": "İTA",
       "at": "19.12.2026 09:22",
       "count": 4
-    },
-    {
-      "home": "FC Augsburg",
-      "away": "SC Paderborn",
-      "league": "AL1",
-      "at": "19.12.2026 09:03",
-      "count": 9
     },
     {
       "home": "Calcio Padova",
@@ -452,20 +466,6 @@
       "league": "İNP",
       "at": "19.12.2026 08:59",
       "count": 6
-    },
-    {
-      "home": "Bayer Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "league": "AL1",
-      "at": "19.12.2026 08:47",
-      "count": 15
-    },
-    {
-      "home": "SV Elversberg",
-      "away": "Hamburger SV",
-      "league": "AL1",
-      "at": "19.12.2026 08:46",
-      "count": 7
     }
   ],
   "paywall": {
