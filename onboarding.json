@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 11:05",
+  "updatedAt": "19.12.2026 11:15",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 490,
       "rate": 68.4
     },
-    "totalAnalyses": 1457385,
+    "totalAnalyses": 1457551,
     "leagues": 276,
     "pro": {
       "won": 1242,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2324,
-    "analyses30d": 20738
+    "analyses24h": 2323,
+    "analyses30d": 20737
   },
   "recentWins": [
     {
@@ -317,9 +317,9 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 07:55",
-      "home": "Melbourne City FC",
-      "away": "Melbourne Victory"
+      "at": "19.12.2026 07:33",
+      "home": "Penang FC",
+      "away": "Negeri Sembilan FC"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4486956",
     "odds": 1.97,
     "patternScore": 66.97,
-    "patternText": "247.191/369.130",
+    "patternText": "247.195/369.140",
     "aiScore": 51,
     "picks": 2
   },
@@ -343,8 +343,20 @@
       "matchCode": "4486956",
       "odds": 1.97,
       "patternScore": 66.97,
-      "patternText": "247.191/369.130",
+      "patternText": "247.195/369.140",
       "aiScore": 51,
+      "picks": 2
+    },
+    {
+      "home": "Galapagar",
+      "away": "Siello Nuevo Bo",
+      "league": "İSTL",
+      "date": "19.12.2026 15:30",
+      "matchCode": "4530152",
+      "odds": 1.84,
+      "patternScore": 68.11,
+      "patternText": "345.557/507.335",
+      "aiScore": 52,
       "picks": 2
     },
     {
@@ -355,7 +367,7 @@
       "matchCode": "4491209",
       "odds": 1.66,
       "patternScore": 67.22,
-      "patternText": "333.066/495.510",
+      "patternText": "333.078/495.524",
       "aiScore": 51,
       "picks": 2
     },
@@ -367,7 +379,7 @@
       "matchCode": "4481166",
       "odds": 1.65,
       "patternScore": 68.54,
-      "patternText": "229.577/334.945",
+      "patternText": "229.581/334.955",
       "aiScore": 53,
       "picks": 3
     },
@@ -379,24 +391,19 @@
       "matchCode": "4488941",
       "odds": 1.58,
       "patternScore": 67.81,
-      "patternText": "331.125/488.295",
+      "patternText": "331.137/488.309",
       "aiScore": 52,
       "picks": 3
-    },
-    {
-      "home": "Ittihad Tanger",
-      "away": "Uts Rabat",
-      "league": "FAS",
-      "date": "19.12.2026 16:00",
-      "matchCode": "4587114",
-      "odds": 1.56,
-      "patternScore": 68.86,
-      "patternText": "344.378/500.136",
-      "aiScore": 54,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Empoli",
+      "away": "UC Sampdoria",
+      "league": "İTB",
+      "at": "19.12.2026 11:08",
+      "count": 6
+    },
     {
       "home": "Excelsior Rotterdam",
       "away": "AZ Alkmaar",
@@ -458,13 +465,6 @@
       "away": "FC Sudtirol",
       "league": "İTB",
       "at": "19.12.2026 10:45",
-      "count": 5
-    },
-    {
-      "home": "Sevilla FC",
-      "away": "Racing Santander",
-      "league": "İS1",
-      "at": "19.12.2026 10:44",
       "count": 5
     }
   ],
