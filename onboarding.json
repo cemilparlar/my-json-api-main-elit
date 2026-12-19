@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 02:19",
+  "updatedAt": "19.12.2026 02:27",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 263,
+      "won": 265,
       "lost": 124,
-      "total": 387,
-      "rate": 68.0
+      "total": 389,
+      "rate": 68.1
     },
-    "totalAnalyses": 1455235,
+    "totalAnalyses": 1455272,
     "leagues": 274,
     "pro": {
       "won": 1251,
@@ -36,9 +36,9 @@
       "rate": 70.4
     },
     "insights": {
-      "won": 2032,
+      "won": 2033,
       "lost": 891,
-      "total": 2923,
+      "total": 2924,
       "rate": 69.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 13,
       "rate": 38.5
     },
-    "analyses24h": 2080,
-    "analyses30d": 20494
+    "analyses24h": 2079,
+    "analyses30d": 20493
   },
   "recentWins": [
     {
@@ -311,15 +311,15 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 02:17",
-      "home": "Canberra United",
-      "away": "Newcastle Jets"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 01:37",
       "home": "Vissel Kobe",
       "away": "Yokohama F. Marinos"
+    },
+    {
+      "type": "updated",
+      "at": "18.12.2026 23:38",
+      "home": "Verspah Oita",
+      "away": "Veertien Kuwana"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4487318",
     "odds": 2.04,
     "patternScore": 67.08,
-    "patternText": "127.995/190.810",
+    "patternText": "127.999/190.814",
     "aiScore": 51,
     "picks": 7
   },
@@ -343,7 +343,7 @@
       "matchCode": "4487318",
       "odds": 2.04,
       "patternScore": 67.08,
-      "patternText": "127.995/190.810",
+      "patternText": "127.999/190.814",
       "aiScore": 51,
       "picks": 7
     },
@@ -355,9 +355,21 @@
       "matchCode": "4487317",
       "odds": 1.4,
       "patternScore": 67.98,
-      "patternText": "319.365/469.787",
+      "patternText": "319.371/469.793",
       "aiScore": 54,
       "picks": 6
+    },
+    {
+      "home": "Brisbane Roar",
+      "away": "Western Sydney Wanderers",
+      "league": "AVUS",
+      "date": "19.12.2026 06:00",
+      "matchCode": "4546776",
+      "odds": 1.38,
+      "patternScore": 67.19,
+      "patternText": "215.110/320.136",
+      "aiScore": 58,
+      "picks": 2
     },
     {
       "home": "Vonds Ichihara",
@@ -367,7 +379,7 @@
       "matchCode": "4536467",
       "odds": 1.32,
       "patternScore": 68.44,
-      "patternText": "273.826/400.084",
+      "patternText": "273.828/400.086",
       "aiScore": 58,
       "picks": 3
     },
@@ -379,21 +391,9 @@
       "matchCode": "4487322",
       "odds": 1.21,
       "patternScore": 69.94,
-      "patternText": "403.014/576.228",
+      "patternText": "403.016/576.230",
       "aiScore": 70,
       "picks": 2
-    },
-    {
-      "home": "Kyoto Sanga FC",
-      "away": "Fagiano Okayama",
-      "league": "JAP",
-      "date": "19.12.2026 04:00",
-      "matchCode": "4487319",
-      "odds": 1.17,
-      "patternScore": 68.49,
-      "patternText": "303.803/443.590",
-      "aiScore": 74,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
