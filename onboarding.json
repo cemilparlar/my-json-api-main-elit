@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 19:36",
+  "updatedAt": "19.12.2026 19:45",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 649,
-      "lost": 308,
-      "total": 957,
-      "rate": 67.8
+      "won": 656,
+      "lost": 310,
+      "total": 966,
+      "rate": 67.9
     },
     "totalAnalyses": 1461483,
     "leagues": 276,
     "pro": {
-      "won": 1116,
-      "lost": 452,
-      "total": 1568,
+      "won": 1120,
+      "lost": 454,
+      "total": 1574,
       "rate": 71.2
     },
     "insights": {
-      "won": 1828,
-      "lost": 800,
-      "total": 2628,
+      "won": 1835,
+      "lost": 802,
+      "total": 2637,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2202,
-    "analyses30d": 20825
+    "analyses24h": 2114,
+    "analyses30d": 20819
   },
   "recentWins": [
     {
@@ -212,12 +212,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 13:37",
-      "home": "Manchester City",
-      "away": "Hull City"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 14:17",
       "home": "Leeds United",
       "away": "Fulham"
@@ -233,6 +227,12 @@
       "at": "19.12.2026 14:19",
       "home": "Morton FC",
       "away": "Arbroath"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 14:22",
+      "home": "AFC Wimbledon",
+      "away": "Oxford United"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4585659",
     "odds": 1.22,
     "patternScore": 68.19,
-    "patternText": "268.701/394.034",
+    "patternText": "268.701/394.038",
     "aiScore": 62,
     "picks": 1
   },
@@ -256,7 +256,7 @@
       "matchCode": "4585659",
       "odds": 1.22,
       "patternScore": 68.19,
-      "patternText": "268.701/394.034",
+      "patternText": "268.701/394.038",
       "aiScore": 62,
       "picks": 1
     },
@@ -266,11 +266,11 @@
       "league": "POR",
       "date": "19.12.2026 20:30",
       "matchCode": "4517083",
-      "odds": 1.11,
-      "patternScore": 68.91,
-      "patternText": "340.372/493.960",
-      "aiScore": 78,
-      "picks": 1
+      "odds": 1.17,
+      "patternScore": 69.33,
+      "patternText": "210.094/303.040",
+      "aiScore": 82,
+      "picks": 2
     },
     {
       "home": "Deportivo Olimpia",
@@ -280,8 +280,20 @@
       "matchCode": "4586670",
       "odds": 1.11,
       "patternScore": 70.52,
-      "patternText": "359.227/509.393",
+      "patternText": "359.227/509.397",
       "aiScore": 87,
+      "picks": 1
+    },
+    {
+      "home": "Deportivo FAS",
+      "away": "Inter Fa",
+      "league": "ELSAL",
+      "date": "20.12.2026 01:30",
+      "matchCode": "4587797",
+      "odds": 1.09,
+      "patternScore": 71.34,
+      "patternText": "200.315/280.790",
+      "aiScore": 97,
       "picks": 1
     },
     {
@@ -294,18 +306,6 @@
       "patternScore": 69.08,
       "patternText": "161.228/233.390",
       "aiScore": 58,
-      "picks": 2
-    },
-    {
-      "home": "Buler Rangers",
-      "away": "Wofoo Tai Po",
-      "league": "HK1",
-      "date": "20.12.2026 07:00",
-      "matchCode": "4527613",
-      "odds": 1.07,
-      "patternScore": 70.35,
-      "patternText": "366.628/521.112",
-      "aiScore": 96,
       "picks": 2
     }
   ],
