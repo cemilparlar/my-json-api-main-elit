@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 18:54",
+  "updatedAt": "19.12.2026 19:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 668,
-      "lost": 314,
-      "total": 982,
-      "rate": 68.0
+      "won": 662,
+      "lost": 307,
+      "total": 969,
+      "rate": 68.3
     },
-    "totalAnalyses": 1461102,
+    "totalAnalyses": 1461379,
     "leagues": 276,
     "pro": {
-      "won": 1093,
-      "lost": 438,
-      "total": 1531,
-      "rate": 71.4
+      "won": 1095,
+      "lost": 441,
+      "total": 1536,
+      "rate": 71.3
     },
     "insights": {
-      "won": 1793,
-      "lost": 791,
-      "total": 2584,
-      "rate": 69.4
+      "won": 1807,
+      "lost": 787,
+      "total": 2594,
+      "rate": 69.7
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2319,
-    "analyses30d": 20813
+    "analyses24h": 2256,
+    "analyses30d": 20817
   },
   "recentWins": [
     {
@@ -200,18 +200,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 12:54",
-      "home": "Chambly",
-      "away": "Epinal"
-    },
-    {
-      "type": "updated",
-      "at": "19.12.2026 12:54",
-      "home": "FSV Mainz 05",
-      "away": "FC Koln"
-    },
-    {
-      "type": "updated",
       "at": "19.12.2026 14:01",
       "home": "Llanera",
       "away": "Eibar Ii"
@@ -233,6 +221,18 @@
       "at": "19.12.2026 14:17",
       "home": "Leeds United",
       "away": "Fulham"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 14:18",
+      "home": "Airdrieonians",
+      "away": "Ross County"
+    },
+    {
+      "type": "updated",
+      "at": "19.12.2026 14:19",
+      "home": "Morton FC",
+      "away": "Arbroath"
     }
   ],
   "today": {
@@ -273,18 +273,6 @@
       "picks": 4
     },
     {
-      "home": "Bochum",
-      "away": "FC Magdeburg",
-      "league": "AL2",
-      "date": "19.12.2026 19:30",
-      "matchCode": "4495879",
-      "odds": 1.29,
-      "patternScore": 68.4,
-      "patternText": "358.295/523.795",
-      "aiScore": 63,
-      "picks": 3
-    },
-    {
       "home": "Tamworth",
       "away": "Hartlepool United",
       "league": "İBSL",
@@ -297,30 +285,42 @@
       "picks": 2
     },
     {
-      "home": "FC Basel",
-      "away": "FC Zurich",
-      "league": "İSV",
-      "date": "19.12.2026 19:30",
-      "matchCode": "4482373",
-      "odds": 1.17,
-      "patternScore": 68.35,
-      "patternText": "183.910/269.089",
-      "aiScore": 79,
-      "picks": 4
+      "home": "AS Roma",
+      "away": "Juventus",
+      "league": "İTA",
+      "date": "19.12.2026 19:45",
+      "matchCode": "4475198",
+      "odds": 1.12,
+      "patternScore": 68.88,
+      "patternText": "224.853/326.431",
+      "aiScore": 83,
+      "picks": 1
+    },
+    {
+      "home": "Managua FC",
+      "away": "Real Esteli FC",
+      "league": "NİK",
+      "date": "20.12.2026 01:00",
+      "matchCode": "4585659",
+      "odds": 1.11,
+      "patternScore": 70.46,
+      "patternText": "346.487/491.756",
+      "aiScore": 96,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Bochum",
-      "away": "FC Magdeburg",
-      "league": "AL2",
-      "at": "19.12.2026 17:47",
-      "count": 5
-    },
-    {
       "home": "AS Roma",
       "away": "Juventus",
       "league": "İTA",
+      "at": "19.12.2026 18:59",
+      "count": 7
+    },
+    {
+      "home": "Bochum",
+      "away": "FC Magdeburg",
+      "league": "AL2",
       "at": "19.12.2026 17:47",
       "count": 5
     },
