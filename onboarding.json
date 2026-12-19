@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 16:26",
+  "updatedAt": "19.12.2026 16:35",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 508,
-      "lost": 225,
-      "total": 733,
-      "rate": 69.3
+      "won": 537,
+      "lost": 237,
+      "total": 774,
+      "rate": 69.4
     },
-    "totalAnalyses": 1460015,
+    "totalAnalyses": 1460197,
     "leagues": 276,
     "pro": {
-      "won": 1055,
-      "lost": 432,
-      "total": 1487,
-      "rate": 70.9
+      "won": 1054,
+      "lost": 426,
+      "total": 1480,
+      "rate": 71.2
     },
     "insights": {
-      "won": 1715,
-      "lost": 765,
-      "total": 2480,
-      "rate": 69.2
+      "won": 1716,
+      "lost": 759,
+      "total": 2475,
+      "rate": 69.3
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 2413,
-    "analyses30d": 20855
+    "analyses24h": 2415,
+    "analyses30d": 20857
   },
   "recentWins": [
     {
@@ -261,30 +261,6 @@
       "picks": 2
     },
     {
-      "home": "RC Strasbourg Women",
-      "away": "PSG Women",
-      "league": "FRK1",
-      "date": "19.12.2026 17:00",
-      "matchCode": "4526306",
-      "odds": 1.47,
-      "patternScore": 66.49,
-      "patternText": "241.281/362.895",
-      "aiScore": 54,
-      "picks": 2
-    },
-    {
-      "home": "FC Botosani",
-      "away": "Fc Steaua",
-      "league": "ROM",
-      "date": "19.12.2026 17:00",
-      "matchCode": "4501688",
-      "odds": 1.44,
-      "patternScore": 69.14,
-      "patternText": "248.579/359.533",
-      "aiScore": 57,
-      "picks": 3
-    },
-    {
       "home": "FC Utrecht",
       "away": "SC Heerenveen",
       "league": "HOL",
@@ -307,9 +283,61 @@
       "patternText": "376.758/549.086",
       "aiScore": 59,
       "picks": 4
+    },
+    {
+      "home": "Asteras Tripol",
+      "away": "Paok",
+      "league": "YUN",
+      "date": "19.12.2026 17:30",
+      "matchCode": "4540196",
+      "odds": 1.37,
+      "patternScore": 68.04,
+      "patternText": "218.234/320.724",
+      "aiScore": 55,
+      "picks": 6
+    },
+    {
+      "home": "AS Roma",
+      "away": "Juventus",
+      "league": "İTA",
+      "date": "19.12.2026 19:45",
+      "matchCode": "4475198",
+      "odds": 1.36,
+      "patternScore": 67.96,
+      "patternText": "342.648/504.174",
+      "aiScore": 60,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "league": "İNP",
+      "at": "19.12.2026 16:34",
+      "count": 13
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "league": "AL1",
+      "at": "19.12.2026 16:34",
+      "count": 17
+    },
+    {
+      "home": "CA Osasuna",
+      "away": "Villarreal CF",
+      "league": "İS1",
+      "at": "19.12.2026 16:33",
+      "count": 3
+    },
+    {
+      "home": "Real Sociedad",
+      "away": "Cordoba CF",
+      "league": "İS2",
+      "at": "19.12.2026 16:33",
+      "count": 4
+    },
     {
       "home": "Burgos CF",
       "away": "Girona FC",
@@ -318,24 +346,10 @@
       "count": 6
     },
     {
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "league": "AL1",
-      "at": "19.12.2026 16:18",
-      "count": 17
-    },
-    {
       "home": "AC Milan",
       "away": "Como 1907",
       "league": "İTA",
       "at": "19.12.2026 16:00",
-      "count": 5
-    },
-    {
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "league": "İNP",
-      "at": "19.12.2026 15:42",
       "count": 5
     },
     {
@@ -365,20 +379,6 @@
       "league": "İTA",
       "at": "19.12.2026 14:54",
       "count": 6
-    },
-    {
-      "home": "Lommel United",
-      "away": "La Louviere",
-      "league": "BEL",
-      "at": "19.12.2026 14:54",
-      "count": 3
-    },
-    {
-      "home": "FC Utrecht",
-      "away": "SC Heerenveen",
-      "league": "HOL",
-      "at": "19.12.2026 14:54",
-      "count": 3
     }
   ],
   "paywall": {
