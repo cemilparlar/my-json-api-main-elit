@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "19.12.2026 19:28",
+  "updatedAt": "19.12.2026 19:36",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 691,
-      "lost": 318,
-      "total": 1009,
-      "rate": 68.5
+      "won": 649,
+      "lost": 308,
+      "total": 957,
+      "rate": 67.8
     },
-    "totalAnalyses": 1461441,
+    "totalAnalyses": 1461483,
     "leagues": 276,
     "pro": {
-      "won": 1122,
-      "lost": 451,
-      "total": 1573,
-      "rate": 71.3
+      "won": 1116,
+      "lost": 452,
+      "total": 1568,
+      "rate": 71.2
     },
     "insights": {
-      "won": 1838,
-      "lost": 798,
-      "total": 2636,
-      "rate": 69.7
+      "won": 1828,
+      "lost": 800,
+      "total": 2628,
+      "rate": 69.6
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 12,
       "rate": 41.7
     },
-    "analyses24h": 2261,
-    "analyses30d": 20826
+    "analyses24h": 2202,
+    "analyses30d": 20825
   },
   "recentWins": [
     {
@@ -236,42 +236,18 @@
     }
   ],
   "today": {
-    "home": "FC Utrecht",
-    "away": "SC Heerenveen",
-    "league": "HOL",
-    "date": "19.12.2026 20:00",
-    "matchCode": "4481628",
-    "odds": 1.41,
-    "patternScore": 67.89,
-    "patternText": "201.263/296.460",
-    "aiScore": 54,
-    "picks": 3
+    "home": "Managua FC",
+    "away": "Real Esteli FC",
+    "league": "NİK",
+    "date": "20.12.2026 01:00",
+    "matchCode": "4585659",
+    "odds": 1.22,
+    "patternScore": 68.19,
+    "patternText": "268.701/394.034",
+    "aiScore": 62,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "FC Utrecht",
-      "away": "SC Heerenveen",
-      "league": "HOL",
-      "date": "19.12.2026 20:00",
-      "matchCode": "4481628",
-      "odds": 1.41,
-      "patternScore": 67.89,
-      "patternText": "201.263/296.460",
-      "aiScore": 54,
-      "picks": 3
-    },
-    {
-      "home": "CD Lugo",
-      "away": "Barakaldo CF",
-      "league": "İS3",
-      "date": "19.12.2026 20:00",
-      "matchCode": "4493305",
-      "odds": 1.31,
-      "patternScore": 68.72,
-      "patternText": "313.839/456.720",
-      "aiScore": 60,
-      "picks": 4
-    },
     {
       "home": "Managua FC",
       "away": "Real Esteli FC",
@@ -279,22 +255,10 @@
       "date": "20.12.2026 01:00",
       "matchCode": "4585659",
       "odds": 1.22,
-      "patternScore": 68.2,
-      "patternText": "268.677/393.980",
+      "patternScore": 68.19,
+      "patternText": "268.701/394.034",
       "aiScore": 62,
       "picks": 1
-    },
-    {
-      "home": "UD Almeria",
-      "away": "Real Valladolid",
-      "league": "İS2",
-      "date": "19.12.2026 20:00",
-      "matchCode": "4492878",
-      "odds": 1.13,
-      "patternScore": 68.89,
-      "patternText": "318.768/462.698",
-      "aiScore": 77,
-      "picks": 5
     },
     {
       "home": "FC Arouca",
@@ -304,12 +268,55 @@
       "matchCode": "4517083",
       "odds": 1.11,
       "patternScore": 68.91,
-      "patternText": "340.252/493.770",
-      "aiScore": 79,
+      "patternText": "340.372/493.960",
+      "aiScore": 78,
       "picks": 1
+    },
+    {
+      "home": "Deportivo Olimpia",
+      "away": "Club Deportivo Maraton",
+      "league": "HON",
+      "date": "20.12.2026 00:00",
+      "matchCode": "4586670",
+      "odds": 1.11,
+      "patternScore": 70.52,
+      "patternText": "359.227/509.393",
+      "aiScore": 87,
+      "picks": 1
+    },
+    {
+      "home": "Sydney FC Women",
+      "away": "Central Coast Mariners",
+      "league": "AVUSTW",
+      "date": "20.12.2026 06:00",
+      "matchCode": "4551592",
+      "odds": 1.38,
+      "patternScore": 69.08,
+      "patternText": "161.228/233.390",
+      "aiScore": 58,
+      "picks": 2
+    },
+    {
+      "home": "Buler Rangers",
+      "away": "Wofoo Tai Po",
+      "league": "HK1",
+      "date": "20.12.2026 07:00",
+      "matchCode": "4527613",
+      "odds": 1.07,
+      "patternScore": 70.35,
+      "patternText": "366.628/521.112",
+      "aiScore": 96,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Arouca",
+      "away": "Casa Pia AC",
+      "league": "POR",
+      "at": "19.12.2026 19:34",
+      "count": 7
+    },
     {
       "home": "UD Almeria",
       "away": "Real Valladolid",
@@ -337,13 +344,6 @@
       "league": "AL2",
       "at": "19.12.2026 17:47",
       "count": 5
-    },
-    {
-      "home": "FC Arouca",
-      "away": "Casa Pia AC",
-      "league": "POR",
-      "at": "19.12.2026 17:10",
-      "count": 6
     },
     {
       "home": "Fortuna Sittar",
