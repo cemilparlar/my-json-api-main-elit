@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 10:43",
+  "updatedAt": "20.12.2026 10:56",
   "config": {
     "pages": [
       "engine",
@@ -27,8 +27,8 @@
       "total": 1194,
       "rate": 67.2
     },
-    "totalAnalyses": 1464513,
-    "leagues": 275,
+    "totalAnalyses": 1464567,
+    "leagues": 276,
     "pro": {
       "won": 1165,
       "lost": 468,
@@ -36,9 +36,9 @@
       "rate": 71.3
     },
     "insights": {
-      "won": 1950,
+      "won": 1949,
       "lost": 844,
-      "total": 2794,
+      "total": 2793,
       "rate": 69.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 55.6
     },
-    "analyses24h": 2168,
-    "analyses30d": 20909
+    "analyses24h": 2185,
+    "analyses30d": 20926
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 2.13,
       "probability": 75.0,
       "patternScore": 64.73,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 1",
       "finalScore": "1 - 1",
       "pro": false
@@ -243,7 +243,7 @@
     "matchCode": "4550717",
     "odds": 1.62,
     "patternScore": 67.78,
-    "patternText": "335.720/495.278",
+    "patternText": "335.738/495.306",
     "aiScore": 52,
     "picks": 4
   },
@@ -256,7 +256,7 @@
       "matchCode": "4550717",
       "odds": 1.62,
       "patternScore": 67.78,
-      "patternText": "335.720/495.278",
+      "patternText": "335.738/495.306",
       "aiScore": 52,
       "picks": 4
     },
@@ -268,8 +268,20 @@
       "matchCode": "4493685",
       "odds": 1.59,
       "patternScore": 68.12,
-      "patternText": "296.528/435.326",
+      "patternText": "296.536/435.336",
       "aiScore": 52,
+      "picks": 4
+    },
+    {
+      "home": "US Catanzaro",
+      "away": "SS Arezzo",
+      "league": "İTB",
+      "date": "20.12.2026 14:00",
+      "matchCode": "4534850",
+      "odds": 1.59,
+      "patternScore": 67.54,
+      "patternText": "309.266/457.868",
+      "aiScore": 51,
       "picks": 4
     },
     {
@@ -292,30 +304,67 @@
       "matchCode": "4586379",
       "odds": 1.58,
       "patternScore": 68.26,
-      "patternText": "285.390/418.086",
+      "patternText": "285.394/418.092",
       "aiScore": 52,
       "picks": 5
-    },
-    {
-      "home": "Jeunesse Sport",
-      "away": "Es Hammam-Souss",
-      "league": "TUN1",
-      "date": "20.12.2026 13:00",
-      "matchCode": "4539675",
-      "odds": 1.58,
-      "patternScore": 68.04,
-      "patternText": "185.325/272.367",
-      "aiScore": 51,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Muglaspor",
+      "away": "A. Keciorengucu",
+      "league": "T1L",
+      "at": "20.12.2026 10:53",
+      "count": 3
+    },
+    {
+      "home": "Celta de Vigo",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "at": "20.12.2026 10:48",
+      "count": 9
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "league": "AL1",
+      "at": "20.12.2026 10:45",
+      "count": 7
+    },
+    {
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "league": "İNP",
+      "at": "20.12.2026 10:44",
+      "count": 7
+    },
+    {
+      "home": "US Catanzaro",
+      "away": "SS Arezzo",
+      "league": "İTB",
+      "at": "20.12.2026 10:44",
+      "count": 5
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "league": "İNP",
+      "at": "20.12.2026 10:44",
+      "count": 8
+    },
     {
       "home": "Igdir FK",
       "away": "Van Spor FK",
       "league": "T1L",
       "at": "20.12.2026 10:43",
       "count": 1
+    },
+    {
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "league": "İNP",
+      "at": "20.12.2026 10:43",
+      "count": 6
     },
     {
       "home": "Torino FC",
@@ -330,55 +379,6 @@
       "league": "İTA",
       "at": "20.12.2026 10:41",
       "count": 6
-    },
-    {
-      "home": "NEC Nijmegen",
-      "away": "ADO Den Haag",
-      "league": "HOL",
-      "at": "20.12.2026 10:40",
-      "count": 7
-    },
-    {
-      "home": "Go Ahead Eagles",
-      "away": "Ajax",
-      "league": "HOL",
-      "at": "20.12.2026 10:19",
-      "count": 14
-    },
-    {
-      "home": "CD Nacional",
-      "away": "Moreirense FC",
-      "league": "POR",
-      "at": "20.12.2026 10:15",
-      "count": 6
-    },
-    {
-      "home": "CD Tenerife",
-      "away": "Real Oviedo",
-      "league": "İS2",
-      "at": "20.12.2026 10:13",
-      "count": 5
-    },
-    {
-      "home": "Celta de Vigo",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "20.12.2026 10:12",
-      "count": 5
-    },
-    {
-      "home": "Sint-Truidense VV",
-      "away": "KV Kortrijk",
-      "league": "BEL",
-      "at": "20.12.2026 10:09",
-      "count": 3
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
-      "league": "İNP",
-      "at": "20.12.2026 10:07",
-      "count": 4
     }
   ],
   "paywall": {
