@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 12:45",
+  "updatedAt": "20.12.2026 12:58",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 742,
-      "lost": 365,
-      "total": 1107,
+      "won": 731,
+      "lost": 360,
+      "total": 1091,
       "rate": 67.0
     },
-    "totalAnalyses": 1465078,
+    "totalAnalyses": 1465219,
     "leagues": 276,
     "pro": {
-      "won": 1098,
-      "lost": 449,
-      "total": 1547,
-      "rate": 71.0
+      "won": 1096,
+      "lost": 445,
+      "total": 1541,
+      "rate": 71.1
     },
     "insights": {
-      "won": 1849,
-      "lost": 804,
-      "total": 2653,
-      "rate": 69.7
+      "won": 1845,
+      "lost": 800,
+      "total": 2645,
+      "rate": 69.8
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 55.6
     },
-    "analyses24h": 2035,
-    "analyses30d": 20868
+    "analyses24h": 2047,
+    "analyses30d": 20880
   },
   "recentWins": [
     {
@@ -206,12 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 06:53",
-      "home": "Adelaide United",
-      "away": "Newcastle Jets"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 08:12",
       "home": "SD Poblense",
       "away": "CF Orihuela"
@@ -233,6 +227,12 @@
       "at": "20.12.2026 08:33",
       "home": "Atletico Baleares",
       "away": "Castellon Ii"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 09:15",
+      "home": "Martinenc",
+      "away": "Pobla Mafumet"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4550717",
     "odds": 1.62,
     "patternScore": 67.78,
-    "patternText": "335.862/495.496",
+    "patternText": "335.882/495.516",
     "aiScore": 52,
     "picks": 4
   },
@@ -256,7 +256,7 @@
       "matchCode": "4550717",
       "odds": 1.62,
       "patternScore": 67.78,
-      "patternText": "335.862/495.496",
+      "patternText": "335.882/495.516",
       "aiScore": 52,
       "picks": 4
     },
@@ -268,7 +268,7 @@
       "matchCode": "4493685",
       "odds": 1.59,
       "patternScore": 68.12,
-      "patternText": "296.642/435.480",
+      "patternText": "296.662/435.500",
       "aiScore": 51,
       "picks": 4
     },
@@ -279,8 +279,8 @@
       "date": "20.12.2026 14:00",
       "matchCode": "4534850",
       "odds": 1.59,
-      "patternScore": 67.54,
-      "patternText": "309.402/458.076",
+      "patternScore": 67.55,
+      "patternText": "309.422/458.096",
       "aiScore": 51,
       "picks": 4
     },
@@ -292,7 +292,7 @@
       "matchCode": "4517764",
       "odds": 1.58,
       "patternScore": 67.85,
-      "patternText": "239.948/353.632",
+      "patternText": "239.960/353.644",
       "aiScore": 52,
       "picks": 6
     },
@@ -304,12 +304,54 @@
       "matchCode": "4491051",
       "odds": 1.57,
       "patternScore": 68.89,
-      "patternText": "220.378/319.883",
+      "patternText": "220.390/319.895",
       "aiScore": 53,
       "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "at": "20.12.2026 12:54",
+      "count": 8
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "20.12.2026 12:53",
+      "count": 3
+    },
+    {
+      "home": "Genoa CFC",
+      "away": "Udinese",
+      "league": "İTA",
+      "at": "20.12.2026 12:53",
+      "count": 5
+    },
+    {
+      "home": "Celta de Vigo",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "at": "20.12.2026 12:51",
+      "count": 8
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "league": "İNP",
+      "at": "20.12.2026 12:49",
+      "count": 5
+    },
+    {
+      "home": "Feyenoord",
+      "away": "FC Twente",
+      "league": "HOL",
+      "at": "20.12.2026 12:48",
+      "count": 10
+    },
     {
       "home": "KVC Westerlo",
       "away": "KAA Gent",
@@ -336,48 +378,6 @@
       "away": "TSG Hoffenheim",
       "league": "AL1",
       "at": "20.12.2026 12:40",
-      "count": 4
-    },
-    {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "20.12.2026 12:40",
-      "count": 4
-    },
-    {
-      "home": "Sint-Truidense VV",
-      "away": "KV Kortrijk",
-      "league": "BEL",
-      "at": "20.12.2026 12:32",
-      "count": 5
-    },
-    {
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
-      "league": "İTA",
-      "at": "20.12.2026 12:31",
-      "count": 8
-    },
-    {
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "league": "İNP",
-      "at": "20.12.2026 12:30",
-      "count": 4
-    },
-    {
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "league": "İNP",
-      "at": "20.12.2026 12:30",
-      "count": 7
-    },
-    {
-      "home": "Unione V.",
-      "away": "AC Monza",
-      "league": "İTA",
-      "at": "20.12.2026 12:30",
       "count": 4
     }
   ],
