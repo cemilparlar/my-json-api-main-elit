@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 15:53",
+  "updatedAt": "20.12.2026 16:03",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 462,
-      "lost": 245,
-      "total": 707,
-      "rate": 65.3
+      "won": 434,
+      "lost": 222,
+      "total": 656,
+      "rate": 66.2
     },
-    "totalAnalyses": 1466397,
+    "totalAnalyses": 1466520,
     "leagues": 275,
     "pro": {
-      "won": 1075,
-      "lost": 425,
-      "total": 1500,
+      "won": 1038,
+      "lost": 410,
+      "total": 1448,
       "rate": 71.7
     },
     "insights": {
-      "won": 1825,
-      "lost": 767,
-      "total": 2592,
+      "won": 1766,
+      "lost": 743,
+      "total": 2509,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 66.7
     },
-    "analyses24h": 1349,
-    "analyses30d": 20820
+    "analyses24h": 1280,
+    "analyses30d": 20796
   },
   "recentWins": [
     {
@@ -108,16 +108,16 @@
       "pro": false
     },
     {
-      "home": "JS Djijel",
-      "away": "CA Batna",
+      "home": "MO Bejaia",
+      "away": "Skikda",
       "league": "CZYR2",
-      "date": "18.12.2026 14:00",
-      "prediction": "Match Result X",
-      "odds": 2.18,
+      "date": "19.12.2026 13:00",
+      "prediction": "Handicap (0:1) 2",
+      "odds": 2.13,
       "probability": 75.0,
-      "patternScore": 64.23,
-      "aiScore": 50,
-      "firstHalf": "0 - 0",
+      "patternScore": 64.73,
+      "aiScore": 51,
+      "firstHalf": "0 - 1",
       "finalScore": "1 - 1",
       "pro": false
     }
@@ -235,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 09:59",
-      "home": "UD Ibiza",
-      "away": "Manacor"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 10:40",
       "home": "NEC Nijmegen",
       "away": "ADO Den Haag"
@@ -253,15 +247,21 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 10:00",
-      "home": "Aberdeen",
-      "away": "Celtic"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 11:27",
       "home": "Halifax",
       "away": "Solihull Moors"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 11:55",
+      "home": "Standard Liege",
+      "away": "RSC Anderlecht"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 11:54",
+      "home": "FC Heidenheim",
+      "away": "Eintracht Braunschweig"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4480806",
     "odds": 1.47,
     "patternScore": 67.62,
-    "patternText": "297.148/439.433",
+    "patternText": "297.162/439.463",
     "aiScore": 53,
     "picks": 4
   },
@@ -285,7 +285,7 @@
       "matchCode": "4480806",
       "odds": 1.47,
       "patternScore": 67.62,
-      "patternText": "297.148/439.433",
+      "patternText": "297.162/439.463",
       "aiScore": 53,
       "picks": 4
     },
@@ -297,7 +297,7 @@
       "matchCode": "4495555",
       "odds": 1.41,
       "patternScore": 68.11,
-      "patternText": "188.742/277.107",
+      "patternText": "188.752/277.125",
       "aiScore": 61,
       "picks": 6
     },
@@ -309,36 +309,57 @@
       "matchCode": "4492879",
       "odds": 1.35,
       "patternScore": 67.9,
-      "patternText": "309.545/455.877",
+      "patternText": "309.563/455.911",
       "aiScore": 64,
       "picks": 5
     },
     {
-      "home": "Teungueth",
-      "away": "Essamaye",
-      "league": "SEN",
-      "date": "20.12.2026 16:30",
-      "matchCode": "4588131",
-      "odds": 1.31,
-      "patternScore": 67.21,
-      "patternText": "301.224/448.166",
-      "aiScore": 53,
+      "home": "Atletico Madrid",
+      "away": "Salamanca CF",
+      "league": "İS4",
+      "date": "20.12.2026 17:00",
+      "matchCode": "4495261",
+      "odds": 1.28,
+      "patternScore": 66.69,
+      "patternText": "223.921/335.777",
+      "aiScore": 57,
       "picks": 2
     },
     {
-      "home": "Monterosi Tuscia",
-      "away": "Ravenna FC",
-      "league": "İTC",
-      "date": "20.12.2026 16:30",
-      "matchCode": "4535619",
-      "odds": 1.29,
-      "patternScore": 67.96,
-      "patternText": "308.733/454.302",
-      "aiScore": 59,
+      "home": "Union St.G",
+      "away": "Club Brugge",
+      "league": "BEL",
+      "date": "20.12.2026 17:30",
+      "matchCode": "4480805",
+      "odds": 1.28,
+      "patternScore": 68.1,
+      "patternText": "325.107/477.415",
+      "aiScore": 60,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Union Berlin",
+      "away": "TSG Hoffenheim",
+      "league": "AL1",
+      "at": "20.12.2026 15:56",
+      "count": 12
+    },
+    {
+      "home": "Genoa CFC",
+      "away": "Udinese",
+      "league": "İTA",
+      "at": "20.12.2026 15:56",
+      "count": 4
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "20.12.2026 15:54",
+      "count": 1
+    },
     {
       "home": "FC Schalke 04",
       "away": "Borussia Monchengladbach",
@@ -347,25 +368,11 @@
       "count": 6
     },
     {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "20.12.2026 15:37",
-      "count": 6
-    },
-    {
       "home": "FC Andorra",
       "away": "Cadiz CF",
       "league": "İS2",
       "at": "20.12.2026 15:37",
       "count": 5
-    },
-    {
-      "home": "Union Berlin",
-      "away": "TSG Hoffenheim",
-      "league": "AL1",
-      "at": "20.12.2026 15:36",
-      "count": 18
     },
     {
       "home": "Sporting Gijon",
@@ -401,13 +408,6 @@
       "league": "İS1",
       "at": "20.12.2026 14:55",
       "count": 5
-    },
-    {
-      "home": "Go Ahead Eagles",
-      "away": "Ajax",
-      "league": "HOL",
-      "at": "20.12.2026 14:54",
-      "count": 2
     }
   ],
   "paywall": {
