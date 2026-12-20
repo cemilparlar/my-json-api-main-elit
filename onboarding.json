@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 15:35",
+  "updatedAt": "20.12.2026 15:44",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 434,
-      "lost": 232,
-      "total": 666,
-      "rate": 65.2
+      "won": 464,
+      "lost": 245,
+      "total": 709,
+      "rate": 65.4
     },
-    "totalAnalyses": 1466356,
+    "totalAnalyses": 1466397,
     "leagues": 275,
     "pro": {
-      "won": 1057,
-      "lost": 421,
-      "total": 1478,
-      "rate": 71.5
+      "won": 1076,
+      "lost": 427,
+      "total": 1503,
+      "rate": 71.6
     },
     "insights": {
-      "won": 1801,
-      "lost": 765,
-      "total": 2566,
+      "won": 1827,
+      "lost": 775,
+      "total": 2602,
       "rate": 70.2
     },
     "coupons": {
-      "won": 5,
-      "lost": 2,
-      "total": 7,
-      "rate": 71.4
+      "won": 6,
+      "lost": 3,
+      "total": 9,
+      "rate": 66.7
     },
-    "analyses24h": 1325,
-    "analyses30d": 20794
+    "analyses24h": 1356,
+    "analyses30d": 20825
   },
   "recentWins": [
     {
@@ -123,6 +123,35 @@
     }
   ],
   "recentCoupons": [
+    {
+      "size": 3,
+      "totalOdds": 1.51,
+      "winChance": 53.67,
+      "completedAt": "20.12.2026 15:44",
+      "legs": [
+        {
+          "home": "Colchester United",
+          "away": "Fleetwood Town",
+          "prediction": "Double Chance 12",
+          "odds": 1.12,
+          "finalScore": "0 - 1"
+        },
+        {
+          "home": "Jeunesse Sport",
+          "away": "Es Hammam-Souss",
+          "prediction": "1st Half Double Chance X2",
+          "odds": 1.15,
+          "finalScore": "2 - 1"
+        },
+        {
+          "home": "Pro Vercelli",
+          "away": "AlbinoLeffe",
+          "prediction": "Under 3.5 Goals",
+          "odds": 1.17,
+          "finalScore": "1 - 0"
+        }
+      ]
+    },
     {
       "size": 3,
       "totalOdds": 1.51,
@@ -311,6 +340,34 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "FC Schalke 04",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "at": "20.12.2026 15:38",
+      "count": 6
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "20.12.2026 15:37",
+      "count": 6
+    },
+    {
+      "home": "FC Andorra",
+      "away": "Cadiz CF",
+      "league": "İS2",
+      "at": "20.12.2026 15:37",
+      "count": 5
+    },
+    {
+      "home": "Union Berlin",
+      "away": "TSG Hoffenheim",
+      "league": "AL1",
+      "at": "20.12.2026 15:36",
+      "count": 18
+    },
+    {
       "home": "Sporting Gijon",
       "away": "CD Leganes",
       "league": "İS2",
@@ -323,13 +380,6 @@
       "league": "İS1",
       "at": "20.12.2026 15:20",
       "count": 6
-    },
-    {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "20.12.2026 15:19",
-      "count": 5
     },
     {
       "home": "Besiktas",
@@ -358,27 +408,6 @@
       "league": "HOL",
       "at": "20.12.2026 14:54",
       "count": 2
-    },
-    {
-      "home": "CD Santa Clara",
-      "away": "Vitoria Guimaraes",
-      "league": "POR",
-      "at": "20.12.2026 14:36",
-      "count": 6
-    },
-    {
-      "home": "Palermo FC",
-      "away": "Virtus Entella",
-      "league": "İTB",
-      "at": "20.12.2026 14:35",
-      "count": 2
-    },
-    {
-      "home": "Celta de Vigo",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "20.12.2026 14:33",
-      "count": 6
     }
   ],
   "paywall": {
