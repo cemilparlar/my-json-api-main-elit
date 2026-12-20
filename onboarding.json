@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 05:17",
+  "updatedAt": "20.12.2026 05:29",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 776,
-      "lost": 371,
-      "total": 1147,
-      "rate": 67.7
+      "won": 779,
+      "lost": 376,
+      "total": 1155,
+      "rate": 67.4
     },
-    "totalAnalyses": 1462660,
+    "totalAnalyses": 1462682,
     "leagues": 275,
     "pro": {
-      "won": 1160,
-      "lost": 469,
-      "total": 1629,
-      "rate": 71.2
+      "won": 1161,
+      "lost": 472,
+      "total": 1633,
+      "rate": 71.1
     },
     "insights": {
-      "won": 1938,
-      "lost": 844,
-      "total": 2782,
-      "rate": 69.7
+      "won": 1941,
+      "lost": 849,
+      "total": 2790,
+      "rate": 69.6
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 2088,
-    "analyses30d": 20811
+    "analyses24h": 2098,
+    "analyses30d": 20821
   },
   "recentWins": [
     {
@@ -194,12 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "19.12.2026 23:26",
-      "home": "Managua FC",
-      "away": "Real Esteli FC"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 00:05",
       "home": "Sydney FC Women",
       "away": "Central Coast Mariners"
@@ -233,45 +227,27 @@
       "at": "20.12.2026 04:39",
       "home": "Istanbulspor",
       "away": "Sivasspor"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 05:23",
+      "home": "Atletico Baleares",
+      "away": "Castellon Ii"
     }
   ],
   "today": {
-    "home": "Buriram United",
-    "away": "Lamphun Warrior",
-    "league": "TAY",
+    "home": "Rsd Alcala",
+    "away": "Real Valladolid",
+    "league": "İS4",
     "date": "20.12.2026 11:00",
-    "matchCode": "4539146",
-    "odds": 2.02,
-    "patternScore": 66.95,
-    "patternText": "197.660/295.223",
-    "aiScore": 51,
-    "picks": 4
+    "matchCode": "4495265",
+    "odds": 1.35,
+    "patternScore": 68.17,
+    "patternText": "294.144/431.502",
+    "aiScore": 62,
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "Buriram United",
-      "away": "Lamphun Warrior",
-      "league": "TAY",
-      "date": "20.12.2026 11:00",
-      "matchCode": "4539146",
-      "odds": 2.02,
-      "patternScore": 66.95,
-      "patternText": "197.660/295.223",
-      "aiScore": 51,
-      "picks": 4
-    },
-    {
-      "home": "Academico Murc",
-      "away": "Villarreal U19",
-      "league": "ISPU18",
-      "date": "20.12.2026 11:00",
-      "matchCode": "4554636",
-      "odds": 1.41,
-      "patternScore": 67.52,
-      "patternText": "294.602/436.328",
-      "aiScore": 56,
-      "picks": 1
-    },
     {
       "home": "Rsd Alcala",
       "away": "Real Valladolid",
@@ -280,7 +256,7 @@
       "matchCode": "4495265",
       "odds": 1.35,
       "patternScore": 68.17,
-      "patternText": "294.096/431.444",
+      "patternText": "294.144/431.502",
       "aiScore": 62,
       "picks": 3
     },
@@ -292,7 +268,7 @@
       "matchCode": "4554150",
       "odds": 1.35,
       "patternScore": 67.83,
-      "patternText": "288.506/425.342",
+      "patternText": "288.528/425.368",
       "aiScore": 57,
       "picks": 1
     },
@@ -304,7 +280,31 @@
       "matchCode": "4554156",
       "odds": 1.33,
       "patternScore": 68.06,
-      "patternText": "323.421/475.225",
+      "patternText": "323.463/475.275",
+      "aiScore": 58,
+      "picks": 1
+    },
+    {
+      "home": "Penya Arrabal",
+      "away": "Castellon U18",
+      "league": "ISPU18",
+      "date": "20.12.2026 11:00",
+      "matchCode": "4554631",
+      "odds": 1.33,
+      "patternScore": 67.65,
+      "patternText": "330.530/488.580",
+      "aiScore": 59,
+      "picks": 1
+    },
+    {
+      "home": "Marbelli",
+      "away": "Arenas De Armil",
+      "league": "İSTL",
+      "date": "20.12.2026 11:00",
+      "matchCode": "4530769",
+      "odds": 1.3,
+      "patternScore": 68.01,
+      "patternText": "329.640/484.700",
       "aiScore": 58,
       "picks": 1
     }
