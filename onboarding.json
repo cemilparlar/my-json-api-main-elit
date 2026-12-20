@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 17:55",
+  "updatedAt": "20.12.2026 18:03",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 453,
-      "lost": 229,
-      "total": 682,
+      "won": 476,
+      "lost": 241,
+      "total": 717,
       "rate": 66.4
     },
     "totalAnalyses": 1466995,
     "leagues": 274,
     "pro": {
-      "won": 1071,
-      "lost": 420,
-      "total": 1491,
-      "rate": 71.8
+      "won": 1083,
+      "lost": 424,
+      "total": 1507,
+      "rate": 71.9
     },
     "insights": {
-      "won": 1812,
-      "lost": 762,
-      "total": 2574,
+      "won": 1835,
+      "lost": 770,
+      "total": 2605,
       "rate": 70.4
     },
     "coupons": {
       "won": 5,
-      "lost": 5,
-      "total": 10,
-      "rate": 50.0
+      "lost": 6,
+      "total": 11,
+      "rate": 45.5
     },
-    "analyses24h": 1113,
-    "analyses30d": 20742
+    "analyses24h": 1096,
+    "analyses30d": 20703
   },
   "recentWins": [
     {
@@ -235,18 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 11:55",
-      "home": "Standard Liege",
-      "away": "RSC Anderlecht"
-    },
-    {
-      "type": "updated",
-      "at": "20.12.2026 11:55",
-      "home": "Hannover 96",
-      "away": "Kaiserslautern"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 12:29",
       "home": "Samsunspor",
       "away": "Gaziantep FK"
@@ -262,6 +250,18 @@
       "at": "20.12.2026 12:27",
       "home": "FC Vaduz",
       "away": "FC Lugano"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 12:27",
+      "home": "Colchester United",
+      "away": "Fleetwood Town"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 12:48",
+      "home": "Feyenoord",
+      "away": "FC Twente"
     }
   ],
   "today": {
@@ -290,18 +290,6 @@
       "picks": 1
     },
     {
-      "home": "Fortuna Dusseldorf",
-      "away": "Rot-Weiss Essen",
-      "league": "AL3",
-      "date": "20.12.2026 18:30",
-      "matchCode": "4517761",
-      "odds": 1.22,
-      "patternScore": 69.62,
-      "patternText": "214.595/308.237",
-      "aiScore": 74,
-      "picks": 3
-    },
-    {
       "home": "Castellon",
       "away": "Granada CF",
       "league": "İS2",
@@ -326,16 +314,28 @@
       "picks": 1
     },
     {
-      "home": "FC Schalke 04",
-      "away": "Borussia Monchengladbach",
-      "league": "AL1",
-      "date": "20.12.2026 18:30",
-      "matchCode": "4495555",
-      "odds": 1.15,
-      "patternScore": 69.89,
-      "patternText": "412.813/590.676",
-      "aiScore": 83,
-      "picks": 2
+      "home": "Waterhouse",
+      "away": "Portmore United",
+      "league": "JAM",
+      "date": "20.12.2026 23:00",
+      "matchCode": "4588223",
+      "odds": 1.13,
+      "patternScore": 71.27,
+      "patternText": "144.278/202.450",
+      "aiScore": 91,
+      "picks": 1
+    },
+    {
+      "home": "Imisli Fk",
+      "away": "FK Sabah",
+      "league": "AZERPL",
+      "date": "21.12.2026 10:30",
+      "matchCode": "4523942",
+      "odds": 1.35,
+      "patternScore": 67.57,
+      "patternText": "231.595/342.767",
+      "aiScore": 53,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
