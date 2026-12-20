@@ -867,7 +867,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "19.12.2026 15:30",
@@ -4197,7 +4197,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "20.12.2026 13:30",
@@ -4947,7 +4947,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "20.12.2026 14:00",
@@ -5787,7 +5787,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "20.12.2026 15:00",
@@ -9627,7 +9627,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "20.12.2026 18:30",
@@ -16137,7 +16137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "19.12.2026 15:00",
@@ -17547,7 +17547,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "19.12.2026 15:00",
@@ -19497,7 +19497,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "19.12.2026 13:30",
@@ -19887,7 +19887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "19.12.2026 16:30",
@@ -22677,7 +22677,7 @@
             "e": 85,
             "b": 83.7
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "20.12.2026 11:00",
@@ -23877,7 +23877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "20.12.2026 15:00",
@@ -25977,7 +25977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "19.12.2026 19:30",
@@ -27447,7 +27447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "19.12.2026 17:30",
@@ -28722,7 +28722,7 @@
         "odds": "1.10",
         "matchCount": "92",
         "matchLink": "4587797",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-1",
         "predictedScoreText": "14/92",
         "mbs": 3,
@@ -29128,5 +29128,65 @@
             "b": 100.0
         },
         "aiScore": 95
+    },
+    {
+        "date": "20.12.2026 07:30",
+        "league": "HK2",
+        "matchCode": "4555656",
+        "home": "Kui Tan",
+        "away": "South China AA",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "86.67",
+        "odds": "1.07",
+        "matchCount": "30",
+        "matchLink": "4555656",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/30",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "20.12.2026 03:39",
+        "patternScore": 69.98,
+        "patternText": "177.990/254.362",
+        "patternInfo": {
+            "m": 61,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 93
+    },
+    {
+        "date": "20.12.2026 15:00",
+        "league": "NIJ",
+        "matchCode": "4552336",
+        "home": "Rivers United",
+        "away": "Enyimba FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "100.0",
+        "odds": "1.09",
+        "matchCount": "5",
+        "matchLink": "4552336",
+        "status": "Pending",
+        "predictedScore": "3-0",
+        "predictedScoreText": "2/5",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 63.59,
+        "patternText": "240.537/378.238",
+        "patternInfo": {
+            "m": 80,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 91
     }
 ]
