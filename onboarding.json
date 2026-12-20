@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 16:55",
+  "updatedAt": "20.12.2026 17:04",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 459,
-      "lost": 223,
-      "total": 682,
-      "rate": 67.3
+      "won": 455,
+      "lost": 233,
+      "total": 688,
+      "rate": 66.1
     },
-    "totalAnalyses": 1466765,
+    "totalAnalyses": 1466833,
     "leagues": 275,
     "pro": {
-      "won": 1036,
-      "lost": 406,
-      "total": 1442,
-      "rate": 71.8
+      "won": 1051,
+      "lost": 422,
+      "total": 1473,
+      "rate": 71.4
     },
     "insights": {
-      "won": 1767,
-      "lost": 742,
-      "total": 2509,
-      "rate": 70.4
+      "won": 1786,
+      "lost": 758,
+      "total": 2544,
+      "rate": 70.2
     },
     "coupons": {
       "won": 6,
-      "lost": 4,
-      "total": 10,
-      "rate": 60.0
+      "lost": 5,
+      "total": 11,
+      "rate": 54.5
     },
-    "analyses24h": 1243,
-    "analyses30d": 20790
+    "analyses24h": 1178,
+    "analyses30d": 20772
   },
   "recentWins": [
     {
@@ -265,18 +265,30 @@
     }
   ],
   "today": {
-    "home": "KVC Westerlo",
-    "away": "KAA Gent",
-    "league": "BEL",
-    "date": "20.12.2026 18:15",
-    "matchCode": "4480806",
-    "odds": 1.47,
-    "patternScore": 67.62,
-    "patternText": "297.426/439.835",
+    "home": "Castellon",
+    "away": "Granada CF",
+    "league": "İS2",
+    "date": "20.12.2026 20:00",
+    "matchCode": "4492881",
+    "odds": 1.64,
+    "patternScore": 67.77,
+    "patternText": "263.508/388.821",
     "aiScore": 52,
-    "picks": 4
+    "picks": 5
   },
   "todayList": [
+    {
+      "home": "Castellon",
+      "away": "Granada CF",
+      "league": "İS2",
+      "date": "20.12.2026 20:00",
+      "matchCode": "4492881",
+      "odds": 1.64,
+      "patternScore": 67.77,
+      "patternText": "263.508/388.821",
+      "aiScore": 52,
+      "picks": 5
+    },
     {
       "home": "KVC Westerlo",
       "away": "KAA Gent",
@@ -285,8 +297,8 @@
       "matchCode": "4480806",
       "odds": 1.47,
       "patternScore": 67.62,
-      "patternText": "297.426/439.835",
-      "aiScore": 52,
+      "patternText": "297.432/439.841",
+      "aiScore": 53,
       "picks": 4
     },
     {
@@ -296,46 +308,34 @@
       "date": "20.12.2026 18:30",
       "matchCode": "4495555",
       "odds": 1.35,
-      "patternScore": 67.8,
-      "patternText": "299.001/440.994",
-      "aiScore": 58,
-      "picks": 6
+      "patternScore": 67.96,
+      "patternText": "291.827/429.391",
+      "aiScore": 59,
+      "picks": 4
     },
     {
-      "home": "Aris",
-      "away": "Aek",
-      "league": "YUN",
-      "date": "20.12.2026 17:30",
-      "matchCode": "4540197",
-      "odds": 1.3,
-      "patternScore": 68.83,
-      "patternText": "333.178/484.038",
-      "aiScore": 60,
-      "picks": 5
+      "home": "CD Santa Clara",
+      "away": "Vitoria Guimaraes",
+      "league": "POR",
+      "date": "20.12.2026 20:30",
+      "matchCode": "4517088",
+      "odds": 1.23,
+      "patternScore": 68.53,
+      "patternText": "161.675/235.915",
+      "aiScore": 72,
+      "picks": 1
     },
     {
-      "home": "Union St.G",
-      "away": "Club Brugge",
-      "league": "BEL",
-      "date": "20.12.2026 17:30",
-      "matchCode": "4480805",
-      "odds": 1.28,
-      "patternScore": 68.1,
-      "patternText": "325.451/477.899",
-      "aiScore": 60,
-      "picks": 2
-    },
-    {
-      "home": "FC Andorra",
-      "away": "Cadiz CF",
-      "league": "İS2",
-      "date": "20.12.2026 17:30",
-      "matchCode": "4492879",
-      "odds": 1.28,
-      "patternScore": 68.93,
-      "patternText": "208.551/302.537",
-      "aiScore": 65,
-      "picks": 3
+      "home": "CF Estrela da Amadora",
+      "away": "CS Maritimo",
+      "league": "POR",
+      "date": "20.12.2026 18:00",
+      "matchCode": "4517082",
+      "odds": 1.23,
+      "patternScore": 68.65,
+      "patternText": "308.080/448.758",
+      "aiScore": 62,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
