@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 07:45",
+  "updatedAt": "20.12.2026 07:56",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 1167,
       "rate": 67.4
     },
-    "totalAnalyses": 1463288,
+    "totalAnalyses": 1463368,
     "leagues": 275,
     "pro": {
       "won": 1174,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 55.6
     },
-    "analyses24h": 2138,
-    "analyses30d": 20898
+    "analyses24h": 2146,
+    "analyses30d": 20906
   },
   "recentWins": [
     {
@@ -206,12 +206,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 07:38",
-      "home": "Arema FC",
-      "away": "Persib Bandung"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 06:36",
       "home": "Kuching FA",
       "away": "Selangor FA"
@@ -233,6 +227,12 @@
       "at": "20.12.2026 06:17",
       "home": "Trival Valdera",
       "away": "Torrejon"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 06:17",
+      "home": "Rayo Ciudad Al",
+      "away": "Union Adarve"
     }
   ],
   "today": {
@@ -268,21 +268,9 @@
       "matchCode": "4539675",
       "odds": 1.44,
       "patternScore": 67.46,
-      "patternText": "333.370/494.146",
+      "patternText": "333.372/494.148",
       "aiScore": 54,
       "picks": 2
-    },
-    {
-      "home": "Samsunspor",
-      "away": "Gaziantep FK",
-      "league": "TSL",
-      "date": "20.12.2026 13:00",
-      "matchCode": "4542796",
-      "odds": 1.43,
-      "patternScore": 67.6,
-      "patternText": "295.306/436.815",
-      "aiScore": 53,
-      "picks": 6
     },
     {
       "home": "Leganes U19",
@@ -305,11 +293,44 @@
       "odds": 1.39,
       "patternScore": 67.84,
       "patternText": "190.694/281.076",
-      "aiScore": 53,
+      "aiScore": 54,
       "picks": 2
+    },
+    {
+      "home": "Rayo Vallecano",
+      "away": "Malaga CF",
+      "league": "İS1",
+      "date": "20.12.2026 13:00",
+      "matchCode": "4492426",
+      "odds": 1.39,
+      "patternScore": 67.42,
+      "patternText": "327.707/486.093",
+      "aiScore": 55,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SC Cambuur",
+      "away": "FC Groningen",
+      "league": "HOL",
+      "at": "20.12.2026 07:53",
+      "count": 12
+    },
+    {
+      "home": "Feyenoord",
+      "away": "FC Twente",
+      "league": "HOL",
+      "at": "20.12.2026 07:52",
+      "count": 6
+    },
+    {
+      "home": "Samsunspor",
+      "away": "Gaziantep FK",
+      "league": "TSL",
+      "at": "20.12.2026 07:47",
+      "count": 6
+    },
     {
       "home": "NEC Nijmegen",
       "away": "ADO Den Haag",
@@ -358,27 +379,6 @@
       "league": "AL2",
       "at": "20.12.2026 06:40",
       "count": 4
-    },
-    {
-      "home": "SV Darmstadt 98",
-      "away": "SpVgg Greuther Furth",
-      "league": "AL2",
-      "at": "20.12.2026 06:40",
-      "count": 4
-    },
-    {
-      "home": "Genclerbirligi",
-      "away": "Corum FK",
-      "league": "TSL",
-      "at": "20.12.2026 04:40",
-      "count": 5
-    },
-    {
-      "home": "River Plate",
-      "away": "Club Atletico Belgrano",
-      "league": "ARJTC",
-      "at": "19.12.2026 20:34",
-      "count": 6
     }
   ],
   "paywall": {
