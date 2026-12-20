@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 05:55",
+  "updatedAt": "20.12.2026 06:06",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 783,
-      "lost": 377,
-      "total": 1160,
+      "won": 772,
+      "lost": 372,
+      "total": 1144,
       "rate": 67.5
     },
-    "totalAnalyses": 1462741,
+    "totalAnalyses": 1462793,
     "leagues": 275,
     "pro": {
-      "won": 1168,
-      "lost": 475,
-      "total": 1643,
+      "won": 1166,
+      "lost": 474,
+      "total": 1640,
       "rate": 71.1
     },
     "insights": {
-      "won": 1949,
-      "lost": 852,
-      "total": 2801,
+      "won": 1940,
+      "lost": 846,
+      "total": 2786,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 2081,
-    "analyses30d": 20811
+    "analyses24h": 2072,
+    "analyses30d": 20823
   },
   "recentWins": [
     {
@@ -194,12 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 00:05",
-      "home": "Sydney FC Women",
-      "away": "Central Coast Mariners"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 02:09",
       "home": "Adelaide United",
       "away": "Newcastle Jets"
@@ -209,6 +203,12 @@
       "at": "20.12.2026 02:44",
       "home": "Bhayangkara Presisi Indonesia FC",
       "away": "Borneo FC"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 06:00",
+      "home": "Arema FC",
+      "away": "Persib Bandung"
     },
     {
       "type": "updated",
@@ -236,18 +236,54 @@
     }
   ],
   "today": {
-    "home": "Leganes U19",
-    "away": "Real Madrid U19",
-    "league": "ISPU18",
-    "date": "20.12.2026 11:00",
-    "matchCode": "4554153",
-    "odds": 1.42,
-    "patternScore": 67.74,
-    "patternText": "188.376/278.100",
-    "aiScore": 55,
-    "picks": 1
+    "home": "FK Velez Mostar",
+    "away": "FK Borac Banja Luka",
+    "league": "BOSN",
+    "date": "20.12.2026 12:00",
+    "matchCode": "4550875",
+    "odds": 1.87,
+    "patternScore": 65.26,
+    "patternText": "367.260/562.764",
+    "aiScore": 51,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "FK Velez Mostar",
+      "away": "FK Borac Banja Luka",
+      "league": "BOSN",
+      "date": "20.12.2026 12:00",
+      "matchCode": "4550875",
+      "odds": 1.87,
+      "patternScore": 65.26,
+      "patternText": "367.260/562.764",
+      "aiScore": 51,
+      "picks": 2
+    },
+    {
+      "home": "Ratchaburi Mitr Phol FC",
+      "away": "Pattani",
+      "league": "TAY",
+      "date": "20.12.2026 12:00",
+      "matchCode": "4539147",
+      "odds": 1.62,
+      "patternScore": 67.03,
+      "patternText": "294.892/439.933",
+      "aiScore": 51,
+      "picks": 4
+    },
+    {
+      "home": "Sheger Ketema",
+      "away": "Bahardar",
+      "league": "ETH",
+      "date": "20.12.2026 12:00",
+      "matchCode": "4571985",
+      "odds": 1.44,
+      "patternScore": 68.33,
+      "patternText": "311.886/456.447",
+      "aiScore": 54,
+      "picks": 2
+    },
     {
       "home": "Leganes U19",
       "away": "Real Madrid U19",
@@ -256,7 +292,7 @@
       "matchCode": "4554153",
       "odds": 1.42,
       "patternScore": 67.74,
-      "patternText": "188.376/278.100",
+      "patternText": "188.402/278.128",
       "aiScore": 55,
       "picks": 1
     },
@@ -267,49 +303,20 @@
       "date": "20.12.2026 11:00",
       "matchCode": "4554630",
       "odds": 1.41,
-      "patternScore": 67.85,
-      "patternText": "273.182/402.604",
+      "patternScore": 67.86,
+      "patternText": "273.228/402.650",
       "aiScore": 53,
       "picks": 2
-    },
-    {
-      "home": "Getafe U18",
-      "away": "Sporting Hortal",
-      "league": "ISPU18",
-      "date": "20.12.2026 11:00",
-      "matchCode": "4554150",
-      "odds": 1.35,
-      "patternScore": 67.83,
-      "patternText": "288.556/425.422",
-      "aiScore": 57,
-      "picks": 1
-    },
-    {
-      "home": "Atletico Baleares",
-      "away": "Castellon Ii",
-      "league": "İS4",
-      "date": "20.12.2026 11:00",
-      "matchCode": "4551982",
-      "odds": 1.35,
-      "patternScore": 68.61,
-      "patternText": "295.409/430.553",
-      "aiScore": 56,
-      "picks": 3
-    },
-    {
-      "home": "Penya Arrabal",
-      "away": "Castellon U18",
-      "league": "ISPU18",
-      "date": "20.12.2026 11:00",
-      "matchCode": "4554631",
-      "odds": 1.33,
-      "patternScore": 67.65,
-      "patternText": "330.538/488.610",
-      "aiScore": 59,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "ACF Fiorentina",
+      "away": "Bologna FC",
+      "league": "İTA",
+      "at": "20.12.2026 06:04",
+      "count": 5
+    },
     {
       "home": "Genclerbirligi",
       "away": "Corum FK",
@@ -372,13 +379,6 @@
       "league": "HOL",
       "at": "19.12.2026 17:08",
       "count": 4
-    },
-    {
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "league": "AL1",
-      "at": "19.12.2026 16:53",
-      "count": 7
     }
   ],
   "paywall": {
