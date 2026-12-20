@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 13:28",
+  "updatedAt": "20.12.2026 13:36",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 706,
-      "lost": 352,
-      "total": 1058,
-      "rate": 66.7
+      "won": 684,
+      "lost": 345,
+      "total": 1029,
+      "rate": 66.5
     },
-    "totalAnalyses": 1465394,
+    "totalAnalyses": 1465397,
     "leagues": 276,
     "pro": {
-      "won": 1101,
-      "lost": 445,
-      "total": 1546,
-      "rate": 71.2
+      "won": 1076,
+      "lost": 426,
+      "total": 1502,
+      "rate": 71.6
     },
     "insights": {
-      "won": 1854,
-      "lost": 798,
-      "total": 2652,
-      "rate": 69.9
+      "won": 1824,
+      "lost": 781,
+      "total": 2605,
+      "rate": 70.0
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 62.5
     },
-    "analyses24h": 1915,
-    "analyses30d": 20823
+    "analyses24h": 1869,
+    "analyses30d": 20805
   },
   "recentWins": [
     {
@@ -243,7 +243,7 @@
     "matchCode": "4493685",
     "odds": 1.59,
     "patternScore": 68.12,
-    "patternText": "296.982/435.984",
+    "patternText": "297.020/436.046",
     "aiScore": 51,
     "picks": 4
   },
@@ -256,19 +256,7 @@
       "matchCode": "4493685",
       "odds": 1.59,
       "patternScore": 68.12,
-      "patternText": "296.982/435.984",
-      "aiScore": 51,
-      "picks": 4
-    },
-    {
-      "home": "US Catanzaro",
-      "away": "SS Arezzo",
-      "league": "İTB",
-      "date": "20.12.2026 14:00",
-      "matchCode": "4534850",
-      "odds": 1.59,
-      "patternScore": 67.54,
-      "patternText": "309.714/458.548",
+      "patternText": "297.020/436.046",
       "aiScore": 51,
       "picks": 4
     },
@@ -280,7 +268,7 @@
       "matchCode": "4517764",
       "odds": 1.58,
       "patternScore": 67.86,
-      "patternText": "240.166/353.930",
+      "patternText": "240.192/353.964",
       "aiScore": 52,
       "picks": 6
     },
@@ -292,7 +280,7 @@
       "matchCode": "4491051",
       "odds": 1.57,
       "patternScore": 68.89,
-      "patternText": "220.568/320.161",
+      "patternText": "220.586/320.195",
       "aiScore": 53,
       "picks": 5
     },
@@ -304,12 +292,45 @@
       "matchCode": "4526497",
       "odds": 1.47,
       "patternScore": 68.13,
-      "patternText": "307.012/450.644",
-      "aiScore": 52,
+      "patternText": "307.050/450.706",
+      "aiScore": 53,
       "picks": 1
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "date": "20.12.2026 18:30",
+      "matchCode": "4495555",
+      "odds": 1.34,
+      "patternScore": 67.47,
+      "patternText": "300.429/445.278",
+      "aiScore": 56,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Union Berlin",
+      "away": "TSG Hoffenheim",
+      "league": "AL1",
+      "at": "20.12.2026 13:36",
+      "count": 7
+    },
+    {
+      "home": "Go Ahead Eagles",
+      "away": "Ajax",
+      "league": "HOL",
+      "at": "20.12.2026 13:35",
+      "count": 2
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "league": "AL1",
+      "at": "20.12.2026 13:33",
+      "count": 4
+    },
     {
       "home": "KVC Westerlo",
       "away": "KAA Gent",
@@ -353,32 +374,11 @@
       "count": 7
     },
     {
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "league": "AL1",
-      "at": "20.12.2026 13:20",
-      "count": 5
-    },
-    {
       "home": "Nottingham Forest",
       "away": "Everton",
       "league": "İNP",
       "at": "20.12.2026 13:13",
       "count": 4
-    },
-    {
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "league": "İNP",
-      "at": "20.12.2026 13:12",
-      "count": 6
-    },
-    {
-      "home": "FC Schalke 04",
-      "away": "Borussia Monchengladbach",
-      "league": "AL1",
-      "at": "20.12.2026 12:54",
-      "count": 8
     }
   ],
   "paywall": {
