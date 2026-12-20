@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 06:51",
+  "updatedAt": "20.12.2026 07:01",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 776,
-      "lost": 376,
-      "total": 1152,
-      "rate": 67.4
+      "won": 784,
+      "lost": 377,
+      "total": 1161,
+      "rate": 67.5
     },
-    "totalAnalyses": 1462987,
+    "totalAnalyses": 1463012,
     "leagues": 275,
     "pro": {
-      "won": 1167,
+      "won": 1174,
       "lost": 474,
-      "total": 1641,
-      "rate": 71.1
+      "total": 1648,
+      "rate": 71.2
     },
     "insights": {
-      "won": 1943,
+      "won": 1956,
       "lost": 847,
-      "total": 2790,
-      "rate": 69.6
+      "total": 2803,
+      "rate": 69.8
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 55.6
     },
-    "analyses24h": 2056,
-    "analyses30d": 20807
+    "analyses24h": 2064,
+    "analyses30d": 20824
   },
   "recentWins": [
     {
@@ -194,7 +194,7 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 02:09",
+      "at": "20.12.2026 06:53",
       "home": "Adelaide United",
       "away": "Newcastle Jets"
     },
@@ -236,18 +236,30 @@
     }
   ],
   "today": {
-    "home": "Leganes U19",
-    "away": "Real Madrid U19",
-    "league": "ISPU18",
-    "date": "20.12.2026 11:00",
-    "matchCode": "4554153",
-    "odds": 1.42,
-    "patternScore": 67.74,
-    "patternText": "188.408/278.140",
-    "aiScore": 55,
-    "picks": 1
+    "home": "Samsunspor",
+    "away": "Gaziantep FK",
+    "league": "TSL",
+    "date": "20.12.2026 13:00",
+    "matchCode": "4542796",
+    "odds": 1.43,
+    "patternScore": 67.6,
+    "patternText": "295.270/436.761",
+    "aiScore": 52,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Samsunspor",
+      "away": "Gaziantep FK",
+      "league": "TSL",
+      "date": "20.12.2026 13:00",
+      "matchCode": "4542796",
+      "odds": 1.43,
+      "patternScore": 67.6,
+      "patternText": "295.270/436.761",
+      "aiScore": 52,
+      "picks": 6
+    },
     {
       "home": "Leganes U19",
       "away": "Real Madrid U19",
@@ -259,6 +271,18 @@
       "patternText": "188.408/278.140",
       "aiScore": 55,
       "picks": 1
+    },
+    {
+      "home": "Rayo Vallecano",
+      "away": "Malaga CF",
+      "league": "İS1",
+      "date": "20.12.2026 13:00",
+      "matchCode": "4492426",
+      "odds": 1.38,
+      "patternScore": 67.64,
+      "patternText": "213.915/316.248",
+      "aiScore": 55,
+      "picks": 2
     },
     {
       "home": "Getafe U18",
@@ -283,30 +307,6 @@
       "patternText": "295.455/430.617",
       "aiScore": 56,
       "picks": 3
-    },
-    {
-      "home": "Penya Arrabal",
-      "away": "Castellon U18",
-      "league": "ISPU18",
-      "date": "20.12.2026 11:00",
-      "matchCode": "4554631",
-      "odds": 1.33,
-      "patternScore": 67.65,
-      "patternText": "330.584/488.674",
-      "aiScore": 59,
-      "picks": 1
-    },
-    {
-      "home": "Mekelakeya",
-      "away": "Halaba Ketema",
-      "league": "ETH",
-      "date": "20.12.2026 12:30",
-      "matchCode": "4571983",
-      "odds": 1.32,
-      "patternScore": 68.05,
-      "patternText": "320.334/470.722",
-      "aiScore": 56,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
