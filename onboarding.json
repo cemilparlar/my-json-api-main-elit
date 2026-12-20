@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 22:27",
+  "updatedAt": "20.12.2026 22:35",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 589,
+      "won": 587,
       "lost": 275,
-      "total": 864,
-      "rate": 68.2
+      "total": 862,
+      "rate": 68.1
     },
     "totalAnalyses": 1467289,
     "leagues": 274,
     "pro": {
-      "won": 1132,
+      "won": 1134,
       "lost": 453,
-      "total": 1585,
-      "rate": 71.4
+      "total": 1587,
+      "rate": 71.5
     },
     "insights": {
-      "won": 1917,
-      "lost": 795,
-      "total": 2712,
+      "won": 1920,
+      "lost": 796,
+      "total": 2716,
       "rate": 70.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 1011,
-    "analyses30d": 20458
+    "analyses24h": 1004,
+    "analyses30d": 20457
   },
   "recentWins": [
     {
@@ -235,24 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 16:30",
-      "home": "Atletico Madrid",
-      "away": "Salamanca CF"
-    },
-    {
-      "type": "updated",
-      "at": "20.12.2026 16:30",
-      "home": "Pontevedra CF",
-      "away": "Mirandes"
-    },
-    {
-      "type": "updated",
-      "at": "20.12.2026 16:30",
-      "home": "AD Merida",
-      "away": "Extremadura 192"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 16:47",
       "home": "FC Andorra",
       "away": "Cadiz CF"
@@ -262,43 +244,49 @@
       "at": "20.12.2026 16:48",
       "home": "Deportivo Alaves",
       "away": "Elche CF"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 16:48",
+      "home": "Getafe CF",
+      "away": "Levante UD"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 16:48",
+      "home": "CF Estrela da Amadora",
+      "away": "CS Maritimo"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 17:25",
+      "home": "Torreense",
+      "away": "CD Feirense"
     }
   ],
   "today": {
-    "home": "CSD Municipal",
-    "away": "Xelaju MC",
-    "league": "GUAT",
-    "date": "21.12.2026 00:00",
-    "matchCode": "4586949",
-    "odds": 1.26,
-    "patternScore": 67.89,
-    "patternText": "212.137/312.484",
-    "aiScore": 64,
+    "home": "Imisli Fk",
+    "away": "FK Sabah",
+    "league": "AZERPL",
+    "date": "21.12.2026 10:30",
+    "matchCode": "4523942",
+    "odds": 1.35,
+    "patternScore": 67.57,
+    "patternText": "231.965/343.289",
+    "aiScore": 54,
     "picks": 1
   },
   "todayList": [
     {
-      "home": "CSD Municipal",
-      "away": "Xelaju MC",
-      "league": "GUAT",
-      "date": "21.12.2026 00:00",
-      "matchCode": "4586949",
-      "odds": 1.26,
-      "patternScore": 67.89,
-      "patternText": "212.137/312.484",
-      "aiScore": 64,
-      "picks": 1
-    },
-    {
-      "home": "Waterhouse",
-      "away": "Portmore United",
-      "league": "JAM",
-      "date": "20.12.2026 23:00",
-      "matchCode": "4588223",
-      "odds": 1.09,
-      "patternScore": 70.16,
-      "patternText": "231.800/330.388",
-      "aiScore": 86,
+      "home": "Imisli Fk",
+      "away": "FK Sabah",
+      "league": "AZERPL",
+      "date": "21.12.2026 10:30",
+      "matchCode": "4523942",
+      "odds": 1.35,
+      "patternScore": 67.57,
+      "patternText": "231.965/343.289",
+      "aiScore": 54,
       "picks": 1
     },
     {
@@ -321,7 +309,7 @@
       "matchCode": "4581466",
       "odds": 1.11,
       "patternScore": 68.88,
-      "patternText": "238.705/346.551",
+      "patternText": "238.707/346.555",
       "aiScore": 87,
       "picks": 1
     },
@@ -333,9 +321,21 @@
       "matchCode": "4564569",
       "odds": 1.38,
       "patternScore": 69.18,
-      "patternText": "262.320/379.186",
+      "patternText": "262.322/379.190",
       "aiScore": 56,
       "picks": 3
+    },
+    {
+      "home": "Al Orubah Club",
+      "away": "Al Wahda",
+      "league": "SUUD1",
+      "date": "21.12.2026 12:25",
+      "matchCode": "4538770",
+      "odds": 1.25,
+      "patternScore": 68.1,
+      "patternText": "228.172/335.032",
+      "aiScore": 61,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
