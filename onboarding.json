@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 20:08",
+  "updatedAt": "20.12.2026 20:16",
   "config": {
     "pages": [
       "engine",
@@ -23,32 +23,32 @@
     "days": 7,
     "last24h": {
       "won": 555,
-      "lost": 258,
-      "total": 813,
-      "rate": 68.3
+      "lost": 259,
+      "total": 814,
+      "rate": 68.2
     },
-    "totalAnalyses": 1467235,
+    "totalAnalyses": 1467252,
     "leagues": 274,
     "pro": {
       "won": 1113,
-      "lost": 446,
-      "total": 1559,
-      "rate": 71.4
+      "lost": 447,
+      "total": 1560,
+      "rate": 71.3
     },
     "insights": {
       "won": 1888,
-      "lost": 785,
-      "total": 2673,
+      "lost": 786,
+      "total": 2674,
       "rate": 70.6
     },
     "coupons": {
-      "won": 5,
+      "won": 4,
       "lost": 6,
-      "total": 11,
-      "rate": 45.5
+      "total": 10,
+      "rate": 40.0
     },
     "analyses24h": 1015,
-    "analyses30d": 20463
+    "analyses30d": 20459
   },
   "recentWins": [
     {
@@ -235,12 +235,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 14:11",
-      "home": "Sporting Hasse",
-      "away": "Lokeren-Temse"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 14:33",
       "home": "Celta de Vigo",
       "away": "Atletico Madrid"
@@ -262,6 +256,12 @@
       "at": "20.12.2026 14:53",
       "home": "Arnedo",
       "away": "Ud Logrones Ii"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 14:53",
+      "home": "Verl 1924",
+      "away": "Havelse"
     }
   ],
   "today": {
@@ -271,8 +271,8 @@
     "date": "21.12.2026 00:00",
     "matchCode": "4586949",
     "odds": 1.23,
-    "patternScore": 68.24,
-    "patternText": "209.411/306.862",
+    "patternScore": 68.25,
+    "patternText": "209.445/306.900",
     "aiScore": 67,
     "picks": 1
   },
@@ -284,8 +284,8 @@
       "date": "21.12.2026 00:00",
       "matchCode": "4586949",
       "odds": 1.23,
-      "patternScore": 68.24,
-      "patternText": "209.411/306.862",
+      "patternScore": 68.25,
+      "patternText": "209.445/306.900",
       "aiScore": 67,
       "picks": 1
     },
@@ -297,7 +297,7 @@
       "matchCode": "4588223",
       "odds": 1.09,
       "patternScore": 70.16,
-      "patternText": "231.716/330.274",
+      "patternText": "231.750/330.312",
       "aiScore": 85,
       "picks": 1
     },
@@ -309,7 +309,7 @@
       "matchCode": "4546779",
       "odds": 1.14,
       "patternScore": 69.21,
-      "patternText": "72.263/104.418",
+      "patternText": "72.267/104.424",
       "aiScore": 87,
       "picks": 3
     },
@@ -321,7 +321,7 @@
       "matchCode": "4523942",
       "odds": 1.35,
       "patternScore": 67.57,
-      "patternText": "231.869/343.145",
+      "patternText": "231.903/343.183",
       "aiScore": 54,
       "picks": 1
     },
@@ -333,7 +333,7 @@
       "matchCode": "4538770",
       "odds": 1.25,
       "patternScore": 68.1,
-      "patternText": "228.070/334.894",
+      "patternText": "228.116/334.952",
       "aiScore": 60,
       "picks": 1
     }
