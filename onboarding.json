@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 18:12",
+  "updatedAt": "20.12.2026 18:20",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 485,
+      "won": 486,
       "lost": 248,
-      "total": 733,
+      "total": 734,
       "rate": 66.2
     },
-    "totalAnalyses": 1467050,
+    "totalAnalyses": 1467075,
     "leagues": 274,
     "pro": {
-      "won": 1086,
+      "won": 1085,
       "lost": 429,
-      "total": 1515,
+      "total": 1514,
       "rate": 71.7
     },
     "insights": {
-      "won": 1841,
-      "lost": 775,
-      "total": 2616,
+      "won": 1840,
+      "lost": 773,
+      "total": 2613,
       "rate": 70.4
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 11,
       "rate": 45.5
     },
-    "analyses24h": 1095,
-    "analyses30d": 20702
+    "analyses24h": 1094,
+    "analyses30d": 20701
   },
   "recentWins": [
     {
@@ -265,18 +265,30 @@
     }
   ],
   "today": {
-    "home": "CD Santa Clara",
-    "away": "Vitoria Guimaraes",
-    "league": "POR",
-    "date": "20.12.2026 20:30",
-    "matchCode": "4517088",
-    "odds": 1.23,
-    "patternScore": 68.51,
-    "patternText": "162.119/236.619",
-    "aiScore": 68,
-    "picks": 1
+    "home": "Atalanta",
+    "away": "SSC Napoli",
+    "league": "İTA",
+    "date": "20.12.2026 19:45",
+    "matchCode": "4475192",
+    "odds": 1.36,
+    "patternScore": 66.77,
+    "patternText": "141.402/211.775",
+    "aiScore": 57,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Atalanta",
+      "away": "SSC Napoli",
+      "league": "İTA",
+      "date": "20.12.2026 19:45",
+      "matchCode": "4475192",
+      "odds": 1.36,
+      "patternScore": 66.77,
+      "patternText": "141.402/211.775",
+      "aiScore": 57,
+      "picks": 4
+    },
     {
       "home": "CD Santa Clara",
       "away": "Vitoria Guimaraes",
@@ -285,8 +297,20 @@
       "matchCode": "4517088",
       "odds": 1.23,
       "patternScore": 68.51,
-      "patternText": "162.119/236.619",
-      "aiScore": 68,
+      "patternText": "162.137/236.663",
+      "aiScore": 69,
+      "picks": 1
+    },
+    {
+      "home": "CSD Municipal",
+      "away": "Xelaju MC",
+      "league": "GUAT",
+      "date": "21.12.2026 00:00",
+      "matchCode": "4586949",
+      "odds": 1.23,
+      "patternScore": 68.24,
+      "patternText": "209.235/306.614",
+      "aiScore": 67,
       "picks": 1
     },
     {
@@ -297,7 +321,7 @@
       "matchCode": "4492881",
       "odds": 1.21,
       "patternScore": 67.78,
-      "patternText": "297.513/438.947",
+      "patternText": "297.583/439.043",
       "aiScore": 63,
       "picks": 2
     },
@@ -309,32 +333,8 @@
       "matchCode": "4585566",
       "odds": 1.2,
       "patternScore": 68.49,
-      "patternText": "289.998/423.408",
+      "patternText": "290.056/423.496",
       "aiScore": 70,
-      "picks": 1
-    },
-    {
-      "home": "Waterhouse",
-      "away": "Portmore United",
-      "league": "JAM",
-      "date": "20.12.2026 23:00",
-      "matchCode": "4588223",
-      "odds": 1.13,
-      "patternScore": 71.27,
-      "patternText": "144.298/202.478",
-      "aiScore": 91,
-      "picks": 1
-    },
-    {
-      "home": "Imisli Fk",
-      "away": "FK Sabah",
-      "league": "AZERPL",
-      "date": "21.12.2026 10:30",
-      "matchCode": "4523942",
-      "odds": 1.35,
-      "patternScore": 67.57,
-      "patternText": "231.649/342.837",
-      "aiScore": 54,
       "picks": 1
     }
   ],
