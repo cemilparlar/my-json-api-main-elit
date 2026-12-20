@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 10:56",
+  "updatedAt": "20.12.2026 11:07",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 802,
-      "lost": 392,
-      "total": 1194,
-      "rate": 67.2
+      "won": 793,
+      "lost": 388,
+      "total": 1181,
+      "rate": 67.1
     },
-    "totalAnalyses": 1464567,
+    "totalAnalyses": 1464597,
     "leagues": 276,
     "pro": {
-      "won": 1165,
-      "lost": 468,
-      "total": 1633,
-      "rate": 71.3
+      "won": 1120,
+      "lost": 454,
+      "total": 1574,
+      "rate": 71.2
     },
     "insights": {
-      "won": 1949,
-      "lost": 844,
-      "total": 2793,
-      "rate": 69.8
+      "won": 1886,
+      "lost": 822,
+      "total": 2708,
+      "rate": 69.6
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 55.6
     },
-    "analyses24h": 2185,
-    "analyses30d": 20926
+    "analyses24h": 2187,
+    "analyses30d": 20941
   },
   "recentWins": [
     {
@@ -187,6 +187,18 @@
       "at": "18.12.2026 14:00"
     },
     {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.5,
+      "at": "20.12.2026 11:07"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.51,
+      "at": "20.12.2026 11:07"
+    },
+    {
       "type": "updated",
       "at": "20.12.2026 06:53",
       "home": "Adelaide United",
@@ -221,18 +233,6 @@
       "at": "20.12.2026 07:38",
       "home": "Istanbulspor",
       "away": "Sivasspor"
-    },
-    {
-      "type": "updated",
-      "at": "20.12.2026 08:33",
-      "home": "Atletico Baleares",
-      "away": "Castellon Ii"
-    },
-    {
-      "type": "updated",
-      "at": "20.12.2026 05:24",
-      "home": "Rsd Alcala",
-      "away": "Real Valladolid"
     }
   ],
   "today": {
@@ -311,6 +311,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Union Berlin",
+      "away": "TSG Hoffenheim",
+      "league": "AL1",
+      "at": "20.12.2026 10:59",
+      "count": 18
+    },
+    {
+      "home": "Palermo FC",
+      "away": "Virtus Entella",
+      "league": "İTB",
+      "at": "20.12.2026 10:58",
+      "count": 4
+    },
+    {
       "home": "Muglaspor",
       "away": "A. Keciorengucu",
       "league": "T1L",
@@ -364,20 +378,6 @@
       "away": "Everton",
       "league": "İNP",
       "at": "20.12.2026 10:43",
-      "count": 6
-    },
-    {
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
-      "league": "İTA",
-      "at": "20.12.2026 10:43",
-      "count": 9
-    },
-    {
-      "home": "ACF Fiorentina",
-      "away": "Bologna FC",
-      "league": "İTA",
-      "at": "20.12.2026 10:41",
       "count": 6
     }
   ],
