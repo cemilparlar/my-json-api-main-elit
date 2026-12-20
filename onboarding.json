@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 15:14",
+  "updatedAt": "20.12.2026 15:26",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 458,
-      "lost": 243,
-      "total": 701,
-      "rate": 65.3
+      "won": 461,
+      "lost": 241,
+      "total": 702,
+      "rate": 65.7
     },
-    "totalAnalyses": 1466226,
+    "totalAnalyses": 1466260,
     "leagues": 275,
     "pro": {
-      "won": 1078,
+      "won": 1073,
       "lost": 431,
-      "total": 1509,
-      "rate": 71.4
+      "total": 1504,
+      "rate": 71.3
     },
     "insights": {
-      "won": 1834,
+      "won": 1830,
       "lost": 783,
-      "total": 2617,
-      "rate": 70.1
+      "total": 2613,
+      "rate": 70.0
     },
     "coupons": {
       "won": 5,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 71.4
     },
-    "analyses24h": 1373,
-    "analyses30d": 20804
+    "analyses24h": 1365,
+    "analyses30d": 20807
   },
   "recentWins": [
     {
@@ -206,33 +206,33 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 09:15",
-      "home": "Martinenc",
-      "away": "Pobla Mafumet"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 09:59",
       "home": "UD Ibiza",
       "away": "Manacor"
     },
     {
       "type": "updated",
-      "at": "20.12.2026 09:15",
-      "home": "CD Teruel",
-      "away": "FC Cartagena"
-    },
-    {
-      "type": "updated",
-      "at": "20.12.2026 09:16",
-      "home": "Ue Olot",
-      "away": "Pena Sport"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 10:40",
       "home": "NEC Nijmegen",
       "away": "ADO Den Haag"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 10:41",
+      "home": "ACF Fiorentina",
+      "away": "Bologna FC"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 10:00",
+      "home": "Aberdeen",
+      "away": "Celtic"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 11:27",
+      "home": "Halifax",
+      "away": "Solihull Moors"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4480806",
     "odds": 1.47,
     "patternScore": 67.62,
-    "patternText": "296.842/439.001",
+    "patternText": "296.932/439.141",
     "aiScore": 53,
     "picks": 4
   },
@@ -256,7 +256,7 @@
       "matchCode": "4480806",
       "odds": 1.47,
       "patternScore": 67.62,
-      "patternText": "296.842/439.001",
+      "patternText": "296.932/439.141",
       "aiScore": 53,
       "picks": 4
     },
@@ -268,7 +268,7 @@
       "matchCode": "4495555",
       "odds": 1.34,
       "patternScore": 67.47,
-      "patternText": "300.969/446.054",
+      "patternText": "301.075/446.210",
       "aiScore": 57,
       "picks": 6
     },
@@ -280,7 +280,7 @@
       "matchCode": "4579811",
       "odds": 1.31,
       "patternScore": 68.45,
-      "patternText": "307.626/449.436",
+      "patternText": "307.724/449.592",
       "aiScore": 61,
       "picks": 3
     },
@@ -292,7 +292,7 @@
       "matchCode": "4588131",
       "odds": 1.31,
       "patternScore": 67.21,
-      "patternText": "300.878/447.690",
+      "patternText": "300.984/447.846",
       "aiScore": 53,
       "picks": 2
     },
@@ -304,12 +304,40 @@
       "matchCode": "4494955",
       "odds": 1.3,
       "patternScore": 68.26,
-      "patternText": "285.354/418.040",
+      "patternText": "285.480/418.232",
       "aiScore": 65,
       "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Sporting Gijon",
+      "away": "CD Leganes",
+      "league": "İS2",
+      "at": "20.12.2026 15:20",
+      "count": 3
+    },
+    {
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "league": "İS1",
+      "at": "20.12.2026 15:20",
+      "count": 6
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "20.12.2026 15:19",
+      "count": 5
+    },
+    {
+      "home": "Besiktas",
+      "away": "Rizespor",
+      "league": "TSL",
+      "at": "20.12.2026 15:16",
+      "count": 8
+    },
     {
       "home": "Union St.G",
       "away": "Club Brugge",
@@ -323,13 +351,6 @@
       "league": "İS1",
       "at": "20.12.2026 14:55",
       "count": 5
-    },
-    {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "20.12.2026 14:54",
-      "count": 7
     },
     {
       "home": "Go Ahead Eagles",
@@ -358,27 +379,6 @@
       "league": "İS1",
       "at": "20.12.2026 14:33",
       "count": 6
-    },
-    {
-      "home": "Castellon",
-      "away": "Granada CF",
-      "league": "İS2",
-      "at": "20.12.2026 14:15",
-      "count": 3
-    },
-    {
-      "home": "Besiktas",
-      "away": "Rizespor",
-      "league": "TSL",
-      "at": "20.12.2026 14:13",
-      "count": 4
-    },
-    {
-      "home": "Atalanta",
-      "away": "SSC Napoli",
-      "league": "İTA",
-      "at": "20.12.2026 13:55",
-      "count": 4
     }
   ],
   "paywall": {
