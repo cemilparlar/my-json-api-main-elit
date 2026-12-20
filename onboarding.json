@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 13:16",
+  "updatedAt": "20.12.2026 13:28",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 687,
-      "lost": 341,
-      "total": 1028,
-      "rate": 66.8
+      "won": 706,
+      "lost": 352,
+      "total": 1058,
+      "rate": 66.7
     },
-    "totalAnalyses": 1465350,
+    "totalAnalyses": 1465394,
     "leagues": 276,
     "pro": {
-      "won": 1095,
-      "lost": 441,
-      "total": 1536,
-      "rate": 71.3
+      "won": 1101,
+      "lost": 445,
+      "total": 1546,
+      "rate": 71.2
     },
     "insights": {
-      "won": 1839,
-      "lost": 792,
-      "total": 2631,
+      "won": 1854,
+      "lost": 798,
+      "total": 2652,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 62.5
     },
-    "analyses24h": 1923,
-    "analyses30d": 20831
+    "analyses24h": 1915,
+    "analyses30d": 20823
   },
   "recentWins": [
     {
@@ -236,30 +236,18 @@
     }
   ],
   "today": {
-    "home": "Liverpool Women",
-    "away": "Crystal Palace",
-    "league": "İNKPL",
-    "date": "20.12.2026 14:00",
-    "matchCode": "4550717",
-    "odds": 1.62,
-    "patternScore": 67.78,
-    "patternText": "336.086/495.814",
-    "aiScore": 52,
+    "home": "SD Huesca",
+    "away": "Real Madrid Castilla",
+    "league": "İS3",
+    "date": "20.12.2026 15:00",
+    "matchCode": "4493685",
+    "odds": 1.59,
+    "patternScore": 68.12,
+    "patternText": "296.982/435.984",
+    "aiScore": 51,
     "picks": 4
   },
   "todayList": [
-    {
-      "home": "Liverpool Women",
-      "away": "Crystal Palace",
-      "league": "İNKPL",
-      "date": "20.12.2026 14:00",
-      "matchCode": "4550717",
-      "odds": 1.62,
-      "patternScore": 67.78,
-      "patternText": "336.086/495.814",
-      "aiScore": 52,
-      "picks": 4
-    },
     {
       "home": "SD Huesca",
       "away": "Real Madrid Castilla",
@@ -268,7 +256,7 @@
       "matchCode": "4493685",
       "odds": 1.59,
       "patternScore": 68.12,
-      "patternText": "296.872/435.824",
+      "patternText": "296.982/435.984",
       "aiScore": 51,
       "picks": 4
     },
@@ -280,7 +268,7 @@
       "matchCode": "4534850",
       "odds": 1.59,
       "patternScore": 67.54,
-      "patternText": "309.624/458.416",
+      "patternText": "309.714/458.548",
       "aiScore": 51,
       "picks": 4
     },
@@ -292,7 +280,7 @@
       "matchCode": "4517764",
       "odds": 1.58,
       "patternScore": 67.86,
-      "patternText": "240.120/353.854",
+      "patternText": "240.166/353.930",
       "aiScore": 52,
       "picks": 6
     },
@@ -303,13 +291,74 @@
       "date": "20.12.2026 15:00",
       "matchCode": "4491051",
       "odds": 1.57,
-      "patternScore": 68.9,
-      "patternText": "220.518/320.077",
+      "patternScore": 68.89,
+      "patternText": "220.568/320.161",
       "aiScore": 53,
       "picks": 5
+    },
+    {
+      "home": "Gamba All Blacks",
+      "away": "Dreams FC",
+      "league": "GANA",
+      "date": "20.12.2026 15:00",
+      "matchCode": "4526497",
+      "odds": 1.47,
+      "patternScore": 68.13,
+      "patternText": "307.012/450.644",
+      "aiScore": 52,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "KVC Westerlo",
+      "away": "KAA Gent",
+      "league": "BEL",
+      "at": "20.12.2026 13:24",
+      "count": 5
+    },
+    {
+      "home": "Deportivo Alaves",
+      "away": "Elche CF",
+      "league": "İS1",
+      "at": "20.12.2026 13:23",
+      "count": 5
+    },
+    {
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "league": "İS1",
+      "at": "20.12.2026 13:23",
+      "count": 3
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "20.12.2026 13:22",
+      "count": 3
+    },
+    {
+      "home": "Celta de Vigo",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "at": "20.12.2026 13:21",
+      "count": 6
+    },
+    {
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
+      "league": "İTA",
+      "at": "20.12.2026 13:20",
+      "count": 7
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "league": "AL1",
+      "at": "20.12.2026 13:20",
+      "count": 5
+    },
     {
       "home": "Nottingham Forest",
       "away": "Everton",
@@ -330,55 +379,6 @@
       "league": "AL1",
       "at": "20.12.2026 12:54",
       "count": 8
-    },
-    {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "20.12.2026 12:53",
-      "count": 3
-    },
-    {
-      "home": "Genoa CFC",
-      "away": "Udinese",
-      "league": "İTA",
-      "at": "20.12.2026 12:53",
-      "count": 5
-    },
-    {
-      "home": "Celta de Vigo",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "20.12.2026 12:51",
-      "count": 8
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
-      "league": "İNP",
-      "at": "20.12.2026 12:49",
-      "count": 5
-    },
-    {
-      "home": "Feyenoord",
-      "away": "FC Twente",
-      "league": "HOL",
-      "at": "20.12.2026 12:48",
-      "count": 10
-    },
-    {
-      "home": "KVC Westerlo",
-      "away": "KAA Gent",
-      "league": "BEL",
-      "at": "20.12.2026 12:44",
-      "count": 8
-    },
-    {
-      "home": "CF Estrela da Amadora",
-      "away": "CS Maritimo",
-      "league": "POR",
-      "at": "20.12.2026 12:42",
-      "count": 5
     }
   ],
   "paywall": {
