@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 16:29",
+  "updatedAt": "20.12.2026 16:39",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 466,
-      "lost": 232,
-      "total": 698,
-      "rate": 66.8
+      "won": 455,
+      "lost": 221,
+      "total": 676,
+      "rate": 67.3
     },
-    "totalAnalyses": 1466674,
+    "totalAnalyses": 1466687,
     "leagues": 275,
     "pro": {
-      "won": 1049,
-      "lost": 414,
-      "total": 1463,
-      "rate": 71.7
+      "won": 1035,
+      "lost": 405,
+      "total": 1440,
+      "rate": 71.9
     },
     "insights": {
-      "won": 1791,
-      "lost": 751,
-      "total": 2542,
-      "rate": 70.5
+      "won": 1764,
+      "lost": 741,
+      "total": 2505,
+      "rate": 70.4
     },
     "coupons": {
       "won": 6,
@@ -47,7 +47,7 @@
       "total": 10,
       "rate": 60.0
     },
-    "analyses24h": 1272,
+    "analyses24h": 1247,
     "analyses30d": 20794
   },
   "recentWins": [
@@ -273,7 +273,7 @@
     "odds": 1.47,
     "patternScore": 67.62,
     "patternText": "297.384/439.773",
-    "aiScore": 53,
+    "aiScore": 52,
     "picks": 4
   },
   "todayList": [
@@ -286,7 +286,7 @@
       "odds": 1.47,
       "patternScore": 67.62,
       "patternText": "297.384/439.773",
-      "aiScore": 53,
+      "aiScore": 52,
       "picks": 4
     },
     {
@@ -326,19 +326,40 @@
       "picks": 5
     },
     {
-      "home": "Atletico Madrid",
-      "away": "Salamanca CF",
-      "league": "İS4",
-      "date": "20.12.2026 17:00",
-      "matchCode": "4495261",
+      "home": "Union St.G",
+      "away": "Club Brugge",
+      "league": "BEL",
+      "date": "20.12.2026 17:30",
+      "matchCode": "4480805",
       "odds": 1.28,
-      "patternScore": 66.69,
-      "patternText": "224.015/335.907",
-      "aiScore": 57,
+      "patternScore": 68.1,
+      "patternText": "325.381/477.785",
+      "aiScore": 60,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Deportivo Alaves",
+      "away": "Elche CF",
+      "league": "İS1",
+      "at": "20.12.2026 16:31",
+      "count": 5
+    },
+    {
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "league": "İS1",
+      "at": "20.12.2026 16:31",
+      "count": 4
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "at": "20.12.2026 16:31",
+      "count": 8
+    },
     {
       "home": "Genoa CFC",
       "away": "Udinese",
@@ -361,13 +382,6 @@
       "count": 1
     },
     {
-      "home": "FC Schalke 04",
-      "away": "Borussia Monchengladbach",
-      "league": "AL1",
-      "at": "20.12.2026 15:38",
-      "count": 6
-    },
-    {
       "home": "FC Andorra",
       "away": "Cadiz CF",
       "league": "İS2",
@@ -382,13 +396,6 @@
       "count": 3
     },
     {
-      "home": "Getafe CF",
-      "away": "Levante UD",
-      "league": "İS1",
-      "at": "20.12.2026 15:20",
-      "count": 6
-    },
-    {
       "home": "Besiktas",
       "away": "Rizespor",
       "league": "TSL",
@@ -400,13 +407,6 @@
       "away": "Club Brugge",
       "league": "BEL",
       "at": "20.12.2026 14:56",
-      "count": 5
-    },
-    {
-      "home": "Deportivo Alaves",
-      "away": "Elche CF",
-      "league": "İS1",
-      "at": "20.12.2026 14:55",
       "count": 5
     }
   ],
