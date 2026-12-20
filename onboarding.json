@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "20.12.2026 17:47",
+  "updatedAt": "20.12.2026 17:55",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 682,
       "rate": 66.4
     },
-    "totalAnalyses": 1466982,
+    "totalAnalyses": 1466995,
     "leagues": 274,
     "pro": {
       "won": 1071,
@@ -47,8 +47,8 @@
       "total": 10,
       "rate": 50.0
     },
-    "analyses24h": 1107,
-    "analyses30d": 20736
+    "analyses24h": 1113,
+    "analyses30d": 20742
   },
   "recentWins": [
     {
@@ -241,12 +241,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 11:54",
-      "home": "FC Heidenheim",
-      "away": "Eintracht Braunschweig"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 11:55",
       "home": "Hannover 96",
       "away": "Kaiserslautern"
@@ -262,45 +256,27 @@
       "at": "20.12.2026 12:27",
       "home": "Rayo Vallecano",
       "away": "Malaga CF"
+    },
+    {
+      "type": "updated",
+      "at": "20.12.2026 12:27",
+      "home": "FC Vaduz",
+      "away": "FC Lugano"
     }
   ],
   "today": {
-    "home": "Castellon",
-    "away": "Granada CF",
-    "league": "İS2",
-    "date": "20.12.2026 20:00",
-    "matchCode": "4492881",
-    "odds": 1.64,
-    "patternScore": 67.76,
-    "patternText": "263.930/389.513",
-    "aiScore": 52,
-    "picks": 5
+    "home": "CD Santa Clara",
+    "away": "Vitoria Guimaraes",
+    "league": "POR",
+    "date": "20.12.2026 20:30",
+    "matchCode": "4517088",
+    "odds": 1.23,
+    "patternScore": 68.52,
+    "patternText": "161.987/236.403",
+    "aiScore": 72,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Castellon",
-      "away": "Granada CF",
-      "league": "İS2",
-      "date": "20.12.2026 20:00",
-      "matchCode": "4492881",
-      "odds": 1.64,
-      "patternScore": 67.76,
-      "patternText": "263.930/389.513",
-      "aiScore": 52,
-      "picks": 5
-    },
-    {
-      "home": "FC Schalke 04",
-      "away": "Borussia Monchengladbach",
-      "league": "AL1",
-      "date": "20.12.2026 18:30",
-      "matchCode": "4495555",
-      "odds": 1.36,
-      "patternScore": 67.48,
-      "patternText": "305.648/452.964",
-      "aiScore": 59,
-      "picks": 4
-    },
     {
       "home": "CD Santa Clara",
       "away": "Vitoria Guimaraes",
@@ -309,7 +285,7 @@
       "matchCode": "4517088",
       "odds": 1.23,
       "patternScore": 68.52,
-      "patternText": "161.981/236.395",
+      "patternText": "161.987/236.403",
       "aiScore": 72,
       "picks": 1
     },
@@ -321,37 +297,68 @@
       "matchCode": "4517761",
       "odds": 1.22,
       "patternScore": 69.62,
-      "patternText": "214.589/308.225",
+      "patternText": "214.595/308.237",
       "aiScore": 74,
       "picks": 3
     },
     {
-      "home": "Atalanta",
-      "away": "SSC Napoli",
-      "league": "İTA",
-      "date": "20.12.2026 19:45",
-      "matchCode": "4475192",
+      "home": "Castellon",
+      "away": "Granada CF",
+      "league": "İS2",
+      "date": "20.12.2026 20:00",
+      "matchCode": "4492881",
       "odds": 1.21,
-      "patternScore": 68.17,
-      "patternText": "256.830/376.739",
-      "aiScore": 73,
-      "picks": 3
+      "patternScore": 67.77,
+      "patternText": "297.325/438.703",
+      "aiScore": 63,
+      "picks": 2
+    },
+    {
+      "home": "Arsenal Sarand",
+      "away": "Camioneros Luja",
+      "league": "ARJPBM",
+      "date": "20.12.2026 20:00",
+      "matchCode": "4585566",
+      "odds": 1.2,
+      "patternScore": 68.48,
+      "patternText": "289.790/423.144",
+      "aiScore": 70,
+      "picks": 1
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Monchengladbach",
+      "league": "AL1",
+      "date": "20.12.2026 18:30",
+      "matchCode": "4495555",
+      "odds": 1.15,
+      "patternScore": 69.89,
+      "patternText": "412.813/590.676",
+      "aiScore": 83,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Atalanta",
+      "away": "SSC Napoli",
+      "league": "İTA",
+      "at": "20.12.2026 17:47",
+      "count": 10
+    },
+    {
+      "home": "Castellon",
+      "away": "Granada CF",
+      "league": "İS2",
+      "at": "20.12.2026 17:47",
+      "count": 6
+    },
     {
       "home": "FC Schalke 04",
       "away": "Borussia Monchengladbach",
       "league": "AL1",
       "at": "20.12.2026 17:46",
       "count": 2
-    },
-    {
-      "home": "Castellon",
-      "away": "Granada CF",
-      "league": "İS2",
-      "at": "20.12.2026 16:49",
-      "count": 6
     },
     {
       "home": "Deportivo Alaves",
@@ -401,13 +408,6 @@
       "league": "İNP",
       "at": "20.12.2026 15:54",
       "count": 1
-    },
-    {
-      "home": "Sporting Gijon",
-      "away": "CD Leganes",
-      "league": "İS2",
-      "at": "20.12.2026 15:20",
-      "count": 3
     }
   ],
   "paywall": {
