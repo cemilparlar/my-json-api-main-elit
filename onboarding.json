@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 12:55",
+  "updatedAt": "21.12.2026 13:03",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 398,
-      "lost": 183,
-      "total": 581,
-      "rate": 68.5
+      "won": 355,
+      "lost": 167,
+      "total": 522,
+      "rate": 68.0
     },
     "totalAnalyses": 1467597,
     "leagues": 272,
     "pro": {
-      "won": 1126,
-      "lost": 456,
-      "total": 1582,
+      "won": 1128,
+      "lost": 457,
+      "total": 1585,
       "rate": 71.2
     },
     "insights": {
       "won": 1912,
-      "lost": 803,
-      "total": 2715,
-      "rate": 70.4
+      "lost": 810,
+      "total": 2722,
+      "rate": 70.2
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 887,
-    "analyses30d": 20083
+    "analyses24h": 816,
+    "analyses30d": 19921
   },
   "recentWins": [
     {
@@ -302,6 +302,18 @@
       "picks": 2
     },
     {
+      "home": "Tottenham Hotspur U21",
+      "away": "Brighton & Hove Albion U21",
+      "league": "INGPL2",
+      "date": "21.12.2026 19:00",
+      "matchCode": "4544214",
+      "odds": 1.2,
+      "patternScore": 66.38,
+      "patternText": "173.600/261.532",
+      "aiScore": 71,
+      "picks": 1
+    },
+    {
       "home": "Manisa FK",
       "away": "Sariyer",
       "league": "T1L",
@@ -322,18 +334,6 @@
       "odds": 1.12,
       "patternScore": 69.59,
       "patternText": "268.520/385.846",
-      "aiScore": 81,
-      "picks": 1
-    },
-    {
-      "home": "Al Safa",
-      "away": "FK Qarabag",
-      "league": "AZERPL",
-      "date": "21.12.2026 14:00",
-      "matchCode": "4523943",
-      "odds": 1.11,
-      "patternScore": 67.79,
-      "patternText": "178.913/263.926",
       "aiScore": 81,
       "picks": 1
     }
