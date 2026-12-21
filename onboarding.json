@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 06:02",
+  "updatedAt": "21.12.2026 06:10",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 985,
-    "analyses30d": 20298
+    "analyses24h": 984,
+    "analyses30d": 20297
   },
   "recentWins": [
     {
@@ -217,12 +217,6 @@
     },
     {
       "type": "updated",
-      "at": "21.12.2026 06:00",
-      "home": "Sassuolo U20",
-      "away": "AS Roma U20"
-    },
-    {
-      "type": "updated",
       "at": "21.12.2026 04:23",
       "home": "SS Lazio U20",
       "away": "Hellas Verona U20"
@@ -234,8 +228,14 @@
       "away": "KCB FC"
     },
     {
+      "type": "updated",
+      "at": "21.12.2026 06:01",
+      "home": "Al Jeel",
+      "away": "Al Bukayriyah"
+    },
+    {
       "type": "analysis",
-      "count": 985
+      "count": 984
     }
   ],
   "today": {
@@ -288,6 +288,18 @@
       "picks": 2
     },
     {
+      "home": "Al Jeel",
+      "away": "Al Bukayriyah",
+      "league": "SUUD1",
+      "date": "21.12.2026 12:00",
+      "matchCode": "4538772",
+      "odds": 1.1,
+      "patternScore": 70.15,
+      "patternText": "262.507/374.194",
+      "aiScore": 93,
+      "picks": 1
+    },
+    {
       "home": "SS Lazio U20",
       "away": "Hellas Verona U20",
       "league": "İTAPŞ1",
@@ -297,18 +309,6 @@
       "patternScore": 71.21,
       "patternText": "141.616/198.873",
       "aiScore": 99,
-      "picks": 1
-    },
-    {
-      "home": "Migori Youth",
-      "away": "Bandari FC",
-      "league": "KEN",
-      "date": "21.12.2026 11:00",
-      "matchCode": "4581467",
-      "odds": 1.07,
-      "patternScore": 70.77,
-      "patternText": "162.524/229.640",
-      "aiScore": 98,
       "picks": 1
     }
   ],
