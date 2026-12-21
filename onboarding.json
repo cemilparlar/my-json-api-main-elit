@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 22:28",
+  "updatedAt": "21.12.2026 22:36",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 68,
-      "lost": 65,
-      "total": 133,
-      "rate": 51.1
+      "won": 70,
+      "lost": 66,
+      "total": 136,
+      "rate": 51.5
     },
     "totalAnalyses": 1467783,
-    "leagues": 269,
+    "leagues": 268,
     "pro": {
-      "won": 1103,
+      "won": 1104,
       "lost": 449,
-      "total": 1552,
+      "total": 1553,
       "rate": 71.1
     },
     "insights": {
-      "won": 1892,
+      "won": 1894,
       "lost": 810,
-      "total": 2702,
+      "total": 2704,
       "rate": 70.0
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 33.3
     },
     "analyses24h": 355,
-    "analyses30d": 18742
+    "analyses30d": 18737
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.18,
       "probability": 100.0,
       "patternScore": 56.67,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 1",
       "pro": false
@@ -88,7 +88,7 @@
       "odds": 2.17,
       "probability": 100.0,
       "patternScore": 57.34,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 0",
       "pro": false
@@ -269,8 +269,20 @@
       "odds": 1.53,
       "patternScore": 67.7,
       "patternText": "122.101/180.355",
-      "aiScore": 53,
+      "aiScore": 54,
       "picks": 5
+    },
+    {
+      "home": "Saipa",
+      "away": "Fard Alborz",
+      "league": "IRANAZ",
+      "date": "22.12.2026 10:30",
+      "matchCode": "4586512",
+      "odds": 1.17,
+      "patternScore": 70.06,
+      "patternText": "290.703/414.928",
+      "aiScore": 71,
+      "picks": 1
     },
     {
       "home": "PSIM Yogyakarta",
@@ -295,18 +307,6 @@
       "patternText": "158.941/237.626",
       "aiScore": 52,
       "picks": 7
-    },
-    {
-      "home": "Asyut Petroleum",
-      "away": "ENPPI",
-      "league": "MSR",
-      "date": "22.12.2026 15:00",
-      "matchCode": "4537916",
-      "odds": 1.32,
-      "patternScore": 68.03,
-      "patternText": "234.360/344.502",
-      "aiScore": 58,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
