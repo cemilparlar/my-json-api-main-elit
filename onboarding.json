@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 03:53",
+  "updatedAt": "21.12.2026 04:01",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 588,
-      "lost": 277,
-      "total": 865,
-      "rate": 68.0
+      "won": 582,
+      "lost": 276,
+      "total": 858,
+      "rate": 67.8
     },
-    "totalAnalyses": 1467301,
+    "totalAnalyses": 1467306,
     "leagues": 274,
     "pro": {
       "won": 1135,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 996,
-    "analyses30d": 20418
+    "analyses24h": 993,
+    "analyses30d": 20407
   },
   "recentWins": [
     {
@@ -228,23 +228,41 @@
       "away": "Portmore United"
     },
     {
+      "type": "updated",
+      "at": "21.12.2026 04:01",
+      "home": "Ulinzi Stars",
+      "away": "Aps Bomet"
+    },
+    {
       "type": "analysis",
-      "count": 996
+      "count": 993
     }
   ],
   "today": {
-    "home": "Mesaimeer",
-    "away": "Al Arabi",
-    "league": "KATYK",
-    "date": "21.12.2026 15:30",
-    "matchCode": "4564569",
-    "odds": 1.38,
-    "patternScore": 69.18,
-    "patternText": "262.394/379.270",
-    "aiScore": 56,
-    "picks": 3
+    "home": "Ulinzi Stars",
+    "away": "Aps Bomet",
+    "league": "KEN",
+    "date": "21.12.2026 10:00",
+    "matchCode": "4581466",
+    "odds": 1.11,
+    "patternScore": 68.88,
+    "patternText": "238.739/346.599",
+    "aiScore": 87,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Ulinzi Stars",
+      "away": "Aps Bomet",
+      "league": "KEN",
+      "date": "21.12.2026 10:00",
+      "matchCode": "4581466",
+      "odds": 1.11,
+      "patternScore": 68.88,
+      "patternText": "238.739/346.599",
+      "aiScore": 87,
+      "picks": 1
+    },
     {
       "home": "Mesaimeer",
       "away": "Al Arabi",
@@ -291,18 +309,6 @@
       "patternScore": 68.63,
       "patternText": "242.394/353.164",
       "aiScore": 65,
-      "picks": 2
-    },
-    {
-      "home": "Bac Ninh",
-      "away": "Dong A Thanh Hoa",
-      "league": "VİET",
-      "date": "21.12.2026 11:00",
-      "matchCode": "4551392",
-      "odds": 1.21,
-      "patternScore": 68.23,
-      "patternText": "230.883/338.371",
-      "aiScore": 68,
       "picks": 2
     }
   ],
