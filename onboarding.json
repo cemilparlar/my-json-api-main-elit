@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 11:58",
+  "updatedAt": "21.12.2026 12:06",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 458,
-      "lost": 207,
-      "total": 665,
-      "rate": 68.9
+      "won": 425,
+      "lost": 196,
+      "total": 621,
+      "rate": 68.4
     },
-    "totalAnalyses": 1467586,
-    "leagues": 274,
+    "totalAnalyses": 1467588,
+    "leagues": 273,
     "pro": {
-      "won": 1131,
+      "won": 1129,
       "lost": 456,
-      "total": 1587,
-      "rate": 71.3
+      "total": 1585,
+      "rate": 71.2
     },
     "insights": {
-      "won": 1919,
-      "lost": 802,
-      "total": 2721,
+      "won": 1917,
+      "lost": 801,
+      "total": 2718,
       "rate": 70.5
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 966,
-    "analyses30d": 20300
+    "analyses24h": 920,
+    "analyses30d": 20195
   },
   "recentWins": [
     {
@@ -247,6 +247,12 @@
     },
     {
       "type": "updated",
+      "at": "21.12.2026 12:06",
+      "home": "Universitatea Craiova",
+      "away": "Otelul Galati"
+    },
+    {
+      "type": "updated",
       "at": "21.12.2026 11:47",
       "home": "Al Ittihad Jeddah",
       "away": "Al Shabab"
@@ -256,39 +262,21 @@
       "at": "21.12.2026 10:29",
       "home": "Cbe",
       "away": "Hadiya Hosaena"
-    },
-    {
-      "type": "updated",
-      "at": "21.12.2026 10:27",
-      "home": "Van Hoa Hai Phong",
-      "away": "Ho Chi Minh City FC"
     }
   ],
   "today": {
-    "home": "Cbe",
-    "away": "Hadiya Hosaena",
-    "league": "ETH",
-    "date": "21.12.2026 12:30",
-    "matchCode": "4571986",
-    "odds": 1.48,
-    "patternScore": 67.54,
-    "patternText": "222.160/328.941",
-    "aiScore": 52,
-    "picks": 1
+    "home": "Ham-Kam",
+    "away": "Kongsvinger",
+    "league": "NOR",
+    "date": "21.12.2026 17:00",
+    "matchCode": "4586492",
+    "odds": 1.29,
+    "patternScore": 66.3,
+    "patternText": "166.120/250.543",
+    "aiScore": 62,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "Cbe",
-      "away": "Hadiya Hosaena",
-      "league": "ETH",
-      "date": "21.12.2026 12:30",
-      "matchCode": "4571986",
-      "odds": 1.48,
-      "patternScore": 67.54,
-      "patternText": "222.160/328.941",
-      "aiScore": 52,
-      "picks": 1
-    },
     {
       "home": "Ham-Kam",
       "away": "Kongsvinger",
@@ -336,6 +324,18 @@
       "patternText": "315.790/452.296",
       "aiScore": 74,
       "picks": 1
+    },
+    {
+      "home": "Manisa FK",
+      "away": "Sariyer",
+      "league": "T1L",
+      "date": "21.12.2026 17:00",
+      "matchCode": "4498925",
+      "odds": 1.14,
+      "patternScore": 68.74,
+      "patternText": "249.114/362.377",
+      "aiScore": 79,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
