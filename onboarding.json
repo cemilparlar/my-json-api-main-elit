@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 00:55",
+  "updatedAt": "21.12.2026 01:05",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 1002,
-    "analyses30d": 20445
+    "analyses24h": 998,
+    "analyses30d": 20433
   },
   "recentWins": [
     {
@@ -229,18 +229,6 @@
     },
     {
       "type": "updated",
-      "at": "20.12.2026 19:01",
-      "home": "Atalanta",
-      "away": "SSC Napoli"
-    },
-    {
-      "type": "updated",
-      "at": "20.12.2026 19:02",
-      "home": "Arsenal Sarand",
-      "away": "Camioneros Luja"
-    },
-    {
-      "type": "updated",
       "at": "20.12.2026 19:19",
       "home": "Deportivo La Coruna",
       "away": "Real Madrid"
@@ -259,7 +247,7 @@
     },
     {
       "type": "analysis",
-      "count": 1002
+      "count": 998
     }
   ],
   "today": {
@@ -296,8 +284,20 @@
       "odds": 1.25,
       "patternScore": 68.1,
       "patternText": "228.182/335.046",
-      "aiScore": 61,
+      "aiScore": 60,
       "picks": 1
+    },
+    {
+      "home": "Umm Salal",
+      "away": "Al Shamal",
+      "league": "KATYK",
+      "date": "21.12.2026 13:00",
+      "matchCode": "4564566",
+      "odds": 1.23,
+      "patternScore": 68.63,
+      "patternText": "242.374/353.142",
+      "aiScore": 65,
+      "picks": 2
     },
     {
       "home": "Bac Ninh",
@@ -320,18 +320,6 @@
       "odds": 1.17,
       "patternScore": 71.01,
       "patternText": "188.248/265.094",
-      "aiScore": 85,
-      "picks": 1
-    },
-    {
-      "home": "Van Hoa Hai Phong",
-      "away": "Ho Chi Minh City FC",
-      "league": "VİET",
-      "date": "21.12.2026 11:00",
-      "matchCode": "4551391",
-      "odds": 1.16,
-      "patternScore": 70.01,
-      "patternText": "304.634/435.126",
       "aiScore": 85,
       "picks": 1
     }
