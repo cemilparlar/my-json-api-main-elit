@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 06:47",
+  "updatedAt": "21.12.2026 07:01",
   "config": {
     "pages": [
       "engine",
@@ -22,13 +22,13 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 578,
-      "lost": 275,
-      "total": 853,
+      "won": 576,
+      "lost": 273,
+      "total": 849,
       "rate": 67.8
     },
-    "totalAnalyses": 1467372,
-    "leagues": 274,
+    "totalAnalyses": 1467446,
+    "leagues": 275,
     "pro": {
       "won": 1135,
       "lost": 454,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 1036,
-    "analyses30d": 20345
+    "analyses24h": 1097,
+    "analyses30d": 20396
   },
   "recentWins": [
     {
@@ -217,6 +217,12 @@
     },
     {
       "type": "updated",
+      "at": "21.12.2026 06:38",
+      "home": "Cbe",
+      "away": "Hadiya Hosaena"
+    },
+    {
+      "type": "updated",
       "at": "21.12.2026 06:21",
       "home": "Ha Noi FC",
       "away": "Nam Dinh FC"
@@ -226,12 +232,6 @@
       "at": "21.12.2026 04:23",
       "home": "SS Lazio U20",
       "away": "Hellas Verona U20"
-    },
-    {
-      "type": "updated",
-      "at": "21.12.2026 06:37",
-      "home": "Al Orubah Club",
-      "away": "Al Wahda"
     },
     {
       "type": "updated",
@@ -253,13 +253,15 @@
     },
     {
       "type": "updated",
+      "at": "21.12.2026 06:59",
+      "home": "Sohar SC",
+      "away": "Al Nasr Dubai"
+    },
+    {
+      "type": "updated",
       "at": "21.12.2026 06:01",
       "home": "Al Jeel",
       "away": "Al Bukayriyah"
-    },
-    {
-      "type": "analysis",
-      "count": 1036
     }
   ],
   "today": {
@@ -300,16 +302,28 @@
       "picks": 1
     },
     {
-      "home": "Al Orubah Club",
-      "away": "Al Wahda",
-      "league": "SUUD1",
-      "date": "21.12.2026 12:25",
-      "matchCode": "4538770",
-      "odds": 1.25,
-      "patternScore": 68.11,
-      "patternText": "228.206/335.072",
-      "aiScore": 61,
+      "home": "Migori Youth",
+      "away": "Bandari FC",
+      "league": "KEN",
+      "date": "21.12.2026 11:00",
+      "matchCode": "4581467",
+      "odds": 1.27,
+      "patternScore": 66.3,
+      "patternText": "149.458/225.426",
+      "aiScore": 56,
       "picks": 1
+    },
+    {
+      "home": "Umm Salal",
+      "away": "Al Shamal",
+      "league": "KATYK",
+      "date": "21.12.2026 13:00",
+      "matchCode": "4564566",
+      "odds": 1.23,
+      "patternScore": 68.63,
+      "patternText": "242.394/353.164",
+      "aiScore": 65,
+      "picks": 2
     },
     {
       "home": "Bac Ninh",
@@ -322,21 +336,23 @@
       "patternText": "230.883/338.371",
       "aiScore": 68,
       "picks": 2
-    },
-    {
-      "home": "Ha Noi FC",
-      "away": "Nam Dinh FC",
-      "league": "VİET",
-      "date": "21.12.2026 12:15",
-      "matchCode": "4551393",
-      "odds": 1.12,
-      "patternScore": 70.83,
-      "patternText": "380.386/537.015",
-      "aiScore": 95,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Inter",
+      "away": "SS Lazio",
+      "league": "İTSK",
+      "at": "21.12.2026 06:50",
+      "count": 7
+    },
+    {
+      "home": "SC Braga",
+      "away": "Academico FC Viseu",
+      "league": "POR",
+      "at": "21.12.2026 06:48",
+      "count": 4
+    },
     {
       "home": "CD Santa Clara",
       "away": "Vitoria Guimaraes",
@@ -392,20 +408,6 @@
       "league": "POR",
       "at": "20.12.2026 16:48",
       "count": 4
-    },
-    {
-      "home": "FC Andorra",
-      "away": "Cadiz CF",
-      "league": "İS2",
-      "at": "20.12.2026 16:47",
-      "count": 3
-    },
-    {
-      "home": "Genoa CFC",
-      "away": "Udinese",
-      "league": "İTA",
-      "at": "20.12.2026 16:10",
-      "count": 6
     }
   ],
   "paywall": {
