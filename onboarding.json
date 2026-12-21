@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 21:56",
+  "updatedAt": "21.12.2026 22:04",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 60,
-      "lost": 62,
-      "total": 122,
-      "rate": 49.2
+      "won": 65,
+      "lost": 63,
+      "total": 128,
+      "rate": 50.8
     },
     "totalAnalyses": 1467716,
     "leagues": 269,
     "pro": {
-      "won": 1095,
-      "lost": 447,
-      "total": 1542,
-      "rate": 71.0
+      "won": 1100,
+      "lost": 448,
+      "total": 1548,
+      "rate": 71.1
     },
     "insights": {
-      "won": 1884,
-      "lost": 807,
-      "total": 2691,
+      "won": 1889,
+      "lost": 808,
+      "total": 2697,
       "rate": 70.0
     },
     "coupons": {
@@ -60,7 +60,7 @@
       "odds": 3.18,
       "probability": 100.0,
       "patternScore": 56.67,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 1",
       "pro": false
@@ -88,7 +88,7 @@
       "odds": 2.17,
       "probability": 100.0,
       "patternScore": 57.34,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 0",
       "pro": false
@@ -229,8 +229,10 @@
       "away": "Racing United"
     },
     {
-      "type": "analysis",
-      "count": 342
+      "type": "kickoff",
+      "home": "Arnett Gardens",
+      "away": "Racing United",
+      "at": "22.12.2026 01:00"
     }
   ],
   "today": {
@@ -259,6 +261,18 @@
       "picks": 2
     },
     {
+      "home": "Lg Hn Acb",
+      "away": "Hong Linh Ha Tinh",
+      "league": "VİET",
+      "date": "22.12.2026 10:00",
+      "matchCode": "4551394",
+      "odds": 1.53,
+      "patternScore": 67.7,
+      "patternText": "122.101/180.351",
+      "aiScore": 53,
+      "picks": 5
+    },
+    {
       "home": "PSIM Yogyakarta",
       "away": "Garudayaksa",
       "league": "ENDL1",
@@ -283,18 +297,6 @@
       "picks": 7
     },
     {
-      "home": "Lg Hn Acb",
-      "away": "Hong Linh Ha Tinh",
-      "league": "VİET",
-      "date": "22.12.2026 10:00",
-      "matchCode": "4551394",
-      "odds": 1.53,
-      "patternScore": 67.7,
-      "patternText": "122.101/180.351",
-      "aiScore": 54,
-      "picks": 5
-    },
-    {
       "home": "Asyut Petroleum",
       "away": "ENPPI",
       "league": "MSR",
@@ -303,7 +305,7 @@
       "odds": 1.32,
       "patternScore": 68.03,
       "patternText": "234.346/344.486",
-      "aiScore": 58,
+      "aiScore": 57,
       "picks": 2
     }
   ],
