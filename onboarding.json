@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 20:59",
+  "updatedAt": "21.12.2026 21:07",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 342,
-    "analyses30d": 18737
+    "analyses24h": 343,
+    "analyses30d": 18738
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": false
     },
     {
-      "home": "FAR Rabat",
-      "away": "Azam FC",
-      "league": "CAFKK",
-      "date": "19.12.2026 19:00",
-      "prediction": "1st Half Result X",
-      "odds": 2.03,
-      "probability": 88.89,
-      "patternScore": 66.57,
-      "aiScore": 52,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 0",
-      "pro": true
-    },
-    {
       "home": "Atalanta",
       "away": "SSC Napoli",
       "league": "İTA",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "1 - 2",
       "finalScore": "2 - 2",
+      "pro": false
+    },
+    {
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "league": "İKP",
+      "date": "20.12.2026 12:00",
+      "prediction": "Handicap (1:0) 2",
+      "odds": 1.83,
+      "probability": 75.0,
+      "patternScore": 64.27,
+      "aiScore": 51,
+      "firstHalf": "0 - 2",
+      "finalScore": "0 - 3",
       "pro": false
     }
   ],
@@ -180,11 +180,11 @@
     },
     {
       "type": "won",
-      "home": "FAR Rabat",
-      "away": "Azam FC",
-      "prediction": "1st Half Result X",
-      "odds": 2.03,
-      "at": "19.12.2026 19:00"
+      "home": "Atalanta",
+      "away": "SSC Napoli",
+      "prediction": "1st Half Over 1.5",
+      "odds": 1.85,
+      "at": "20.12.2026 19:45"
     },
     {
       "type": "updated",
@@ -230,9 +230,9 @@
     },
     {
       "type": "updated",
-      "at": "21.12.2026 14:59",
-      "home": "Mesaimeer",
-      "away": "Al Arabi"
+      "at": "21.12.2026 21:00",
+      "home": "Arnett Gardens",
+      "away": "Racing United"
     }
   ],
   "today": {
@@ -273,6 +273,18 @@
       "picks": 2
     },
     {
+      "home": "Abu Qair",
+      "away": "Wadi Degla",
+      "league": "MSR",
+      "date": "22.12.2026 15:00",
+      "matchCode": "4537917",
+      "odds": 1.71,
+      "patternScore": 66.89,
+      "patternText": "158.925/237.606",
+      "aiScore": 52,
+      "picks": 7
+    },
+    {
       "home": "Lg Hn Acb",
       "away": "Hong Linh Ha Tinh",
       "league": "VİET",
@@ -285,28 +297,16 @@
       "picks": 5
     },
     {
-      "home": "Mbarara City",
-      "away": "Bul",
-      "league": "UGA",
-      "date": "22.12.2026 13:00",
-      "matchCode": "4547721",
-      "odds": 1.29,
-      "patternScore": 66.55,
-      "patternText": "159.633/239.867",
-      "aiScore": 61,
+      "home": "Asyut Petroleum",
+      "away": "ENPPI",
+      "league": "MSR",
+      "date": "22.12.2026 15:00",
+      "matchCode": "4537916",
+      "odds": 1.32,
+      "patternScore": 68.03,
+      "patternText": "234.340/344.470",
+      "aiScore": 58,
       "picks": 2
-    },
-    {
-      "home": "Phu Dong FC",
-      "away": "Viettel FC",
-      "league": "VİET",
-      "date": "22.12.2026 11:00",
-      "matchCode": "4551395",
-      "odds": 1.27,
-      "patternScore": 69.07,
-      "patternText": "223.642/323.776",
-      "aiScore": 67,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
