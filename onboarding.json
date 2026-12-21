@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 20:28",
+  "updatedAt": "21.12.2026 20:36",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 51,
-      "lost": 57,
-      "total": 108,
-      "rate": 47.2
+      "won": 48,
+      "lost": 56,
+      "total": 104,
+      "rate": 46.2
     },
     "totalAnalyses": 1467699,
     "leagues": 269,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 346,
-    "analyses30d": 18778
+    "analyses24h": 342,
+    "analyses30d": 18767
   },
   "recentWins": [
     {
@@ -244,7 +244,7 @@
     "odds": 1.07,
     "patternScore": 71.79,
     "patternText": "72.992/101.675",
-    "aiScore": 98,
+    "aiScore": 99,
     "picks": 1
   },
   "todayList": [
@@ -257,8 +257,20 @@
       "odds": 1.07,
       "patternScore": 71.79,
       "patternText": "72.992/101.675",
-      "aiScore": 98,
+      "aiScore": 99,
       "picks": 1
+    },
+    {
+      "home": "PSIM Yogyakarta",
+      "away": "Garudayaksa",
+      "league": "ENDL1",
+      "date": "22.12.2026 08:30",
+      "matchCode": "4550455",
+      "odds": 1.1,
+      "patternScore": 70.12,
+      "patternText": "229.973/327.957",
+      "aiScore": 94,
+      "picks": 2
     },
     {
       "home": "Lg Hn Acb",
@@ -294,18 +306,6 @@
       "patternScore": 69.07,
       "patternText": "223.642/323.776",
       "aiScore": 67,
-      "picks": 1
-    },
-    {
-      "home": "Hull City U21",
-      "away": "Huddersfield Town",
-      "league": "INGPDL",
-      "date": "22.12.2026 13:00",
-      "matchCode": "4540703",
-      "odds": 1.27,
-      "patternScore": 67.68,
-      "patternText": "177.862/262.795",
-      "aiScore": 65,
       "picks": 1
     }
   ],
