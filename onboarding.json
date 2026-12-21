@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 14:11",
+  "updatedAt": "21.12.2026 14:20",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 289,
-      "lost": 142,
-      "total": 431,
-      "rate": 67.1
+      "won": 290,
+      "lost": 140,
+      "total": 430,
+      "rate": 67.4
     },
-    "totalAnalyses": 1467609,
+    "totalAnalyses": 1467617,
     "leagues": 271,
     "pro": {
       "won": 1127,
@@ -36,9 +36,9 @@
       "rate": 71.2
     },
     "insights": {
-      "won": 1909,
-      "lost": 809,
-      "total": 2718,
+      "won": 1911,
+      "lost": 810,
+      "total": 2721,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 714,
-    "analyses30d": 19736
+    "analyses24h": 715,
+    "analyses30d": 19741
   },
   "recentWins": [
     {
@@ -223,7 +223,7 @@
     },
     {
       "type": "updated",
-      "at": "21.12.2026 11:08",
+      "at": "21.12.2026 14:18",
       "home": "Trabzonspor",
       "away": "Kocaelispor"
     },
@@ -247,6 +247,12 @@
     },
     {
       "type": "updated",
+      "at": "21.12.2026 14:19",
+      "home": "Chelsea",
+      "away": "Aston Villa"
+    },
+    {
+      "type": "updated",
       "at": "21.12.2026 11:47",
       "home": "Al Ittihad Jeddah",
       "away": "Al Shabab"
@@ -256,12 +262,6 @@
       "at": "21.12.2026 10:29",
       "home": "Cbe",
       "away": "Hadiya Hosaena"
-    },
-    {
-      "type": "updated",
-      "at": "21.12.2026 10:11",
-      "home": "SHB Da Nang",
-      "away": "Cand"
     }
   ],
   "today": {
@@ -272,7 +272,7 @@
     "matchCode": "4552341",
     "odds": 1.42,
     "patternScore": 67.87,
-    "patternText": "230.034/338.950",
+    "patternText": "230.046/338.968",
     "aiScore": 56,
     "picks": 1
   },
@@ -285,7 +285,7 @@
       "matchCode": "4552341",
       "odds": 1.42,
       "patternScore": 67.87,
-      "patternText": "230.034/338.950",
+      "patternText": "230.046/338.968",
       "aiScore": 56,
       "picks": 1
     },
@@ -297,7 +297,7 @@
       "matchCode": "4564569",
       "odds": 1.39,
       "patternScore": 68.74,
-      "patternText": "272.848/396.918",
+      "patternText": "272.860/396.936",
       "aiScore": 57,
       "picks": 4
     },
@@ -309,7 +309,7 @@
       "matchCode": "4492882",
       "odds": 1.2,
       "patternScore": 68.6,
-      "patternText": "257.843/375.849",
+      "patternText": "257.855/375.867",
       "aiScore": 73,
       "picks": 2
     },
@@ -321,7 +321,7 @@
       "matchCode": "4498925",
       "odds": 1.14,
       "patternScore": 68.74,
-      "patternText": "249.146/362.457",
+      "patternText": "249.166/362.483",
       "aiScore": 79,
       "picks": 3
     },
@@ -333,25 +333,39 @@
       "matchCode": "4481165",
       "odds": 1.12,
       "patternScore": 68.97,
-      "patternText": "224.024/324.815",
+      "patternText": "224.036/324.833",
       "aiScore": 94,
       "picks": 5
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Celta Vigo B",
-      "away": "CD Eldense",
-      "league": "İS2",
-      "at": "21.12.2026 13:38",
-      "count": 4
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "at": "21.12.2026 14:19",
+      "count": 3
+    },
+    {
+      "home": "Athletic Bilbao",
+      "away": "Real Betis",
+      "league": "İS1",
+      "at": "21.12.2026 14:18",
+      "count": 6
     },
     {
       "home": "Trabzonspor",
       "away": "Kocaelispor",
       "league": "TSL",
-      "at": "21.12.2026 11:08",
-      "count": 2
+      "at": "21.12.2026 14:18",
+      "count": 5
+    },
+    {
+      "home": "Celta Vigo B",
+      "away": "CD Eldense",
+      "league": "İS2",
+      "at": "21.12.2026 13:38",
+      "count": 4
     },
     {
       "home": "Manisa FK",
@@ -394,20 +408,6 @@
       "league": "İS1",
       "at": "20.12.2026 19:19",
       "count": 13
-    },
-    {
-      "home": "Atalanta",
-      "away": "SSC Napoli",
-      "league": "İTA",
-      "at": "20.12.2026 19:01",
-      "count": 6
-    },
-    {
-      "home": "Castellon",
-      "away": "Granada CF",
-      "league": "İS2",
-      "at": "20.12.2026 17:47",
-      "count": 6
     }
   ],
   "paywall": {
