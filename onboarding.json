@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 16:27",
+  "updatedAt": "21.12.2026 16:35",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 155,
-      "lost": 98,
-      "total": 253,
-      "rate": 61.3
+      "won": 110,
+      "lost": 78,
+      "total": 188,
+      "rate": 58.5
     },
     "totalAnalyses": 1467660,
     "leagues": 271,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 529,
-    "analyses30d": 19173
+    "analyses24h": 464,
+    "analyses30d": 19130
   },
   "recentWins": [
     {
@@ -244,7 +244,7 @@
     "odds": 1.4,
     "patternScore": 68.24,
     "patternText": "231.346/339.000",
-    "aiScore": 55,
+    "aiScore": 56,
     "picks": 7
   },
   "todayList": [
@@ -257,20 +257,8 @@
       "odds": 1.4,
       "patternScore": 68.24,
       "patternText": "231.346/339.000",
-      "aiScore": 55,
+      "aiScore": 56,
       "picks": 7
-    },
-    {
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "league": "TSL",
-      "date": "21.12.2026 17:00",
-      "matchCode": "4542788",
-      "odds": 1.23,
-      "patternScore": 68.77,
-      "patternText": "166.457/242.063",
-      "aiScore": 69,
-      "picks": 2
     },
     {
       "home": "Celta Vigo B",
@@ -285,18 +273,6 @@
       "picks": 2
     },
     {
-      "home": "Manisa FK",
-      "away": "Sariyer",
-      "league": "T1L",
-      "date": "21.12.2026 17:00",
-      "matchCode": "4498925",
-      "odds": 1.14,
-      "patternScore": 68.72,
-      "patternText": "249.246/362.707",
-      "aiScore": 79,
-      "picks": 2
-    },
-    {
       "home": "Athletic Bilbao",
       "away": "Real Betis",
       "league": "İS1",
@@ -307,6 +283,30 @@
       "patternText": "146.701/208.571",
       "aiScore": 97,
       "picks": 5
+    },
+    {
+      "home": "Al Ittihad Jeddah",
+      "away": "Al Shabab",
+      "league": "SUUD",
+      "date": "21.12.2026 17:30",
+      "matchCode": "4522587",
+      "odds": 1.1,
+      "patternScore": 70.03,
+      "patternText": "143.122/204.375",
+      "aiScore": 94,
+      "picks": 1
+    },
+    {
+      "home": "Arnett Gardens",
+      "away": "Racing United",
+      "league": "JAM",
+      "date": "22.12.2026 01:00",
+      "matchCode": "4588225",
+      "odds": 1.29,
+      "patternScore": 68.19,
+      "patternText": "195.274/286.375",
+      "aiScore": 58,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
