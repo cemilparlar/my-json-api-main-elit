@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "21.12.2026 19:24",
+  "updatedAt": "21.12.2026 19:32",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 59,
-      "lost": 69,
-      "total": 128,
-      "rate": 46.1
+      "won": 62,
+      "lost": 70,
+      "total": 132,
+      "rate": 47.0
     },
-    "totalAnalyses": 1467697,
+    "totalAnalyses": 1467699,
     "leagues": 270,
     "pro": {
-      "won": 1106,
+      "won": 1105,
       "lost": 451,
-      "total": 1557,
+      "total": 1556,
       "rate": 71.0
     },
     "insights": {
-      "won": 1895,
+      "won": 1893,
       "lost": 813,
-      "total": 2708,
+      "total": 2706,
       "rate": 70.0
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 33.3
     },
     "analyses24h": 372,
-    "analyses30d": 18863
+    "analyses30d": 18846
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 2.03,
       "probability": 88.89,
       "patternScore": 66.57,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 0",
       "pro": true
@@ -206,7 +206,7 @@
     },
     {
       "type": "updated",
-      "at": "21.12.2026 19:04",
+      "at": "21.12.2026 19:24",
       "home": "Athletic Bilbao",
       "away": "Real Betis"
     },
@@ -236,42 +236,18 @@
     }
   ],
   "today": {
-    "home": "Athletic Bilbao",
-    "away": "Real Betis",
-    "league": "İS1",
-    "date": "21.12.2026 20:00",
-    "matchCode": "4492420",
-    "odds": 1.7,
-    "patternScore": 67.91,
-    "patternText": "205.790/303.014",
-    "aiScore": 52,
+    "home": "Lg Hn Acb",
+    "away": "Hong Linh Ha Tinh",
+    "league": "VİET",
+    "date": "22.12.2026 10:00",
+    "matchCode": "4551394",
+    "odds": 1.53,
+    "patternScore": 67.7,
+    "patternText": "122.087/180.335",
+    "aiScore": 53,
     "picks": 5
   },
   "todayList": [
-    {
-      "home": "Athletic Bilbao",
-      "away": "Real Betis",
-      "league": "İS1",
-      "date": "21.12.2026 20:00",
-      "matchCode": "4492420",
-      "odds": 1.7,
-      "patternScore": 67.91,
-      "patternText": "205.790/303.014",
-      "aiScore": 52,
-      "picks": 5
-    },
-    {
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "date": "21.12.2026 20:00",
-      "matchCode": "4481165",
-      "odds": 1.14,
-      "patternScore": 69.44,
-      "patternText": "122.018/175.714",
-      "aiScore": 87,
-      "picks": 4
-    },
     {
       "home": "Lg Hn Acb",
       "away": "Hong Linh Ha Tinh",
@@ -307,6 +283,30 @@
       "patternText": "223.634/323.766",
       "aiScore": 67,
       "picks": 1
+    },
+    {
+      "home": "Hull City U21",
+      "away": "Huddersfield Town",
+      "league": "INGPDL",
+      "date": "22.12.2026 13:00",
+      "matchCode": "4540703",
+      "odds": 1.27,
+      "patternScore": 67.68,
+      "patternText": "177.860/262.791",
+      "aiScore": 66,
+      "picks": 1
+    },
+    {
+      "home": "Persebaya Surabaya",
+      "away": "Persik Kediri",
+      "league": "ENDL1",
+      "date": "22.12.2026 12:00",
+      "matchCode": "4550458",
+      "odds": 1.23,
+      "patternScore": 68.26,
+      "patternText": "228.119/334.175",
+      "aiScore": 65,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
@@ -314,8 +314,8 @@
       "home": "Athletic Bilbao",
       "away": "Real Betis",
       "league": "İS1",
-      "at": "21.12.2026 19:04",
-      "count": 6
+      "at": "21.12.2026 19:24",
+      "count": 7
     },
     {
       "home": "Chelsea",
