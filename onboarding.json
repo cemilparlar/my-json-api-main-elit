@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 00:10",
+  "updatedAt": "22.12.2026 00:18",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 363,
-    "analyses30d": 18705
+    "analyses24h": 362,
+    "analyses30d": 18704
   },
   "recentWins": [
     {
@@ -211,23 +211,47 @@
       "away": "FC Porto"
     },
     {
+      "type": "updated",
+      "at": "22.12.2026 00:09",
+      "home": "Arnett Gardens",
+      "away": "Racing United"
+    },
+    {
+      "type": "kickoff",
+      "home": "Arnett Gardens",
+      "away": "Racing United",
+      "at": "22.12.2026 01:00"
+    },
+    {
       "type": "analysis",
-      "count": 363
+      "count": 362
     }
   ],
   "today": {
-    "home": "Lg Hn Acb",
-    "away": "Hong Linh Ha Tinh",
-    "league": "VİET",
-    "date": "22.12.2026 10:00",
-    "matchCode": "4551394",
-    "odds": 1.53,
-    "patternScore": 67.7,
-    "patternText": "122.101/180.355",
-    "aiScore": 54,
-    "picks": 5
+    "home": "Arnett Gardens",
+    "away": "Racing United",
+    "league": "JAM",
+    "date": "22.12.2026 01:00",
+    "matchCode": "4588225",
+    "odds": 1.07,
+    "patternScore": 70.75,
+    "patternText": "273.670/386.829",
+    "aiScore": 95,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Arnett Gardens",
+      "away": "Racing United",
+      "league": "JAM",
+      "date": "22.12.2026 01:00",
+      "matchCode": "4588225",
+      "odds": 1.07,
+      "patternScore": 70.75,
+      "patternText": "273.670/386.829",
+      "aiScore": 95,
+      "picks": 2
+    },
     {
       "home": "Lg Hn Acb",
       "away": "Hong Linh Ha Tinh",
@@ -274,18 +298,6 @@
       "patternScore": 70.06,
       "patternText": "290.711/414.938",
       "aiScore": 71,
-      "picks": 1
-    },
-    {
-      "home": "Portimonense U23",
-      "away": "Leixoes SC U23",
-      "league": "PORU23",
-      "date": "22.12.2026 11:00",
-      "matchCode": "4523218",
-      "odds": 1.15,
-      "patternScore": 69.16,
-      "patternText": "240.232/347.334",
-      "aiScore": 89,
       "picks": 1
     }
   ],
