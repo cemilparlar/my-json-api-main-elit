@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 21:43",
+  "updatedAt": "22.12.2026 21:51",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 96,
-      "lost": 62,
-      "total": 158,
-      "rate": 60.8
+      "won": 100,
+      "lost": 64,
+      "total": 164,
+      "rate": 61.0
     },
     "totalAnalyses": 1472344,
     "leagues": 264,
     "pro": {
-      "won": 1079,
+      "won": 1081,
       "lost": 450,
-      "total": 1529,
+      "total": 1531,
       "rate": 70.6
     },
     "insights": {
-      "won": 1864,
-      "lost": 801,
-      "total": 2665,
+      "won": 1868,
+      "lost": 803,
+      "total": 2671,
       "rate": 69.9
     },
     "coupons": {
@@ -94,20 +94,6 @@
       "pro": false
     },
     {
-      "home": "Atalanta",
-      "away": "SSC Napoli",
-      "league": "İTA",
-      "date": "20.12.2026 19:45",
-      "prediction": "1st Half Over 1.5",
-      "odds": 1.85,
-      "probability": 72.22,
-      "patternScore": 67.61,
-      "aiScore": 53,
-      "firstHalf": "1 - 2",
-      "finalScore": "2 - 2",
-      "pro": false
-    },
-    {
       "home": "Kasimpasa",
       "away": "Malatya Yesilyu",
       "league": "TÜK",
@@ -120,6 +106,20 @@
       "firstHalf": "1 - 0",
       "finalScore": "5 - 3",
       "pro": false
+    },
+    {
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "league": "TSL",
+      "date": "21.12.2026 17:00",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.8,
+      "probability": 72.22,
+      "patternScore": 67.57,
+      "aiScore": 54,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 1",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Atalanta",
-      "away": "SSC Napoli",
-      "prediction": "1st Half Over 1.5",
-      "odds": 1.85,
-      "at": "20.12.2026 19:45"
+      "home": "Kasimpasa",
+      "away": "Malatya Yesilyu",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.84,
+      "at": "22.12.2026 13:30"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4587788",
     "odds": 1.57,
     "patternScore": 67.91,
-    "patternText": "216.645/319.021",
+    "patternText": "216.653/319.031",
     "aiScore": 57,
     "picks": 1
   },
@@ -343,7 +343,7 @@
       "matchCode": "4587788",
       "odds": 1.57,
       "patternScore": 67.91,
-      "patternText": "216.645/319.021",
+      "patternText": "216.653/319.031",
       "aiScore": 57,
       "picks": 1
     },
@@ -355,7 +355,7 @@
       "matchCode": "4570478",
       "odds": 1.16,
       "patternScore": 70.41,
-      "patternText": "263.452/374.180",
+      "patternText": "263.460/374.196",
       "aiScore": 83,
       "picks": 1
     },
@@ -367,7 +367,7 @@
       "matchCode": "4550460",
       "odds": 1.12,
       "patternScore": 70.78,
-      "patternText": "272.901/385.542",
+      "patternText": "272.909/385.558",
       "aiScore": 93,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4576094",
       "odds": 1.57,
       "patternScore": 67.58,
-      "patternText": "181.290/268.273",
+      "patternText": "181.292/268.277",
       "aiScore": 58,
       "picks": 3
     },
@@ -391,7 +391,7 @@
       "matchCode": "4538776",
       "odds": 1.46,
       "patternScore": 69.7,
-      "patternText": "137.950/197.907",
+      "patternText": "137.950/197.909",
       "aiScore": 63,
       "picks": 2
     }
