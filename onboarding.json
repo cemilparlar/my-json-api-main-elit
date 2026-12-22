@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 19:24",
+  "updatedAt": "22.12.2026 19:32",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 96,
-      "lost": 57,
-      "total": 153,
-      "rate": 62.7
+      "won": 93,
+      "lost": 55,
+      "total": 148,
+      "rate": 62.8
     },
-    "totalAnalyses": 1472183,
+    "totalAnalyses": 1472197,
     "leagues": 264,
     "pro": {
       "won": 1096,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 342,
-    "analyses30d": 17671
+    "analyses24h": 336,
+    "analyses30d": 17664
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 1
     },
     {
-      "home": "Inter",
-      "away": "SS Lazio",
-      "league": "İTSK",
-      "date": "22.12.2026 20:00",
-      "matchCode": "4574117",
-      "odds": 1.11,
-      "patternScore": 68.05,
-      "patternText": "259.358/381.127",
-      "aiScore": 78,
-      "picks": 3
-    },
-    {
       "home": "Al Jabalain",
       "away": "Al Adalah",
       "league": "SUUD1",
@@ -380,7 +368,7 @@
       "odds": 1.27,
       "patternScore": 68.46,
       "patternText": "221.207/323.124",
-      "aiScore": 65,
+      "aiScore": 66,
       "picks": 1
     },
     {
@@ -392,7 +380,19 @@
       "odds": 1.25,
       "patternScore": 69.22,
       "patternText": "295.648/427.118",
-      "aiScore": 71,
+      "aiScore": 72,
+      "picks": 1
+    },
+    {
+      "home": "Shahin Bandar",
+      "away": "Besat Kermansha",
+      "league": "IRANAZ",
+      "date": "23.12.2026 12:00",
+      "matchCode": "4586519",
+      "odds": 1.15,
+      "patternScore": 70.46,
+      "patternText": "150.596/213.734",
+      "aiScore": 90,
       "picks": 1
     }
   ],
