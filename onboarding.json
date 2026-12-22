@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 17:56",
+  "updatedAt": "22.12.2026 18:04",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 106,
+      "won": 103,
       "lost": 60,
-      "total": 166,
-      "rate": 63.9
+      "total": 163,
+      "rate": 63.2
     },
-    "totalAnalyses": 1472009,
+    "totalAnalyses": 1472024,
     "leagues": 264,
     "pro": {
-      "won": 1100,
-      "lost": 459,
-      "total": 1559,
+      "won": 1097,
+      "lost": 457,
+      "total": 1554,
       "rate": 70.6
     },
     "insights": {
-      "won": 1896,
-      "lost": 816,
-      "total": 2712,
-      "rate": 69.9
+      "won": 1888,
+      "lost": 810,
+      "total": 2698,
+      "rate": 70.0
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 359,
-    "analyses30d": 17734
+    "analyses24h": 356,
+    "analyses30d": 17732
   },
   "recentWins": [
     {
@@ -80,20 +80,6 @@
       "pro": false
     },
     {
-      "home": "Colombe",
-      "away": "Orlando Pirates",
-      "league": "CAFŞL",
-      "date": "20.12.2026 16:00",
-      "prediction": "Handicap (1:0) X",
-      "odds": 2.98,
-      "probability": 100.0,
-      "patternScore": 57.15,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 1",
-      "pro": true
-    },
-    {
       "home": "Sheffield Wednesday",
       "away": "Peterborough United",
       "league": "INGPDL",
@@ -119,6 +105,20 @@
       "aiScore": 52,
       "firstHalf": "1 - 2",
       "finalScore": "2 - 2",
+      "pro": false
+    },
+    {
+      "home": "Kasimpasa",
+      "away": "Malatya Yesilyu",
+      "league": "TÜK",
+      "date": "22.12.2026 13:30",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.84,
+      "probability": 100.0,
+      "patternScore": 55.98,
+      "aiScore": 53,
+      "firstHalf": "1 - 0",
+      "finalScore": "5 - 3",
       "pro": false
     }
   ],
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
-      "home": "Colombe",
-      "away": "Orlando Pirates",
-      "prediction": "Handicap (1:0) X",
-      "odds": 2.98,
-      "at": "20.12.2026 16:00"
-    },
-    {
-      "type": "won",
       "home": "Sheffield Wednesday",
       "away": "Peterborough United",
       "prediction": "Match Result 2",
       "odds": 2.05,
       "at": "22.12.2026 13:00"
+    },
+    {
+      "type": "won",
+      "home": "Atalanta",
+      "away": "SSC Napoli",
+      "prediction": "1st Half Over 1.5",
+      "odds": 1.85,
+      "at": "20.12.2026 19:45"
     },
     {
       "type": "updated",
@@ -360,6 +360,18 @@
       "picks": 1
     },
     {
+      "home": "Nkana",
+      "away": "Konkola Blades",
+      "league": "ZAM",
+      "date": "23.12.2026 00:00",
+      "matchCode": "4570478",
+      "odds": 1.16,
+      "patternScore": 70.41,
+      "patternText": "263.430/374.134",
+      "aiScore": 84,
+      "picks": 1
+    },
+    {
       "home": "Inter",
       "away": "SS Lazio",
       "league": "İTSK",
@@ -382,18 +394,6 @@
       "patternText": "327.497/465.037",
       "aiScore": 89,
       "picks": 2
-    },
-    {
-      "home": "Notts County",
-      "away": "Blackpool",
-      "league": "İNTK",
-      "date": "22.12.2026 19:00",
-      "matchCode": "4584373",
-      "odds": 1.08,
-      "patternScore": 70.49,
-      "patternText": "328.184/465.585",
-      "aiScore": 98,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
