@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 16:58",
+  "updatedAt": "22.12.2026 17:06",
   "config": {
     "pages": [
       "engine",
@@ -23,23 +23,23 @@
     "days": 7,
     "last24h": {
       "won": 100,
-      "lost": 54,
-      "total": 154,
-      "rate": 64.9
+      "lost": 62,
+      "total": 162,
+      "rate": 61.7
     },
-    "totalAnalyses": 1471900,
+    "totalAnalyses": 1471913,
     "leagues": 264,
     "pro": {
-      "won": 1094,
-      "lost": 453,
-      "total": 1547,
-      "rate": 70.7
+      "won": 1100,
+      "lost": 461,
+      "total": 1561,
+      "rate": 70.5
     },
     "insights": {
-      "won": 1889,
-      "lost": 811,
-      "total": 2700,
-      "rate": 70.0
+      "won": 1896,
+      "lost": 819,
+      "total": 2715,
+      "rate": 69.8
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 379,
-    "analyses30d": 17818
+    "analyses24h": 360,
+    "analyses30d": 17780
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Asante Kotoko",
-      "away": "Port City",
-      "league": "GANA",
-      "date": "20.12.2026 15:00",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 2.17,
-      "probability": 100.0,
-      "patternScore": 57.34,
-      "aiScore": 52,
-      "firstHalf": "1 - 0",
-      "finalScore": "3 - 0",
-      "pro": false
-    },
-    {
       "home": "Sheffield Wednesday",
       "away": "Peterborough United",
       "league": "INGPDL",
@@ -118,6 +104,20 @@
       "patternScore": 56.44,
       "aiScore": 53,
       "firstHalf": "1 - 0",
+      "finalScore": "1 - 2",
+      "pro": false
+    },
+    {
+      "home": "Servette FC",
+      "away": "BSC Young Boys",
+      "league": "İSV",
+      "date": "20.12.2026 15:30",
+      "prediction": "HT/FT 2/2",
+      "odds": 2.04,
+      "probability": 100.0,
+      "patternScore": 57.44,
+      "aiScore": 53,
+      "firstHalf": "0 - 1",
       "finalScore": "1 - 2",
       "pro": false
     }
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Asante Kotoko",
-      "away": "Port City",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 2.17,
-      "at": "20.12.2026 15:00"
+      "home": "Sheffield Wednesday",
+      "away": "Peterborough United",
+      "prediction": "Match Result 2",
+      "odds": 2.05,
+      "at": "22.12.2026 13:00"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4537919",
     "odds": 1.28,
     "patternScore": 68.75,
-    "patternText": "255.336/371.401",
+    "patternText": "255.342/371.413",
     "aiScore": 68,
     "picks": 2
   },
@@ -343,7 +343,7 @@
       "matchCode": "4537919",
       "odds": 1.28,
       "patternScore": 68.75,
-      "patternText": "255.336/371.401",
+      "patternText": "255.342/371.413",
       "aiScore": 68,
       "picks": 2
     },
@@ -355,7 +355,7 @@
       "matchCode": "4584373",
       "odds": 1.28,
       "patternScore": 68.65,
-      "patternText": "241.437/351.689",
+      "patternText": "241.443/351.701",
       "aiScore": 68,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4540507",
       "odds": 1.11,
       "patternScore": 67.21,
-      "patternText": "190.311/283.160",
+      "patternText": "190.313/283.164",
       "aiScore": 83,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4517084",
       "odds": 1.11,
       "patternScore": 68.62,
-      "patternText": "290.947/424.016",
+      "patternText": "290.953/424.028",
       "aiScore": 80,
       "picks": 1
     },
@@ -391,7 +391,7 @@
       "matchCode": "4574117",
       "odds": 1.11,
       "patternScore": 68.05,
-      "patternText": "259.216/380.923",
+      "patternText": "259.222/380.935",
       "aiScore": 78,
       "picks": 3
     }
