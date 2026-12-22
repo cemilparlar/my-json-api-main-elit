@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 06:53",
+  "updatedAt": "22.12.2026 07:01",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 136,
       "rate": 52.2
     },
-    "totalAnalyses": 1470282,
+    "totalAnalyses": 1470287,
     "leagues": 268,
     "pro": {
       "won": 1105,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 378,
-    "analyses30d": 18640
+    "analyses24h": 376,
+    "analyses30d": 18635
   },
   "recentWins": [
     {
@@ -211,23 +211,59 @@
       "away": "Punjab FC"
     },
     {
+      "type": "updated",
+      "at": "22.12.2026 07:01",
+      "home": "Smail",
+      "away": "Oman FC"
+    },
+    {
+      "type": "kickoff",
+      "home": "Lg Hn Acb",
+      "away": "Hong Linh Ha Tinh",
+      "at": "22.12.2026 10:00"
+    },
+    {
       "type": "analysis",
-      "count": 378
+      "count": 376
     }
   ],
   "today": {
-    "home": "Konyaspor",
-    "away": "Umraniyespor",
-    "league": "TÜK",
-    "date": "22.12.2026 11:30",
-    "matchCode": "4584360",
-    "odds": 1.23,
-    "patternScore": 69.38,
-    "patternText": "129.785/187.056",
-    "aiScore": 77,
-    "picks": 1
+    "home": "Mbarara City",
+    "away": "Bul",
+    "league": "UGA",
+    "date": "22.12.2026 13:00",
+    "matchCode": "4547721",
+    "odds": 1.29,
+    "patternScore": 66.55,
+    "patternText": "159.667/239.907",
+    "aiScore": 63,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Mbarara City",
+      "away": "Bul",
+      "league": "UGA",
+      "date": "22.12.2026 13:00",
+      "matchCode": "4547721",
+      "odds": 1.29,
+      "patternScore": 66.55,
+      "patternText": "159.667/239.907",
+      "aiScore": 63,
+      "picks": 2
+    },
+    {
+      "home": "Hull City U21",
+      "away": "Huddersfield Town",
+      "league": "INGPDL",
+      "date": "22.12.2026 13:00",
+      "matchCode": "4540703",
+      "odds": 1.27,
+      "patternScore": 67.68,
+      "patternText": "177.890/262.829",
+      "aiScore": 67,
+      "picks": 1
+    },
     {
       "home": "Konyaspor",
       "away": "Umraniyespor",
@@ -262,30 +298,6 @@
       "patternScore": 70.06,
       "patternText": "290.711/414.938",
       "aiScore": 71,
-      "picks": 1
-    },
-    {
-      "home": "Bengaluru FC",
-      "away": "Punjab FC",
-      "league": "HİNSL",
-      "date": "22.12.2026 11:30",
-      "matchCode": "4572380",
-      "odds": 1.15,
-      "patternScore": 69.14,
-      "patternText": "240.514/347.867",
-      "aiScore": 77,
-      "picks": 2
-    },
-    {
-      "home": "Smail",
-      "away": "Oman FC",
-      "league": "UMM",
-      "date": "22.12.2026 12:45",
-      "matchCode": "4585547",
-      "odds": 1.1,
-      "patternScore": 65.23,
-      "patternText": "211.207/323.791",
-      "aiScore": 94,
       "picks": 1
     }
   ],
