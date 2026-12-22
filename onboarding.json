@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 06:05",
+  "updatedAt": "22.12.2026 06:13",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 136,
       "rate": 52.2
     },
-    "totalAnalyses": 1470234,
+    "totalAnalyses": 1470255,
     "leagues": 268,
     "pro": {
       "won": 1105,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 375,
-    "analyses30d": 18637
+    "analyses24h": 373,
+    "analyses30d": 18635
   },
   "recentWins": [
     {
@@ -188,6 +188,12 @@
     },
     {
       "type": "updated",
+      "at": "22.12.2026 06:05",
+      "home": "Lg Hn Acb",
+      "away": "Hong Linh Ha Tinh"
+    },
+    {
+      "type": "updated",
       "at": "22.12.2026 05:14",
       "home": "Portimonense U23",
       "away": "Leixoes SC U23"
@@ -200,58 +206,28 @@
     },
     {
       "type": "updated",
-      "at": "22.12.2026 05:07",
-      "home": "Phu Dong FC",
-      "away": "Viettel FC"
-    },
-    {
-      "type": "updated",
       "at": "22.12.2026 00:30",
       "home": "Arnett Gardens",
       "away": "Racing United"
     },
     {
       "type": "analysis",
-      "count": 375
+      "count": 373
     }
   ],
   "today": {
-    "home": "Phu Dong FC",
-    "away": "Viettel FC",
-    "league": "VİET",
-    "date": "22.12.2026 11:00",
-    "matchCode": "4551395",
-    "odds": 1.26,
-    "patternScore": 68.85,
-    "patternText": "220.496/320.268",
-    "aiScore": 69,
-    "picks": 2
+    "home": "Konyaspor",
+    "away": "Umraniyespor",
+    "league": "TÜK",
+    "date": "22.12.2026 11:30",
+    "matchCode": "4584360",
+    "odds": 1.23,
+    "patternScore": 69.38,
+    "patternText": "129.785/187.056",
+    "aiScore": 77,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Phu Dong FC",
-      "away": "Viettel FC",
-      "league": "VİET",
-      "date": "22.12.2026 11:00",
-      "matchCode": "4551395",
-      "odds": 1.26,
-      "patternScore": 68.85,
-      "patternText": "220.496/320.268",
-      "aiScore": 69,
-      "picks": 2
-    },
-    {
-      "home": "Persebaya Surabaya",
-      "away": "Persik Kediri",
-      "league": "ENDL1",
-      "date": "22.12.2026 12:00",
-      "matchCode": "4550458",
-      "odds": 1.23,
-      "patternScore": 68.26,
-      "patternText": "228.159/334.235",
-      "aiScore": 67,
-      "picks": 3
-    },
     {
       "home": "Konyaspor",
       "away": "Umraniyespor",
@@ -263,6 +239,18 @@
       "patternText": "129.785/187.056",
       "aiScore": 77,
       "picks": 1
+    },
+    {
+      "home": "Lg Hn Acb",
+      "away": "Hong Linh Ha Tinh",
+      "league": "VİET",
+      "date": "22.12.2026 10:00",
+      "matchCode": "4551394",
+      "odds": 1.19,
+      "patternScore": 70.21,
+      "patternText": "285.502/406.621",
+      "aiScore": 72,
+      "picks": 2
     },
     {
       "home": "Saipa",
@@ -287,6 +275,18 @@
       "patternText": "240.514/347.867",
       "aiScore": 77,
       "picks": 2
+    },
+    {
+      "home": "Portimonense U23",
+      "away": "Leixoes SC U23",
+      "league": "PORU23",
+      "date": "22.12.2026 11:00",
+      "matchCode": "4523218",
+      "odds": 1.1,
+      "patternScore": 71.94,
+      "patternText": "189.809/263.860",
+      "aiScore": 94,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
