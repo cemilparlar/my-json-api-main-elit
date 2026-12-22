@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 18:12",
+  "updatedAt": "22.12.2026 18:20",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 163,
       "rate": 63.2
     },
-    "totalAnalyses": 1472045,
+    "totalAnalyses": 1472054,
     "leagues": 264,
     "pro": {
       "won": 1097,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 361,
-    "analyses30d": 17737
+    "analyses24h": 359,
+    "analyses30d": 17710
   },
   "recentWins": [
     {
@@ -275,27 +275,9 @@
     },
     {
       "type": "updated",
-      "at": "22.12.2026 18:09",
-      "home": "Charlton Athletic",
-      "away": "Stoke City U21"
-    },
-    {
-      "type": "updated",
       "at": "22.12.2026 17:29",
       "home": "Mansfield Town",
       "away": "Leyton Orient"
-    },
-    {
-      "type": "updated",
-      "at": "22.12.2026 12:16",
-      "home": "Maroons",
-      "away": "Express FC"
-    },
-    {
-      "type": "updated",
-      "at": "22.12.2026 12:16",
-      "home": "Mbarara City",
-      "away": "Bul"
     },
     {
       "type": "updated",
@@ -311,42 +293,48 @@
     },
     {
       "type": "updated",
-      "at": "22.12.2026 12:18",
-      "home": "Asyut Petroleum",
-      "away": "ENPPI"
-    },
-    {
-      "type": "updated",
       "at": "22.12.2026 14:09",
       "home": "Estoril Praia U23",
       "away": "FC Vizela U23"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 17:09",
+      "home": "FC Porto B",
+      "away": "Sporting CP B"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 18:08",
+      "home": "SC Braga",
+      "away": "Academico FC Viseu"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 18:09",
+      "home": "Notts County",
+      "away": "Blackpool"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 17:28",
+      "home": "Wycombe Wanderers",
+      "away": "Arsenal U21"
     }
   ],
   "today": {
-    "home": "SC Braga",
-    "away": "Academico FC Viseu",
-    "league": "POR",
-    "date": "22.12.2026 18:45",
-    "matchCode": "4517084",
-    "odds": 1.61,
+    "home": "Wycombe Wanderers",
+    "away": "Arsenal U21",
+    "league": "İNTK",
+    "date": "22.12.2026 19:00",
+    "matchCode": "4584375",
+    "odds": 1.6,
     "patternScore": 67.6,
-    "patternText": "182.387/269.802",
-    "aiScore": 56,
-    "picks": 2
+    "patternText": "269.478/398.646",
+    "aiScore": 57,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "SC Braga",
-      "away": "Academico FC Viseu",
-      "league": "POR",
-      "date": "22.12.2026 18:45",
-      "matchCode": "4517084",
-      "odds": 1.61,
-      "patternScore": 67.6,
-      "patternText": "182.387/269.802",
-      "aiScore": 56,
-      "picks": 2
-    },
     {
       "home": "Wycombe Wanderers",
       "away": "Arsenal U21",
@@ -358,6 +346,18 @@
       "patternText": "269.478/398.646",
       "aiScore": 57,
       "picks": 1
+    },
+    {
+      "home": "Notts County",
+      "away": "Blackpool",
+      "league": "İNTK",
+      "date": "22.12.2026 19:00",
+      "matchCode": "4584373",
+      "odds": 1.29,
+      "patternScore": 67.94,
+      "patternText": "241.660/355.705",
+      "aiScore": 66,
+      "picks": 4
     },
     {
       "home": "Nkana",
@@ -392,7 +392,7 @@
       "odds": 1.1,
       "patternScore": 70.42,
       "patternText": "327.497/465.037",
-      "aiScore": 89,
+      "aiScore": 90,
       "picks": 2
     }
   ],
