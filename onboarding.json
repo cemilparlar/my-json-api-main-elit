@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 08:00",
+  "updatedAt": "22.12.2026 08:08",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 71,
-      "lost": 65,
-      "total": 136,
-      "rate": 52.2
+      "won": 70,
+      "lost": 62,
+      "total": 132,
+      "rate": 53.0
     },
     "totalAnalyses": 1470409,
     "leagues": 268,
@@ -188,6 +188,12 @@
     },
     {
       "type": "updated",
+      "at": "22.12.2026 07:54",
+      "home": "Dewa United FC",
+      "away": "Bali United"
+    },
+    {
+      "type": "updated",
       "at": "22.12.2026 06:44",
       "home": "Lg Hn Acb",
       "away": "Hong Linh Ha Tinh"
@@ -227,12 +233,6 @@
       "at": "22.12.2026 07:01",
       "home": "Smail",
       "away": "Oman FC"
-    },
-    {
-      "type": "updated",
-      "at": "22.12.2026 07:22",
-      "home": "Hull City U21",
-      "away": "Huddersfield Town"
     }
   ],
   "today": {
@@ -273,6 +273,18 @@
       "picks": 2
     },
     {
+      "home": "FC Goa",
+      "away": "Atk Mohun Bagan",
+      "league": "HİNSL",
+      "date": "22.12.2026 14:00",
+      "matchCode": "4572381",
+      "odds": 1.2,
+      "patternScore": 68.91,
+      "patternText": "250.112/362.961",
+      "aiScore": 70,
+      "picks": 2
+    },
+    {
       "home": "Lg Hn Acb",
       "away": "Hong Linh Ha Tinh",
       "league": "VİET",
@@ -295,18 +307,6 @@
       "patternText": "290.711/414.938",
       "aiScore": 71,
       "picks": 1
-    },
-    {
-      "home": "Bengaluru FC",
-      "away": "Punjab FC",
-      "league": "HİNSL",
-      "date": "22.12.2026 11:30",
-      "matchCode": "4572380",
-      "odds": 1.15,
-      "patternScore": 69.14,
-      "patternText": "240.514/347.867",
-      "aiScore": 77,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
