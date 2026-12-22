@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 14:56",
+  "updatedAt": "22.12.2026 15:05",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 75,
+      "won": 74,
       "lost": 40,
-      "total": 115,
-      "rate": 65.2
+      "total": 114,
+      "rate": 64.9
     },
-    "totalAnalyses": 1471392,
+    "totalAnalyses": 1471519,
     "leagues": 264,
     "pro": {
-      "won": 1094,
+      "won": 1091,
       "lost": 450,
-      "total": 1544,
-      "rate": 70.9
+      "total": 1541,
+      "rate": 70.8
     },
     "insights": {
-      "won": 1882,
+      "won": 1877,
       "lost": 804,
-      "total": 2686,
-      "rate": 70.1
+      "total": 2681,
+      "rate": 70.0
     },
     "coupons": {
       "won": 3,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 386,
-    "analyses30d": 18135
+    "analyses24h": 385,
+    "analyses30d": 18044
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.18,
       "probability": 100.0,
       "patternScore": 56.67,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 1",
       "pro": false
@@ -88,7 +88,7 @@
       "odds": 2.17,
       "probability": 100.0,
       "patternScore": 57.34,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "3 - 0",
       "pro": false
@@ -102,7 +102,7 @@
       "odds": 2.04,
       "probability": 100.0,
       "patternScore": 57.44,
-      "aiScore": 53,
+      "aiScore": 52,
       "firstHalf": "0 - 1",
       "finalScore": "1 - 2",
       "pro": false
@@ -116,7 +116,7 @@
       "odds": 1.85,
       "probability": 72.22,
       "patternScore": 67.61,
-      "aiScore": 53,
+      "aiScore": 52,
       "firstHalf": "1 - 2",
       "finalScore": "2 - 2",
       "pro": false
@@ -236,30 +236,18 @@
     }
   ],
   "today": {
-    "home": "Wycombe Wanderers",
-    "away": "Arsenal U21",
-    "league": "İNTK",
-    "date": "22.12.2026 19:00",
-    "matchCode": "4584375",
-    "odds": 1.7,
-    "patternScore": 68.16,
-    "patternText": "262.040/384.464",
-    "aiScore": 56,
-    "picks": 1
+    "home": "SC Braga",
+    "away": "Academico FC Viseu",
+    "league": "POR",
+    "date": "22.12.2026 18:45",
+    "matchCode": "4517084",
+    "odds": 1.62,
+    "patternScore": 68.72,
+    "patternText": "165.568/240.927",
+    "aiScore": 57,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Wycombe Wanderers",
-      "away": "Arsenal U21",
-      "league": "İNTK",
-      "date": "22.12.2026 19:00",
-      "matchCode": "4584375",
-      "odds": 1.7,
-      "patternScore": 68.16,
-      "patternText": "262.040/384.464",
-      "aiScore": 56,
-      "picks": 1
-    },
     {
       "home": "SC Braga",
       "away": "Academico FC Viseu",
@@ -268,33 +256,9 @@
       "matchCode": "4517084",
       "odds": 1.62,
       "patternScore": 68.72,
-      "patternText": "165.516/240.851",
+      "patternText": "165.568/240.927",
       "aiScore": 57,
       "picks": 4
-    },
-    {
-      "home": "CR Belouizdad",
-      "away": "JS Kabylie",
-      "league": "CZYR",
-      "date": "22.12.2026 19:00",
-      "matchCode": "4546193",
-      "odds": 1.41,
-      "patternScore": 67.93,
-      "patternText": "279.133/410.940",
-      "aiScore": 59,
-      "picks": 2
-    },
-    {
-      "home": "Istanbul Basaksehir",
-      "away": "Bursaspor",
-      "league": "TÜK",
-      "date": "22.12.2026 15:30",
-      "matchCode": "4584353",
-      "odds": 1.41,
-      "patternScore": 68.45,
-      "patternText": "231.057/337.577",
-      "aiScore": 60,
-      "picks": 2
     },
     {
       "home": "FC Porto B",
@@ -304,9 +268,45 @@
       "matchCode": "4517391",
       "odds": 1.28,
       "patternScore": 68.14,
-      "patternText": "259.312/380.539",
+      "patternText": "259.352/380.611",
       "aiScore": 68,
       "picks": 3
+    },
+    {
+      "home": "CR Belouizdad",
+      "away": "JS Kabylie",
+      "league": "CZYR",
+      "date": "22.12.2026 19:00",
+      "matchCode": "4546193",
+      "odds": 1.23,
+      "patternScore": 67.75,
+      "patternText": "188.546/278.277",
+      "aiScore": 69,
+      "picks": 2
+    },
+    {
+      "home": "Notts County",
+      "away": "Blackpool",
+      "league": "İNTK",
+      "date": "22.12.2026 19:00",
+      "matchCode": "4584373",
+      "odds": 1.19,
+      "patternScore": 69.1,
+      "patternText": "323.267/467.806",
+      "aiScore": 75,
+      "picks": 2
+    },
+    {
+      "home": "Charlton Athletic",
+      "away": "Stoke City U21",
+      "league": "İNPLK",
+      "date": "22.12.2026 19:00",
+      "matchCode": "4540507",
+      "odds": 1.11,
+      "patternScore": 67.21,
+      "patternText": "190.247/283.054",
+      "aiScore": 83,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
