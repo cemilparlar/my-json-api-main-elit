@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 17:15",
+  "updatedAt": "22.12.2026 17:23",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 162,
       "rate": 61.7
     },
-    "totalAnalyses": 1471922,
+    "totalAnalyses": 1471932,
     "leagues": 264,
     "pro": {
       "won": 1100,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 361,
-    "analyses30d": 17767
+    "analyses24h": 358,
+    "analyses30d": 17763
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "22.12.2026 17:10",
-      "home": "Charlton Athletic",
-      "away": "Stoke City U21"
-    },
-    {
-      "type": "updated",
       "at": "22.12.2026 12:16",
       "home": "Maroons",
       "away": "Express FC"
@@ -320,6 +314,12 @@
       "at": "22.12.2026 16:08",
       "home": "National Bank of Egypt",
       "away": "Al Qanah"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 17:09",
+      "home": "FC Porto B",
+      "away": "Sporting CP B"
     }
   ],
   "today": {
@@ -348,30 +348,6 @@
       "picks": 2
     },
     {
-      "home": "Notts County",
-      "away": "Blackpool",
-      "league": "İNTK",
-      "date": "22.12.2026 19:00",
-      "matchCode": "4584373",
-      "odds": 1.28,
-      "patternScore": 68.65,
-      "patternText": "241.505/351.815",
-      "aiScore": 68,
-      "picks": 3
-    },
-    {
-      "home": "Charlton Athletic",
-      "away": "Stoke City U21",
-      "league": "İNPLK",
-      "date": "22.12.2026 19:00",
-      "matchCode": "4540507",
-      "odds": 1.11,
-      "patternScore": 67.21,
-      "patternText": "190.375/283.258",
-      "aiScore": 83,
-      "picks": 1
-    },
-    {
       "home": "SC Braga",
       "away": "Academico FC Viseu",
       "league": "POR",
@@ -380,7 +356,7 @@
       "odds": 1.11,
       "patternScore": 68.61,
       "patternText": "291.047/424.222",
-      "aiScore": 79,
+      "aiScore": 80,
       "picks": 1
     },
     {
@@ -394,6 +370,30 @@
       "patternText": "259.296/381.065",
       "aiScore": 77,
       "picks": 3
+    },
+    {
+      "home": "FC Porto B",
+      "away": "Sporting CP B",
+      "league": "POR2",
+      "date": "22.12.2026 18:00",
+      "matchCode": "4517391",
+      "odds": 1.09,
+      "patternScore": 71.86,
+      "patternText": "230.955/321.400",
+      "aiScore": 96,
+      "picks": 1
+    },
+    {
+      "home": "Mansfield Town",
+      "away": "Leyton Orient",
+      "league": "İN1",
+      "date": "22.12.2026 19:45",
+      "matchCode": "4489322",
+      "odds": 1.08,
+      "patternScore": 69.28,
+      "patternText": "249.481/360.086",
+      "aiScore": 96,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
