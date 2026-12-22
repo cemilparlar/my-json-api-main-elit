@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 14:06",
+  "updatedAt": "22.12.2026 14:15",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 61,
+      "won": 62,
       "lost": 28,
-      "total": 89,
-      "rate": 68.5
+      "total": 90,
+      "rate": 68.9
     },
-    "totalAnalyses": 1471162,
+    "totalAnalyses": 1471270,
     "leagues": 265,
     "pro": {
-      "won": 1090,
+      "won": 1091,
       "lost": 443,
-      "total": 1533,
+      "total": 1534,
       "rate": 71.1
     },
     "insights": {
-      "won": 1876,
+      "won": 1877,
       "lost": 797,
-      "total": 2673,
+      "total": 2674,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 383,
-    "analyses30d": 18144
+    "analyses24h": 386,
+    "analyses30d": 18147
   },
   "recentWins": [
     {
@@ -212,18 +212,6 @@
     },
     {
       "type": "updated",
-      "at": "22.12.2026 11:21",
-      "home": "Persebaya Surabaya",
-      "away": "Persik Kediri"
-    },
-    {
-      "type": "updated",
-      "at": "22.12.2026 11:00",
-      "home": "Bangkok United",
-      "away": "Chiangrai United"
-    },
-    {
-      "type": "updated",
       "at": "22.12.2026 12:16",
       "home": "Maroons",
       "away": "Express FC"
@@ -233,6 +221,18 @@
       "at": "22.12.2026 12:16",
       "home": "Mbarara City",
       "away": "Bul"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 13:16",
+      "home": "FC Goa",
+      "away": "Atk Mohun Bagan"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 09:23",
+      "home": "FC Famalicao U23",
+      "away": "Academico FC Viseu"
     }
   ],
   "today": {
@@ -243,7 +243,7 @@
     "matchCode": "4537917",
     "odds": 1.48,
     "patternScore": 67.83,
-    "patternText": "242.043/356.848",
+    "patternText": "242.049/356.872",
     "aiScore": 57,
     "picks": 2
   },
@@ -256,7 +256,7 @@
       "matchCode": "4537917",
       "odds": 1.48,
       "patternScore": 67.83,
-      "patternText": "242.043/356.848",
+      "patternText": "242.049/356.872",
       "aiScore": 57,
       "picks": 2
     },
@@ -268,7 +268,7 @@
       "matchCode": "4546193",
       "odds": 1.41,
       "patternScore": 67.93,
-      "patternText": "279.111/410.888",
+      "patternText": "279.117/410.912",
       "aiScore": 59,
       "picks": 2
     },
@@ -280,7 +280,7 @@
       "matchCode": "4517391",
       "odds": 1.29,
       "patternScore": 68.29,
-      "patternText": "407.864/597.252",
+      "patternText": "407.886/597.304",
       "aiScore": 67,
       "picks": 1
     },
@@ -291,8 +291,8 @@
       "date": "22.12.2026 19:00",
       "matchCode": "4584373",
       "odds": 1.19,
-      "patternScore": 69.11,
-      "patternText": "323.181/467.654",
+      "patternScore": 69.1,
+      "patternText": "323.187/467.678",
       "aiScore": 75,
       "picks": 2
     },
@@ -304,25 +304,32 @@
       "matchCode": "4523946",
       "odds": 1.13,
       "patternScore": 70.24,
-      "patternText": "155.978/222.071",
+      "patternText": "155.980/222.079",
       "aiScore": 84,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "SC Braga",
+      "away": "Academico FC Viseu",
+      "league": "POR",
+      "at": "22.12.2026 14:10",
+      "count": 8
+    },
+    {
+      "home": "Inter",
+      "away": "SS Lazio",
+      "league": "İTSK",
+      "at": "22.12.2026 14:10",
+      "count": 4
+    },
+    {
       "home": "Istanbul Basaksehir",
       "away": "Bursaspor",
       "league": "TÜK",
       "at": "22.12.2026 13:52",
       "count": 3
-    },
-    {
-      "home": "SC Braga",
-      "away": "Academico FC Viseu",
-      "league": "POR",
-      "at": "22.12.2026 12:58",
-      "count": 4
     },
     {
       "home": "Adana 01 FK",
@@ -372,13 +379,6 @@
       "league": "POR",
       "at": "21.12.2026 18:21",
       "count": 4
-    },
-    {
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "league": "TSL",
-      "at": "21.12.2026 14:18",
-      "count": 5
     }
   ],
   "paywall": {
