@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 12:50",
+  "updatedAt": "22.12.2026 12:58",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 61,
+      "won": 58,
       "lost": 47,
-      "total": 108,
-      "rate": 56.5
+      "total": 105,
+      "rate": 55.2
     },
-    "totalAnalyses": 1471030,
+    "totalAnalyses": 1471060,
     "leagues": 266,
     "pro": {
       "won": 1098,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 381,
-    "analyses30d": 18343
+    "analyses24h": 390,
+    "analyses30d": 18352
   },
   "recentWins": [
     {
@@ -311,11 +311,18 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "SC Braga",
+      "away": "Academico FC Viseu",
+      "league": "POR",
+      "at": "22.12.2026 12:58",
+      "count": 4
+    },
+    {
       "home": "Adana 01 FK",
       "away": "Amed SK",
       "league": "TÜK",
-      "at": "22.12.2026 12:39",
-      "count": 1
+      "at": "22.12.2026 12:58",
+      "count": 8
     },
     {
       "home": "Istanbul Basaksehir",
@@ -372,13 +379,6 @@
       "league": "TSL",
       "at": "21.12.2026 14:18",
       "count": 5
-    },
-    {
-      "home": "Manisa FK",
-      "away": "Sariyer",
-      "league": "T1L",
-      "at": "21.12.2026 11:07",
-      "count": 3
     }
   ],
   "paywall": {
