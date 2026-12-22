@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 05:41",
+  "updatedAt": "22.12.2026 05:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 136,
       "rate": 52.2
     },
-    "totalAnalyses": 1470215,
+    "totalAnalyses": 1470223,
     "leagues": 268,
     "pro": {
       "won": 1105,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 369,
-    "analyses30d": 18633
+    "analyses24h": 376,
+    "analyses30d": 18640
   },
   "recentWins": [
     {
@@ -194,6 +194,12 @@
     },
     {
       "type": "updated",
+      "at": "22.12.2026 05:47",
+      "home": "Bengaluru FC",
+      "away": "Punjab FC"
+    },
+    {
+      "type": "updated",
       "at": "22.12.2026 05:07",
       "home": "Phu Dong FC",
       "away": "Viettel FC"
@@ -206,7 +212,7 @@
     },
     {
       "type": "analysis",
-      "count": 369
+      "count": 376
     }
   ],
   "today": {
@@ -285,6 +291,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Istanbul Basaksehir",
+      "away": "Bursaspor",
+      "league": "TÜK",
+      "at": "22.12.2026 05:48",
+      "count": 2
+    },
+    {
+      "home": "Konyaspor",
+      "away": "Umraniyespor",
+      "league": "TÜK",
+      "at": "22.12.2026 05:48",
+      "count": 3
+    },
+    {
       "home": "Athletic Bilbao",
       "away": "Real Betis",
       "league": "İS1",
@@ -339,20 +359,6 @@
       "league": "İTSK",
       "at": "21.12.2026 06:50",
       "count": 7
-    },
-    {
-      "home": "SC Braga",
-      "away": "Academico FC Viseu",
-      "league": "POR",
-      "at": "21.12.2026 06:48",
-      "count": 4
-    },
-    {
-      "home": "CD Santa Clara",
-      "away": "Vitoria Guimaraes",
-      "league": "POR",
-      "at": "20.12.2026 19:39",
-      "count": 4
     }
   ],
   "paywall": {
