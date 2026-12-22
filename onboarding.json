@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 01:00",
+  "updatedAt": "22.12.2026 01:21",
   "config": {
     "pages": [
       "engine",
@@ -36,9 +36,9 @@
       "rate": 71.1
     },
     "insights": {
-      "won": 1896,
-      "lost": 810,
-      "total": 2706,
+      "won": 1895,
+      "lost": 808,
+      "total": 2703,
       "rate": 70.1
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 33.3
     },
     "analyses24h": 363,
-    "analyses30d": 18696
+    "analyses30d": 18693
   },
   "recentWins": [
     {
@@ -194,12 +194,6 @@
     },
     {
       "type": "updated",
-      "at": "21.12.2026 19:04",
-      "home": "Chelsea",
-      "away": "Aston Villa"
-    },
-    {
-      "type": "updated",
       "at": "22.12.2026 00:30",
       "home": "Arnett Gardens",
       "away": "Racing United"
@@ -235,6 +229,18 @@
       "picks": 5
     },
     {
+      "home": "Mbarara City",
+      "away": "Bul",
+      "league": "UGA",
+      "date": "22.12.2026 13:00",
+      "matchCode": "4547721",
+      "odds": 1.29,
+      "patternScore": 66.55,
+      "patternText": "159.667/239.907",
+      "aiScore": 64,
+      "picks": 2
+    },
+    {
       "home": "Phu Dong FC",
       "away": "Viettel FC",
       "league": "VİET",
@@ -247,6 +253,18 @@
       "picks": 1
     },
     {
+      "home": "Hull City U21",
+      "away": "Huddersfield Town",
+      "league": "INGPDL",
+      "date": "22.12.2026 13:00",
+      "matchCode": "4540703",
+      "odds": 1.27,
+      "patternScore": 67.68,
+      "patternText": "177.890/262.829",
+      "aiScore": 68,
+      "picks": 1
+    },
+    {
       "home": "Persebaya Surabaya",
       "away": "Persik Kediri",
       "league": "ENDL1",
@@ -255,32 +273,8 @@
       "odds": 1.23,
       "patternScore": 68.26,
       "patternText": "228.159/334.235",
-      "aiScore": 68,
+      "aiScore": 67,
       "picks": 3
-    },
-    {
-      "home": "Saipa",
-      "away": "Fard Alborz",
-      "league": "IRANAZ",
-      "date": "22.12.2026 10:30",
-      "matchCode": "4586512",
-      "odds": 1.17,
-      "patternScore": 70.06,
-      "patternText": "290.711/414.938",
-      "aiScore": 72,
-      "picks": 1
-    },
-    {
-      "home": "Portimonense U23",
-      "away": "Leixoes SC U23",
-      "league": "PORU23",
-      "date": "22.12.2026 11:00",
-      "matchCode": "4523218",
-      "odds": 1.15,
-      "patternScore": 69.16,
-      "patternText": "240.232/347.334",
-      "aiScore": 89,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
