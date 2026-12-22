@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 07:01",
+  "updatedAt": "22.12.2026 07:09",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 136,
       "rate": 52.2
     },
-    "totalAnalyses": 1470287,
+    "totalAnalyses": 1470299,
     "leagues": 268,
     "pro": {
       "won": 1105,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 376,
-    "analyses30d": 18635
+    "analyses24h": 375,
+    "analyses30d": 18634
   },
   "recentWins": [
     {
@@ -212,19 +212,27 @@
     },
     {
       "type": "updated",
+      "at": "22.12.2026 07:00",
+      "home": "Malut United",
+      "away": "Pss Sleman"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 07:00",
+      "home": "PSIM Yogyakarta",
+      "away": "Garudayaksa"
+    },
+    {
+      "type": "updated",
       "at": "22.12.2026 07:01",
       "home": "Smail",
       "away": "Oman FC"
     },
     {
       "type": "kickoff",
-      "home": "Lg Hn Acb",
-      "away": "Hong Linh Ha Tinh",
-      "at": "22.12.2026 10:00"
-    },
-    {
-      "type": "analysis",
-      "count": 376
+      "home": "PSIM Yogyakarta",
+      "away": "Garudayaksa",
+      "at": "22.12.2026 08:30"
     }
   ],
   "today": {
@@ -236,7 +244,7 @@
     "odds": 1.29,
     "patternScore": 66.55,
     "patternText": "159.667/239.907",
-    "aiScore": 63,
+    "aiScore": 64,
     "picks": 2
   },
   "todayList": [
@@ -249,7 +257,7 @@
       "odds": 1.29,
       "patternScore": 66.55,
       "patternText": "159.667/239.907",
-      "aiScore": 63,
+      "aiScore": 64,
       "picks": 2
     },
     {
@@ -261,6 +269,18 @@
       "odds": 1.27,
       "patternScore": 67.68,
       "patternText": "177.890/262.829",
+      "aiScore": 67,
+      "picks": 1
+    },
+    {
+      "home": "Malut United",
+      "away": "Pss Sleman",
+      "league": "ENDL1",
+      "date": "22.12.2026 08:30",
+      "matchCode": "4550456",
+      "odds": 1.24,
+      "patternScore": 67.36,
+      "patternText": "140.962/209.281",
       "aiScore": 67,
       "picks": 1
     },
@@ -287,18 +307,6 @@
       "patternText": "286.482/408.113",
       "aiScore": 71,
       "picks": 2
-    },
-    {
-      "home": "Saipa",
-      "away": "Fard Alborz",
-      "league": "IRANAZ",
-      "date": "22.12.2026 10:30",
-      "matchCode": "4586512",
-      "odds": 1.17,
-      "patternScore": 70.06,
-      "patternText": "290.711/414.938",
-      "aiScore": 71,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
