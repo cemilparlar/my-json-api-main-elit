@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 12:42",
+  "updatedAt": "22.12.2026 12:50",
   "config": {
     "pages": [
       "engine",
@@ -23,11 +23,11 @@
     "days": 7,
     "last24h": {
       "won": 61,
-      "lost": 49,
-      "total": 110,
-      "rate": 55.5
+      "lost": 47,
+      "total": 108,
+      "rate": 56.5
     },
-    "totalAnalyses": 1471005,
+    "totalAnalyses": 1471030,
     "leagues": 266,
     "pro": {
       "won": 1098,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 387,
-    "analyses30d": 18344
+    "analyses24h": 381,
+    "analyses30d": 18343
   },
   "recentWins": [
     {
@@ -261,18 +261,6 @@
       "picks": 2
     },
     {
-      "home": "Gil Vicente U23",
-      "away": "SL Benfica U23",
-      "league": "PORU23",
-      "date": "22.12.2026 15:00",
-      "matchCode": "4523219",
-      "odds": 1.3,
-      "patternScore": 67.75,
-      "patternText": "245.372/362.168",
-      "aiScore": 59,
-      "picks": 1
-    },
-    {
       "home": "Felgueiras U23",
       "away": "Sporting CP U23",
       "league": "PORU23",
@@ -285,6 +273,18 @@
       "picks": 1
     },
     {
+      "home": "SC Braga",
+      "away": "Academico FC Viseu",
+      "league": "POR",
+      "date": "22.12.2026 18:45",
+      "matchCode": "4517084",
+      "odds": 1.23,
+      "patternScore": 68.16,
+      "patternText": "250.677/367.804",
+      "aiScore": 71,
+      "picks": 1
+    },
+    {
       "home": "National Bank of Egypt",
       "away": "Al Qanah",
       "league": "MSR",
@@ -293,7 +293,7 @@
       "odds": 1.16,
       "patternScore": 69.08,
       "patternText": "256.024/370.641",
-      "aiScore": 84,
+      "aiScore": 83,
       "picks": 2
     },
     {
@@ -305,7 +305,7 @@
       "odds": 1.13,
       "patternScore": 70.24,
       "patternText": "155.936/222.017",
-      "aiScore": 84,
+      "aiScore": 83,
       "picks": 1
     }
   ],
