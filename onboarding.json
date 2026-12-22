@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 12:08",
+  "updatedAt": "22.12.2026 12:16",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 64,
-      "lost": 51,
-      "total": 115,
-      "rate": 55.7
+      "lost": 48,
+      "total": 112,
+      "rate": 57.1
     },
-    "totalAnalyses": 1470936,
+    "totalAnalyses": 1470947,
     "leagues": 266,
     "pro": {
       "won": 1104,
-      "lost": 443,
-      "total": 1547,
+      "lost": 442,
+      "total": 1546,
       "rate": 71.4
     },
     "insights": {
-      "won": 1893,
-      "lost": 800,
-      "total": 2693,
+      "won": 1891,
+      "lost": 798,
+      "total": 2689,
       "rate": 70.3
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 33.3
     },
     "analyses24h": 400,
-    "analyses30d": 18413
+    "analyses30d": 18414
   },
   "recentWins": [
     {
@@ -230,36 +230,24 @@
     },
     {
       "type": "updated",
-      "at": "22.12.2026 11:58",
+      "at": "22.12.2026 12:16",
       "home": "Maroons",
       "away": "Express FC"
     }
   ],
   "today": {
-    "home": "Smail",
-    "away": "Oman FC",
-    "league": "UMM",
-    "date": "22.12.2026 12:45",
-    "matchCode": "4585547",
-    "odds": 1.49,
-    "patternScore": 68.21,
-    "patternText": "216.601/317.560",
-    "aiScore": 54,
+    "home": "Abu Qair",
+    "away": "Wadi Degla",
+    "league": "MSR",
+    "date": "22.12.2026 15:00",
+    "matchCode": "4537917",
+    "odds": 1.48,
+    "patternScore": 67.83,
+    "patternText": "241.989/356.782",
+    "aiScore": 57,
     "picks": 2
   },
   "todayList": [
-    {
-      "home": "Smail",
-      "away": "Oman FC",
-      "league": "UMM",
-      "date": "22.12.2026 12:45",
-      "matchCode": "4585547",
-      "odds": 1.49,
-      "patternScore": 68.21,
-      "patternText": "216.601/317.560",
-      "aiScore": 54,
-      "picks": 2
-    },
     {
       "home": "Abu Qair",
       "away": "Wadi Degla",
@@ -306,6 +294,18 @@
       "patternScore": 65.21,
       "patternText": "308.454/473.031",
       "aiScore": 64,
+      "picks": 3
+    },
+    {
+      "home": "National Bank of Egypt",
+      "away": "Al Qanah",
+      "league": "MSR",
+      "date": "22.12.2026 18:00",
+      "matchCode": "4537919",
+      "odds": 1.17,
+      "patternScore": 68.27,
+      "patternText": "253.498/371.309",
+      "aiScore": 84,
       "picks": 3
     }
   ],
