@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 05:00",
+  "updatedAt": "22.12.2026 05:08",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 136,
       "rate": 52.2
     },
-    "totalAnalyses": 1467809,
+    "totalAnalyses": 1467811,
     "leagues": 268,
     "pro": {
       "won": 1105,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 362,
-    "analyses30d": 18632
+    "analyses24h": 364,
+    "analyses30d": 18634
   },
   "recentWins": [
     {
@@ -188,28 +188,52 @@
     },
     {
       "type": "updated",
+      "at": "22.12.2026 05:06",
+      "home": "SC Farense U23",
+      "away": "Penafiel U23"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 05:07",
+      "home": "Phu Dong FC",
+      "away": "Viettel FC"
+    },
+    {
+      "type": "updated",
       "at": "22.12.2026 00:30",
       "home": "Arnett Gardens",
       "away": "Racing United"
     },
     {
       "type": "analysis",
-      "count": 362
+      "count": 364
     }
   ],
   "today": {
-    "home": "Saipa",
-    "away": "Fard Alborz",
-    "league": "IRANAZ",
-    "date": "22.12.2026 10:30",
-    "matchCode": "4586512",
-    "odds": 1.17,
-    "patternScore": 70.06,
-    "patternText": "290.711/414.938",
-    "aiScore": 71,
+    "home": "Phu Dong FC",
+    "away": "Viettel FC",
+    "league": "VİET",
+    "date": "22.12.2026 11:00",
+    "matchCode": "4551395",
+    "odds": 1.27,
+    "patternScore": 69.07,
+    "patternText": "223.670/323.818",
+    "aiScore": 69,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Phu Dong FC",
+      "away": "Viettel FC",
+      "league": "VİET",
+      "date": "22.12.2026 11:00",
+      "matchCode": "4551395",
+      "odds": 1.27,
+      "patternScore": 69.07,
+      "patternText": "223.670/323.818",
+      "aiScore": 69,
+      "picks": 1
+    },
     {
       "home": "Saipa",
       "away": "Fard Alborz",
@@ -223,51 +247,39 @@
       "picks": 1
     },
     {
-      "home": "Abu Qair",
-      "away": "Wadi Degla",
-      "league": "MSR",
-      "date": "22.12.2026 15:00",
-      "matchCode": "4537917",
-      "odds": 1.71,
-      "patternScore": 66.89,
-      "patternText": "158.941/237.626",
-      "aiScore": 52,
-      "picks": 7
-    },
-    {
-      "home": "Asyut Petroleum",
-      "away": "ENPPI",
-      "league": "MSR",
-      "date": "22.12.2026 15:00",
-      "matchCode": "4537916",
-      "odds": 1.32,
-      "patternScore": 68.03,
-      "patternText": "234.364/344.508",
-      "aiScore": 59,
-      "picks": 2
-    },
-    {
-      "home": "Mbarara City",
-      "away": "Bul",
-      "league": "UGA",
-      "date": "22.12.2026 13:00",
-      "matchCode": "4547721",
-      "odds": 1.29,
-      "patternScore": 66.55,
-      "patternText": "159.667/239.907",
-      "aiScore": 63,
-      "picks": 2
-    },
-    {
-      "home": "Phu Dong FC",
-      "away": "Viettel FC",
-      "league": "VİET",
+      "home": "Portimonense U23",
+      "away": "Leixoes SC U23",
+      "league": "PORU23",
       "date": "22.12.2026 11:00",
-      "matchCode": "4551395",
-      "odds": 1.27,
-      "patternScore": 69.07,
-      "patternText": "223.670/323.818",
-      "aiScore": 69,
+      "matchCode": "4523218",
+      "odds": 1.15,
+      "patternScore": 69.16,
+      "patternText": "240.232/347.334",
+      "aiScore": 89,
+      "picks": 1
+    },
+    {
+      "home": "SC Farense U23",
+      "away": "Penafiel U23",
+      "league": "PORU23",
+      "date": "22.12.2026 11:00",
+      "matchCode": "4523223",
+      "odds": 1.11,
+      "patternScore": 70.66,
+      "patternText": "307.751/435.567",
+      "aiScore": 80,
+      "picks": 1
+    },
+    {
+      "home": "Rayong FC",
+      "away": "Sisaket United",
+      "league": "TAY",
+      "date": "22.12.2026 11:00",
+      "matchCode": "4539149",
+      "odds": 1.08,
+      "patternScore": 70.19,
+      "patternText": "246.218/350.789",
+      "aiScore": 91,
       "picks": 1
     }
   ],
