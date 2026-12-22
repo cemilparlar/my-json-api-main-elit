@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "22.12.2026 16:10",
+  "updatedAt": "22.12.2026 16:18",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 95,
-      "lost": 49,
-      "total": 144,
+      "won": 97,
+      "lost": 50,
+      "total": 147,
       "rate": 66.0
     },
-    "totalAnalyses": 1471780,
+    "totalAnalyses": 1471794,
     "leagues": 264,
     "pro": {
-      "won": 1092,
-      "lost": 451,
-      "total": 1543,
+      "won": 1094,
+      "lost": 452,
+      "total": 1546,
       "rate": 70.8
     },
     "insights": {
-      "won": 1885,
-      "lost": 807,
-      "total": 2692,
+      "won": 1887,
+      "lost": 808,
+      "total": 2695,
       "rate": 70.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 374,
-    "analyses30d": 17878
+    "analyses24h": 373,
+    "analyses30d": 17867
   },
   "recentWins": [
     {
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "22.12.2026 10:16",
-      "home": "Rayong FC",
-      "away": "Sisaket United"
-    },
-    {
-      "type": "updated",
       "at": "22.12.2026 12:16",
       "home": "Maroons",
       "away": "Express FC"
@@ -320,31 +314,37 @@
       "at": "22.12.2026 14:09",
       "home": "Estoril Praia U23",
       "away": "FC Vizela U23"
+    },
+    {
+      "type": "updated",
+      "at": "22.12.2026 16:08",
+      "home": "National Bank of Egypt",
+      "away": "Al Qanah"
     }
   ],
   "today": {
-    "home": "SC Braga",
-    "away": "Academico FC Viseu",
-    "league": "POR",
-    "date": "22.12.2026 18:45",
-    "matchCode": "4517084",
-    "odds": 1.27,
-    "patternScore": 68.35,
-    "patternText": "152.254/222.758",
-    "aiScore": 72,
+    "home": "National Bank of Egypt",
+    "away": "Al Qanah",
+    "league": "MSR",
+    "date": "22.12.2026 18:00",
+    "matchCode": "4537919",
+    "odds": 1.28,
+    "patternScore": 68.75,
+    "patternText": "255.316/371.353",
+    "aiScore": 68,
     "picks": 2
   },
   "todayList": [
     {
-      "home": "SC Braga",
-      "away": "Academico FC Viseu",
-      "league": "POR",
-      "date": "22.12.2026 18:45",
-      "matchCode": "4517084",
-      "odds": 1.27,
-      "patternScore": 68.35,
-      "patternText": "152.254/222.758",
-      "aiScore": 72,
+      "home": "National Bank of Egypt",
+      "away": "Al Qanah",
+      "league": "MSR",
+      "date": "22.12.2026 18:00",
+      "matchCode": "4537919",
+      "odds": 1.28,
+      "patternScore": 68.75,
+      "patternText": "255.316/371.353",
+      "aiScore": 68,
       "picks": 2
     },
     {
@@ -368,7 +368,7 @@
       "odds": 1.19,
       "patternScore": 69.1,
       "patternText": "323.363/467.944",
-      "aiScore": 75,
+      "aiScore": 76,
       "picks": 2
     },
     {
@@ -384,16 +384,16 @@
       "picks": 1
     },
     {
-      "home": "National Bank of Egypt",
-      "away": "Al Qanah",
-      "league": "MSR",
-      "date": "22.12.2026 18:00",
-      "matchCode": "4537919",
+      "home": "SC Braga",
+      "away": "Academico FC Viseu",
+      "league": "POR",
+      "date": "22.12.2026 18:45",
+      "matchCode": "4517084",
       "odds": 1.11,
-      "patternScore": 70.39,
-      "patternText": "334.058/474.573",
-      "aiScore": 83,
-      "picks": 2
+      "patternScore": 68.62,
+      "patternText": "290.927/423.976",
+      "aiScore": 80,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
