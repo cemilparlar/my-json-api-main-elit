@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 06:00",
+  "updatedAt": "23.12.2026 06:15",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 169,
       "rate": 61.5
     },
-    "totalAnalyses": 1472517,
+    "totalAnalyses": 1472524,
     "leagues": 264,
     "pro": {
       "won": 1086,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 350,
-    "analyses30d": 17576
+    "analyses24h": 355,
+    "analyses30d": 17581
   },
   "recentWins": [
     {
@@ -275,9 +275,21 @@
     },
     {
       "type": "updated",
+      "at": "23.12.2026 06:09",
+      "home": "Persib Bandung",
+      "away": "Bhayangkara Presisi Indonesia FC"
+    },
+    {
+      "type": "updated",
       "at": "23.12.2026 01:02",
       "home": "America Women",
       "away": "Monterrey Women"
+    },
+    {
+      "type": "updated",
+      "at": "23.12.2026 06:08",
+      "home": "Rasi Salai Uni",
+      "away": "Prachuap FC"
     },
     {
       "type": "updated",
@@ -293,7 +305,7 @@
     },
     {
       "type": "analysis",
-      "count": 350
+      "count": 355
     }
   ],
   "today": {
@@ -334,6 +346,18 @@
       "picks": 1
     },
     {
+      "home": "Persib Bandung",
+      "away": "Bhayangkara Presisi Indonesia FC",
+      "league": "ENDL1",
+      "date": "23.12.2026 12:00",
+      "matchCode": "4550461",
+      "odds": 1.27,
+      "patternScore": 68.46,
+      "patternText": "221.273/323.228",
+      "aiScore": 66,
+      "picks": 1
+    },
+    {
       "home": "Niroye Zamini",
       "away": "Nb Abbas",
       "league": "IRANAZ",
@@ -356,18 +380,6 @@
       "patternText": "207.667/303.325",
       "aiScore": 69,
       "picks": 3
-    },
-    {
-      "home": "Sukhothai FC",
-      "away": "BG Pathum United",
-      "league": "TAY",
-      "date": "23.12.2026 11:30",
-      "matchCode": "4539153",
-      "odds": 1.21,
-      "patternScore": 69.63,
-      "patternText": "237.193/340.661",
-      "aiScore": 85,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
