@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 06:23",
+  "updatedAt": "23.12.2026 06:31",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 169,
       "rate": 61.5
     },
-    "totalAnalyses": 1472527,
+    "totalAnalyses": 1472534,
     "leagues": 264,
     "pro": {
       "won": 1086,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 355,
-    "analyses30d": 17581
+    "analyses24h": 358,
+    "analyses30d": 17584
   },
   "recentWins": [
     {
@@ -292,23 +292,47 @@
       "away": "Esteghlal Khuze"
     },
     {
+      "type": "kickoff",
+      "home": "Sanfrecce Hiroshima",
+      "away": "Gamba Osaka",
+      "at": "23.12.2026 09:30"
+    },
+    {
+      "type": "kickoff",
+      "home": "FC Machida Zelvia",
+      "away": "Kashiwa Reysol",
+      "at": "23.12.2026 09:30"
+    },
+    {
       "type": "analysis",
-      "count": 355
+      "count": 358
     }
   ],
   "today": {
-    "home": "Bandirmaspor",
-    "away": "Genclerbirligi",
-    "league": "TÜK",
-    "date": "23.12.2026 10:00",
-    "matchCode": "4584351",
-    "odds": 1.32,
-    "patternScore": 66.71,
-    "patternText": "142.083/212.983",
-    "aiScore": 65,
+    "home": "Al Jabalain",
+    "away": "Al Adalah",
+    "league": "SUUD1",
+    "date": "23.12.2026 12:25",
+    "matchCode": "4538776",
+    "odds": 1.46,
+    "patternScore": 69.7,
+    "patternText": "137.962/197.925",
+    "aiScore": 62,
     "picks": 2
   },
   "todayList": [
+    {
+      "home": "Al Jabalain",
+      "away": "Al Adalah",
+      "league": "SUUD1",
+      "date": "23.12.2026 12:25",
+      "matchCode": "4538776",
+      "odds": 1.46,
+      "patternScore": 69.7,
+      "patternText": "137.962/197.925",
+      "aiScore": 62,
+      "picks": 2
+    },
     {
       "home": "Bandirmaspor",
       "away": "Genclerbirligi",
@@ -356,18 +380,6 @@
       "patternText": "237.193/340.661",
       "aiScore": 85,
       "picks": 2
-    },
-    {
-      "home": "Shahin Bandar",
-      "away": "Besat Kermansha",
-      "league": "IRANAZ",
-      "date": "23.12.2026 12:00",
-      "matchCode": "4586519",
-      "odds": 1.15,
-      "patternScore": 70.46,
-      "patternText": "150.618/213.770",
-      "aiScore": 90,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
