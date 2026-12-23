@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 02:15",
+  "updatedAt": "23.12.2026 02:41",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 164,
       "rate": 61.6
     },
-    "totalAnalyses": 1472413,
+    "totalAnalyses": 1472414,
     "leagues": 264,
     "pro": {
       "won": 1082,
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "23.12.2026 02:34",
+      "home": "Madura United",
+      "away": "Persita Tangerang"
+    },
+    {
+      "type": "updated",
       "at": "23.12.2026 01:02",
       "home": "America Women",
       "away": "Monterrey Women"
@@ -285,18 +291,30 @@
     }
   ],
   "today": {
-    "home": "Al Jabalain",
-    "away": "Al Adalah",
-    "league": "SUUD1",
-    "date": "23.12.2026 12:25",
-    "matchCode": "4538776",
-    "odds": 1.46,
-    "patternScore": 69.7,
-    "patternText": "137.950/197.909",
-    "aiScore": 63,
-    "picks": 2
+    "home": "Madura United",
+    "away": "Persita Tangerang",
+    "league": "ENDL1",
+    "date": "23.12.2026 08:30",
+    "matchCode": "4550460",
+    "odds": 1.12,
+    "patternScore": 70.78,
+    "patternText": "272.919/385.570",
+    "aiScore": 93,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Madura United",
+      "away": "Persita Tangerang",
+      "league": "ENDL1",
+      "date": "23.12.2026 08:30",
+      "matchCode": "4550460",
+      "odds": 1.12,
+      "patternScore": 70.78,
+      "patternText": "272.919/385.570",
+      "aiScore": 93,
+      "picks": 1
+    },
     {
       "home": "Al Jabalain",
       "away": "Al Adalah",
@@ -334,28 +352,16 @@
       "picks": 1
     },
     {
-      "home": "Shahin Bandar",
-      "away": "Besat Kermansha",
-      "league": "IRANAZ",
-      "date": "23.12.2026 12:00",
-      "matchCode": "4586519",
-      "odds": 1.15,
-      "patternScore": 70.46,
-      "patternText": "150.606/213.754",
-      "aiScore": 90,
-      "picks": 1
-    },
-    {
-      "home": "Mes Shahr-E Ba",
-      "away": "Esteghlal Khuze",
-      "league": "IRAN",
-      "date": "23.12.2026 11:30",
-      "matchCode": "4580268",
-      "odds": 1.14,
-      "patternScore": 70.38,
-      "patternText": "296.423/421.175",
-      "aiScore": 81,
-      "picks": 1
+      "home": "Hajer",
+      "away": "Damak",
+      "league": "SUUD1",
+      "date": "23.12.2026 14:35",
+      "matchCode": "4538777",
+      "odds": 1.2,
+      "patternScore": 69.71,
+      "patternText": "257.531/369.453",
+      "aiScore": 80,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
