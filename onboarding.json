@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 06:46",
+  "updatedAt": "23.12.2026 06:55",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 169,
       "rate": 61.5
     },
-    "totalAnalyses": 1472545,
+    "totalAnalyses": 1472553,
     "leagues": 264,
     "pro": {
       "won": 1086,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 355,
-    "analyses30d": 17581
+    "analyses24h": 361,
+    "analyses30d": 17587
   },
   "recentWins": [
     {
@@ -293,15 +293,21 @@
     },
     {
       "type": "updated",
-      "at": "23.12.2026 06:46",
-      "home": "FC Machida Zelvia",
-      "away": "Kashiwa Reysol"
+      "at": "23.12.2026 06:47",
+      "home": "Partizan Tiran",
+      "away": "Af Elbasani"
     },
     {
       "type": "updated",
       "at": "23.12.2026 05:32",
       "home": "Mes Shahr-E Ba",
       "away": "Esteghlal Khuze"
+    },
+    {
+      "type": "updated",
+      "at": "23.12.2026 06:47",
+      "home": "Bandirmaspor",
+      "away": "Genclerbirligi"
     },
     {
       "type": "kickoff",
@@ -313,12 +319,6 @@
       "type": "kickoff",
       "home": "Sanfrecce Hiroshima",
       "away": "Gamba Osaka",
-      "at": "23.12.2026 09:30"
-    },
-    {
-      "type": "kickoff",
-      "home": "FC Machida Zelvia",
-      "away": "Kashiwa Reysol",
       "at": "23.12.2026 09:30"
     }
   ],
@@ -348,18 +348,6 @@
       "picks": 2
     },
     {
-      "home": "Bandirmaspor",
-      "away": "Genclerbirligi",
-      "league": "TÜK",
-      "date": "23.12.2026 10:00",
-      "matchCode": "4584351",
-      "odds": 1.32,
-      "patternScore": 66.71,
-      "patternText": "142.083/212.983",
-      "aiScore": 65,
-      "picks": 2
-    },
-    {
       "home": "Niroye Zamini",
       "away": "Nb Abbas",
       "league": "IRANAZ",
@@ -368,20 +356,8 @@
       "odds": 1.25,
       "patternScore": 69.21,
       "patternText": "295.726/427.258",
-      "aiScore": 72,
+      "aiScore": 73,
       "picks": 1
-    },
-    {
-      "home": "FC Machida Zelvia",
-      "away": "Kashiwa Reysol",
-      "league": "JPK",
-      "date": "23.12.2026 09:30",
-      "matchCode": "4585516",
-      "odds": 1.22,
-      "patternScore": 68.46,
-      "patternText": "207.667/303.325",
-      "aiScore": 69,
-      "picks": 3
     },
     {
       "home": "Sukhothai FC",
@@ -394,9 +370,40 @@
       "patternText": "237.193/340.661",
       "aiScore": 85,
       "picks": 2
+    },
+    {
+      "home": "Shahin Bandar",
+      "away": "Besat Kermansha",
+      "league": "IRANAZ",
+      "date": "23.12.2026 12:00",
+      "matchCode": "4586519",
+      "odds": 1.15,
+      "patternScore": 70.46,
+      "patternText": "150.618/213.770",
+      "aiScore": 90,
+      "picks": 1
+    },
+    {
+      "home": "Yokohama FC",
+      "away": "Yokohama F. Marinos",
+      "league": "JPK",
+      "date": "23.12.2026 10:00",
+      "matchCode": "4585519",
+      "odds": 1.15,
+      "patternScore": 69.24,
+      "patternText": "228.597/330.144",
+      "aiScore": 75,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bandirmaspor",
+      "away": "Genclerbirligi",
+      "league": "TÜK",
+      "at": "23.12.2026 06:47",
+      "count": 11
+    },
     {
       "home": "FC Machida Zelvia",
       "away": "Kashiwa Reysol",
@@ -424,13 +431,6 @@
       "league": "TÜK",
       "at": "23.12.2026 05:32",
       "count": 1
-    },
-    {
-      "home": "Bandirmaspor",
-      "away": "Genclerbirligi",
-      "league": "TÜK",
-      "at": "23.12.2026 05:32",
-      "count": 5
     },
     {
       "home": "Shimizu S-Pulse",
