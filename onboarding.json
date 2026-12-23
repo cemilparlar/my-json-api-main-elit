@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 05:30",
+  "updatedAt": "23.12.2026 05:39",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 169,
       "rate": 61.5
     },
-    "totalAnalyses": 1472483,
+    "totalAnalyses": 1472501,
     "leagues": 264,
     "pro": {
       "won": 1086,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 338,
-    "analyses30d": 17565
+    "analyses24h": 351,
+    "analyses30d": 17578
   },
   "recentWins": [
     {
@@ -280,8 +280,20 @@
       "away": "Monterrey Women"
     },
     {
+      "type": "updated",
+      "at": "23.12.2026 05:31",
+      "home": "Sukhothai FC",
+      "away": "BG Pathum United"
+    },
+    {
+      "type": "updated",
+      "at": "23.12.2026 05:32",
+      "home": "Mes Shahr-E Ba",
+      "away": "Esteghlal Khuze"
+    },
+    {
       "type": "analysis",
-      "count": 338
+      "count": 351
     }
   ],
   "today": {
@@ -346,19 +358,47 @@
       "picks": 2
     },
     {
-      "home": "Sanfrecce Hiroshima",
-      "away": "Gamba Osaka",
-      "league": "JPK",
-      "date": "23.12.2026 09:30",
-      "matchCode": "4585517",
-      "odds": 1.06,
-      "patternScore": 70.99,
-      "patternText": "274.309/386.392",
-      "aiScore": 97,
+      "home": "Mes Shahr-E Ba",
+      "away": "Esteghlal Khuze",
+      "league": "IRAN",
+      "date": "23.12.2026 11:30",
+      "matchCode": "4580268",
+      "odds": 1.14,
+      "patternScore": 70.38,
+      "patternText": "296.443/421.207",
+      "aiScore": 80,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Alanyaspor",
+      "away": "1461 Trabzon FK",
+      "league": "TÜK",
+      "at": "23.12.2026 05:33",
+      "count": 1
+    },
+    {
+      "home": "Fatih Karagumruk",
+      "away": "Rizespor",
+      "league": "TÜK",
+      "at": "23.12.2026 05:33",
+      "count": 3
+    },
+    {
+      "home": "Erzurumspor FK",
+      "away": "Antalyaspor",
+      "league": "TÜK",
+      "at": "23.12.2026 05:32",
+      "count": 1
+    },
+    {
+      "home": "Bandirmaspor",
+      "away": "Genclerbirligi",
+      "league": "TÜK",
+      "at": "23.12.2026 05:32",
+      "count": 5
+    },
     {
       "home": "Shimizu S-Pulse",
       "away": "Kashima Antlers",
@@ -400,34 +440,6 @@
       "league": "POR",
       "at": "22.12.2026 18:08",
       "count": 4
-    },
-    {
-      "home": "Istanbul Basaksehir",
-      "away": "Bursaspor",
-      "league": "TÜK",
-      "at": "22.12.2026 14:30",
-      "count": 5
-    },
-    {
-      "home": "Adana 01 FK",
-      "away": "Amed SK",
-      "league": "TÜK",
-      "at": "22.12.2026 12:58",
-      "count": 8
-    },
-    {
-      "home": "Kasimpasa",
-      "away": "Malatya Yesilyu",
-      "league": "TÜK",
-      "at": "22.12.2026 11:40",
-      "count": 6
-    },
-    {
-      "home": "Konyaspor",
-      "away": "Umraniyespor",
-      "league": "TÜK",
-      "at": "22.12.2026 11:00",
-      "count": 3
     }
   ],
   "paywall": {
