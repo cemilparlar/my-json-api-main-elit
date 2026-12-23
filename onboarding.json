@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 04:19",
+  "updatedAt": "23.12.2026 04:27",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 169,
       "rate": 61.5
     },
-    "totalAnalyses": 1472436,
+    "totalAnalyses": 1472437,
     "leagues": 264,
     "pro": {
       "won": 1086,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 335,
-    "analyses30d": 17564
+    "analyses24h": 334,
+    "analyses30d": 17563
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.18,
       "probability": 100.0,
       "patternScore": 56.67,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 1",
       "pro": false
@@ -74,7 +74,7 @@
       "odds": 3.02,
       "probability": 75.0,
       "patternScore": 63.4,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "0 - 2",
       "finalScore": "0 - 2",
       "pro": false
@@ -281,7 +281,7 @@
     },
     {
       "type": "analysis",
-      "count": 335
+      "count": 334
     }
   ],
   "today": {
@@ -292,7 +292,7 @@
     "matchCode": "4585516",
     "odds": 1.22,
     "patternScore": 68.46,
-    "patternText": "207.649/303.295",
+    "patternText": "207.667/303.325",
     "aiScore": 69,
     "picks": 3
   },
@@ -305,9 +305,21 @@
       "matchCode": "4585516",
       "odds": 1.22,
       "patternScore": 68.46,
-      "patternText": "207.649/303.295",
+      "patternText": "207.667/303.325",
       "aiScore": 69,
       "picks": 3
+    },
+    {
+      "home": "Yokohama FC",
+      "away": "Yokohama F. Marinos",
+      "league": "JPK",
+      "date": "23.12.2026 10:00",
+      "matchCode": "4585519",
+      "odds": 1.15,
+      "patternScore": 69.24,
+      "patternText": "228.597/330.144",
+      "aiScore": 75,
+      "picks": 2
     },
     {
       "home": "Sanfrecce Hiroshima",
@@ -317,7 +329,7 @@
       "matchCode": "4585517",
       "odds": 1.06,
       "patternScore": 70.99,
-      "patternText": "274.291/386.362",
+      "patternText": "274.309/386.392",
       "aiScore": 97,
       "picks": 1
     },
@@ -329,7 +341,7 @@
       "matchCode": "4576094",
       "odds": 1.57,
       "patternScore": 67.58,
-      "patternText": "181.304/268.289",
+      "patternText": "181.310/268.299",
       "aiScore": 57,
       "picks": 3
     },
@@ -341,21 +353,9 @@
       "matchCode": "4538776",
       "odds": 1.46,
       "patternScore": 69.7,
-      "patternText": "137.956/197.915",
+      "patternText": "137.962/197.925",
       "aiScore": 62,
       "picks": 2
-    },
-    {
-      "home": "Al Masry",
-      "away": "El Gouna FC",
-      "league": "MSR",
-      "date": "23.12.2026 15:00",
-      "matchCode": "4537920",
-      "odds": 1.33,
-      "patternScore": 67.33,
-      "patternText": "172.543/256.257",
-      "aiScore": 66,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
