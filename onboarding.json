@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 07:14",
+  "updatedAt": "23.12.2026 07:22",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 169,
       "rate": 61.5
     },
-    "totalAnalyses": 1472600,
+    "totalAnalyses": 1472623,
     "leagues": 264,
     "pro": {
       "won": 1086,
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 385,
-    "analyses30d": 17611
+    "analyses24h": 382,
+    "analyses30d": 17608
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.18,
       "probability": 100.0,
       "patternScore": 56.67,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "1 - 0",
       "finalScore": "2 - 1",
       "pro": false
@@ -74,7 +74,7 @@
       "odds": 3.02,
       "probability": 75.0,
       "patternScore": 63.4,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 2",
       "finalScore": "0 - 2",
       "pro": false
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "23.12.2026 07:03",
-      "home": "Hatta Club",
-      "away": "Dubai United"
-    },
-    {
-      "type": "updated",
       "at": "23.12.2026 07:04",
       "home": "Al Ittihad Kal",
       "away": "Baniyas SC"
@@ -320,6 +314,12 @@
       "at": "23.12.2026 07:06",
       "home": "Nkana",
       "away": "Konkola Blades"
+    },
+    {
+      "type": "updated",
+      "at": "23.12.2026 06:47",
+      "home": "Partizan Tiran",
+      "away": "Af Elbasani"
     }
   ],
   "today": {
@@ -331,7 +331,7 @@
     "odds": 1.46,
     "patternScore": 69.7,
     "patternText": "137.962/197.925",
-    "aiScore": 62,
+    "aiScore": 63,
     "picks": 2
   },
   "todayList": [
@@ -344,7 +344,7 @@
       "odds": 1.46,
       "patternScore": 69.7,
       "patternText": "137.962/197.925",
-      "aiScore": 62,
+      "aiScore": 63,
       "picks": 2
     },
     {
@@ -356,8 +356,20 @@
       "odds": 1.25,
       "patternScore": 69.21,
       "patternText": "295.726/427.258",
-      "aiScore": 73,
+      "aiScore": 72,
       "picks": 1
+    },
+    {
+      "home": "Ntugasaze",
+      "away": "UPDF FC",
+      "league": "UGA",
+      "date": "23.12.2026 13:00",
+      "matchCode": "4547725",
+      "odds": 1.24,
+      "patternScore": 69.21,
+      "patternText": "254.208/367.290",
+      "aiScore": 70,
+      "picks": 2
     },
     {
       "home": "Sukhothai FC",
@@ -372,27 +384,15 @@
       "picks": 2
     },
     {
-      "home": "Shahin Bandar",
-      "away": "Besat Kermansha",
-      "league": "IRANAZ",
-      "date": "23.12.2026 12:00",
-      "matchCode": "4586519",
-      "odds": 1.15,
-      "patternScore": 70.46,
-      "patternText": "150.618/213.770",
-      "aiScore": 90,
-      "picks": 1
-    },
-    {
-      "home": "Yokohama FC",
-      "away": "Yokohama F. Marinos",
-      "league": "JPK",
-      "date": "23.12.2026 10:00",
-      "matchCode": "4585519",
-      "odds": 1.15,
-      "patternScore": 69.24,
-      "patternText": "228.597/330.144",
-      "aiScore": 75,
+      "home": "Sidama Bunna",
+      "away": "Ethiopian Insurance",
+      "league": "ETH",
+      "date": "23.12.2026 13:00",
+      "matchCode": "4572211",
+      "odds": 1.21,
+      "patternScore": 70.8,
+      "patternText": "204.647/289.065",
+      "aiScore": 79,
       "picks": 2
     }
   ],
@@ -401,8 +401,8 @@
       "home": "Erzurumspor FK",
       "away": "Antalyaspor",
       "league": "TÜK",
-      "at": "23.12.2026 07:05",
-      "count": 7
+      "at": "23.12.2026 07:20",
+      "count": 8
     },
     {
       "home": "Bandirmaspor",
