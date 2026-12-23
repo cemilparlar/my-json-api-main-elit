@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "23.12.2026 04:06",
+  "updatedAt": "23.12.2026 04:19",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 101,
-      "lost": 63,
-      "total": 164,
-      "rate": 61.6
+      "won": 104,
+      "lost": 65,
+      "total": 169,
+      "rate": 61.5
     },
-    "totalAnalyses": 1472428,
+    "totalAnalyses": 1472436,
     "leagues": 264,
     "pro": {
-      "won": 1085,
+      "won": 1086,
       "lost": 451,
-      "total": 1536,
-      "rate": 70.6
+      "total": 1537,
+      "rate": 70.7
     },
     "insights": {
-      "won": 1873,
-      "lost": 805,
-      "total": 2678,
+      "won": 1874,
+      "lost": 806,
+      "total": 2680,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 9,
       "rate": 33.3
     },
-    "analyses24h": 328,
-    "analyses30d": 17557
+    "analyses24h": 335,
+    "analyses30d": 17564
   },
   "recentWins": [
     {
@@ -281,7 +281,7 @@
     },
     {
       "type": "analysis",
-      "count": 328
+      "count": 335
     }
   ],
   "today": {
@@ -360,6 +360,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Shimizu S-Pulse",
+      "away": "Kashima Antlers",
+      "league": "JPK",
+      "at": "23.12.2026 04:12",
+      "count": 2
+    },
+    {
+      "home": "Yokohama FC",
+      "away": "Yokohama F. Marinos",
+      "league": "JPK",
+      "at": "23.12.2026 04:11",
+      "count": 5
+    },
+    {
       "home": "FC Machida Zelvia",
       "away": "Kashiwa Reysol",
       "league": "JPK",
@@ -414,20 +428,6 @@
       "league": "TÜK",
       "at": "22.12.2026 11:00",
       "count": 3
-    },
-    {
-      "home": "Athletic Bilbao",
-      "away": "Real Betis",
-      "league": "İS1",
-      "at": "21.12.2026 19:24",
-      "count": 7
-    },
-    {
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "21.12.2026 19:04",
-      "count": 6
     }
   ],
   "paywall": {
