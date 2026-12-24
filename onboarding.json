@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "24.12.2026 07:24",
+  "updatedAt": "24.12.2026 07:38",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 101,
-      "lost": 62,
-      "total": 163,
-      "rate": 62.0
+      "won": 102,
+      "lost": 66,
+      "total": 168,
+      "rate": 60.7
     },
-    "totalAnalyses": 1617569,
+    "totalAnalyses": 1617616,
     "leagues": 263,
     "pro": {
       "won": 1044,
@@ -36,9 +36,9 @@
       "rate": 70.4
     },
     "insights": {
-      "won": 1819,
-      "lost": 788,
-      "total": 2607,
+      "won": 1820,
+      "lost": 789,
+      "total": 2609,
       "rate": 69.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 241,
-    "analyses30d": 17370
+    "analyses24h": 263,
+    "analyses30d": 17392
   },
   "recentWins": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "type": "analysis",
-      "count": 241
+      "count": 263
     }
   ],
   "today": {
@@ -322,8 +322,8 @@
     "matchCode": "4576091",
     "odds": 1.39,
     "patternScore": 68.55,
-    "patternText": "233.125/340.065",
-    "aiScore": 59,
+    "patternText": "233.131/340.071",
+    "aiScore": 60,
     "picks": 2
   },
   "todayList": [
@@ -335,8 +335,8 @@
       "matchCode": "4576091",
       "odds": 1.39,
       "patternScore": 68.55,
-      "patternText": "233.125/340.065",
-      "aiScore": 59,
+      "patternText": "233.131/340.071",
+      "aiScore": 60,
       "picks": 2
     },
     {
@@ -347,7 +347,7 @@
       "matchCode": "4584358",
       "odds": 1.29,
       "patternScore": 68.43,
-      "patternText": "240.154/350.965",
+      "patternText": "240.160/350.971",
       "aiScore": 64,
       "picks": 2
     },
@@ -359,7 +359,7 @@
       "matchCode": "4583252",
       "odds": 1.26,
       "patternScore": 68.44,
-      "patternText": "234.044/341.988",
+      "patternText": "234.056/342.000",
       "aiScore": 64,
       "picks": 2
     },
@@ -370,8 +370,8 @@
       "date": "24.12.2026 12:30",
       "matchCode": "4538170",
       "odds": 1.2,
-      "patternScore": 68.1,
-      "patternText": "177.817/261.093",
+      "patternScore": 68.11,
+      "patternText": "177.831/261.107",
       "aiScore": 72,
       "picks": 1
     },
@@ -383,12 +383,26 @@
       "matchCode": "4580271",
       "odds": 1.17,
       "patternScore": 71.28,
-      "patternText": "172.478/241.986",
+      "patternText": "172.482/241.990",
       "aiScore": 90,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "league": "İNCL",
+      "at": "24.12.2026 07:37",
+      "count": 4
+    },
+    {
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "league": "İNCL",
+      "at": "24.12.2026 07:35",
+      "count": 5
+    },
     {
       "home": "Goztepe",
       "away": "Corum FK",
@@ -444,20 +458,6 @@
       "league": "JPK",
       "at": "23.12.2026 04:51",
       "count": 4
-    },
-    {
-      "home": "Yokohama FC",
-      "away": "Yokohama F. Marinos",
-      "league": "JPK",
-      "at": "23.12.2026 04:11",
-      "count": 5
-    },
-    {
-      "home": "Sanfrecce Hiroshima",
-      "away": "Gamba Osaka",
-      "league": "JPK",
-      "at": "23.12.2026 03:34",
-      "count": 1
     }
   ],
   "paywall": {
