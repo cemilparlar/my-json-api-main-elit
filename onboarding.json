@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "24.12.2026 17:54",
+  "updatedAt": "24.12.2026 18:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 77,
+      "won": 57,
       "lost": 25,
-      "total": 102,
-      "rate": 75.5
+      "total": 82,
+      "rate": 69.5
     },
-    "totalAnalyses": 1626366,
+    "totalAnalyses": 1626410,
     "leagues": 262,
     "pro": {
-      "won": 1049,
-      "lost": 436,
-      "total": 1485,
-      "rate": 70.6
+      "won": 1047,
+      "lost": 434,
+      "total": 1481,
+      "rate": 70.7
     },
     "insights": {
-      "won": 1816,
-      "lost": 781,
-      "total": 2597,
-      "rate": 69.9
+      "won": 1814,
+      "lost": 778,
+      "total": 2592,
+      "rate": 70.0
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1043,
-    "analyses30d": 18155
+    "analyses24h": 1023,
+    "analyses30d": 18142
   },
   "recentWins": [
     {
@@ -94,6 +94,20 @@
       "pro": false
     },
     {
+      "home": "Al Ittihad Al",
+      "away": "Zed",
+      "league": "MSR",
+      "date": "24.12.2026 15:00",
+      "prediction": "1st Half Under 0.5",
+      "odds": 1.88,
+      "probability": 80.0,
+      "patternScore": 66.88,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "2 - 0",
+      "pro": false
+    },
+    {
       "home": "Fajr Sepasi",
       "away": "Shams Azar Qazv",
       "league": "IRAN",
@@ -106,20 +120,6 @@
       "firstHalf": "1 - 1",
       "finalScore": "1 - 1",
       "pro": true
-    },
-    {
-      "home": "Karbala",
-      "away": "Diyala FC",
-      "league": "IRAK",
-      "date": "24.12.2026 15:30",
-      "prediction": "1st Half Result X",
-      "odds": 1.76,
-      "probability": 70.0,
-      "patternScore": 67.91,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "1 - 1",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Fajr Sepasi",
-      "away": "Shams Azar Qazv",
-      "prediction": "1st Half Result X",
-      "odds": 1.79,
-      "at": "24.12.2026 11:30"
+      "home": "Al Ittihad Al",
+      "away": "Zed",
+      "prediction": "1st Half Under 0.5",
+      "odds": 1.88,
+      "at": "24.12.2026 15:00"
     },
     {
       "type": "updated",
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Usm Annaba",
-    "away": "MSP Batna",
-    "league": "CZYR2",
-    "date": "25.12.2026 14:00",
-    "matchCode": "4588937",
-    "odds": 2.02,
-    "patternScore": 67.96,
-    "patternText": "269.411/396.455",
-    "aiScore": 52,
-    "picks": 2
+    "home": "Chainat Hornbi",
+    "away": "Tero Sasana",
+    "league": "TAY1",
+    "date": "25.12.2026 12:00",
+    "matchCode": "4539429",
+    "odds": 1.06,
+    "patternScore": 70.13,
+    "patternText": "289.372/412.616",
+    "aiScore": 96,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Chainat Hornbi",
+      "away": "Tero Sasana",
+      "league": "TAY1",
+      "date": "25.12.2026 12:00",
+      "matchCode": "4539429",
+      "odds": 1.06,
+      "patternScore": 70.13,
+      "patternText": "289.372/412.616",
+      "aiScore": 96,
+      "picks": 1
+    },
     {
       "home": "Usm Annaba",
       "away": "MSP Batna",
@@ -367,7 +379,7 @@
       "matchCode": "4538175",
       "odds": 1.57,
       "patternScore": 67.32,
-      "patternText": "180.056/267.469",
+      "patternText": "180.088/267.507",
       "aiScore": 54,
       "picks": 4
     },
@@ -379,20 +391,8 @@
       "matchCode": "4583690",
       "odds": 1.45,
       "patternScore": 68.1,
-      "patternText": "257.075/377.474",
+      "patternText": "257.077/377.476",
       "aiScore": 53,
-      "picks": 2
-    },
-    {
-      "home": "USM Alger",
-      "away": "MC Alger",
-      "league": "CZYR",
-      "date": "25.12.2026 17:00",
-      "matchCode": "4546175",
-      "odds": 1.33,
-      "patternScore": 68.0,
-      "patternText": "296.576/436.146",
-      "aiScore": 60,
       "picks": 2
     }
   ],
