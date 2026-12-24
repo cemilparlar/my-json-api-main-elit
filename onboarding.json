@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "24.12.2026 12:15",
+  "updatedAt": "24.12.2026 12:23",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 82,
-      "lost": 49,
-      "total": 131,
-      "rate": 62.6
+      "won": 79,
+      "lost": 41,
+      "total": 120,
+      "rate": 65.8
     },
-    "totalAnalyses": 1622262,
+    "totalAnalyses": 1622299,
     "leagues": 263,
     "pro": {
-      "won": 1037,
-      "lost": 435,
-      "total": 1472,
-      "rate": 70.4
+      "won": 1036,
+      "lost": 433,
+      "total": 1469,
+      "rate": 70.5
     },
     "insights": {
-      "won": 1805,
-      "lost": 783,
-      "total": 2588,
-      "rate": 69.7
+      "won": 1804,
+      "lost": 781,
+      "total": 2585,
+      "rate": 69.8
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1113,
-    "analyses30d": 18261
+    "analyses24h": 1106,
+    "analyses30d": 18252
   },
   "recentWins": [
     {
@@ -372,18 +372,6 @@
       "picks": 2
     },
     {
-      "home": "Al Nasr Dubai",
-      "away": "Khorfakkan Club",
-      "league": "BAE",
-      "date": "24.12.2026 12:50",
-      "matchCode": "4576091",
-      "odds": 1.28,
-      "patternScore": 68.37,
-      "patternText": "127.126/185.946",
-      "aiScore": 61,
-      "picks": 4
-    },
-    {
       "home": "Al Sharjah",
       "away": "Al Ain",
       "league": "BAE",
@@ -392,7 +380,19 @@
       "odds": 1.28,
       "patternScore": 68.53,
       "patternText": "256.616/374.474",
-      "aiScore": 62,
+      "aiScore": 61,
+      "picks": 4
+    },
+    {
+      "home": "Raja Club Athletic",
+      "away": "Wydad AC",
+      "league": "FAS",
+      "date": "24.12.2026 18:00",
+      "matchCode": "4587120",
+      "odds": 1.27,
+      "patternScore": 67.83,
+      "patternText": "223.935/330.150",
+      "aiScore": 59,
       "picks": 4
     }
   ],
