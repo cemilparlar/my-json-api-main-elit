@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "24.12.2026 14:43",
+  "updatedAt": "24.12.2026 14:51",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 92,
       "rate": 72.8
     },
-    "totalAnalyses": 1624160,
+    "totalAnalyses": 1624478,
     "leagues": 263,
     "pro": {
-      "won": 1038,
+      "won": 1037,
       "lost": 432,
-      "total": 1470,
+      "total": 1469,
       "rate": 70.6
     },
     "insights": {
-      "won": 1803,
-      "lost": 778,
-      "total": 2581,
+      "won": 1801,
+      "lost": 777,
+      "total": 2578,
       "rate": 69.9
     },
     "coupons": {
@@ -94,6 +94,20 @@
       "pro": false
     },
     {
+      "home": "Tanta FC",
+      "away": "Kahraba Ismailia",
+      "league": "MSR2",
+      "date": "24.12.2026 12:30",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.96,
+      "probability": 100.0,
+      "patternScore": 55.97,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 2",
+      "pro": false
+    },
+    {
       "home": "Erzurumspor FK",
       "away": "Antalyaspor",
       "league": "TÜK",
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "3 - 0",
       "finalScore": "6 - 0",
-      "pro": false
-    },
-    {
-      "home": "Kasimpasa",
-      "away": "Malatya Yesilyu",
-      "league": "TÜK",
-      "date": "22.12.2026 13:30",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.84,
-      "probability": 100.0,
-      "patternScore": 55.98,
-      "aiScore": 51,
-      "firstHalf": "1 - 0",
-      "finalScore": "5 - 3",
       "pro": false
     }
   ],
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Erzurumspor FK",
-      "away": "Antalyaspor",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.95,
-      "at": "23.12.2026 13:00"
+      "home": "Tanta FC",
+      "away": "Kahraba Ismailia",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.96,
+      "at": "24.12.2026 12:30"
     },
     {
       "type": "updated",
@@ -281,13 +281,13 @@
     },
     {
       "type": "updated",
-      "at": "24.12.2026 14:25",
+      "at": "24.12.2026 14:45",
       "home": "Al Sharjah",
       "away": "Al Ain"
     },
     {
       "type": "updated",
-      "at": "24.12.2026 12:09",
+      "at": "24.12.2026 14:45",
       "home": "Petrojet",
       "away": "Modern Sc"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4583253",
     "odds": 1.56,
     "patternScore": 68.42,
-    "patternText": "215.833/315.467",
+    "patternText": "215.873/315.519",
     "aiScore": 55,
     "picks": 2
   },
@@ -343,7 +343,7 @@
       "matchCode": "4583253",
       "odds": 1.56,
       "patternScore": 68.42,
-      "patternText": "215.833/315.467",
+      "patternText": "215.873/315.519",
       "aiScore": 55,
       "picks": 2
     },
@@ -355,7 +355,7 @@
       "matchCode": "4576095",
       "odds": 1.37,
       "patternScore": 68.12,
-      "patternText": "223.420/327.996",
+      "patternText": "223.464/328.060",
       "aiScore": 58,
       "picks": 4
     },
@@ -367,7 +367,7 @@
       "matchCode": "4587120",
       "odds": 1.27,
       "patternScore": 67.83,
-      "patternText": "223.987/330.218",
+      "patternText": "224.031/330.274",
       "aiScore": 60,
       "picks": 4
     },
@@ -379,7 +379,7 @@
       "matchCode": "4540974",
       "odds": 1.23,
       "patternScore": 69.02,
-      "patternText": "143.119/207.348",
+      "patternText": "143.139/207.376",
       "aiScore": 69,
       "picks": 2
     },
@@ -391,7 +391,7 @@
       "matchCode": "4523714",
       "odds": 1.09,
       "patternScore": 70.01,
-      "patternText": "274.424/391.975",
+      "patternText": "274.464/392.027",
       "aiScore": 98,
       "picks": 1
     }
