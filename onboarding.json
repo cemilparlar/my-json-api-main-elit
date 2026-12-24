@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "24.12.2026 16:39",
+  "updatedAt": "24.12.2026 16:47",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 87,
       "rate": 73.6
     },
-    "totalAnalyses": 1625513,
+    "totalAnalyses": 1625753,
     "leagues": 262,
     "pro": {
       "won": 1040,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1050,
-    "analyses30d": 18191
+    "analyses24h": 1048,
+    "analyses30d": 18189
   },
   "recentWins": [
     {
@@ -305,6 +305,12 @@
     },
     {
       "type": "updated",
+      "at": "24.12.2026 16:33",
+      "home": "Raja Club Athletic",
+      "away": "Wydad AC"
+    },
+    {
+      "type": "updated",
       "at": "24.12.2026 10:50",
       "home": "Lamphun Warrior",
       "away": "Ratchaburi Mitr Phol FC"
@@ -314,12 +320,6 @@
       "at": "24.12.2026 10:49",
       "home": "Al Jazeera Club",
       "away": "Al Arabi"
-    },
-    {
-      "type": "updated",
-      "at": "24.12.2026 16:33",
-      "home": "Dinamo Tirana",
-      "away": "Tirana"
     }
   ],
   "today": {
@@ -348,6 +348,18 @@
       "picks": 3
     },
     {
+      "home": "Raja Club Athletic",
+      "away": "Wydad AC",
+      "league": "FAS",
+      "date": "24.12.2026 18:00",
+      "matchCode": "4587120",
+      "odds": 1.21,
+      "patternScore": 68.63,
+      "patternText": "272.441/396.948",
+      "aiScore": 67,
+      "picks": 3
+    },
+    {
       "home": "Ceramica Cleopatra",
       "away": "Al Ahly SC",
       "league": "MSR",
@@ -357,18 +369,6 @@
       "patternScore": 69.28,
       "patternText": "264.555/381.845",
       "aiScore": 82,
-      "picks": 1
-    },
-    {
-      "home": "Dinamo Tirana",
-      "away": "Tirana",
-      "league": "ARNV",
-      "date": "24.12.2026 17:30",
-      "matchCode": "4523714",
-      "odds": 1.1,
-      "patternScore": 70.46,
-      "patternText": "162.444/230.538",
-      "aiScore": 98,
       "picks": 1
     },
     {
