@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "24.12.2026 09:29",
+  "updatedAt": "24.12.2026 09:37",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 101,
-      "lost": 65,
-      "total": 166,
-      "rate": 60.8
+      "won": 100,
+      "lost": 61,
+      "total": 161,
+      "rate": 62.1
     },
-    "totalAnalyses": 1619357,
+    "totalAnalyses": 1619364,
     "leagues": 263,
     "pro": {
       "won": 1043,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 850,
-    "analyses30d": 17978
+    "analyses24h": 840,
+    "analyses30d": 17973
   },
   "recentWins": [
     {
@@ -360,6 +360,18 @@
       "picks": 3
     },
     {
+      "home": "Al Sharjah",
+      "away": "Al Ain",
+      "league": "BAE",
+      "date": "24.12.2026 15:35",
+      "matchCode": "4576095",
+      "odds": 1.35,
+      "patternScore": 67.88,
+      "patternText": "248.830/366.576",
+      "aiScore": 56,
+      "picks": 4
+    },
+    {
       "home": "Khaitan SC",
       "away": "Al Tadhamon",
       "league": "KUVEK",
@@ -368,7 +380,7 @@
       "odds": 1.26,
       "patternScore": 68.44,
       "patternText": "234.058/342.002",
-      "aiScore": 61,
+      "aiScore": 62,
       "picks": 2
     },
     {
@@ -380,19 +392,7 @@
       "odds": 1.2,
       "patternScore": 69.42,
       "patternText": "215.303/310.145",
-      "aiScore": 75,
-      "picks": 1
-    },
-    {
-      "home": "Zob Ahan Fc",
-      "away": "Kheybar Khorram",
-      "league": "IRAN",
-      "date": "24.12.2026 11:30",
-      "matchCode": "4580271",
-      "odds": 1.17,
-      "patternScore": 71.27,
-      "patternText": "172.482/241.996",
-      "aiScore": 87,
+      "aiScore": 76,
       "picks": 1
     }
   ],
