@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 16:54",
+  "updatedAt": "25.12.2026 17:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 60,
-      "lost": 42,
-      "total": 102,
-      "rate": 58.8
+      "won": 64,
+      "lost": 44,
+      "total": 108,
+      "rate": 59.3
     },
-    "totalAnalyses": 1632198,
+    "totalAnalyses": 1632305,
     "leagues": 261,
     "pro": {
-      "won": 1021,
+      "won": 1009,
       "lost": 423,
-      "total": 1444,
-      "rate": 70.7
+      "total": 1432,
+      "rate": 70.5
     },
     "insights": {
-      "won": 1764,
-      "lost": 765,
-      "total": 2529,
-      "rate": 69.8
+      "won": 1748,
+      "lost": 763,
+      "total": 2511,
+      "rate": 69.6
     },
     "coupons": {
       "won": 2,
@@ -48,7 +48,7 @@
       "rate": 25.0
     },
     "analyses24h": 1008,
-    "analyses30d": 17567
+    "analyses30d": 17553
   },
   "recentWins": [
     {
@@ -316,25 +316,35 @@
       "away": "US El Bayadh"
     },
     {
-      "type": "kickoff",
-      "home": "USM Alger",
-      "away": "MC Alger",
-      "at": "25.12.2026 17:00"
+      "type": "analysis",
+      "count": 1008
     }
   ],
   "today": {
-    "home": "Bali United",
-    "away": "Persebaya Surabaya",
-    "league": "ENDL1",
-    "date": "26.12.2026 08:30",
-    "matchCode": "4550463",
-    "odds": 1.05,
-    "patternScore": 70.36,
-    "patternText": "383.120/544.520",
-    "aiScore": 94,
+    "home": "Buriram United",
+    "away": "Bangkok United",
+    "league": "TAY",
+    "date": "26.12.2026 11:00",
+    "matchCode": "4539159",
+    "odds": 1.06,
+    "patternScore": 71.25,
+    "patternText": "305.831/429.215",
+    "aiScore": 97,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Buriram United",
+      "away": "Bangkok United",
+      "league": "TAY",
+      "date": "26.12.2026 11:00",
+      "matchCode": "4539159",
+      "odds": 1.06,
+      "patternScore": 71.25,
+      "patternText": "305.831/429.215",
+      "aiScore": 97,
+      "picks": 1
+    },
     {
       "home": "Bali United",
       "away": "Persebaya Surabaya",
@@ -382,18 +392,6 @@
       "patternText": "362.074/535.254",
       "aiScore": 52,
       "picks": 3
-    },
-    {
-      "home": "Bala Town",
-      "away": "Llanuwchllyn",
-      "league": "GALFAW",
-      "date": "26.12.2026 14:00",
-      "matchCode": "4508736",
-      "odds": 1.53,
-      "patternScore": 68.03,
-      "patternText": "259.295/381.154",
-      "aiScore": 55,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
