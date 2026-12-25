@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 05:24",
+  "updatedAt": "25.12.2026 05:32",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 77,
       "rate": 70.1
     },
-    "totalAnalyses": 1629285,
+    "totalAnalyses": 1629341,
     "leagues": 261,
     "pro": {
       "won": 1025,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1020,
-    "analyses30d": 17765
+    "analyses24h": 1018,
+    "analyses30d": 17763
   },
   "recentWins": [
     {
@@ -274,23 +274,41 @@
       "at": "24.12.2026 15:00"
     },
     {
+      "type": "updated",
+      "at": "25.12.2026 05:16",
+      "home": "Al Shorta",
+      "away": "Al Jawiya"
+    },
+    {
       "type": "analysis",
-      "count": 1020
+      "count": 1018
     }
   ],
   "today": {
-    "home": "Usm Annaba",
-    "away": "MSP Batna",
-    "league": "CZYR2",
-    "date": "25.12.2026 14:00",
-    "matchCode": "4588937",
-    "odds": 2.02,
-    "patternScore": 67.96,
-    "patternText": "269.433/396.483",
-    "aiScore": 52,
-    "picks": 2
+    "home": "Al Shorta",
+    "away": "Al Jawiya",
+    "league": "IRAK",
+    "date": "25.12.2026 11:00",
+    "matchCode": "4540977",
+    "odds": 1.09,
+    "patternScore": 72.12,
+    "patternText": "233.344/323.542",
+    "aiScore": 96,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Al Shorta",
+      "away": "Al Jawiya",
+      "league": "IRAK",
+      "date": "25.12.2026 11:00",
+      "matchCode": "4540977",
+      "odds": 1.09,
+      "patternScore": 72.12,
+      "patternText": "233.344/323.542",
+      "aiScore": 96,
+      "picks": 1
+    },
     {
       "home": "Usm Annaba",
       "away": "MSP Batna",
@@ -337,18 +355,6 @@
       "patternScore": 68.11,
       "patternText": "257.091/377.492",
       "aiScore": 53,
-      "picks": 2
-    },
-    {
-      "home": "USM Alger",
-      "away": "MC Alger",
-      "league": "CZYR",
-      "date": "25.12.2026 17:00",
-      "matchCode": "4546175",
-      "odds": 1.33,
-      "patternScore": 68.0,
-      "patternText": "296.606/436.180",
-      "aiScore": 60,
       "picks": 2
     }
   ],
