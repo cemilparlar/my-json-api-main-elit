@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 13:55",
+  "updatedAt": "25.12.2026 14:04",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 31,
+      "won": 32,
       "lost": 13,
-      "total": 44,
-      "rate": 70.5
+      "total": 45,
+      "rate": 71.1
     },
-    "totalAnalyses": 1631079,
+    "totalAnalyses": 1631130,
     "leagues": 261,
     "pro": {
-      "won": 1013,
+      "won": 1012,
       "lost": 412,
-      "total": 1425,
+      "total": 1424,
       "rate": 71.1
     },
     "insights": {
-      "won": 1755,
+      "won": 1749,
       "lost": 748,
-      "total": 2503,
-      "rate": 70.1
+      "total": 2497,
+      "rate": 70.0
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1020,
-    "analyses30d": 17632
+    "analyses24h": 1018,
+    "analyses30d": 17623
   },
   "recentWins": [
     {
@@ -348,6 +348,18 @@
       "picks": 1
     },
     {
+      "home": "Kawkab Marrakech",
+      "away": "FUS Rabat",
+      "league": "FAS",
+      "date": "25.12.2026 20:00",
+      "matchCode": "4587121",
+      "odds": 1.21,
+      "patternScore": 70.18,
+      "patternText": "216.889/309.043",
+      "aiScore": 72,
+      "picks": 1
+    },
+    {
       "home": "USM Alger",
       "away": "MC Alger",
       "league": "CZYR",
@@ -382,18 +394,6 @@
       "patternText": "301.352/434.970",
       "aiScore": 84,
       "picks": 3
-    },
-    {
-      "home": "Mudhar",
-      "away": "Afif",
-      "league": "SUUD2",
-      "date": "25.12.2026 15:40",
-      "matchCode": "4572725",
-      "odds": 1.08,
-      "patternScore": 70.66,
-      "patternText": "376.758/533.236",
-      "aiScore": 96,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
