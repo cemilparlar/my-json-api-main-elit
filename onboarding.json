@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 14:28",
+  "updatedAt": "25.12.2026 14:36",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 32,
-      "lost": 15,
-      "total": 47,
-      "rate": 68.1
+      "won": 41,
+      "lost": 20,
+      "total": 61,
+      "rate": 67.2
     },
-    "totalAnalyses": 1631237,
+    "totalAnalyses": 1631242,
     "leagues": 261,
     "pro": {
-      "won": 1010,
+      "won": 1011,
       "lost": 413,
-      "total": 1423,
+      "total": 1424,
       "rate": 71.0
     },
     "insights": {
-      "won": 1743,
-      "lost": 750,
-      "total": 2493,
+      "won": 1749,
+      "lost": 753,
+      "total": 2502,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1024,
-    "analyses30d": 17629
+    "analyses24h": 1022,
+    "analyses30d": 17627
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 1
     },
     {
-      "home": "Manama",
-      "away": "Al Najma",
-      "league": "BAH",
-      "date": "25.12.2026 15:00",
-      "matchCode": "4582029",
-      "odds": 1.29,
-      "patternScore": 68.34,
-      "patternText": "249.891/365.681",
-      "aiScore": 58,
-      "picks": 1
-    },
-    {
       "home": "USM Alger",
       "away": "MC Alger",
       "league": "CZYR",
@@ -372,27 +360,39 @@
       "picks": 4
     },
     {
-      "home": "Al Ittifaq Maq",
-      "away": "Aali Fc",
-      "league": "BAH",
-      "date": "25.12.2026 15:00",
-      "matchCode": "4582030",
-      "odds": 1.15,
-      "patternScore": 69.31,
-      "patternText": "296.062/427.164",
-      "aiScore": 81,
+      "home": "Al Ahli Dubai",
+      "away": "Al Wahda",
+      "league": "BAE",
+      "date": "25.12.2026 15:35",
+      "matchCode": "4576093",
+      "odds": 1.11,
+      "patternScore": 69.28,
+      "patternText": "301.358/434.992",
+      "aiScore": 84,
+      "picks": 3
+    },
+    {
+      "home": "Baish",
+      "away": "Al Safa",
+      "league": "SUUD2",
+      "date": "25.12.2026 16:20",
+      "matchCode": "4581275",
+      "odds": 1.09,
+      "patternScore": 70.76,
+      "patternText": "371.526/525.032",
+      "aiScore": 94,
       "picks": 1
     },
     {
-      "home": "Al Minaa Basra",
-      "away": "Al Golan",
-      "league": "IRAK",
-      "date": "25.12.2026 15:00",
-      "matchCode": "4540978",
-      "odds": 1.11,
-      "patternScore": 69.61,
-      "patternText": "299.516/430.259",
-      "aiScore": 88,
+      "home": "Mudhar",
+      "away": "Afif",
+      "league": "SUUD2",
+      "date": "25.12.2026 15:40",
+      "matchCode": "4572725",
+      "odds": 1.08,
+      "patternScore": 70.65,
+      "patternText": "376.788/533.318",
+      "aiScore": 96,
       "picks": 1
     }
   ],
