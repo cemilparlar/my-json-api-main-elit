@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 17:59",
+  "updatedAt": "25.12.2026 18:07",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 65,
-      "lost": 45,
-      "total": 110,
-      "rate": 59.1
+      "won": 66,
+      "lost": 41,
+      "total": 107,
+      "rate": 61.7
     },
-    "totalAnalyses": 1632544,
+    "totalAnalyses": 1632546,
     "leagues": 261,
     "pro": {
-      "won": 1000,
-      "lost": 421,
-      "total": 1421,
+      "won": 997,
+      "lost": 420,
+      "total": 1417,
       "rate": 70.4
     },
     "insights": {
-      "won": 1738,
-      "lost": 759,
-      "total": 2497,
-      "rate": 69.6
+      "won": 1735,
+      "lost": 756,
+      "total": 2491,
+      "rate": 69.7
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1002,
-    "analyses30d": 17541
+    "analyses24h": 993,
+    "analyses30d": 17526
   },
   "recentWins": [
     {
@@ -311,22 +311,70 @@
     },
     {
       "type": "analysis",
-      "count": 1002
+      "count": 993
     }
   ],
   "today": {
-    "home": "Buriram United",
-    "away": "Bangkok United",
-    "league": "TAY",
-    "date": "26.12.2026 11:00",
-    "matchCode": "4539159",
-    "odds": 1.06,
-    "patternScore": 71.25,
-    "patternText": "305.853/429.245",
-    "aiScore": 97,
+    "home": "Pss Sleman",
+    "away": "Persija Jakarta",
+    "league": "ENDL1",
+    "date": "26.12.2026 12:00",
+    "matchCode": "4550465",
+    "odds": 1.41,
+    "patternScore": 67.83,
+    "patternText": "242.390/357.334",
+    "aiScore": 58,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Pss Sleman",
+      "away": "Persija Jakarta",
+      "league": "ENDL1",
+      "date": "26.12.2026 12:00",
+      "matchCode": "4550465",
+      "odds": 1.41,
+      "patternScore": 67.83,
+      "patternText": "242.390/357.334",
+      "aiScore": 58,
+      "picks": 1
+    },
+    {
+      "home": "Barry Town United",
+      "away": "Penybont FC",
+      "league": "GAL",
+      "date": "26.12.2026 12:00",
+      "matchCode": "4508512",
+      "odds": 1.26,
+      "patternScore": 68.27,
+      "patternText": "342.685/501.979",
+      "aiScore": 67,
+      "picks": 2
+    },
+    {
+      "home": "PSIM Yogyakarta",
+      "away": "PSM Makassar",
+      "league": "ENDL1",
+      "date": "26.12.2026 12:00",
+      "matchCode": "4550464",
+      "odds": 1.25,
+      "patternScore": 68.2,
+      "patternText": "354.749/520.134",
+      "aiScore": 64,
+      "picks": 1
+    },
+    {
+      "home": "Sheger Ketema",
+      "away": "Welwalo Adigrat University",
+      "league": "ETH",
+      "date": "26.12.2026 12:00",
+      "matchCode": "4571997",
+      "odds": 1.13,
+      "patternScore": 69.0,
+      "patternText": "377.364/546.926",
+      "aiScore": 75,
+      "picks": 1
+    },
     {
       "home": "Buriram United",
       "away": "Bangkok United",
@@ -338,54 +386,6 @@
       "patternText": "305.853/429.245",
       "aiScore": 97,
       "picks": 1
-    },
-    {
-      "home": "Bali United",
-      "away": "Persebaya Surabaya",
-      "league": "ENDL1",
-      "date": "26.12.2026 08:30",
-      "matchCode": "4550463",
-      "odds": 1.05,
-      "patternScore": 70.36,
-      "patternText": "383.152/544.560",
-      "aiScore": 94,
-      "picks": 1
-    },
-    {
-      "home": "Treowen Stars",
-      "away": "Aberystwyth Tow",
-      "league": "GALFAW",
-      "date": "26.12.2026 14:00",
-      "matchCode": "4508980",
-      "odds": 2.09,
-      "patternScore": 66.91,
-      "patternText": "260.494/389.331",
-      "aiScore": 51,
-      "picks": 2
-    },
-    {
-      "home": "Llantwit Major",
-      "away": "Pontypridd Town",
-      "league": "GALFAW",
-      "date": "26.12.2026 14:00",
-      "matchCode": "4508978",
-      "odds": 1.81,
-      "patternScore": 68.34,
-      "patternText": "247.354/361.949",
-      "aiScore": 52,
-      "picks": 4
-    },
-    {
-      "home": "Haverfordwest",
-      "away": "Ammanford",
-      "league": "GAL",
-      "date": "26.12.2026 14:30",
-      "matchCode": "4508516",
-      "odds": 1.53,
-      "patternScore": 67.65,
-      "patternText": "362.092/535.282",
-      "aiScore": 52,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
