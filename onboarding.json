@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 07:14",
+  "updatedAt": "25.12.2026 07:22",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 77,
       "rate": 70.1
     },
-    "totalAnalyses": 1629462,
+    "totalAnalyses": 1629469,
     "leagues": 261,
     "pro": {
       "won": 1025,
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "25.12.2026 07:12",
+      "home": "Stade Tunisien",
+      "away": "Jeunesse Sporti"
+    },
+    {
+      "type": "updated",
       "at": "25.12.2026 06:18",
       "home": "Cand",
       "away": "Bac Ninh"
@@ -328,6 +334,18 @@
       "picks": 4
     },
     {
+      "home": "Al Shorta",
+      "away": "Al Jawiya",
+      "league": "IRAK",
+      "date": "25.12.2026 11:00",
+      "matchCode": "4540977",
+      "odds": 1.2,
+      "patternScore": 68.33,
+      "patternText": "259.676/380.016",
+      "aiScore": 64,
+      "picks": 1
+    },
+    {
       "home": "CA Bizertin",
       "away": "Progres Sakiet Ezzit",
       "league": "TUN1",
@@ -350,18 +368,6 @@
       "patternText": "197.607/281.209",
       "aiScore": 95,
       "picks": 1
-    },
-    {
-      "home": "Al Jazira Club",
-      "away": "Al Dhafra",
-      "league": "BAE",
-      "date": "25.12.2026 12:50",
-      "matchCode": "4576092",
-      "odds": 1.1,
-      "patternScore": 68.53,
-      "patternText": "290.329/423.624",
-      "aiScore": 88,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
