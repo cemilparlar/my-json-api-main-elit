@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 15:01",
+  "updatedAt": "25.12.2026 15:09",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 46,
-      "lost": 32,
-      "total": 78,
-      "rate": 59.0
+      "won": 47,
+      "lost": 33,
+      "total": 80,
+      "rate": 58.8
     },
-    "totalAnalyses": 1631573,
+    "totalAnalyses": 1631579,
     "leagues": 261,
     "pro": {
       "won": 1010,
-      "lost": 417,
-      "total": 1427,
-      "rate": 70.8
+      "lost": 418,
+      "total": 1428,
+      "rate": 70.7
     },
     "insights": {
       "won": 1751,
-      "lost": 758,
-      "total": 2509,
+      "lost": 759,
+      "total": 2510,
       "rate": 69.8
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1020,
-    "analyses30d": 17601
+    "analyses24h": 1019,
+    "analyses30d": 17600
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "25.12.2026 14:59",
-      "home": "Mudhar",
-      "away": "Afif"
-    },
-    {
-      "type": "updated",
       "at": "25.12.2026 09:41",
       "home": "Chainat Hornbi",
       "away": "Tero Sasana"
@@ -311,15 +305,21 @@
     },
     {
       "type": "updated",
-      "at": "25.12.2026 09:02",
-      "home": "Al Minaa Basra",
-      "away": "Al Golan"
-    },
-    {
-      "type": "updated",
       "at": "25.12.2026 14:04",
       "home": "Al Ittifaq Maq",
       "away": "Aali Fc"
+    },
+    {
+      "type": "updated",
+      "at": "25.12.2026 13:41",
+      "home": "Al Ahli Dubai",
+      "away": "Al Wahda"
+    },
+    {
+      "type": "updated",
+      "at": "25.12.2026 15:00",
+      "home": "Baish",
+      "away": "Al Safa"
     }
   ],
   "today": {
@@ -348,38 +348,14 @@
       "picks": 4
     },
     {
-      "home": "Al Ahli Dubai",
-      "away": "Al Wahda",
-      "league": "BAE",
-      "date": "25.12.2026 15:35",
-      "matchCode": "4576093",
-      "odds": 1.11,
-      "patternScore": 69.28,
-      "patternText": "301.478/435.160",
-      "aiScore": 84,
-      "picks": 3
-    },
-    {
       "home": "Baish",
       "away": "Al Safa",
       "league": "SUUD2",
       "date": "25.12.2026 16:20",
       "matchCode": "4581275",
-      "odds": 1.09,
-      "patternScore": 70.76,
-      "patternText": "371.610/525.172",
-      "aiScore": 94,
-      "picks": 1
-    },
-    {
-      "home": "Mudhar",
-      "away": "Afif",
-      "league": "SUUD2",
-      "date": "25.12.2026 15:40",
-      "matchCode": "4572725",
       "odds": 1.08,
-      "patternScore": 70.65,
-      "patternText": "376.872/533.458",
+      "patternScore": 71.53,
+      "patternText": "235.010/328.564",
       "aiScore": 96,
       "picks": 1
     },
@@ -394,6 +370,30 @@
       "patternText": "383.086/544.468",
       "aiScore": 94,
       "picks": 1
+    },
+    {
+      "home": "Treowen Stars",
+      "away": "Aberystwyth Tow",
+      "league": "GALFAW",
+      "date": "26.12.2026 14:00",
+      "matchCode": "4508980",
+      "odds": 2.09,
+      "patternScore": 66.92,
+      "patternText": "260.422/389.163",
+      "aiScore": 52,
+      "picks": 2
+    },
+    {
+      "home": "Llantwit Major",
+      "away": "Pontypridd Town",
+      "league": "GALFAW",
+      "date": "26.12.2026 14:00",
+      "matchCode": "4508978",
+      "odds": 1.81,
+      "patternScore": 68.35,
+      "patternText": "247.298/361.827",
+      "aiScore": 52,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
