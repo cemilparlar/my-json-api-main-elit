@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 14:53",
+  "updatedAt": "25.12.2026 15:01",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 43,
+      "won": 46,
       "lost": 32,
-      "total": 75,
-      "rate": 57.3
+      "total": 78,
+      "rate": 59.0
     },
-    "totalAnalyses": 1631333,
+    "totalAnalyses": 1631573,
     "leagues": 261,
     "pro": {
-      "won": 1009,
-      "lost": 416,
-      "total": 1425,
+      "won": 1010,
+      "lost": 417,
+      "total": 1427,
       "rate": 70.8
     },
     "insights": {
-      "won": 1745,
-      "lost": 759,
-      "total": 2504,
-      "rate": 69.7
+      "won": 1751,
+      "lost": 758,
+      "total": 2509,
+      "rate": 69.8
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1026,
-    "analyses30d": 17631
+    "analyses24h": 1020,
+    "analyses30d": 17601
   },
   "recentWins": [
     {
@@ -80,20 +80,6 @@
       "pro": false
     },
     {
-      "home": "Erzurumspor FK",
-      "away": "Antalyaspor",
-      "league": "TÜK",
-      "date": "23.12.2026 13:00",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.95,
-      "probability": 100.0,
-      "patternScore": 55.95,
-      "aiScore": 51,
-      "firstHalf": "3 - 0",
-      "finalScore": "6 - 0",
-      "pro": false
-    },
-    {
       "home": "Al Ittihad Al",
       "away": "Zed",
       "league": "MSR",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "1 - 1",
+      "pro": true
+    },
+    {
+      "home": "Al Jazira Club",
+      "away": "Al Dhafra",
+      "league": "BAE",
+      "date": "25.12.2026 12:50",
+      "prediction": "1st Half Over 1.5",
+      "odds": 1.76,
+      "probability": 75.0,
+      "patternScore": 67.1,
+      "aiScore": 51,
+      "firstHalf": "2 - 0",
+      "finalScore": "2 - 0",
       "pro": true
     }
   ],
@@ -259,14 +259,6 @@
     },
     {
       "type": "won",
-      "home": "Erzurumspor FK",
-      "away": "Antalyaspor",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.95,
-      "at": "23.12.2026 13:00"
-    },
-    {
-      "type": "won",
       "home": "Al Ittihad Al",
       "away": "Zed",
       "prediction": "1st Half Under 0.5",
@@ -274,8 +266,16 @@
       "at": "24.12.2026 15:00"
     },
     {
+      "type": "won",
+      "home": "Fajr Sepasi",
+      "away": "Shams Azar Qazv",
+      "prediction": "1st Half Result X",
+      "odds": 1.79,
+      "at": "24.12.2026 11:30"
+    },
+    {
       "type": "updated",
-      "at": "25.12.2026 09:43",
+      "at": "25.12.2026 14:59",
       "home": "Mudhar",
       "away": "Afif"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4546175",
     "odds": 1.21,
     "patternScore": 68.93,
-    "patternText": "164.332/238.403",
+    "patternText": "164.366/238.439",
     "aiScore": 71,
     "picks": 4
   },
@@ -343,7 +343,7 @@
       "matchCode": "4546175",
       "odds": 1.21,
       "patternScore": 68.93,
-      "patternText": "164.332/238.403",
+      "patternText": "164.366/238.439",
       "aiScore": 71,
       "picks": 4
     },
@@ -354,8 +354,8 @@
       "date": "25.12.2026 15:35",
       "matchCode": "4576093",
       "odds": 1.11,
-      "patternScore": 69.27,
-      "patternText": "301.392/435.068",
+      "patternScore": 69.28,
+      "patternText": "301.478/435.160",
       "aiScore": 84,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4581275",
       "odds": 1.09,
       "patternScore": 70.76,
-      "patternText": "371.560/525.120",
+      "patternText": "371.610/525.172",
       "aiScore": 94,
       "picks": 1
     },
@@ -378,8 +378,8 @@
       "date": "25.12.2026 15:40",
       "matchCode": "4572725",
       "odds": 1.08,
-      "patternScore": 70.64,
-      "patternText": "376.822/533.406",
+      "patternScore": 70.65,
+      "patternText": "376.872/533.458",
       "aiScore": 96,
       "picks": 1
     },
@@ -391,7 +391,7 @@
       "matchCode": "4550463",
       "odds": 1.05,
       "patternScore": 70.36,
-      "patternText": "383.068/544.450",
+      "patternText": "383.086/544.468",
       "aiScore": 94,
       "picks": 1
     }
