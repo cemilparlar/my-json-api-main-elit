@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 14:45",
+  "updatedAt": "25.12.2026 14:53",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 75,
       "rate": 57.3
     },
-    "totalAnalyses": 1631320,
+    "totalAnalyses": 1631333,
     "leagues": 261,
     "pro": {
-      "won": 1013,
+      "won": 1009,
       "lost": 416,
-      "total": 1429,
-      "rate": 70.9
+      "total": 1425,
+      "rate": 70.8
     },
     "insights": {
-      "won": 1751,
+      "won": 1745,
       "lost": 759,
-      "total": 2510,
-      "rate": 69.8
+      "total": 2504,
+      "rate": 69.7
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1028,
-    "analyses30d": 17633
+    "analyses24h": 1026,
+    "analyses30d": 17631
   },
   "recentWins": [
     {
@@ -288,12 +288,6 @@
     {
       "type": "updated",
       "at": "25.12.2026 11:52",
-      "home": "Persepolis",
-      "away": "Chadormalu"
-    },
-    {
-      "type": "updated",
-      "at": "25.12.2026 11:52",
       "home": "Al Arabi",
       "away": "Gulf Heroes"
     },
@@ -320,33 +314,27 @@
       "at": "25.12.2026 09:02",
       "home": "Al Minaa Basra",
       "away": "Al Golan"
+    },
+    {
+      "type": "updated",
+      "at": "25.12.2026 14:04",
+      "home": "Al Ittifaq Maq",
+      "away": "Aali Fc"
     }
   ],
   "today": {
-    "home": "Al Nasr Dubai",
-    "away": "Fanja",
-    "league": "UMMSK",
-    "date": "25.12.2026 15:45",
-    "matchCode": "4585533",
-    "odds": 1.31,
-    "patternScore": 69.18,
-    "patternText": "275.007/397.530",
-    "aiScore": 61,
-    "picks": 1
+    "home": "USM Alger",
+    "away": "MC Alger",
+    "league": "CZYR",
+    "date": "25.12.2026 17:00",
+    "matchCode": "4546175",
+    "odds": 1.21,
+    "patternScore": 68.93,
+    "patternText": "164.332/238.403",
+    "aiScore": 71,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Al Nasr Dubai",
-      "away": "Fanja",
-      "league": "UMMSK",
-      "date": "25.12.2026 15:45",
-      "matchCode": "4585533",
-      "odds": 1.31,
-      "patternScore": 69.18,
-      "patternText": "275.007/397.530",
-      "aiScore": 61,
-      "picks": 1
-    },
     {
       "home": "USM Alger",
       "away": "MC Alger",
@@ -354,8 +342,8 @@
       "date": "25.12.2026 17:00",
       "matchCode": "4546175",
       "odds": 1.21,
-      "patternScore": 68.94,
-      "patternText": "164.320/238.347",
+      "patternScore": 68.93,
+      "patternText": "164.332/238.403",
       "aiScore": 71,
       "picks": 4
     },
@@ -366,8 +354,8 @@
       "date": "25.12.2026 15:35",
       "matchCode": "4576093",
       "odds": 1.11,
-      "patternScore": 69.28,
-      "patternText": "301.388/435.036",
+      "patternScore": 69.27,
+      "patternText": "301.392/435.068",
       "aiScore": 84,
       "picks": 3
     },
@@ -379,7 +367,7 @@
       "matchCode": "4581275",
       "odds": 1.09,
       "patternScore": 70.76,
-      "patternText": "371.556/525.080",
+      "patternText": "371.560/525.120",
       "aiScore": 94,
       "picks": 1
     },
@@ -390,9 +378,21 @@
       "date": "25.12.2026 15:40",
       "matchCode": "4572725",
       "odds": 1.08,
-      "patternScore": 70.65,
-      "patternText": "376.818/533.366",
+      "patternScore": 70.64,
+      "patternText": "376.822/533.406",
       "aiScore": 96,
+      "picks": 1
+    },
+    {
+      "home": "Bali United",
+      "away": "Persebaya Surabaya",
+      "league": "ENDL1",
+      "date": "26.12.2026 08:30",
+      "matchCode": "4550463",
+      "odds": 1.05,
+      "patternScore": 70.36,
+      "patternText": "383.068/544.450",
+      "aiScore": 94,
       "picks": 1
     }
   ],
