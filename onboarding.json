@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 09:46",
+  "updatedAt": "25.12.2026 09:54",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 75,
       "rate": 70.7
     },
-    "totalAnalyses": 1630071,
+    "totalAnalyses": 1630205,
     "leagues": 261,
     "pro": {
       "won": 1021,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1069,
-    "analyses30d": 17802
+    "analyses24h": 1067,
+    "analyses30d": 17800
   },
   "recentWins": [
     {
@@ -275,9 +275,21 @@
     },
     {
       "type": "updated",
+      "at": "25.12.2026 09:43",
+      "home": "Mudhar",
+      "away": "Afif"
+    },
+    {
+      "type": "updated",
       "at": "25.12.2026 09:22",
       "home": "Al Nairyah",
       "away": "Arar"
+    },
+    {
+      "type": "updated",
+      "at": "25.12.2026 09:41",
+      "home": "Chainat Hornbi",
+      "away": "Tero Sasana"
     },
     {
       "type": "updated",
@@ -308,18 +320,6 @@
       "at": "25.12.2026 09:02",
       "home": "Al Minaa Basra",
       "away": "Al Golan"
-    },
-    {
-      "type": "updated",
-      "at": "25.12.2026 09:02",
-      "home": "Al Ittifaq Maq",
-      "away": "Aali Fc"
-    },
-    {
-      "type": "updated",
-      "at": "25.12.2026 09:42",
-      "home": "Al Ahli Dubai",
-      "away": "Al Wahda"
     }
   ],
   "today": {
@@ -360,18 +360,6 @@
       "picks": 4
     },
     {
-      "home": "NA Hussein Dey",
-      "away": "ASM Oran",
-      "league": "CZYR2",
-      "date": "25.12.2026 14:00",
-      "matchCode": "4588918",
-      "odds": 1.45,
-      "patternScore": 65.37,
-      "patternText": "334.286/511.370",
-      "aiScore": 54,
-      "picks": 1
-    },
-    {
       "home": "Us Chaouia",
       "away": "Azazga",
       "league": "CZYR2",
@@ -394,6 +382,18 @@
       "patternText": "274.613/401.699",
       "aiScore": 58,
       "picks": 3
+    },
+    {
+      "home": "NA Hussein Dey",
+      "away": "ASM Oran",
+      "league": "CZYR2",
+      "date": "25.12.2026 14:00",
+      "matchCode": "4588918",
+      "odds": 1.23,
+      "patternScore": 70.83,
+      "patternText": "239.122/337.589",
+      "aiScore": 78,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
