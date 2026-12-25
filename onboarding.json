@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 18:23",
+  "updatedAt": "25.12.2026 18:34",
   "config": {
     "pages": [
       "engine",
@@ -23,23 +23,23 @@
     "days": 7,
     "last24h": {
       "won": 66,
-      "lost": 41,
-      "total": 107,
-      "rate": 61.7
+      "lost": 43,
+      "total": 109,
+      "rate": 60.6
     },
-    "totalAnalyses": 1632575,
+    "totalAnalyses": 1632640,
     "leagues": 261,
     "pro": {
-      "won": 997,
-      "lost": 420,
-      "total": 1417,
+      "won": 996,
+      "lost": 419,
+      "total": 1415,
       "rate": 70.4
     },
     "insights": {
-      "won": 1735,
-      "lost": 756,
-      "total": 2491,
-      "rate": 69.7
+      "won": 1731,
+      "lost": 755,
+      "total": 2486,
+      "rate": 69.6
     },
     "coupons": {
       "won": 2,
@@ -48,7 +48,7 @@
       "rate": 25.0
     },
     "analyses24h": 993,
-    "analyses30d": 17523
+    "analyses30d": 17521
   },
   "recentWins": [
     {
@@ -329,7 +329,7 @@
     "odds": 1.41,
     "patternScore": 67.83,
     "patternText": "242.392/357.336",
-    "aiScore": 58,
+    "aiScore": 57,
     "picks": 1
   },
   "todayList": [
@@ -342,8 +342,32 @@
       "odds": 1.41,
       "patternScore": 67.83,
       "patternText": "242.392/357.336",
-      "aiScore": 58,
+      "aiScore": 57,
       "picks": 1
+    },
+    {
+      "home": "Chiangrai United",
+      "away": "Rayong FC",
+      "league": "TAY",
+      "date": "26.12.2026 12:30",
+      "matchCode": "4539160",
+      "odds": 1.29,
+      "patternScore": 68.22,
+      "patternText": "343.060/502.874",
+      "aiScore": 63,
+      "picks": 2
+    },
+    {
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "league": "İNCL",
+      "date": "26.12.2026 12:30",
+      "matchCode": "4488953",
+      "odds": 1.27,
+      "patternScore": 68.17,
+      "patternText": "363.625/533.430",
+      "aiScore": 66,
+      "picks": 3
     },
     {
       "home": "Barry Town United",
@@ -367,30 +391,6 @@
       "patternScore": 68.2,
       "patternText": "354.761/520.146",
       "aiScore": 64,
-      "picks": 1
-    },
-    {
-      "home": "Sheger Ketema",
-      "away": "Welwalo Adigrat University",
-      "league": "ETH",
-      "date": "26.12.2026 12:00",
-      "matchCode": "4571997",
-      "odds": 1.13,
-      "patternScore": 69.0,
-      "patternText": "377.376/546.938",
-      "aiScore": 75,
-      "picks": 1
-    },
-    {
-      "home": "Buriram United",
-      "away": "Bangkok United",
-      "league": "TAY",
-      "date": "26.12.2026 11:00",
-      "matchCode": "4539159",
-      "odds": 1.06,
-      "patternScore": 71.25,
-      "patternText": "305.853/429.245",
-      "aiScore": 97,
       "picks": 1
     }
   ],
