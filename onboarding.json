@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "25.12.2026 07:30",
+  "updatedAt": "25.12.2026 07:40",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 77,
       "rate": 70.1
     },
-    "totalAnalyses": 1629476,
+    "totalAnalyses": 1629502,
     "leagues": 261,
     "pro": {
       "won": 1025,
@@ -47,8 +47,8 @@
       "total": 8,
       "rate": 25.0
     },
-    "analyses24h": 1032,
-    "analyses30d": 17777
+    "analyses24h": 1058,
+    "analyses30d": 17803
   },
   "recentWins": [
     {
@@ -275,7 +275,7 @@
     },
     {
       "type": "updated",
-      "at": "25.12.2026 07:11",
+      "at": "25.12.2026 07:32",
       "home": "Al Shorta",
       "away": "Al Jawiya"
     },
@@ -287,13 +287,19 @@
     },
     {
       "type": "updated",
+      "at": "25.12.2026 07:32",
+      "home": "Al Zawraa",
+      "away": "Al Karma"
+    },
+    {
+      "type": "updated",
       "at": "25.12.2026 06:18",
       "home": "Cand",
       "away": "Bac Ninh"
     },
     {
       "type": "analysis",
-      "count": 1032
+      "count": 1058
     }
   ],
   "today": {
@@ -334,6 +340,18 @@
       "picks": 4
     },
     {
+      "home": "Al Zawraa",
+      "away": "Al Karma",
+      "league": "IRAK",
+      "date": "25.12.2026 13:30",
+      "matchCode": "4540980",
+      "odds": 1.23,
+      "patternScore": 69.84,
+      "patternText": "181.757/260.233",
+      "aiScore": 70,
+      "picks": 2
+    },
+    {
       "home": "Al Shorta",
       "away": "Al Jawiya",
       "league": "IRAK",
@@ -356,18 +374,6 @@
       "patternText": "196.563/290.843",
       "aiScore": 75,
       "picks": 2
-    },
-    {
-      "home": "Proxy",
-      "away": "Al Daklyeh",
-      "league": "MSR2",
-      "date": "25.12.2026 12:30",
-      "matchCode": "4538174",
-      "odds": 1.1,
-      "patternScore": 70.27,
-      "patternText": "197.607/281.209",
-      "aiScore": 95,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
