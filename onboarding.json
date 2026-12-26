@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 06:52",
+  "updatedAt": "26.12.2026 07:02",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 105,
       "rate": 60.0
     },
-    "totalAnalyses": 1634401,
+    "totalAnalyses": 1634436,
     "leagues": 260,
     "pro": {
-      "won": 894,
+      "won": 892,
       "lost": 388,
-      "total": 1282,
+      "total": 1280,
       "rate": 69.7
     },
     "insights": {
-      "won": 1557,
-      "lost": 688,
-      "total": 2245,
-      "rate": 69.4
+      "won": 1550,
+      "lost": 687,
+      "total": 2237,
+      "rate": 69.3
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1052,
-    "analyses30d": 17444
+    "analyses24h": 1071,
+    "analyses30d": 17461
   },
   "recentWins": [
     {
@@ -299,7 +299,13 @@
     },
     {
       "type": "updated",
-      "at": "26.12.2026 04:17",
+      "at": "26.12.2026 06:54",
+      "home": "Trefelin",
+      "away": "Briton Ferry"
+    },
+    {
+      "type": "updated",
+      "at": "26.12.2026 06:52",
       "home": "Malut United",
       "away": "Dewa United FC"
     },
@@ -314,12 +320,6 @@
       "at": "26.12.2026 06:16",
       "home": "Sheger Ketema",
       "away": "Welwalo Adigrat University"
-    },
-    {
-      "type": "updated",
-      "at": "26.12.2026 06:19",
-      "home": "Barry Town United",
-      "away": "Penybont FC"
     }
   ],
   "today": {
@@ -348,6 +348,30 @@
       "picks": 2
     },
     {
+      "home": "Bishops Stortf",
+      "away": "Leighton Town",
+      "league": "İNGNLP",
+      "date": "26.12.2026 13:00",
+      "matchCode": "4519289",
+      "odds": 1.35,
+      "patternScore": 67.8,
+      "patternText": "341.978/504.395",
+      "aiScore": 56,
+      "picks": 2
+    },
+    {
+      "home": "Hawassa City FC",
+      "away": "Ethiopia Bunna",
+      "league": "ETH",
+      "date": "26.12.2026 13:00",
+      "matchCode": "4571996",
+      "odds": 1.35,
+      "patternScore": 68.95,
+      "patternText": "250.485/363.285",
+      "aiScore": 63,
+      "picks": 4
+    },
+    {
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "league": "İNCL",
@@ -370,30 +394,6 @@
       "patternText": "232.645/340.975",
       "aiScore": 66,
       "picks": 2
-    },
-    {
-      "home": "Aldershot",
-      "away": "Woking",
-      "league": "İBSL",
-      "date": "26.12.2026 12:30",
-      "matchCode": "4515109",
-      "odds": 1.29,
-      "patternScore": 68.59,
-      "patternText": "361.292/526.711",
-      "aiScore": 60,
-      "picks": 2
-    },
-    {
-      "home": "PSIM Yogyakarta",
-      "away": "PSM Makassar",
-      "league": "ENDL1",
-      "date": "26.12.2026 12:00",
-      "matchCode": "4550464",
-      "odds": 1.25,
-      "patternScore": 68.2,
-      "patternText": "354.763/520.152",
-      "aiScore": 64,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
