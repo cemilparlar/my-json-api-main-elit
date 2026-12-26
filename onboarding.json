@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 02:30",
+  "updatedAt": "26.12.2026 02:51",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 105,
       "rate": 60.0
     },
-    "totalAnalyses": 1633872,
+    "totalAnalyses": 1633951,
     "leagues": 260,
     "pro": {
       "won": 915,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 985,
-    "analyses30d": 17379
+    "analyses24h": 991,
+    "analyses30d": 17385
   },
   "recentWins": [
     {
@@ -274,23 +274,47 @@
       "at": "24.12.2026 11:30"
     },
     {
+      "type": "updated",
+      "at": "26.12.2026 02:44",
+      "home": "Bali United",
+      "away": "Persebaya Surabaya"
+    },
+    {
+      "type": "updated",
+      "at": "26.12.2026 02:45",
+      "home": "Western Sydney Wanderers",
+      "away": "Newcastle Jets"
+    },
+    {
       "type": "analysis",
-      "count": 985
+      "count": 991
     }
   ],
   "today": {
-    "home": "Treowen Stars",
-    "away": "Aberystwyth Tow",
-    "league": "GALFAW",
-    "date": "26.12.2026 14:00",
-    "matchCode": "4508980",
-    "odds": 2.09,
-    "patternScore": 66.91,
-    "patternText": "260.504/389.341",
-    "aiScore": 51,
-    "picks": 2
+    "home": "Bali United",
+    "away": "Persebaya Surabaya",
+    "league": "ENDL1",
+    "date": "26.12.2026 08:30",
+    "matchCode": "4550463",
+    "odds": 1.05,
+    "patternScore": 70.36,
+    "patternText": "383.166/544.582",
+    "aiScore": 94,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Bali United",
+      "away": "Persebaya Surabaya",
+      "league": "ENDL1",
+      "date": "26.12.2026 08:30",
+      "matchCode": "4550463",
+      "odds": 1.05,
+      "patternScore": 70.36,
+      "patternText": "383.166/544.582",
+      "aiScore": 94,
+      "picks": 1
+    },
     {
       "home": "Treowen Stars",
       "away": "Aberystwyth Tow",
@@ -316,6 +340,18 @@
       "picks": 4
     },
     {
+      "home": "Haverfordwest",
+      "away": "Ammanford",
+      "league": "GAL",
+      "date": "26.12.2026 14:30",
+      "matchCode": "4508516",
+      "odds": 1.53,
+      "patternScore": 67.65,
+      "patternText": "362.106/535.300",
+      "aiScore": 52,
+      "picks": 3
+    },
+    {
       "home": "Bala Town",
       "away": "Llanuwchllyn",
       "league": "GALFAW",
@@ -326,30 +362,6 @@
       "patternText": "259.305/381.168",
       "aiScore": 55,
       "picks": 2
-    },
-    {
-      "home": "Carmarthen",
-      "away": "Pontardawe",
-      "league": "GALFAW",
-      "date": "26.12.2026 14:00",
-      "matchCode": "4508976",
-      "odds": 1.43,
-      "patternScore": 67.75,
-      "patternText": "408.100/602.329",
-      "aiScore": 57,
-      "picks": 2
-    },
-    {
-      "home": "Rhyl FC",
-      "away": "Bangor",
-      "league": "GALFAW",
-      "date": "26.12.2026 14:00",
-      "matchCode": "4508740",
-      "odds": 1.43,
-      "patternScore": 67.62,
-      "patternText": "289.277/427.788",
-      "aiScore": 57,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
