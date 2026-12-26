@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 05:21",
+  "updatedAt": "26.12.2026 05:30",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 105,
       "rate": 60.0
     },
-    "totalAnalyses": 1634132,
+    "totalAnalyses": 1634169,
     "leagues": 260,
     "pro": {
       "won": 904,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1007,
-    "analyses30d": 17399
+    "analyses24h": 1020,
+    "analyses30d": 17412
   },
   "recentWins": [
     {
@@ -281,19 +281,19 @@
     },
     {
       "type": "updated",
-      "at": "26.12.2026 05:19",
-      "home": "Buriram United",
-      "away": "Bangkok United"
-    },
-    {
-      "type": "updated",
       "at": "26.12.2026 04:58",
       "home": "Western Sydney Wanderers",
       "away": "Newcastle Jets"
     },
     {
+      "type": "kickoff",
+      "home": "Malut United",
+      "away": "Dewa United FC",
+      "at": "26.12.2026 08:30"
+    },
+    {
       "type": "analysis",
-      "count": 1007
+      "count": 1020
     }
   ],
   "today": {
@@ -320,18 +320,6 @@
       "patternText": "274.493/384.788",
       "aiScore": 93,
       "picks": 2
-    },
-    {
-      "home": "Buriram United",
-      "away": "Bangkok United",
-      "league": "TAY",
-      "date": "26.12.2026 11:00",
-      "matchCode": "4539159",
-      "odds": 1.06,
-      "patternScore": 71.25,
-      "patternText": "305.857/429.251",
-      "aiScore": 97,
-      "picks": 1
     },
     {
       "home": "Treowen Stars",
@@ -368,6 +356,18 @@
       "patternText": "362.106/535.300",
       "aiScore": 52,
       "picks": 3
+    },
+    {
+      "home": "Bala Town",
+      "away": "Llanuwchllyn",
+      "league": "GALFAW",
+      "date": "26.12.2026 14:00",
+      "matchCode": "4508736",
+      "odds": 1.53,
+      "patternScore": 68.03,
+      "patternText": "259.305/381.168",
+      "aiScore": 55,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
