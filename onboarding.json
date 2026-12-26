@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 05:39",
+  "updatedAt": "26.12.2026 05:47",
   "config": {
     "pages": [
       "engine",
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "26.12.2026 05:38",
+      "home": "Kanchanaburi FC",
+      "away": "Nong Bua Pitcha"
+    },
+    {
+      "type": "updated",
       "at": "26.12.2026 04:58",
       "home": "Western Sydney Wanderers",
       "away": "Newcastle Jets"
@@ -292,23 +298,41 @@
       "at": "26.12.2026 08:30"
     },
     {
+      "type": "kickoff",
+      "home": "Western Sydney Wanderers",
+      "away": "Newcastle Jets",
+      "at": "26.12.2026 08:40"
+    },
+    {
       "type": "analysis",
       "count": 1028
     }
   ],
   "today": {
-    "home": "Malut United",
-    "away": "Dewa United FC",
-    "league": "ENDL1",
-    "date": "26.12.2026 08:30",
-    "matchCode": "4550462",
-    "odds": 1.08,
-    "patternScore": 71.34,
-    "patternText": "274.493/384.788",
-    "aiScore": 93,
-    "picks": 2
+    "home": "Kanchanaburi FC",
+    "away": "Nong Bua Pitcha",
+    "league": "TAY1",
+    "date": "26.12.2026 11:30",
+    "matchCode": "4539431",
+    "odds": 1.12,
+    "patternScore": 69.55,
+    "patternText": "238.351/342.722",
+    "aiScore": 81,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Kanchanaburi FC",
+      "away": "Nong Bua Pitcha",
+      "league": "TAY1",
+      "date": "26.12.2026 11:30",
+      "matchCode": "4539431",
+      "odds": 1.12,
+      "patternScore": 69.55,
+      "patternText": "238.351/342.722",
+      "aiScore": 81,
+      "picks": 1
+    },
     {
       "home": "Malut United",
       "away": "Dewa United FC",
@@ -320,6 +344,18 @@
       "patternText": "274.493/384.788",
       "aiScore": 93,
       "picks": 2
+    },
+    {
+      "home": "Prachuap FC",
+      "away": "Ayutthaya United",
+      "league": "TAY",
+      "date": "26.12.2026 11:30",
+      "matchCode": "4539158",
+      "odds": 1.06,
+      "patternScore": 71.32,
+      "patternText": "298.539/418.568",
+      "aiScore": 97,
+      "picks": 1
     },
     {
       "home": "Treowen Stars",
@@ -344,30 +380,6 @@
       "patternText": "247.364/361.959",
       "aiScore": 52,
       "picks": 4
-    },
-    {
-      "home": "Haverfordwest",
-      "away": "Ammanford",
-      "league": "GAL",
-      "date": "26.12.2026 14:30",
-      "matchCode": "4508516",
-      "odds": 1.53,
-      "patternScore": 67.65,
-      "patternText": "362.106/535.300",
-      "aiScore": 52,
-      "picks": 3
-    },
-    {
-      "home": "Bala Town",
-      "away": "Llanuwchllyn",
-      "league": "GALFAW",
-      "date": "26.12.2026 14:00",
-      "matchCode": "4508736",
-      "odds": 1.53,
-      "patternScore": 68.03,
-      "patternText": "259.305/381.168",
-      "aiScore": 55,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
