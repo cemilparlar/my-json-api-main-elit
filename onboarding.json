@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 16:57",
+  "updatedAt": "26.12.2026 17:06",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 125,
-      "lost": 49,
-      "total": 174,
-      "rate": 71.8
+      "won": 345,
+      "lost": 139,
+      "total": 484,
+      "rate": 71.3
     },
     "totalAnalyses": 1639017,
     "leagues": 258,
     "pro": {
-      "won": 621,
-      "lost": 281,
-      "total": 902,
-      "rate": 68.8
+      "won": 731,
+      "lost": 303,
+      "total": 1034,
+      "rate": 70.7
     },
     "insights": {
-      "won": 1068,
-      "lost": 463,
-      "total": 1531,
-      "rate": 69.8
+      "won": 1232,
+      "lost": 517,
+      "total": 1749,
+      "rate": 70.4
     },
     "coupons": {
       "won": 1,
@@ -47,8 +47,8 @@
       "total": 6,
       "rate": 16.7
     },
-    "analyses24h": 1060,
-    "analyses30d": 17450
+    "analyses24h": 1056,
+    "analyses30d": 17449
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Al Ittihad Al",
-      "away": "Zed",
-      "league": "MSR",
-      "date": "24.12.2026 15:00",
-      "prediction": "1st Half Under 0.5",
-      "odds": 1.88,
-      "probability": 80.0,
-      "patternScore": 66.88,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 0",
-      "pro": false
-    },
-    {
       "home": "Port FC",
       "away": "Uthai Thani FC",
       "league": "TAY",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": false
+    },
+    {
+      "home": "Al Jazira Club",
+      "away": "Al Dhafra",
+      "league": "BAE",
+      "date": "25.12.2026 12:50",
+      "prediction": "1st Half Over 1.5",
+      "odds": 1.76,
+      "probability": 75.0,
+      "patternScore": 67.1,
+      "aiScore": 51,
+      "firstHalf": "2 - 0",
+      "finalScore": "2 - 0",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Al Ittihad Al",
-      "away": "Zed",
-      "prediction": "1st Half Under 0.5",
-      "odds": 1.88,
-      "at": "24.12.2026 15:00"
+      "home": "Port FC",
+      "away": "Uthai Thani FC",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.79,
+      "at": "26.12.2026 12:00"
     },
     {
       "type": "updated",
