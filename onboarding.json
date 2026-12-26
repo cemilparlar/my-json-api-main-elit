@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 16:40",
+  "updatedAt": "26.12.2026 16:49",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 119,
-      "lost": 41,
-      "total": 160,
-      "rate": 74.4
+      "won": 123,
+      "lost": 49,
+      "total": 172,
+      "rate": 71.5
     },
-    "totalAnalyses": 1638824,
+    "totalAnalyses": 1639004,
     "leagues": 258,
     "pro": {
-      "won": 617,
-      "lost": 275,
-      "total": 892,
-      "rate": 69.2
+      "won": 620,
+      "lost": 281,
+      "total": 901,
+      "rate": 68.8
     },
     "insights": {
-      "won": 1063,
-      "lost": 455,
-      "total": 1518,
-      "rate": 70.0
+      "won": 1066,
+      "lost": 463,
+      "total": 1529,
+      "rate": 69.7
     },
     "coupons": {
       "won": 1,
@@ -47,8 +47,8 @@
       "total": 6,
       "rate": 16.7
     },
-    "analyses24h": 1055,
-    "analyses30d": 17445
+    "analyses24h": 1063,
+    "analyses30d": 17453
   },
   "recentWins": [
     {
@@ -372,18 +372,6 @@
       "picks": 7
     },
     {
-      "home": "OH Leuven",
-      "away": "KVC Westerlo",
-      "league": "BEL",
-      "date": "26.12.2026 17:15",
-      "matchCode": "4480811",
-      "odds": 1.12,
-      "patternScore": 68.85,
-      "patternText": "240.250/348.969",
-      "aiScore": 91,
-      "picks": 4
-    },
-    {
       "home": "La Louviere",
       "away": "Waasland-Beveren",
       "league": "BEL",
@@ -394,22 +382,34 @@
       "patternText": "253.356/362.238",
       "aiScore": 96,
       "picks": 1
+    },
+    {
+      "home": "Adelaide United",
+      "away": "Central Coast Mariners",
+      "league": "AVUS",
+      "date": "27.12.2026 09:00",
+      "matchCode": "4546782",
+      "odds": 1.53,
+      "patternScore": 67.35,
+      "patternText": "282.081/418.822",
+      "aiScore": 55,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "league": "İNP",
-      "at": "26.12.2026 16:31",
-      "count": 11
-    },
-    {
       "home": "Hull City",
       "away": "Liverpool",
       "league": "İNP",
-      "at": "26.12.2026 16:30",
-      "count": 6
+      "at": "26.12.2026 16:49",
+      "count": 15
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "İNP",
+      "at": "26.12.2026 16:49",
+      "count": 8
     },
     {
       "home": "Standard Liege",
