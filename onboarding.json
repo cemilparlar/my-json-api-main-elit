@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 15:31",
+  "updatedAt": "26.12.2026 15:40",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 91,
-      "lost": 32,
-      "total": 123,
-      "rate": 74.0
+      "lost": 31,
+      "total": 122,
+      "rate": 74.6
     },
-    "totalAnalyses": 1638174,
+    "totalAnalyses": 1638178,
     "leagues": 259,
     "pro": {
-      "won": 628,
+      "won": 630,
       "lost": 283,
-      "total": 911,
-      "rate": 68.9
+      "total": 913,
+      "rate": 69.0
     },
     "insights": {
-      "won": 1088,
+      "won": 1090,
       "lost": 476,
-      "total": 1564,
+      "total": 1566,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 6,
       "rate": 16.7
     },
-    "analyses24h": 1037,
-    "analyses30d": 17431
+    "analyses24h": 1029,
+    "analyses30d": 17427
   },
   "recentWins": [
     {
@@ -398,18 +398,25 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "İNP",
+      "at": "26.12.2026 15:34",
+      "count": 11
+    },
+    {
+      "home": "Hull City",
+      "away": "Liverpool",
+      "league": "İNP",
+      "at": "26.12.2026 15:33",
+      "count": 10
+    },
+    {
       "home": "Standard Liege",
       "away": "Union St.G",
       "league": "BEL",
       "at": "26.12.2026 14:32",
       "count": 3
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "league": "İNP",
-      "at": "26.12.2026 14:17",
-      "count": 7
     },
     {
       "home": "Fulham",
@@ -459,13 +466,6 @@
       "league": "BEL",
       "at": "26.12.2026 13:58",
       "count": 2
-    },
-    {
-      "home": "Hull City",
-      "away": "Liverpool",
-      "league": "İNP",
-      "at": "26.12.2026 13:45",
-      "count": 10
     }
   ],
   "paywall": {
