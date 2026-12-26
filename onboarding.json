@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 10:24",
+  "updatedAt": "26.12.2026 10:34",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 63,
-      "lost": 42,
-      "total": 105,
-      "rate": 60.0
+      "won": 67,
+      "lost": 43,
+      "total": 110,
+      "rate": 60.9
     },
-    "totalAnalyses": 1635899,
+    "totalAnalyses": 1635987,
     "leagues": 260,
     "pro": {
-      "won": 887,
-      "lost": 386,
-      "total": 1273,
-      "rate": 69.7
+      "won": 882,
+      "lost": 385,
+      "total": 1267,
+      "rate": 69.6
     },
     "insights": {
-      "won": 1542,
-      "lost": 684,
-      "total": 2226,
+      "won": 1531,
+      "lost": 679,
+      "total": 2210,
       "rate": 69.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1092,
-    "analyses30d": 17471
+    "analyses24h": 1089,
+    "analyses30d": 17468
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "26.12.2026 10:22",
-      "home": "Al Jubail",
-      "away": "Al Shoalah"
-    },
-    {
-      "type": "updated",
       "at": "26.12.2026 09:59",
       "home": "Al Arabi",
       "away": "Al Rawdhah"
@@ -320,6 +314,12 @@
       "at": "26.12.2026 06:54",
       "home": "Trefelin",
       "away": "Briton Ferry"
+    },
+    {
+      "type": "updated",
+      "at": "26.12.2026 07:19",
+      "home": "Berkhamsted",
+      "away": "Bracknell Town"
     }
   ],
   "today": {
@@ -384,19 +384,33 @@
       "picks": 4
     },
     {
-      "home": "Connah's Quay Nomads",
-      "away": "The New Saints",
-      "league": "GAL",
-      "date": "26.12.2026 14:30",
-      "matchCode": "4508515",
-      "odds": 1.54,
-      "patternScore": 67.65,
-      "patternText": "370.827/548.159",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "league": "İNCL",
+      "date": "26.12.2026 15:00",
+      "matchCode": "4488949",
+      "odds": 1.75,
+      "patternScore": 67.05,
+      "patternText": "260.871/389.061",
       "aiScore": 52,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "US Avellino",
+      "away": "SS Juve Stabia",
+      "league": "İTB",
+      "at": "26.12.2026 10:28",
+      "count": 7
+    },
+    {
+      "home": "Stoke City",
+      "away": "Wrexham AFC",
+      "league": "İNCL",
+      "at": "26.12.2026 10:26",
+      "count": 4
+    },
     {
       "home": "Aston Villa",
       "away": "Leeds United",
@@ -451,20 +465,6 @@
       "away": "AFC Bournemouth",
       "league": "İNP",
       "at": "26.12.2026 09:43",
-      "count": 4
-    },
-    {
-      "home": "Cardiff City",
-      "away": "Millwall",
-      "league": "İNCL",
-      "at": "26.12.2026 09:41",
-      "count": 8
-    },
-    {
-      "home": "Fulham",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "26.12.2026 09:36",
       "count": 4
     }
   ],
