@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 06:25",
+  "updatedAt": "26.12.2026 06:33",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 105,
       "rate": 60.0
     },
-    "totalAnalyses": 1634288,
+    "totalAnalyses": 1634350,
     "leagues": 260,
     "pro": {
       "won": 894,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1040,
-    "analyses30d": 17432
+    "analyses24h": 1038,
+    "analyses30d": 17430
   },
   "recentWins": [
     {
@@ -299,12 +299,6 @@
     },
     {
       "type": "updated",
-      "at": "26.12.2026 06:17",
-      "home": "Pss Sleman",
-      "away": "Persija Jakarta"
-    },
-    {
-      "type": "updated",
       "at": "26.12.2026 04:58",
       "home": "Western Sydney Wanderers",
       "away": "Newcastle Jets"
@@ -320,32 +314,50 @@
       "at": "26.12.2026 06:17",
       "home": "Garudayaksa",
       "away": "Farmel"
+    },
+    {
+      "type": "kickoff",
+      "home": "Malut United",
+      "away": "Dewa United FC",
+      "at": "26.12.2026 08:30"
     }
   ],
   "today": {
-    "home": "Pss Sleman",
-    "away": "Persija Jakarta",
-    "league": "ENDL1",
+    "home": "Sheger Ketema",
+    "away": "Welwalo Adigrat University",
+    "league": "ETH",
     "date": "26.12.2026 12:00",
-    "matchCode": "4550465",
-    "odds": 1.41,
-    "patternScore": 67.83,
-    "patternText": "242.396/357.340",
-    "aiScore": 58,
-    "picks": 1
+    "matchCode": "4571997",
+    "odds": 1.5,
+    "patternScore": 65.57,
+    "patternText": "412.105/628.492",
+    "aiScore": 53,
+    "picks": 2
   },
   "todayList": [
     {
-      "home": "Pss Sleman",
-      "away": "Persija Jakarta",
-      "league": "ENDL1",
+      "home": "Sheger Ketema",
+      "away": "Welwalo Adigrat University",
+      "league": "ETH",
       "date": "26.12.2026 12:00",
-      "matchCode": "4550465",
-      "odds": 1.41,
-      "patternScore": 67.83,
-      "patternText": "242.396/357.340",
-      "aiScore": 58,
-      "picks": 1
+      "matchCode": "4571997",
+      "odds": 1.5,
+      "patternScore": 65.57,
+      "patternText": "412.105/628.492",
+      "aiScore": 53,
+      "picks": 2
+    },
+    {
+      "home": "Chiangrai United",
+      "away": "Rayong FC",
+      "league": "TAY",
+      "date": "26.12.2026 12:30",
+      "matchCode": "4539160",
+      "odds": 1.29,
+      "patternScore": 68.22,
+      "patternText": "343.062/502.880",
+      "aiScore": 63,
+      "picks": 2
     },
     {
       "home": "Barry Town United",
@@ -353,11 +365,23 @@
       "league": "GAL",
       "date": "26.12.2026 12:00",
       "matchCode": "4508512",
-      "odds": 1.26,
-      "patternScore": 68.27,
-      "patternText": "342.703/502.005",
-      "aiScore": 67,
+      "odds": 1.29,
+      "patternScore": 68.23,
+      "patternText": "232.645/340.975",
+      "aiScore": 65,
       "picks": 2
+    },
+    {
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "league": "İNCL",
+      "date": "26.12.2026 12:30",
+      "matchCode": "4488953",
+      "odds": 1.27,
+      "patternScore": 68.17,
+      "patternText": "363.627/533.436",
+      "aiScore": 66,
+      "picks": 3
     },
     {
       "home": "PSIM Yogyakarta",
@@ -366,34 +390,10 @@
       "date": "26.12.2026 12:00",
       "matchCode": "4550464",
       "odds": 1.25,
-      "patternScore": 68.2,
-      "patternText": "354.763/520.152",
-      "aiScore": 64,
-      "picks": 1
-    },
-    {
-      "home": "Sheger Ketema",
-      "away": "Welwalo Adigrat University",
-      "league": "ETH",
-      "date": "26.12.2026 12:00",
-      "matchCode": "4571997",
-      "odds": 1.13,
-      "patternScore": 69.0,
-      "patternText": "377.378/546.948",
-      "aiScore": 75,
-      "picks": 1
-    },
-    {
-      "home": "Kanchanaburi FC",
-      "away": "Nong Bua Pitcha",
-      "league": "TAY1",
-      "date": "26.12.2026 11:30",
-      "matchCode": "4539431",
-      "odds": 1.12,
-      "patternScore": 69.55,
-      "patternText": "238.351/342.722",
-      "aiScore": 81,
-      "picks": 1
+      "patternScore": 68.5,
+      "patternText": "231.077/337.342",
+      "aiScore": 72,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
