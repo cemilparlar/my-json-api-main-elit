@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 18:29",
+  "updatedAt": "26.12.2026 18:38",
   "config": {
     "pages": [
       "engine",
@@ -22,33 +22,33 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 421,
-      "lost": 174,
-      "total": 595,
-      "rate": 70.8
+      "won": 423,
+      "lost": 175,
+      "total": 598,
+      "rate": 70.7
     },
-    "totalAnalyses": 1639722,
+    "totalAnalyses": 1639730,
     "leagues": 258,
     "pro": {
-      "won": 724,
-      "lost": 301,
-      "total": 1025,
+      "won": 721,
+      "lost": 300,
+      "total": 1021,
       "rate": 70.6
     },
     "insights": {
-      "won": 1229,
-      "lost": 521,
-      "total": 1750,
-      "rate": 70.2
+      "won": 1228,
+      "lost": 519,
+      "total": 1747,
+      "rate": 70.3
     },
     "coupons": {
       "won": 1,
-      "lost": 5,
-      "total": 6,
-      "rate": 16.7
+      "lost": 4,
+      "total": 5,
+      "rate": 20.0
     },
-    "analyses24h": 1059,
-    "analyses30d": 17345
+    "analyses24h": 1058,
+    "analyses30d": 17344
   },
   "recentWins": [
     {
@@ -287,12 +287,6 @@
     },
     {
       "type": "updated",
-      "at": "26.12.2026 13:02",
-      "home": "Basingstoke",
-      "away": "Wimborne Town"
-    },
-    {
-      "type": "updated",
       "at": "26.12.2026 14:16",
       "home": "Fulham",
       "away": "Brighton & Hove Albion"
@@ -320,44 +314,50 @@
       "at": "26.12.2026 12:40",
       "home": "Porthmadog",
       "away": "Holyhead"
+    },
+    {
+      "type": "updated",
+      "at": "26.12.2026 12:42",
+      "home": "Spartans FC",
+      "away": "Edinburg C."
     }
   ],
   "today": {
-    "home": "CODM Meknes",
-    "away": "Maghreb Fes",
-    "league": "FAS",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "league": "İNP",
     "date": "26.12.2026 20:00",
-    "matchCode": "4587124",
-    "odds": 1.31,
-    "patternScore": 68.55,
-    "patternText": "348.272/508.061",
-    "aiScore": 60,
-    "picks": 4
+    "matchCode": "4481179",
+    "odds": 1.43,
+    "patternScore": 67.89,
+    "patternText": "330.826/487.307",
+    "aiScore": 55,
+    "picks": 7
   },
   "todayList": [
-    {
-      "home": "CODM Meknes",
-      "away": "Maghreb Fes",
-      "league": "FAS",
-      "date": "26.12.2026 20:00",
-      "matchCode": "4587124",
-      "odds": 1.31,
-      "patternScore": 68.55,
-      "patternText": "348.272/508.061",
-      "aiScore": 60,
-      "picks": 4
-    },
     {
       "home": "Newcastle United",
       "away": "Manchester City",
       "league": "İNP",
       "date": "26.12.2026 20:00",
       "matchCode": "4481179",
+      "odds": 1.43,
+      "patternScore": 67.89,
+      "patternText": "330.826/487.307",
+      "aiScore": 55,
+      "picks": 7
+    },
+    {
+      "home": "CODM Meknes",
+      "away": "Maghreb Fes",
+      "league": "FAS",
+      "date": "26.12.2026 20:00",
+      "matchCode": "4587124",
       "odds": 1.11,
-      "patternScore": 69.89,
-      "patternText": "448.718/641.989",
-      "aiScore": 86,
-      "picks": 4
+      "patternScore": 69.2,
+      "patternText": "176.560/255.131",
+      "aiScore": 91,
+      "picks": 1
     },
     {
       "home": "La Louviere",
@@ -366,8 +366,8 @@
       "date": "26.12.2026 19:45",
       "matchCode": "4480814",
       "odds": 1.08,
-      "patternScore": 69.96,
-      "patternText": "254.724/364.124",
+      "patternScore": 69.95,
+      "patternText": "254.734/364.142",
       "aiScore": 96,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4546782",
       "odds": 1.53,
       "patternScore": 67.35,
-      "patternText": "282.583/419.562",
+      "patternText": "282.589/419.570",
       "aiScore": 55,
       "picks": 6
     },
@@ -391,7 +391,7 @@
       "matchCode": "4480591",
       "odds": 1.37,
       "patternScore": 68.11,
-      "patternText": "302.749/444.473",
+      "patternText": "302.755/444.481",
       "aiScore": 56,
       "picks": 3
     }
