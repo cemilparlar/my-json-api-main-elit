@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 09:58",
+  "updatedAt": "26.12.2026 10:11",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 105,
       "rate": 60.0
     },
-    "totalAnalyses": 1635760,
+    "totalAnalyses": 1635816,
     "leagues": 260,
     "pro": {
-      "won": 889,
+      "won": 887,
       "lost": 386,
-      "total": 1275,
+      "total": 1273,
       "rate": 69.7
     },
     "insights": {
-      "won": 1545,
+      "won": 1542,
       "lost": 684,
-      "total": 2229,
+      "total": 2226,
       "rate": 69.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1075,
-    "analyses30d": 17463
+    "analyses24h": 1091,
+    "analyses30d": 17470
   },
   "recentWins": [
     {
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "26.12.2026 09:59",
+      "home": "Al Arabi",
+      "away": "Al Rawdhah"
+    },
+    {
+      "type": "updated",
       "at": "26.12.2026 06:38",
       "home": "Eastleigh",
       "away": "Worthing"
@@ -314,12 +320,6 @@
       "at": "26.12.2026 06:54",
       "home": "Trefelin",
       "away": "Briton Ferry"
-    },
-    {
-      "type": "updated",
-      "at": "26.12.2026 07:19",
-      "home": "Berkhamsted",
-      "away": "Bracknell Town"
     }
   ],
   "today": {
@@ -398,11 +398,32 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "league": "İNP",
+      "at": "26.12.2026 10:09",
+      "count": 11
+    },
+    {
+      "home": "Charlton Athletic",
+      "away": "Southam",
+      "league": "İNCL",
+      "at": "26.12.2026 10:08",
+      "count": 5
+    },
+    {
       "home": "Everton",
       "away": "Sunderland",
       "league": "İNP",
-      "at": "26.12.2026 09:44",
-      "count": 5
+      "at": "26.12.2026 10:05",
+      "count": 4
+    },
+    {
+      "home": "Preston North End",
+      "away": "Derby County",
+      "league": "İNCL",
+      "at": "26.12.2026 10:03",
+      "count": 7
     },
     {
       "home": "Tottenham Hotspur",
@@ -433,13 +454,6 @@
       "count": 3
     },
     {
-      "home": "Preston North End",
-      "away": "Derby County",
-      "league": "İNCL",
-      "at": "26.12.2026 09:28",
-      "count": 2
-    },
-    {
       "home": "Blackburn",
       "away": "Birmingham City",
       "league": "İNCL",
@@ -452,20 +466,6 @@
       "league": "BEL",
       "at": "26.12.2026 09:19",
       "count": 3
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "league": "İNP",
-      "at": "26.12.2026 07:36",
-      "count": 7
-    },
-    {
-      "home": "Sheffield United",
-      "away": "Middlesbrough",
-      "league": "İNCL",
-      "at": "26.12.2026 06:38",
-      "count": 6
     }
   ],
   "paywall": {
