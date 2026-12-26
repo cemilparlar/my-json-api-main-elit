@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 12:42",
+  "updatedAt": "26.12.2026 12:52",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 57,
-      "lost": 26,
-      "total": 83,
-      "rate": 68.7
+      "won": 50,
+      "lost": 22,
+      "total": 72,
+      "rate": 69.4
     },
-    "totalAnalyses": 1636816,
+    "totalAnalyses": 1636906,
     "leagues": 260,
     "pro": {
-      "won": 838,
-      "lost": 366,
-      "total": 1204,
+      "won": 835,
+      "lost": 365,
+      "total": 1200,
       "rate": 69.6
     },
     "insights": {
-      "won": 1458,
-      "lost": 643,
-      "total": 2101,
-      "rate": 69.4
+      "won": 1453,
+      "lost": 639,
+      "total": 2092,
+      "rate": 69.5
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1065,
-    "analyses30d": 17441
+    "analyses24h": 1070,
+    "analyses30d": 17457
   },
   "recentWins": [
     {
@@ -356,7 +356,7 @@
       "odds": 1.75,
       "patternScore": 67.05,
       "patternText": "260.909/389.103",
-      "aiScore": 52,
+      "aiScore": 53,
       "picks": 4
     },
     {
@@ -380,7 +380,7 @@
       "odds": 1.53,
       "patternScore": 68.03,
       "patternText": "259.347/381.214",
-      "aiScore": 55,
+      "aiScore": 56,
       "picks": 2
     },
     {
@@ -392,17 +392,31 @@
       "odds": 1.46,
       "patternScore": 68.24,
       "patternText": "372.561/545.965",
-      "aiScore": 56,
+      "aiScore": 57,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "league": "İNP",
+      "at": "26.12.2026 12:44",
+      "count": 7
+    },
     {
       "home": "Fulham",
       "away": "Brighton & Hove Albion",
       "league": "İNP",
       "at": "26.12.2026 12:42",
       "count": 3
+    },
+    {
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "league": "İNP",
+      "at": "26.12.2026 12:42",
+      "count": 7
     },
     {
       "home": "Hull City",
@@ -417,13 +431,6 @@
       "league": "İNCL",
       "at": "26.12.2026 12:25",
       "count": 4
-    },
-    {
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "league": "İNP",
-      "at": "26.12.2026 12:25",
-      "count": 3
     },
     {
       "home": "Sheffield United",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "26.12.2026 11:34",
       "count": 6
-    },
-    {
-      "home": "US Avellino",
-      "away": "SS Juve Stabia",
-      "league": "İTB",
-      "at": "26.12.2026 10:28",
-      "count": 7
     }
   ],
   "paywall": {
