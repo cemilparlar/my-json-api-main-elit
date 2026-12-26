@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 22:39",
+  "updatedAt": "26.12.2026 22:47",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 704,
       "rate": 69.6
     },
-    "totalAnalyses": 1640832,
+    "totalAnalyses": 1640889,
     "leagues": 258,
     "pro": {
       "won": 741,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1061,
-    "analyses30d": 17214
+    "analyses24h": 1060,
+    "analyses30d": 17213
   },
   "recentWins": [
     {
@@ -292,41 +292,23 @@
       "away": "Manchester City"
     },
     {
-      "type": "updated",
-      "at": "26.12.2026 22:34",
-      "home": "CS Cartaginés",
-      "away": "LD Alajuelense"
-    },
-    {
       "type": "analysis",
-      "count": 1061
+      "count": 1060
     }
   ],
   "today": {
-    "home": "CS Cartaginés",
-    "away": "LD Alajuelense",
-    "league": "KOSTA",
-    "date": "27.12.2026 02:00",
-    "matchCode": "4586494",
-    "odds": 1.15,
-    "patternScore": 70.57,
-    "patternText": "435.445/617.076",
-    "aiScore": 78,
-    "picks": 1
+    "home": "Kashiwa Reysol",
+    "away": "Gamba Osaka",
+    "league": "JPK",
+    "date": "27.12.2026 04:10",
+    "matchCode": "4593763",
+    "odds": 1.09,
+    "patternScore": 71.91,
+    "patternText": "242.802/337.657",
+    "aiScore": 97,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "CS Cartaginés",
-      "away": "LD Alajuelense",
-      "league": "KOSTA",
-      "date": "27.12.2026 02:00",
-      "matchCode": "4586494",
-      "odds": 1.15,
-      "patternScore": 70.57,
-      "patternText": "435.445/617.076",
-      "aiScore": 78,
-      "picks": 1
-    },
     {
       "home": "Kashiwa Reysol",
       "away": "Gamba Osaka",
@@ -373,6 +355,18 @@
       "patternScore": 67.39,
       "patternText": "320.003/474.831",
       "aiScore": 55,
+      "picks": 4
+    },
+    {
+      "home": "Sidama Bunna",
+      "away": "St. George SA",
+      "league": "ETH",
+      "date": "27.12.2026 15:00",
+      "matchCode": "4571992",
+      "odds": 1.45,
+      "patternScore": 68.41,
+      "patternText": "336.019/491.169",
+      "aiScore": 56,
       "picks": 4
     }
   ],
