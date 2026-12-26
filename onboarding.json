@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 07:22",
+  "updatedAt": "26.12.2026 07:30",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 105,
       "rate": 60.0
     },
-    "totalAnalyses": 1634546,
+    "totalAnalyses": 1634614,
     "leagues": 260,
     "pro": {
       "won": 892,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1079,
-    "analyses30d": 17469
+    "analyses24h": 1069,
+    "analyses30d": 17459
   },
   "recentWins": [
     {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Sheger Ketema",
-    "away": "Welwalo Adigrat University",
-    "league": "ETH",
-    "date": "26.12.2026 12:00",
-    "matchCode": "4571997",
-    "odds": 1.5,
-    "patternScore": 65.57,
-    "patternText": "412.105/628.492",
-    "aiScore": 53,
-    "picks": 2
+    "home": "USM El Harrach",
+    "away": "Saida",
+    "league": "CZYR2",
+    "date": "26.12.2026 13:00",
+    "matchCode": "4588921",
+    "odds": 1.88,
+    "patternScore": 67.2,
+    "patternText": "357.421/531.878",
+    "aiScore": 52,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "USM El Harrach",
+      "away": "Saida",
+      "league": "CZYR2",
+      "date": "26.12.2026 13:00",
+      "matchCode": "4588921",
+      "odds": 1.88,
+      "patternScore": 67.2,
+      "patternText": "357.421/531.878",
+      "aiScore": 52,
+      "picks": 1
+    },
     {
       "home": "Sheger Ketema",
       "away": "Welwalo Adigrat University",
@@ -345,6 +357,18 @@
       "patternScore": 65.57,
       "patternText": "412.105/628.492",
       "aiScore": 53,
+      "picks": 2
+    },
+    {
+      "home": "Es Hammam-Sous",
+      "away": "Marsa",
+      "league": "TUN1",
+      "date": "26.12.2026 13:00",
+      "matchCode": "4539678",
+      "odds": 1.41,
+      "patternScore": 67.99,
+      "patternText": "374.187/550.376",
+      "aiScore": 57,
       "picks": 2
     },
     {
@@ -360,40 +384,16 @@
       "picks": 2
     },
     {
-      "home": "Bishops Stortf",
-      "away": "Leighton Town",
-      "league": "İNGNLP",
-      "date": "26.12.2026 13:00",
-      "matchCode": "4519289",
-      "odds": 1.35,
-      "patternScore": 67.8,
-      "patternText": "341.978/504.395",
-      "aiScore": 56,
-      "picks": 2
-    },
-    {
       "home": "Hawassa City FC",
       "away": "Ethiopia Bunna",
       "league": "ETH",
       "date": "26.12.2026 13:00",
       "matchCode": "4571996",
-      "odds": 1.35,
-      "patternScore": 68.95,
-      "patternText": "250.485/363.285",
-      "aiScore": 63,
-      "picks": 4
-    },
-    {
-      "home": "Bolton Wanderers",
-      "away": "Burnley",
-      "league": "İNCL",
-      "date": "26.12.2026 12:30",
-      "matchCode": "4488946",
-      "odds": 1.32,
-      "patternScore": 67.76,
-      "patternText": "341.801/504.417",
-      "aiScore": 62,
-      "picks": 5
+      "odds": 1.38,
+      "patternScore": 67.08,
+      "patternText": "258.050/384.691",
+      "aiScore": 57,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
