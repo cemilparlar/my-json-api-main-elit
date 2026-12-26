@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 13:54",
+  "updatedAt": "26.12.2026 14:04",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 49,
-      "lost": 22,
-      "total": 71,
-      "rate": 69.0
+      "won": 41,
+      "lost": 10,
+      "total": 51,
+      "rate": 80.4
     },
-    "totalAnalyses": 1637410,
+    "totalAnalyses": 1637429,
     "leagues": 259,
     "pro": {
-      "won": 777,
-      "lost": 347,
-      "total": 1124,
-      "rate": 69.1
+      "won": 757,
+      "lost": 336,
+      "total": 1093,
+      "rate": 69.3
     },
     "insights": {
-      "won": 1358,
-      "lost": 606,
-      "total": 1964,
-      "rate": 69.1
+      "won": 1330,
+      "lost": 588,
+      "total": 1918,
+      "rate": 69.3
     },
     "coupons": {
       "won": 2,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1086,
-    "analyses30d": 17464
+    "analyses24h": 1042,
+    "analyses30d": 17448
   },
   "recentWins": [
     {
@@ -360,18 +360,6 @@
       "picks": 7
     },
     {
-      "home": "Llandudno",
-      "away": "Colwyn Bay",
-      "league": "GAL",
-      "date": "26.12.2026 14:30",
-      "matchCode": "4508518",
-      "odds": 1.64,
-      "patternScore": 67.57,
-      "patternText": "379.548/561.695",
-      "aiScore": 53,
-      "picks": 6
-    },
-    {
       "home": "Adama City FC",
       "away": "Bahardar",
       "league": "ETH",
@@ -394,9 +382,49 @@
       "patternText": "334.962/494.660",
       "aiScore": 55,
       "picks": 6
+    },
+    {
+      "home": "Farnborough",
+      "away": "Farnham Town",
+      "league": "İCON",
+      "date": "26.12.2026 15:00",
+      "matchCode": "4516204",
+      "odds": 1.46,
+      "patternScore": 67.84,
+      "patternText": "391.537/577.124",
+      "aiScore": 57,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Standard Liege",
+      "away": "Union St.G",
+      "league": "BEL",
+      "at": "26.12.2026 13:58",
+      "count": 1
+    },
+    {
+      "home": "La Louviere",
+      "away": "Waasland-Beveren",
+      "league": "BEL",
+      "at": "26.12.2026 13:58",
+      "count": 2
+    },
+    {
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "league": "İNP",
+      "at": "26.12.2026 13:57",
+      "count": 6
+    },
+    {
+      "home": "Everton",
+      "away": "Sunderland",
+      "league": "İNP",
+      "at": "26.12.2026 13:57",
+      "count": 5
+    },
     {
       "home": "Hull City",
       "away": "Liverpool",
@@ -433,39 +461,11 @@
       "count": 4
     },
     {
-      "home": "Tottenham Hotspur",
-      "away": "AFC Bournemouth",
-      "league": "İNP",
-      "at": "26.12.2026 13:24",
-      "count": 8
-    },
-    {
-      "home": "Everton",
-      "away": "Sunderland",
-      "league": "İNP",
-      "at": "26.12.2026 13:24",
-      "count": 6
-    },
-    {
       "home": "KV Kortrijk",
       "away": "Cercle Brugge",
       "league": "BEL",
       "at": "26.12.2026 13:04",
       "count": 6
-    },
-    {
-      "home": "Sheffield United",
-      "away": "Middlesbrough",
-      "league": "İNCL",
-      "at": "26.12.2026 11:49",
-      "count": 6
-    },
-    {
-      "home": "Club Brugge",
-      "away": "Sporting Charleroi",
-      "league": "BEL",
-      "at": "26.12.2026 11:49",
-      "count": 4
     }
   ],
   "paywall": {
