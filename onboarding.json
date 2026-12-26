@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "26.12.2026 07:02",
+  "updatedAt": "26.12.2026 07:10",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 105,
       "rate": 60.0
     },
-    "totalAnalyses": 1634436,
+    "totalAnalyses": 1634504,
     "leagues": 260,
     "pro": {
       "won": 892,
@@ -47,8 +47,8 @@
       "total": 7,
       "rate": 28.6
     },
-    "analyses24h": 1071,
-    "analyses30d": 17461
+    "analyses24h": 1068,
+    "analyses30d": 17458
   },
   "recentWins": [
     {
@@ -305,12 +305,6 @@
     },
     {
       "type": "updated",
-      "at": "26.12.2026 06:52",
-      "home": "Malut United",
-      "away": "Dewa United FC"
-    },
-    {
-      "type": "updated",
       "at": "26.12.2026 05:38",
       "home": "Kanchanaburi FC",
       "away": "Nong Bua Pitcha"
@@ -320,6 +314,12 @@
       "at": "26.12.2026 06:16",
       "home": "Sheger Ketema",
       "away": "Welwalo Adigrat University"
+    },
+    {
+      "type": "updated",
+      "at": "26.12.2026 06:19",
+      "home": "Barry Town United",
+      "away": "Penybont FC"
     }
   ],
   "today": {
@@ -345,6 +345,18 @@
       "patternScore": 65.57,
       "patternText": "412.105/628.492",
       "aiScore": 53,
+      "picks": 2
+    },
+    {
+      "home": "Trefelin",
+      "away": "Briton Ferry",
+      "league": "GAL",
+      "date": "26.12.2026 12:45",
+      "matchCode": "4508519",
+      "odds": 1.39,
+      "patternScore": 68.95,
+      "patternText": "374.580/543.281",
+      "aiScore": 61,
       "picks": 2
     },
     {
@@ -382,18 +394,6 @@
       "patternText": "341.801/504.417",
       "aiScore": 62,
       "picks": 5
-    },
-    {
-      "home": "Barry Town United",
-      "away": "Penybont FC",
-      "league": "GAL",
-      "date": "26.12.2026 12:00",
-      "matchCode": "4508512",
-      "odds": 1.29,
-      "patternScore": 68.23,
-      "patternText": "232.645/340.975",
-      "aiScore": 66,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
