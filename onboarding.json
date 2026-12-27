@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 07:59",
+  "updatedAt": "27.12.2026 08:12",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 499,
-      "lost": 216,
-      "total": 715,
-      "rate": 69.8
+      "won": 500,
+      "lost": 217,
+      "total": 717,
+      "rate": 69.7
     },
-    "totalAnalyses": 1642047,
+    "totalAnalyses": 1642148,
     "leagues": 258,
     "pro": {
-      "won": 735,
+      "won": 733,
       "lost": 299,
-      "total": 1034,
-      "rate": 71.1
+      "total": 1032,
+      "rate": 71.0
     },
     "insights": {
-      "won": 1237,
-      "lost": 526,
-      "total": 1763,
+      "won": 1235,
+      "lost": 524,
+      "total": 1759,
       "rate": 70.2
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1068,
-    "analyses30d": 17186
+    "analyses24h": 1072,
+    "analyses30d": 17190
   },
   "recentWins": [
     {
@@ -305,12 +305,6 @@
     },
     {
       "type": "updated",
-      "at": "27.12.2026 05:46",
-      "home": "Modena FC",
-      "away": "Palermo FC"
-    },
-    {
-      "type": "updated",
       "at": "27.12.2026 07:07",
       "home": "Heart of Midlothian",
       "away": "Hibernian"
@@ -320,6 +314,12 @@
       "at": "27.12.2026 07:42",
       "home": "Gulf United",
       "away": "Dubai City"
+    },
+    {
+      "type": "updated",
+      "at": "27.12.2026 08:04",
+      "home": "Caerphilly Ath",
+      "away": "Trethomas Blueb"
     }
   ],
   "today": {
@@ -398,11 +398,60 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "US Catanzaro",
+      "away": "Empoli",
+      "league": "İTB",
+      "at": "27.12.2026 08:04",
+      "count": 7
+    },
+    {
+      "home": "FC Sudtirol",
+      "away": "Carrarese Calcio",
+      "league": "İTB",
+      "at": "27.12.2026 08:03",
+      "count": 10
+    },
+    {
+      "home": "Mantova 1911",
+      "away": "Calcio Padova",
+      "league": "İTB",
+      "at": "27.12.2026 08:03",
+      "count": 6
+    },
+    {
+      "home": "US Cremonese",
+      "away": "Ascoli Calcio",
+      "league": "İTB",
+      "at": "27.12.2026 08:03",
+      "count": 7
+    },
+    {
+      "home": "SS Arezzo",
+      "away": "LR Vicenza",
+      "league": "İTB",
+      "at": "27.12.2026 08:02",
+      "count": 4
+    },
+    {
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "league": "İNP",
+      "at": "27.12.2026 08:02",
+      "count": 3
+    },
+    {
+      "home": "Virtus Entella",
+      "away": "Benevento",
+      "league": "İTB",
+      "at": "27.12.2026 08:01",
+      "count": 4
+    },
+    {
       "home": "Modena FC",
       "away": "Palermo FC",
       "league": "İTB",
-      "at": "27.12.2026 05:46",
-      "count": 7
+      "at": "27.12.2026 08:00",
+      "count": 4
     },
     {
       "home": "Newcastle United",
@@ -417,55 +466,6 @@
       "league": "İNP",
       "at": "26.12.2026 16:49",
       "count": 15
-    },
-    {
-      "home": "Standard Liege",
-      "away": "Union St.G",
-      "league": "BEL",
-      "at": "26.12.2026 16:30",
-      "count": 7
-    },
-    {
-      "home": "Fulham",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "26.12.2026 14:16",
-      "count": 4
-    },
-    {
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "league": "İNP",
-      "at": "26.12.2026 14:16",
-      "count": 9
-    },
-    {
-      "home": "Everton",
-      "away": "Sunderland",
-      "league": "İNP",
-      "at": "26.12.2026 14:15",
-      "count": 8
-    },
-    {
-      "home": "West Ham United",
-      "away": "Norwich City",
-      "league": "İNCL",
-      "at": "26.12.2026 14:14",
-      "count": 5
-    },
-    {
-      "home": "Cardiff City",
-      "away": "Millwall",
-      "league": "İNCL",
-      "at": "26.12.2026 14:14",
-      "count": 6
-    },
-    {
-      "home": "Tottenham Hotspur",
-      "away": "AFC Bournemouth",
-      "league": "İNP",
-      "at": "26.12.2026 14:14",
-      "count": 7
     }
   ],
   "paywall": {
