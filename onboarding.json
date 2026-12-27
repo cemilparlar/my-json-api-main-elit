@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 15:44",
+  "updatedAt": "27.12.2026 15:53",
   "config": {
     "pages": [
       "engine",
@@ -23,32 +23,32 @@
     "days": 7,
     "last24h": {
       "won": 101,
-      "lost": 65,
-      "total": 166,
-      "rate": 60.8
+      "lost": 62,
+      "total": 163,
+      "rate": 62.0
     },
-    "totalAnalyses": 1645115,
+    "totalAnalyses": 1645120,
     "leagues": 258,
     "pro": {
-      "won": 556,
-      "lost": 225,
-      "total": 781,
+      "won": 553,
+      "lost": 224,
+      "total": 777,
       "rate": 71.2
     },
     "insights": {
-      "won": 949,
-      "lost": 407,
-      "total": 1356,
-      "rate": 70.0
+      "won": 945,
+      "lost": 406,
+      "total": 1351,
+      "rate": 69.9
     },
     "coupons": {
-      "won": 1,
-      "lost": 5,
-      "total": 6,
-      "rate": 16.7
+      "won": 0,
+      "lost": 4,
+      "total": 4,
+      "rate": 0.0
     },
-    "analyses24h": 519,
-    "analyses30d": 17166
+    "analyses24h": 510,
+    "analyses30d": 17161
   },
   "recentWins": [
     {
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "27.12.2026 09:46",
-      "home": "GD Chaves",
-      "away": "Torreense"
-    },
-    {
-      "type": "updated",
       "at": "27.12.2026 10:57",
       "home": "Modena FC",
       "away": "Palermo FC"
@@ -320,6 +314,12 @@
       "at": "27.12.2026 13:13",
       "home": "Virtus Entella",
       "away": "Benevento"
+    },
+    {
+      "type": "updated",
+      "at": "27.12.2026 13:12",
+      "home": "FC Sudtirol",
+      "away": "Carrarese Calcio"
     }
   ],
   "today": {
@@ -398,25 +398,32 @@
   ],
   "recentAnalyzed": [
     {
-      "home": "Cesena FC",
-      "away": "AC Pisa",
-      "league": "İTB",
-      "at": "27.12.2026 15:27",
+      "home": "KV Mechelen",
+      "away": "Zulte Waregem",
+      "league": "BEL",
+      "at": "27.12.2026 15:48",
       "count": 3
-    },
-    {
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "at": "27.12.2026 15:27",
-      "count": 7
     },
     {
       "home": "Crystal Palace",
       "away": "Arsenal",
       "league": "İNP",
-      "at": "27.12.2026 15:09",
-      "count": 8
+      "at": "27.12.2026 15:48",
+      "count": 7
+    },
+    {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "at": "27.12.2026 15:47",
+      "count": 7
+    },
+    {
+      "home": "Cesena FC",
+      "away": "AC Pisa",
+      "league": "İTB",
+      "at": "27.12.2026 15:27",
+      "count": 3
     },
     {
       "home": "Virtus Entella",
@@ -445,13 +452,6 @@
       "league": "İNP",
       "at": "27.12.2026 13:12",
       "count": 3
-    },
-    {
-      "home": "KV Mechelen",
-      "away": "Zulte Waregem",
-      "league": "BEL",
-      "at": "27.12.2026 12:31",
-      "count": 7
     },
     {
       "home": "UC Sampdoria",
