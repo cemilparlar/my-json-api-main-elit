@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 07:00",
+  "updatedAt": "27.12.2026 07:08",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 711,
       "rate": 69.6
     },
-    "totalAnalyses": 1641762,
+    "totalAnalyses": 1641770,
     "leagues": 258,
     "pro": {
       "won": 734,
@@ -36,9 +36,9 @@
       "rate": 71.1
     },
     "insights": {
-      "won": 1238,
-      "lost": 527,
-      "total": 1765,
+      "won": 1236,
+      "lost": 526,
+      "total": 1762,
       "rate": 70.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1073,
-    "analyses30d": 17191
+    "analyses24h": 1078,
+    "analyses30d": 17196
   },
   "recentWins": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "27.12.2026 06:08",
+      "at": "27.12.2026 07:07",
       "home": "Heart of Midlothian",
       "away": "Hibernian"
     },
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Negele Arsi Ke",
-    "away": "Fasil Kenema",
-    "league": "ETH",
-    "date": "27.12.2026 12:00",
-    "matchCode": "4571998",
-    "odds": 1.41,
-    "patternScore": 68.01,
-    "patternText": "335.626/493.500",
-    "aiScore": 57,
-    "picks": 2
+    "home": "Al Gharafa",
+    "away": "Al Ahli",
+    "league": "KATYK",
+    "date": "27.12.2026 13:00",
+    "matchCode": "4564574",
+    "odds": 1.53,
+    "patternScore": 67.39,
+    "patternText": "320.021/474.861",
+    "aiScore": 55,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Al Gharafa",
+      "away": "Al Ahli",
+      "league": "KATYK",
+      "date": "27.12.2026 13:00",
+      "matchCode": "4564574",
+      "odds": 1.53,
+      "patternScore": 67.39,
+      "patternText": "320.021/474.861",
+      "aiScore": 55,
+      "picks": 4
+    },
     {
       "home": "Negele Arsi Ke",
       "away": "Fasil Kenema",
@@ -360,40 +372,28 @@
       "picks": 2
     },
     {
-      "home": "Al-Hada",
-      "away": "Al Najoom",
-      "league": "SUUD2",
-      "date": "27.12.2026 11:55",
-      "matchCode": "4581334",
-      "odds": 1.17,
-      "patternScore": 69.23,
-      "patternText": "316.020/456.492",
-      "aiScore": 71,
-      "picks": 1
-    },
-    {
-      "home": "Esan Pattaya",
-      "away": "Nakhon Pathom",
-      "league": "TAY1",
-      "date": "27.12.2026 12:00",
-      "matchCode": "4539437",
-      "odds": 1.17,
-      "patternScore": 69.25,
-      "patternText": "320.021/462.144",
-      "aiScore": 71,
-      "picks": 1
-    },
-    {
-      "home": "RSC Anderlecht",
-      "away": "Sint-Truidense VV",
-      "league": "BEL",
-      "date": "27.12.2026 12:30",
-      "matchCode": "4480812",
-      "odds": 1.16,
-      "patternScore": 68.52,
-      "patternText": "310.580/453.302",
-      "aiScore": 80,
+      "home": "Club Africain",
+      "away": "SC Hammam-Lif",
+      "league": "TUN1",
+      "date": "27.12.2026 13:00",
+      "matchCode": "4539682",
+      "odds": 1.28,
+      "patternScore": 65.18,
+      "patternText": "379.502/582.247",
+      "aiScore": 59,
       "picks": 4
+    },
+    {
+      "home": "US Monastir",
+      "away": "Olympique Beja",
+      "league": "TUN1",
+      "date": "27.12.2026 13:00",
+      "matchCode": "4539680",
+      "odds": 1.28,
+      "patternScore": 66.8,
+      "patternText": "318.735/477.146",
+      "aiScore": 62,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
