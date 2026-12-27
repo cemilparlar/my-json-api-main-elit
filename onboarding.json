@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 10:21",
+  "updatedAt": "27.12.2026 10:30",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 711,
       "rate": 69.6
     },
-    "totalAnalyses": 1643070,
+    "totalAnalyses": 1643077,
     "leagues": 258,
     "pro": {
       "won": 731,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1121,
-    "analyses30d": 17243
+    "analyses24h": 1128,
+    "analyses30d": 17248
   },
   "recentWins": [
     {
@@ -311,15 +311,15 @@
     },
     {
       "type": "updated",
-      "at": "27.12.2026 09:48",
-      "home": "Heart of Midlothian",
-      "away": "Hibernian"
+      "at": "27.12.2026 10:20",
+      "home": "Persib Bandung",
+      "away": "PSIM Yogyakarta"
     },
     {
       "type": "updated",
-      "at": "27.12.2026 08:04",
-      "home": "Caerphilly Ath",
-      "away": "Trethomas Blueb"
+      "at": "27.12.2026 09:48",
+      "home": "Heart of Midlothian",
+      "away": "Hibernian"
     }
   ],
   "today": {
@@ -360,6 +360,18 @@
       "picks": 1
     },
     {
+      "home": "Persib Bandung",
+      "away": "PSIM Yogyakarta",
+      "league": "ENDL1",
+      "date": "27.12.2026 12:00",
+      "matchCode": "4550469",
+      "odds": 1.36,
+      "patternScore": 67.96,
+      "patternText": "318.845/469.171",
+      "aiScore": 58,
+      "picks": 1
+    },
+    {
       "home": "Kansanshi Dyna",
       "away": "Zanaco",
       "league": "ZAM",
@@ -382,21 +394,16 @@
       "patternText": "346.179/508.509",
       "aiScore": 63,
       "picks": 4
-    },
-    {
-      "home": "Bechem United",
-      "away": "Medeama SC",
-      "league": "GANA",
-      "date": "27.12.2026 15:00",
-      "matchCode": "4526503",
-      "odds": 1.31,
-      "patternScore": 68.14,
-      "patternText": "297.442/436.540",
-      "aiScore": 60,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Cesena FC",
+      "away": "AC Pisa",
+      "league": "İTB",
+      "at": "27.12.2026 10:22",
+      "count": 6
+    },
     {
       "home": "Coventry City",
       "away": "Chelsea",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "26.12.2026 19:29",
       "count": 7
-    },
-    {
-      "home": "Hull City",
-      "away": "Liverpool",
-      "league": "İNP",
-      "at": "26.12.2026 16:49",
-      "count": 15
     }
   ],
   "paywall": {
