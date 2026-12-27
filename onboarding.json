@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 10:30",
+  "updatedAt": "27.12.2026 10:38",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 711,
       "rate": 69.6
     },
-    "totalAnalyses": 1643077,
+    "totalAnalyses": 1643120,
     "leagues": 258,
     "pro": {
-      "won": 731,
-      "lost": 299,
-      "total": 1030,
-      "rate": 71.0
+      "won": 723,
+      "lost": 298,
+      "total": 1021,
+      "rate": 70.8
     },
     "insights": {
-      "won": 1233,
-      "lost": 517,
-      "total": 1750,
-      "rate": 70.5
+      "won": 1222,
+      "lost": 516,
+      "total": 1738,
+      "rate": 70.3
     },
     "coupons": {
       "won": 1,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1128,
-    "analyses30d": 17248
+    "analyses24h": 1125,
+    "analyses30d": 17245
   },
   "recentWins": [
     {
@@ -360,6 +360,18 @@
       "picks": 1
     },
     {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "date": "27.12.2026 16:30",
+      "matchCode": "4481178",
+      "odds": 1.38,
+      "patternScore": 67.88,
+      "patternText": "306.398/451.375",
+      "aiScore": 56,
+      "picks": 3
+    },
+    {
       "home": "Persib Bandung",
       "away": "PSIM Yogyakarta",
       "league": "ENDL1",
@@ -382,34 +394,22 @@
       "patternText": "241.992/356.538",
       "aiScore": 63,
       "picks": 2
-    },
-    {
-      "home": "FC Sudtirol",
-      "away": "Carrarese Calcio",
-      "league": "İTB",
-      "date": "27.12.2026 14:00",
-      "matchCode": "4534865",
-      "odds": 1.31,
-      "patternScore": 68.08,
-      "patternText": "346.179/508.509",
-      "aiScore": 63,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "league": "İNP",
+      "at": "27.12.2026 10:38",
+      "count": 4
+    },
     {
       "home": "Cesena FC",
       "away": "AC Pisa",
       "league": "İTB",
       "at": "27.12.2026 10:22",
       "count": 6
-    },
-    {
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "league": "İNP",
-      "at": "27.12.2026 10:21",
-      "count": 3
     },
     {
       "home": "Virtus Entella",
