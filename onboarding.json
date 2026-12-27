@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 20:57",
+  "updatedAt": "27.12.2026 21:05",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 232,
       "rate": 63.4
     },
-    "totalAnalyses": 1646040,
+    "totalAnalyses": 1646042,
     "leagues": 258,
     "pro": {
       "won": 505,
@@ -48,7 +48,7 @@
       "rate": 0.0
     },
     "analyses24h": 449,
-    "analyses30d": 16844
+    "analyses30d": 16842
   },
   "recentWins": [
     {
@@ -80,6 +80,20 @@
       "pro": true
     },
     {
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "league": "İNP",
+      "date": "27.12.2026 19:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.81,
+      "probability": 75.0,
+      "patternScore": 63.87,
+      "aiScore": 50,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 1",
+      "pro": false
+    },
+    {
       "home": "Port FC",
       "away": "Uthai Thani FC",
       "league": "TAY",
@@ -105,20 +119,6 @@
       "aiScore": 50,
       "firstHalf": "0 - 1",
       "finalScore": "0 - 2",
-      "pro": false
-    },
-    {
-      "home": "Sheger Ketema",
-      "away": "Welwalo Adigrat University",
-      "league": "ETH",
-      "date": "26.12.2026 12:00",
-      "prediction": "1st Half Under 0.5",
-      "odds": 1.71,
-      "probability": 75.0,
-      "patternScore": 64.71,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 1",
       "pro": false
     }
   ],
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.81,
+      "at": "27.12.2026 19:00"
+    },
+    {
+      "type": "won",
       "home": "Port FC",
       "away": "Uthai Thani FC",
       "prediction": "Both Teams to Score - No",
       "odds": 1.79,
       "at": "26.12.2026 12:00"
-    },
-    {
-      "type": "won",
-      "home": "Moghreb Tetoua",
-      "away": "FAR Rabat",
-      "prediction": "1st Half Result 2",
-      "odds": 1.74,
-      "at": "26.12.2026 18:00"
     },
     {
       "type": "coupon",
@@ -330,8 +330,8 @@
     "matchCode": "4546783",
     "odds": 1.13,
     "patternScore": 69.23,
-    "patternText": "210.742/304.398",
-    "aiScore": 82,
+    "patternText": "210.754/304.412",
+    "aiScore": 84,
     "picks": 4
   },
   "todayList": [
@@ -343,8 +343,8 @@
       "matchCode": "4546783",
       "odds": 1.13,
       "patternScore": 69.23,
-      "patternText": "210.742/304.398",
-      "aiScore": 82,
+      "patternText": "210.754/304.412",
+      "aiScore": 84,
       "picks": 4
     },
     {
@@ -355,8 +355,32 @@
       "matchCode": "4551595",
       "odds": 1.09,
       "patternScore": 71.15,
-      "patternText": "303.020/425.875",
+      "patternText": "303.032/425.889",
       "aiScore": 88,
+      "picks": 1
+    },
+    {
+      "home": "Southport",
+      "away": "Chester",
+      "league": "İCON",
+      "date": "28.12.2026 15:00",
+      "matchCode": "4515670",
+      "odds": 1.52,
+      "patternScore": 68.34,
+      "patternText": "142.455/208.439",
+      "aiScore": 53,
+      "picks": 3
+    },
+    {
+      "home": "Cheshunt",
+      "away": "Enfield Town",
+      "league": "İNGNLP",
+      "date": "28.12.2026 15:00",
+      "matchCode": "4518354",
+      "odds": 1.41,
+      "patternScore": 67.29,
+      "patternText": "252.487/375.242",
+      "aiScore": 53,
       "picks": 1
     },
     {
@@ -367,33 +391,9 @@
       "matchCode": "4538778",
       "odds": 1.4,
       "patternScore": 66.58,
-      "patternText": "167.770/251.975",
-      "aiScore": 56,
+      "patternText": "167.776/251.981",
+      "aiScore": 59,
       "picks": 3
-    },
-    {
-      "home": "Stanway Rovers",
-      "away": "Maldon And Tipt",
-      "league": "İNGNLP",
-      "date": "28.12.2026 13:00",
-      "matchCode": "4518360",
-      "odds": 1.28,
-      "patternScore": 68.34,
-      "patternText": "219.418/321.062",
-      "aiScore": 62,
-      "picks": 2
-    },
-    {
-      "home": "Al Taee",
-      "away": "Al Jeel",
-      "league": "SUUD1",
-      "date": "28.12.2026 12:30",
-      "matchCode": "4538779",
-      "odds": 1.17,
-      "patternScore": 69.4,
-      "patternText": "251.868/362.923",
-      "aiScore": 72,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
