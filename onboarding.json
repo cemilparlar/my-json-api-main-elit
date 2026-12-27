@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 22:35",
+  "updatedAt": "27.12.2026 22:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 241,
       "rate": 63.5
     },
-    "totalAnalyses": 1646045,
+    "totalAnalyses": 1646047,
     "leagues": 258,
     "pro": {
       "won": 506,
@@ -298,23 +298,47 @@
       "away": "Tivoli Gardens"
     },
     {
+      "type": "updated",
+      "at": "27.12.2026 22:29",
+      "home": "Montego Bay Un",
+      "away": "Racing United"
+    },
+    {
+      "type": "kickoff",
+      "home": "Montego Bay Un",
+      "away": "Racing United",
+      "at": "28.12.2026 00:00"
+    },
+    {
       "type": "analysis",
       "count": 448
     }
   ],
   "today": {
-    "home": "Sydney FC",
-    "away": "Macarthur FC",
-    "league": "AVUS",
-    "date": "28.12.2026 08:00",
-    "matchCode": "4546783",
-    "odds": 1.13,
-    "patternScore": 69.23,
-    "patternText": "210.754/304.412",
-    "aiScore": 84,
-    "picks": 4
+    "home": "Montego Bay Un",
+    "away": "Racing United",
+    "league": "JAM",
+    "date": "28.12.2026 00:00",
+    "matchCode": "4588235",
+    "odds": 1.51,
+    "patternScore": 68.52,
+    "patternText": "134.881/196.848",
+    "aiScore": 59,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Montego Bay Un",
+      "away": "Racing United",
+      "league": "JAM",
+      "date": "28.12.2026 00:00",
+      "matchCode": "4588235",
+      "odds": 1.51,
+      "patternScore": 68.52,
+      "patternText": "134.881/196.848",
+      "aiScore": 59,
+      "picks": 2
+    },
     {
       "home": "Sydney FC",
       "away": "Macarthur FC",
@@ -323,7 +347,7 @@
       "matchCode": "4546783",
       "odds": 1.13,
       "patternScore": 69.23,
-      "patternText": "210.754/304.412",
+      "patternText": "210.766/304.426",
       "aiScore": 84,
       "picks": 4
     },
@@ -335,7 +359,7 @@
       "matchCode": "4551595",
       "odds": 1.09,
       "patternScore": 71.15,
-      "patternText": "303.032/425.889",
+      "patternText": "303.044/425.903",
       "aiScore": 88,
       "picks": 1
     },
@@ -347,7 +371,7 @@
       "matchCode": "4515670",
       "odds": 1.52,
       "patternScore": 68.34,
-      "patternText": "142.455/208.439",
+      "patternText": "142.455/208.441",
       "aiScore": 53,
       "picks": 3
     },
@@ -359,21 +383,9 @@
       "matchCode": "4518354",
       "odds": 1.41,
       "patternScore": 67.29,
-      "patternText": "252.487/375.242",
+      "patternText": "252.499/375.254",
       "aiScore": 53,
       "picks": 1
-    },
-    {
-      "home": "Al Jandal",
-      "away": "Al Ula",
-      "league": "SUUD1",
-      "date": "28.12.2026 12:30",
-      "matchCode": "4538778",
-      "odds": 1.4,
-      "patternScore": 66.58,
-      "patternText": "167.776/251.981",
-      "aiScore": 60,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
