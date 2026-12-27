@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 05:20",
+  "updatedAt": "27.12.2026 05:28",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 708,
       "rate": 69.6
     },
-    "totalAnalyses": 1641435,
+    "totalAnalyses": 1641445,
     "leagues": 258,
     "pro": {
       "won": 735,
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "27.12.2026 05:11",
+      "home": "Adelaide United",
+      "away": "Central Coast Mariners"
+    },
+    {
+      "type": "updated",
       "at": "27.12.2026 03:18",
       "home": "Melbourne City FC",
       "away": "Auckland"
@@ -299,6 +305,12 @@
     },
     {
       "type": "kickoff",
+      "home": "Adelaide United",
+      "away": "Central Coast Mariners",
+      "at": "27.12.2026 05:50"
+    },
+    {
+      "type": "kickoff",
       "home": "Kashima Antlers",
       "away": "Yokohama FC",
       "at": "27.12.2026 06:05"
@@ -308,25 +320,33 @@
       "home": "Melbourne City FC",
       "away": "Auckland",
       "at": "27.12.2026 07:00"
-    },
-    {
-      "type": "analysis",
-      "count": 1066
     }
   ],
   "today": {
-    "home": "GD Chaves",
-    "away": "Torreense",
-    "league": "POR2",
-    "date": "27.12.2026 11:00",
-    "matchCode": "4517398",
-    "odds": 1.15,
-    "patternScore": 69.17,
-    "patternText": "328.521/474.961",
-    "aiScore": 73,
-    "picks": 3
+    "home": "Kashima Antlers",
+    "away": "Yokohama FC",
+    "league": "JPK",
+    "date": "27.12.2026 06:05",
+    "matchCode": "4593764",
+    "odds": 1.29,
+    "patternScore": 68.1,
+    "patternText": "260.047/381.871",
+    "aiScore": 60,
+    "picks": 2
   },
   "todayList": [
+    {
+      "home": "Kashima Antlers",
+      "away": "Yokohama FC",
+      "league": "JPK",
+      "date": "27.12.2026 06:05",
+      "matchCode": "4593764",
+      "odds": 1.29,
+      "patternScore": 68.1,
+      "patternText": "260.047/381.871",
+      "aiScore": 60,
+      "picks": 2
+    },
     {
       "home": "GD Chaves",
       "away": "Torreense",
@@ -338,18 +358,6 @@
       "patternText": "328.521/474.961",
       "aiScore": 73,
       "picks": 3
-    },
-    {
-      "home": "Kashima Antlers",
-      "away": "Yokohama FC",
-      "league": "JPK",
-      "date": "27.12.2026 06:05",
-      "matchCode": "4593764",
-      "odds": 1.11,
-      "patternScore": 69.93,
-      "patternText": "178.763/255.632",
-      "aiScore": 93,
-      "picks": 1
     },
     {
       "home": "Melbourne City FC",
