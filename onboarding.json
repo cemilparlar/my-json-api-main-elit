@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 07:27",
+  "updatedAt": "27.12.2026 07:35",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 711,
       "rate": 69.6
     },
-    "totalAnalyses": 1641965,
+    "totalAnalyses": 1641971,
     "leagues": 258,
     "pro": {
       "won": 734,
@@ -36,9 +36,9 @@
       "rate": 71.1
     },
     "insights": {
-      "won": 1236,
+      "won": 1235,
       "lost": 526,
-      "total": 1762,
+      "total": 1761,
       "rate": 70.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1068,
-    "analyses30d": 17186
+    "analyses24h": 1067,
+    "analyses30d": 17185
   },
   "recentWins": [
     {
@@ -299,6 +299,12 @@
     },
     {
       "type": "updated",
+      "at": "27.12.2026 07:24",
+      "home": "Adelaide United",
+      "away": "Central Coast Mariners"
+    },
+    {
+      "type": "updated",
       "at": "27.12.2026 05:46",
       "home": "Modena FC",
       "away": "Palermo FC"
@@ -314,12 +320,6 @@
       "at": "27.12.2026 07:09",
       "home": "Club Africain",
       "away": "SC Hammam-Lif"
-    },
-    {
-      "type": "updated",
-      "at": "27.12.2026 07:11",
-      "home": "ES Zarzis",
-      "away": "Etoile du Sahel"
     }
   ],
   "today": {
@@ -346,6 +346,18 @@
       "patternText": "335.626/493.500",
       "aiScore": 57,
       "picks": 2
+    },
+    {
+      "home": "US Monastir",
+      "away": "Olympique Beja",
+      "league": "TUN1",
+      "date": "27.12.2026 13:00",
+      "matchCode": "4539680",
+      "odds": 1.41,
+      "patternScore": 67.66,
+      "patternText": "236.446/349.437",
+      "aiScore": 59,
+      "picks": 1
     },
     {
       "home": "Kansanshi Dyna",
@@ -381,18 +393,6 @@
       "patternScore": 68.14,
       "patternText": "305.402/448.207",
       "aiScore": 60,
-      "picks": 2
-    },
-    {
-      "home": "Heart of Midlothian",
-      "away": "Hibernian",
-      "league": "İKP",
-      "date": "27.12.2026 12:00",
-      "matchCode": "4480591",
-      "odds": 1.29,
-      "patternScore": 68.04,
-      "patternText": "297.085/436.607",
-      "aiScore": 56,
       "picks": 2
     }
   ],
