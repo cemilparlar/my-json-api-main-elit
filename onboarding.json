@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 10:38",
+  "updatedAt": "27.12.2026 10:47",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 711,
       "rate": 69.6
     },
-    "totalAnalyses": 1643120,
+    "totalAnalyses": 1643167,
     "leagues": 258,
     "pro": {
       "won": 723,
-      "lost": 298,
-      "total": 1021,
-      "rate": 70.8
+      "lost": 297,
+      "total": 1020,
+      "rate": 70.9
     },
     "insights": {
-      "won": 1222,
-      "lost": 516,
-      "total": 1738,
+      "won": 1221,
+      "lost": 515,
+      "total": 1736,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1125,
-    "analyses30d": 17245
+    "analyses24h": 1124,
+    "analyses30d": 17244
   },
   "recentWins": [
     {
@@ -360,18 +360,6 @@
       "picks": 1
     },
     {
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "date": "27.12.2026 16:30",
-      "matchCode": "4481178",
-      "odds": 1.38,
-      "patternScore": 67.88,
-      "patternText": "306.398/451.375",
-      "aiScore": 56,
-      "picks": 3
-    },
-    {
       "home": "Persib Bandung",
       "away": "PSIM Yogyakarta",
       "league": "ENDL1",
@@ -394,9 +382,28 @@
       "patternText": "241.992/356.538",
       "aiScore": 63,
       "picks": 2
+    },
+    {
+      "home": "FC Sudtirol",
+      "away": "Carrarese Calcio",
+      "league": "İTB",
+      "date": "27.12.2026 14:00",
+      "matchCode": "4534865",
+      "odds": 1.31,
+      "patternScore": 68.08,
+      "patternText": "346.179/508.509",
+      "aiScore": 62,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "at": "27.12.2026 10:39",
+      "count": 5
+    },
     {
       "home": "Coventry City",
       "away": "Chelsea",
@@ -459,13 +466,6 @@
       "league": "İTB",
       "at": "27.12.2026 08:00",
       "count": 4
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "league": "İNP",
-      "at": "26.12.2026 19:29",
-      "count": 7
     }
   ],
   "paywall": {
