@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 02:57",
+  "updatedAt": "27.12.2026 03:05",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 706,
       "rate": 69.7
     },
-    "totalAnalyses": 1641276,
+    "totalAnalyses": 1641283,
     "leagues": 258,
     "pro": {
       "won": 740,
@@ -304,23 +304,41 @@
       "at": "27.12.2026 04:10"
     },
     {
+      "type": "kickoff",
+      "home": "Kashima Antlers",
+      "away": "Yokohama FC",
+      "at": "27.12.2026 06:05"
+    },
+    {
       "type": "analysis",
       "count": 1061
     }
   ],
   "today": {
-    "home": "Melbourne City FC",
-    "away": "Auckland",
+    "home": "Adelaide United",
+    "away": "Central Coast Mariners",
     "league": "AVUS",
-    "date": "27.12.2026 07:00",
-    "matchCode": "4546781",
-    "odds": 1.2,
-    "patternScore": 69.33,
-    "patternText": "174.507/251.696",
-    "aiScore": 70,
-    "picks": 2
+    "date": "27.12.2026 09:00",
+    "matchCode": "4546782",
+    "odds": 1.53,
+    "patternScore": 67.36,
+    "patternText": "282.677/419.678",
+    "aiScore": 55,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Adelaide United",
+      "away": "Central Coast Mariners",
+      "league": "AVUS",
+      "date": "27.12.2026 09:00",
+      "matchCode": "4546782",
+      "odds": 1.53,
+      "patternScore": 67.36,
+      "patternText": "282.677/419.678",
+      "aiScore": 55,
+      "picks": 6
+    },
     {
       "home": "Melbourne City FC",
       "away": "Auckland",
@@ -368,18 +386,6 @@
       "patternText": "365.835/515.975",
       "aiScore": 96,
       "picks": 1
-    },
-    {
-      "home": "Adelaide United",
-      "away": "Central Coast Mariners",
-      "league": "AVUS",
-      "date": "27.12.2026 09:00",
-      "matchCode": "4546782",
-      "odds": 1.53,
-      "patternScore": 67.36,
-      "patternText": "282.677/419.678",
-      "aiScore": 55,
-      "picks": 6
     }
   ],
   "recentAnalyzed": [
