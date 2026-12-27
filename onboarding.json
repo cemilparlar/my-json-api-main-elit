@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 20:00",
+  "updatedAt": "27.12.2026 20:09",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 136,
+      "won": 127,
       "lost": 81,
-      "total": 217,
-      "rate": 62.7
+      "total": 208,
+      "rate": 61.1
     },
-    "totalAnalyses": 1645961,
+    "totalAnalyses": 1645977,
     "leagues": 258,
     "pro": {
-      "won": 502,
-      "lost": 214,
-      "total": 716,
-      "rate": 70.1
+      "won": 500,
+      "lost": 212,
+      "total": 712,
+      "rate": 70.2
     },
     "insights": {
-      "won": 867,
-      "lost": 399,
-      "total": 1266,
-      "rate": 68.5
+      "won": 860,
+      "lost": 394,
+      "total": 1254,
+      "rate": 68.6
     },
     "coupons": {
       "won": 0,
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Western Sydney Wanderers",
-    "away": "Canberra United",
-    "league": "AVUSTW",
-    "date": "28.12.2026 06:00",
-    "matchCode": "4551595",
-    "odds": 1.09,
-    "patternScore": 71.15,
-    "patternText": "302.990/425.839",
-    "aiScore": 88,
-    "picks": 1
+    "home": "Sydney FC",
+    "away": "Macarthur FC",
+    "league": "AVUS",
+    "date": "28.12.2026 08:00",
+    "matchCode": "4546783",
+    "odds": 1.13,
+    "patternScore": 69.23,
+    "patternText": "210.728/304.378",
+    "aiScore": 82,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "league": "AVUS",
+      "date": "28.12.2026 08:00",
+      "matchCode": "4546783",
+      "odds": 1.13,
+      "patternScore": 69.23,
+      "patternText": "210.728/304.378",
+      "aiScore": 82,
+      "picks": 4
+    },
     {
       "home": "Western Sydney Wanderers",
       "away": "Canberra United",
@@ -343,7 +355,7 @@
       "matchCode": "4551595",
       "odds": 1.09,
       "patternScore": 71.15,
-      "patternText": "302.990/425.839",
+      "patternText": "302.996/425.845",
       "aiScore": 88,
       "picks": 1
     },
@@ -355,7 +367,7 @@
       "matchCode": "4538778",
       "odds": 1.4,
       "patternScore": 66.58,
-      "patternText": "167.756/251.961",
+      "patternText": "167.760/251.965",
       "aiScore": 56,
       "picks": 3
     },
@@ -367,7 +379,7 @@
       "matchCode": "4518360",
       "odds": 1.28,
       "patternScore": 68.34,
-      "patternText": "219.398/321.036",
+      "patternText": "219.404/321.042",
       "aiScore": 62,
       "picks": 2
     },
@@ -379,21 +391,9 @@
       "matchCode": "4538779",
       "odds": 1.17,
       "patternScore": 69.4,
-      "patternText": "251.838/362.883",
+      "patternText": "251.848/362.893",
       "aiScore": 72,
       "picks": 1
-    },
-    {
-      "home": "Sydney FC",
-      "away": "Macarthur FC",
-      "league": "AVUS",
-      "date": "28.12.2026 08:00",
-      "matchCode": "4546783",
-      "odds": 1.13,
-      "patternScore": 69.23,
-      "patternText": "210.724/304.374",
-      "aiScore": 82,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
