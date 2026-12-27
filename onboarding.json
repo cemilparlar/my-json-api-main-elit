@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 05:44",
+  "updatedAt": "27.12.2026 05:54",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 708,
       "rate": 69.6
     },
-    "totalAnalyses": 1641458,
+    "totalAnalyses": 1641505,
     "leagues": 258,
     "pro": {
       "won": 735,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1065,
-    "analyses30d": 17183
+    "analyses24h": 1071,
+    "analyses30d": 17189
   },
   "recentWins": [
     {
@@ -293,6 +293,12 @@
     },
     {
       "type": "updated",
+      "at": "27.12.2026 05:46",
+      "home": "Modena FC",
+      "away": "Palermo FC"
+    },
+    {
+      "type": "updated",
       "at": "27.12.2026 01:20",
       "home": "Kashiwa Reysol",
       "away": "Gamba Osaka"
@@ -302,12 +308,6 @@
       "at": "27.12.2026 05:28",
       "home": "Kashima Antlers",
       "away": "Yokohama FC"
-    },
-    {
-      "type": "kickoff",
-      "home": "Adelaide United",
-      "away": "Central Coast Mariners",
-      "at": "27.12.2026 05:50"
     },
     {
       "type": "kickoff",
@@ -398,6 +398,13 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Modena FC",
+      "away": "Palermo FC",
+      "league": "İTB",
+      "at": "27.12.2026 05:46",
+      "count": 7
+    },
+    {
       "home": "Newcastle United",
       "away": "Manchester City",
       "league": "İNP",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "26.12.2026 14:14",
       "count": 7
-    },
-    {
-      "home": "La Louviere",
-      "away": "Waasland-Beveren",
-      "league": "BEL",
-      "at": "26.12.2026 13:58",
-      "count": 2
     }
   ],
   "paywall": {
