@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 02:49",
+  "updatedAt": "27.12.2026 02:57",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 706,
       "rate": 69.7
     },
-    "totalAnalyses": 1641264,
+    "totalAnalyses": 1641276,
     "leagues": 258,
     "pro": {
       "won": 740,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1062,
-    "analyses30d": 17189
+    "analyses24h": 1061,
+    "analyses30d": 17188
   },
   "recentWins": [
     {
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "27.12.2026 02:41",
+      "home": "Bhayangkara Presisi Indonesia FC",
+      "away": "Persik Kediri"
+    },
+    {
+      "type": "updated",
       "at": "27.12.2026 00:46",
       "home": "CS Cartaginés",
       "away": "LD Alajuelense"
@@ -299,7 +305,7 @@
     },
     {
       "type": "analysis",
-      "count": 1062
+      "count": 1061
     }
   ],
   "today": {
@@ -340,6 +346,18 @@
       "picks": 1
     },
     {
+      "home": "Bhayangkara Presisi Indonesia FC",
+      "away": "Persik Kediri",
+      "league": "ENDL1",
+      "date": "27.12.2026 08:30",
+      "matchCode": "4550470",
+      "odds": 1.11,
+      "patternScore": 71.35,
+      "patternText": "229.547/321.735",
+      "aiScore": 93,
+      "picks": 2
+    },
+    {
       "home": "Kashiwa Reysol",
       "away": "Gamba Osaka",
       "league": "JPK",
@@ -362,18 +380,6 @@
       "patternText": "282.677/419.678",
       "aiScore": 55,
       "picks": 6
-    },
-    {
-      "home": "Al Gharafa",
-      "away": "Al Ahli",
-      "league": "KATYK",
-      "date": "27.12.2026 13:00",
-      "matchCode": "4564574",
-      "odds": 1.53,
-      "patternScore": 67.39,
-      "patternText": "320.007/474.835",
-      "aiScore": 55,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
