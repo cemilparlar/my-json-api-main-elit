@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 12:21",
+  "updatedAt": "27.12.2026 12:29",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 480,
+      "won": 476,
       "lost": 214,
-      "total": 694,
-      "rate": 69.2
+      "total": 690,
+      "rate": 69.0
     },
-    "totalAnalyses": 1643615,
+    "totalAnalyses": 1643666,
     "leagues": 258,
     "pro": {
       "won": 669,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1101,
-    "analyses30d": 17211
+    "analyses24h": 1096,
+    "analyses30d": 17210
   },
   "recentWins": [
     {
@@ -88,7 +88,7 @@
       "odds": 2.03,
       "probability": 75.0,
       "patternScore": 64.17,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "2 - 0",
       "finalScore": "4 - 1",
       "pro": true
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "27.12.2026 06:27",
-      "home": "Melbourne City FC",
-      "away": "Auckland"
-    },
-    {
-      "type": "updated",
       "at": "27.12.2026 07:24",
       "home": "Bhayangkara Presisi Indonesia FC",
       "away": "Persik Kediri"
@@ -320,6 +314,12 @@
       "at": "27.12.2026 11:14",
       "home": "Heart of Midlothian",
       "away": "Hibernian"
+    },
+    {
+      "type": "updated",
+      "at": "27.12.2026 11:54",
+      "home": "RSC Anderlecht",
+      "away": "Sint-Truidense VV"
     }
   ],
   "today": {
@@ -345,6 +345,18 @@
       "patternScore": 67.63,
       "patternText": "293.874/434.524",
       "aiScore": 50,
+      "picks": 2
+    },
+    {
+      "home": "Widad Temara",
+      "away": "Ittihad Tanger",
+      "league": "FAS",
+      "date": "27.12.2026 18:00",
+      "matchCode": "4587126",
+      "odds": 1.92,
+      "patternScore": 67.27,
+      "patternText": "311.819/463.522",
+      "aiScore": 52,
       "picks": 2
     },
     {
@@ -382,18 +394,6 @@
       "patternText": "236.498/349.501",
       "aiScore": 59,
       "picks": 1
-    },
-    {
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "league": "İNP",
-      "date": "27.12.2026 14:00",
-      "matchCode": "4481172",
-      "odds": 1.41,
-      "patternScore": 67.86,
-      "patternText": "224.705/331.124",
-      "aiScore": 58,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
