@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 00:53",
+  "updatedAt": "27.12.2026 01:01",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 706,
       "rate": 69.7
     },
-    "totalAnalyses": 1641128,
+    "totalAnalyses": 1641136,
     "leagues": 258,
     "pro": {
       "won": 742,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 20.0
     },
-    "analyses24h": 1062,
-    "analyses30d": 17194
+    "analyses24h": 1061,
+    "analyses30d": 17188
   },
   "recentWins": [
     {
@@ -281,13 +281,25 @@
     },
     {
       "type": "updated",
+      "at": "27.12.2026 00:46",
+      "home": "CS Cartaginés",
+      "away": "LD Alajuelense"
+    },
+    {
+      "type": "updated",
       "at": "26.12.2026 23:30",
       "home": "Kashiwa Reysol",
       "away": "Gamba Osaka"
     },
     {
+      "type": "kickoff",
+      "home": "CS Cartaginés",
+      "away": "LD Alajuelense",
+      "at": "27.12.2026 02:00"
+    },
+    {
       "type": "analysis",
-      "count": 1062
+      "count": 1061
     }
   ],
   "today": {
@@ -299,7 +311,7 @@
     "odds": 1.23,
     "patternScore": 68.59,
     "patternText": "274.717/400.496",
-    "aiScore": 65,
+    "aiScore": 64,
     "picks": 2
   },
   "todayList": [
@@ -312,8 +324,32 @@
       "odds": 1.23,
       "patternScore": 68.59,
       "patternText": "274.717/400.496",
-      "aiScore": 65,
+      "aiScore": 64,
       "picks": 2
+    },
+    {
+      "home": "Melbourne City FC",
+      "away": "Auckland",
+      "league": "AVUS",
+      "date": "27.12.2026 07:00",
+      "matchCode": "4546781",
+      "odds": 1.21,
+      "patternScore": 68.68,
+      "patternText": "288.017/419.335",
+      "aiScore": 68,
+      "picks": 3
+    },
+    {
+      "home": "CS Cartaginés",
+      "away": "LD Alajuelense",
+      "league": "KOSTA",
+      "date": "27.12.2026 02:00",
+      "matchCode": "4586494",
+      "odds": 1.17,
+      "patternScore": 69.03,
+      "patternText": "266.889/386.608",
+      "aiScore": 70,
+      "picks": 1
     },
     {
       "home": "Kashima Antlers",
@@ -338,30 +374,6 @@
       "patternText": "282.677/419.678",
       "aiScore": 55,
       "picks": 6
-    },
-    {
-      "home": "Heart of Midlothian",
-      "away": "Hibernian",
-      "league": "İKP",
-      "date": "27.12.2026 12:00",
-      "matchCode": "4480591",
-      "odds": 1.37,
-      "patternScore": 68.12,
-      "patternText": "302.885/444.637",
-      "aiScore": 55,
-      "picks": 3
-    },
-    {
-      "home": "BG Pathum United",
-      "away": "Lamphun Warrior",
-      "league": "TAY",
-      "date": "27.12.2026 12:00",
-      "matchCode": "4539164",
-      "odds": 1.29,
-      "patternScore": 68.14,
-      "patternText": "305.388/448.181",
-      "aiScore": 60,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
