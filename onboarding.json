@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "27.12.2026 17:24",
+  "updatedAt": "27.12.2026 17:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 129,
-      "lost": 87,
-      "total": 216,
-      "rate": 59.7
+      "won": 125,
+      "lost": 77,
+      "total": 202,
+      "rate": 61.9
     },
-    "totalAnalyses": 1645615,
+    "totalAnalyses": 1645665,
     "leagues": 258,
     "pro": {
-      "won": 525,
-      "lost": 217,
-      "total": 742,
-      "rate": 70.8
+      "won": 507,
+      "lost": 212,
+      "total": 719,
+      "rate": 70.5
     },
     "insights": {
-      "won": 894,
-      "lost": 401,
-      "total": 1295,
-      "rate": 69.0
+      "won": 873,
+      "lost": 394,
+      "total": 1267,
+      "rate": 68.9
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 2,
       "rate": 0.0
     },
-    "analyses24h": 482,
-    "analyses30d": 17101
+    "analyses24h": 468,
+    "analyses30d": 17073
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 4
     },
     {
-      "home": "Felgueiras 1932",
-      "away": "Academica de Coimbra",
-      "league": "POR2",
-      "date": "27.12.2026 18:00",
-      "matchCode": "4517401",
-      "odds": 1.15,
-      "patternScore": 69.22,
-      "patternText": "342.664/495.032",
-      "aiScore": 76,
-      "picks": 3
-    },
-    {
       "home": "Montego Bay Un",
       "away": "Racing United",
       "league": "JAM",
@@ -372,28 +360,40 @@
       "picks": 1
     },
     {
-      "home": "Widad Temara",
-      "away": "Ittihad Tanger",
-      "league": "FAS",
-      "date": "27.12.2026 18:00",
-      "matchCode": "4587126",
-      "odds": 1.1,
-      "patternScore": 69.13,
-      "patternText": "368.231/532.628",
-      "aiScore": 91,
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "league": "AVUS",
+      "date": "28.12.2026 08:00",
+      "matchCode": "4546783",
+      "odds": 1.13,
+      "patternScore": 69.23,
+      "patternText": "210.688/304.310",
+      "aiScore": 83,
+      "picks": 4
+    },
+    {
+      "home": "Western Sydney Wanderers",
+      "away": "Canberra United",
+      "league": "AVUSTW",
+      "date": "28.12.2026 06:00",
+      "matchCode": "4551595",
+      "odds": 1.09,
+      "patternScore": 71.15,
+      "patternText": "302.934/425.767",
+      "aiScore": 88,
       "picks": 1
     },
     {
-      "home": "Pyramids FC",
-      "away": "Zamalek SC",
-      "league": "MSR",
-      "date": "27.12.2026 18:00",
-      "matchCode": "4537931",
-      "odds": 1.07,
-      "patternScore": 70.6,
-      "patternText": "191.919/271.835",
-      "aiScore": 97,
-      "picks": 1
+      "home": "Southport",
+      "away": "Chester",
+      "league": "İCON",
+      "date": "28.12.2026 15:00",
+      "matchCode": "4515670",
+      "odds": 1.52,
+      "patternScore": 68.34,
+      "patternText": "142.413/208.385",
+      "aiScore": 52,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
