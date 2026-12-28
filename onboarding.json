@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 20:00",
+  "updatedAt": "28.12.2026 20:08",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 130,
-      "lost": 73,
-      "total": 203,
-      "rate": 64.0
+      "won": 129,
+      "lost": 68,
+      "total": 197,
+      "rate": 65.5
     },
     "totalAnalyses": 1646947,
     "leagues": 253,
     "pro": {
-      "won": 554,
-      "lost": 229,
-      "total": 783,
+      "won": 551,
+      "lost": 227,
+      "total": 778,
       "rate": 70.8
     },
     "insights": {
-      "won": 944,
-      "lost": 410,
-      "total": 1354,
-      "rate": 69.7
+      "won": 941,
+      "lost": 407,
+      "total": 1348,
+      "rate": 69.8
     },
     "coupons": {
       "won": 0,
@@ -80,20 +80,6 @@
       "pro": false
     },
     {
-      "home": "Moghreb Tetoua",
-      "away": "FAR Rabat",
-      "league": "FAS",
-      "date": "26.12.2026 18:00",
-      "prediction": "1st Half Result 2",
-      "odds": 1.74,
-      "probability": 75.0,
-      "patternScore": 64.51,
-      "aiScore": 51,
-      "firstHalf": "0 - 1",
-      "finalScore": "0 - 2",
-      "pro": false
-    },
-    {
       "home": "Shahaniya SC",
       "away": "Mesaimeer",
       "league": "KATYK",
@@ -120,6 +106,20 @@
       "firstHalf": "1 - 1",
       "finalScore": "1 - 1",
       "pro": true
+    },
+    {
+      "home": "Amal Tiznit",
+      "away": "Raja Club Athletic",
+      "league": "FAS",
+      "date": "27.12.2026 16:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.7,
+      "probability": 100.0,
+      "patternScore": 57.08,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "2 - 1",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
-      "home": "Moghreb Tetoua",
-      "away": "FAR Rabat",
-      "prediction": "1st Half Result 2",
-      "odds": 1.74,
-      "at": "26.12.2026 18:00"
-    },
-    {
-      "type": "won",
       "home": "Shahaniya SC",
       "away": "Mesaimeer",
       "prediction": "Handicap (0:2) 2",
       "odds": 1.73,
       "at": "28.12.2026 15:30"
+    },
+    {
+      "type": "won",
+      "home": "Chapelton",
+      "away": "Tivoli Gardens",
+      "prediction": "Handicap (1:0) 1",
+      "odds": 1.73,
+      "at": "27.12.2026 20:00"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4588233",
     "odds": 1.27,
     "patternScore": 69.09,
-    "patternText": "204.585/296.113",
+    "patternText": "204.587/296.119",
     "aiScore": 62,
     "picks": 1
   },
@@ -343,7 +343,7 @@
       "matchCode": "4588233",
       "odds": 1.27,
       "patternScore": 69.09,
-      "patternText": "204.585/296.113",
+      "patternText": "204.587/296.119",
       "aiScore": 62,
       "picks": 1
     },
@@ -355,7 +355,7 @@
       "matchCode": "4572853",
       "odds": 1.56,
       "patternScore": 68.24,
-      "patternText": "213.774/313.246",
+      "patternText": "213.776/313.252",
       "aiScore": 52,
       "picks": 1
     },
@@ -367,7 +367,7 @@
       "matchCode": "4588926",
       "odds": 1.31,
       "patternScore": 67.91,
-      "patternText": "227.404/334.866",
+      "patternText": "227.406/334.872",
       "aiScore": 58,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4576104",
       "odds": 1.29,
       "patternScore": 68.59,
-      "patternText": "236.620/344.955",
+      "patternText": "236.622/344.961",
       "aiScore": 64,
       "picks": 2
     },
@@ -391,7 +391,7 @@
       "matchCode": "4588927",
       "odds": 1.27,
       "patternScore": 68.43,
-      "patternText": "230.047/336.166",
+      "patternText": "230.049/336.172",
       "aiScore": 62,
       "picks": 2
     }
