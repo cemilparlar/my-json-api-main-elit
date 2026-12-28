@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 10:34",
+  "updatedAt": "28.12.2026 10:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 228,
       "rate": 63.2
     },
-    "totalAnalyses": 1646703,
+    "totalAnalyses": 1646714,
     "leagues": 257,
     "pro": {
       "won": 507,
@@ -47,24 +47,10 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 812,
-    "analyses30d": 17040
+    "analyses24h": 805,
+    "analyses30d": 17033
   },
   "recentWins": [
-    {
-      "home": "Western Sydney Wanderers",
-      "away": "Newcastle Jets",
-      "league": "AVUS",
-      "date": "26.12.2026 08:40",
-      "prediction": "1st Half Over 2.5",
-      "odds": 3.32,
-      "probability": 100.0,
-      "patternScore": 57.66,
-      "aiScore": 50,
-      "firstHalf": "2 - 1",
-      "finalScore": "4 - 2",
-      "pro": false
-    },
     {
       "home": "USM El Harrach",
       "away": "Saida",
@@ -119,6 +105,20 @@
       "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
+      "pro": false
+    },
+    {
+      "home": "Moghreb Tetoua",
+      "away": "FAR Rabat",
+      "league": "FAS",
+      "date": "26.12.2026 18:00",
+      "prediction": "1st Half Result 2",
+      "odds": 1.74,
+      "probability": 75.0,
+      "patternScore": 64.51,
+      "aiScore": 50,
+      "firstHalf": "0 - 1",
+      "finalScore": "0 - 2",
       "pro": false
     }
   ],
@@ -243,14 +243,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "Western Sydney Wanderers",
-      "away": "Newcastle Jets",
-      "prediction": "1st Half Over 2.5",
-      "odds": 3.32,
-      "at": "26.12.2026 08:40"
-    },
-    {
-      "type": "won",
       "home": "USM El Harrach",
       "away": "Saida",
       "prediction": "Over 2.5 Goals",
@@ -272,6 +264,14 @@
       "prediction": "Total Goals 2-3",
       "odds": 1.81,
       "at": "27.12.2026 19:00"
+    },
+    {
+      "type": "won",
+      "home": "Port FC",
+      "away": "Uthai Thani FC",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.79,
+      "at": "26.12.2026 12:00"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4515670",
     "odds": 1.52,
     "patternScore": 68.35,
-    "patternText": "142.485/208.479",
+    "patternText": "142.489/208.483",
     "aiScore": 53,
     "picks": 3
   },
@@ -343,7 +343,7 @@
       "matchCode": "4515670",
       "odds": 1.52,
       "patternScore": 68.35,
-      "patternText": "142.485/208.479",
+      "patternText": "142.489/208.483",
       "aiScore": 53,
       "picks": 3
     },
@@ -355,7 +355,7 @@
       "matchCode": "4518358",
       "odds": 1.46,
       "patternScore": 67.92,
-      "patternText": "234.766/345.662",
+      "patternText": "234.778/345.674",
       "aiScore": 56,
       "picks": 2
     },
@@ -367,7 +367,7 @@
       "matchCode": "4518361",
       "odds": 1.42,
       "patternScore": 65.07,
-      "patternText": "313.266/481.464",
+      "patternText": "313.278/481.476",
       "aiScore": 54,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4515129",
       "odds": 1.35,
       "patternScore": 68.18,
-      "patternText": "243.851/357.673",
+      "patternText": "243.863/357.685",
       "aiScore": 57,
       "picks": 1
     },
@@ -391,7 +391,7 @@
       "matchCode": "4516222",
       "odds": 1.34,
       "patternScore": 68.84,
-      "patternText": "243.865/354.245",
+      "patternText": "243.885/354.265",
       "aiScore": 59,
       "picks": 3
     }
