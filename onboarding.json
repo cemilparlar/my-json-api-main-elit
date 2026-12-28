@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 06:34",
+  "updatedAt": "28.12.2026 06:45",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 231,
       "rate": 63.2
     },
-    "totalAnalyses": 1646063,
+    "totalAnalyses": 1646139,
     "leagues": 258,
     "pro": {
       "won": 506,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 439,
-    "analyses30d": 16752
+    "analyses24h": 510,
+    "analyses30d": 16823
   },
   "recentWins": [
     {
@@ -286,6 +286,18 @@
       "away": "Macarthur FC"
     },
     {
+      "type": "updated",
+      "at": "28.12.2026 06:35",
+      "home": "Al Taee",
+      "away": "Al Jeel"
+    },
+    {
+      "type": "updated",
+      "at": "28.12.2026 06:34",
+      "home": "Al Jandal",
+      "away": "Al Ula"
+    },
+    {
       "type": "kickoff",
       "home": "Sydney FC",
       "away": "Macarthur FC",
@@ -293,7 +305,7 @@
     },
     {
       "type": "analysis",
-      "count": 439
+      "count": 510
     }
   ],
   "today": {
@@ -302,11 +314,11 @@
     "league": "SUUD1",
     "date": "28.12.2026 12:30",
     "matchCode": "4538778",
-    "odds": 1.4,
+    "odds": 1.41,
     "patternScore": 66.58,
-    "patternText": "167.782/251.989",
+    "patternText": "167.920/252.201",
     "aiScore": 59,
-    "picks": 3
+    "picks": 1
   },
   "todayList": [
     {
@@ -315,11 +327,11 @@
       "league": "SUUD1",
       "date": "28.12.2026 12:30",
       "matchCode": "4538778",
-      "odds": 1.4,
+      "odds": 1.41,
       "patternScore": 66.58,
-      "patternText": "167.782/251.989",
+      "patternText": "167.920/252.201",
       "aiScore": 59,
-      "picks": 3
+      "picks": 1
     },
     {
       "home": "Sydney FC",
@@ -327,11 +339,11 @@
       "league": "AVUS",
       "date": "28.12.2026 08:00",
       "matchCode": "4546783",
-      "odds": 1.2,
-      "patternScore": 69.44,
-      "patternText": "113.397/163.297",
-      "aiScore": 75,
-      "picks": 1
+      "odds": 1.1,
+      "patternScore": 71.1,
+      "patternText": "143.684/202.081",
+      "aiScore": 94,
+      "picks": 2
     },
     {
       "home": "Al Taee",
@@ -339,11 +351,11 @@
       "league": "SUUD1",
       "date": "28.12.2026 12:30",
       "matchCode": "4538779",
-      "odds": 1.17,
-      "patternScore": 69.4,
-      "patternText": "251.904/362.961",
-      "aiScore": 76,
-      "picks": 1
+      "odds": 1.07,
+      "patternScore": 70.18,
+      "patternText": "262.368/373.859",
+      "aiScore": 84,
+      "picks": 2
     },
     {
       "home": "Ethiopian Insurance",
@@ -354,7 +366,7 @@
       "odds": 1.06,
       "patternScore": 71.38,
       "patternText": "163.232/228.674",
-      "aiScore": 98,
+      "aiScore": 97,
       "picks": 1
     },
     {
@@ -371,6 +383,48 @@
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Derby County",
+      "away": "Sheffield United",
+      "league": "İNCL",
+      "at": "28.12.2026 06:44",
+      "count": 4
+    },
+    {
+      "home": "Burnley",
+      "away": "Lincoln City",
+      "league": "İNCL",
+      "at": "28.12.2026 06:44",
+      "count": 4
+    },
+    {
+      "home": "West Bromwich Albion",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "at": "28.12.2026 06:38",
+      "count": 3
+    },
+    {
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "İNP",
+      "at": "28.12.2026 06:36",
+      "count": 7
+    },
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "league": "İNP",
+      "at": "28.12.2026 06:36",
+      "count": 6
+    },
+    {
+      "home": "Wrexham AFC",
+      "away": "Blackburn",
+      "league": "İNCL",
+      "at": "28.12.2026 06:35",
+      "count": 3
+    },
     {
       "home": "Crystal Palace",
       "away": "Arsenal",
@@ -397,48 +451,6 @@
       "away": "Nottingham Forest",
       "league": "İNP",
       "at": "27.12.2026 15:47",
-      "count": 7
-    },
-    {
-      "home": "Cesena FC",
-      "away": "AC Pisa",
-      "league": "İTB",
-      "at": "27.12.2026 15:27",
-      "count": 3
-    },
-    {
-      "home": "Virtus Entella",
-      "away": "Benevento",
-      "league": "İTB",
-      "at": "27.12.2026 13:13",
-      "count": 6
-    },
-    {
-      "home": "FC Sudtirol",
-      "away": "Carrarese Calcio",
-      "league": "İTB",
-      "at": "27.12.2026 13:12",
-      "count": 11
-    },
-    {
-      "home": "US Cremonese",
-      "away": "Ascoli Calcio",
-      "league": "İTB",
-      "at": "27.12.2026 13:12",
-      "count": 6
-    },
-    {
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "league": "İNP",
-      "at": "27.12.2026 13:12",
-      "count": 3
-    },
-    {
-      "home": "SS Arezzo",
-      "away": "LR Vicenza",
-      "league": "İTB",
-      "at": "27.12.2026 12:14",
       "count": 7
     }
   ],
