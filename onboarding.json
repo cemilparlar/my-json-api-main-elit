@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 08:48",
+  "updatedAt": "28.12.2026 08:56",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 223,
       "rate": 62.3
     },
-    "totalAnalyses": 1646585,
+    "totalAnalyses": 1646593,
     "leagues": 258,
     "pro": {
       "won": 506,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 805,
-    "analyses30d": 17089
+    "analyses24h": 812,
+    "analyses30d": 17096
   },
   "recentWins": [
     {
@@ -293,7 +293,7 @@
     },
     {
       "type": "updated",
-      "at": "28.12.2026 07:55",
+      "at": "28.12.2026 08:56",
       "home": "Ethiopian Insurance",
       "away": "Halaba Ketema"
     },
@@ -316,8 +316,10 @@
       "away": "Al Ula"
     },
     {
-      "type": "analysis",
-      "count": 805
+      "type": "updated",
+      "at": "28.12.2026 08:56",
+      "home": "Al Anwar",
+      "away": "Al Raed"
     }
   ],
   "today": {
@@ -370,6 +372,18 @@
       "picks": 2
     },
     {
+      "home": "Al Anwar",
+      "away": "Al Raed",
+      "league": "SUUD1",
+      "date": "28.12.2026 14:50",
+      "matchCode": "4538780",
+      "odds": 1.15,
+      "patternScore": 69.42,
+      "patternText": "262.177/377.667",
+      "aiScore": 85,
+      "picks": 1
+    },
+    {
       "home": "Musanze",
       "away": "Bugesera",
       "league": "RUA",
@@ -380,18 +394,6 @@
       "patternText": "265.941/382.406",
       "aiScore": 85,
       "picks": 1
-    },
-    {
-      "home": "Al Taee",
-      "away": "Al Jeel",
-      "league": "SUUD1",
-      "date": "28.12.2026 12:30",
-      "matchCode": "4538779",
-      "odds": 1.12,
-      "patternScore": 70.51,
-      "patternText": "304.194/431.402",
-      "aiScore": 89,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
