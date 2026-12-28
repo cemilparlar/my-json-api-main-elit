@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 12:50",
+  "updatedAt": "28.12.2026 12:59",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 126,
+      "won": 124,
       "lost": 71,
-      "total": 197,
-      "rate": 64.0
+      "total": 195,
+      "rate": 63.6
     },
-    "totalAnalyses": 1646818,
+    "totalAnalyses": 1646833,
     "leagues": 256,
     "pro": {
-      "won": 502,
+      "won": 501,
       "lost": 210,
-      "total": 712,
+      "total": 711,
       "rate": 70.5
     },
     "insights": {
-      "won": 868,
+      "won": 865,
       "lost": 380,
-      "total": 1248,
-      "rate": 69.6
+      "total": 1245,
+      "rate": 69.5
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 798,
-    "analyses30d": 16848
+    "analyses24h": 792,
+    "analyses30d": 16842
   },
   "recentWins": [
     {
@@ -311,15 +311,15 @@
     },
     {
       "type": "updated",
-      "at": "28.12.2026 12:20",
+      "at": "28.12.2026 12:57",
       "home": "CS Maritimo",
       "away": "SC Braga"
     },
     {
       "type": "updated",
-      "at": "28.12.2026 09:28",
-      "home": "El Gouna FC",
-      "away": "Ghazl El Mahalla"
+      "at": "28.12.2026 12:58",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca"
     }
   ],
   "today": {
@@ -398,11 +398,18 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "POR",
+      "at": "28.12.2026 12:58",
+      "count": 8
+    },
+    {
       "home": "CS Maritimo",
       "away": "SC Braga",
       "league": "POR",
-      "at": "28.12.2026 12:20",
-      "count": 7
+      "at": "28.12.2026 12:57",
+      "count": 1
     },
     {
       "home": "Al Kholood",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "28.12.2026 06:55",
       "count": 8
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "AFC Bournemouth",
-      "league": "İNP",
-      "at": "28.12.2026 06:55",
-      "count": 5
     }
   ],
   "paywall": {
