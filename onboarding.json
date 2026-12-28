@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 18:25",
+  "updatedAt": "28.12.2026 18:45",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 137,
-      "lost": 73,
-      "total": 210,
-      "rate": 65.2
+      "won": 134,
+      "lost": 71,
+      "total": 205,
+      "rate": 65.4
     },
     "totalAnalyses": 1646935,
     "leagues": 254,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 650,
-    "analyses30d": 15779
+    "analyses24h": 645,
+    "analyses30d": 15759
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 1.81,
       "probability": 100.0,
       "patternScore": 60.6,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "6 - 1",
       "pro": false
@@ -299,18 +299,6 @@
     },
     {
       "type": "updated",
-      "at": "28.12.2026 12:36",
-      "home": "Worthing",
-      "away": "Aldershot"
-    },
-    {
-      "type": "updated",
-      "at": "28.12.2026 12:36",
-      "home": "Tamworth",
-      "away": "Kidderminster"
-    },
-    {
-      "type": "updated",
       "at": "28.12.2026 14:28",
       "home": "Afc Fylde",
       "away": "Gateshead"
@@ -320,6 +308,18 @@
       "at": "28.12.2026 14:24",
       "home": "Carlisle United",
       "away": "Hartlepool United"
+    },
+    {
+      "type": "updated",
+      "at": "28.12.2026 14:25",
+      "home": "Woking",
+      "away": "Yeovil Town"
+    },
+    {
+      "type": "updated",
+      "at": "28.12.2026 13:28",
+      "home": "Hednesford Tow",
+      "away": "Chorley"
     }
   ],
   "today": {
@@ -372,6 +372,18 @@
       "picks": 3
     },
     {
+      "home": "Hottain",
+      "away": "Mudhar",
+      "league": "SUUD2",
+      "date": "29.12.2026 12:30",
+      "matchCode": "4572685",
+      "odds": 1.19,
+      "patternScore": 68.86,
+      "patternText": "234.054/339.886",
+      "aiScore": 74,
+      "picks": 1
+    },
+    {
       "home": "Kheybar Khorra",
       "away": "Esteghlal",
       "league": "IRAN",
@@ -382,18 +394,6 @@
       "patternText": "367.517/550.272",
       "aiScore": 77,
       "picks": 1
-    },
-    {
-      "home": "Wadi Degla",
-      "away": "Asyut Petroleum",
-      "league": "MSR",
-      "date": "29.12.2026 15:00",
-      "matchCode": "4537932",
-      "odds": 1.98,
-      "patternScore": 66.99,
-      "patternText": "255.922/382.043",
-      "aiScore": 51,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
