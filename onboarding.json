@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 01:44",
+  "updatedAt": "28.12.2026 02:06",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 153,
-      "lost": 88,
-      "total": 241,
-      "rate": 63.5
+      "won": 152,
+      "lost": 87,
+      "total": 239,
+      "rate": 63.6
     },
     "totalAnalyses": 1646050,
     "leagues": 258,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 449,
-    "analyses30d": 16804
+    "analyses24h": 447,
+    "analyses30d": 16802
   },
   "recentWins": [
     {
@@ -281,22 +281,34 @@
     },
     {
       "type": "analysis",
-      "count": 449
+      "count": 447
     }
   ],
   "today": {
-    "home": "Western Sydney Wanderers",
-    "away": "Canberra United",
-    "league": "AVUSTW",
-    "date": "28.12.2026 06:00",
-    "matchCode": "4551595",
-    "odds": 1.09,
-    "patternScore": 66.1,
-    "patternText": "172.437/260.857",
-    "aiScore": 99,
-    "picks": 1
+    "home": "Sydney FC",
+    "away": "Macarthur FC",
+    "league": "AVUS",
+    "date": "28.12.2026 08:00",
+    "matchCode": "4546783",
+    "odds": 1.13,
+    "patternScore": 69.23,
+    "patternText": "210.766/304.426",
+    "aiScore": 84,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "league": "AVUS",
+      "date": "28.12.2026 08:00",
+      "matchCode": "4546783",
+      "odds": 1.13,
+      "patternScore": 69.23,
+      "patternText": "210.766/304.426",
+      "aiScore": 84,
+      "picks": 4
+    },
     {
       "home": "Western Sydney Wanderers",
       "away": "Canberra United",
@@ -342,20 +354,8 @@
       "odds": 1.17,
       "patternScore": 69.4,
       "patternText": "251.902/362.959",
-      "aiScore": 75,
+      "aiScore": 76,
       "picks": 1
-    },
-    {
-      "home": "Sydney FC",
-      "away": "Macarthur FC",
-      "league": "AVUS",
-      "date": "28.12.2026 08:00",
-      "matchCode": "4546783",
-      "odds": 1.13,
-      "patternScore": 69.23,
-      "patternText": "210.766/304.426",
-      "aiScore": 83,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
