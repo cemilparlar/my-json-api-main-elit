@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 18:09",
+  "updatedAt": "28.12.2026 18:17",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 140,
+      "won": 137,
       "lost": 73,
-      "total": 213,
-      "rate": 65.7
+      "total": 210,
+      "rate": 65.2
     },
     "totalAnalyses": 1646934,
     "leagues": 254,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 654,
-    "analyses30d": 15784
+    "analyses24h": 650,
+    "analyses30d": 15779
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 1.81,
       "probability": 100.0,
       "patternScore": 60.6,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "6 - 1",
       "pro": false
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "Gil Vicente FC",
-    "away": "FC Arouca",
-    "league": "POR",
-    "date": "28.12.2026 18:45",
-    "matchCode": "4517092",
-    "odds": 1.27,
-    "patternScore": 68.32,
-    "patternText": "250.941/367.320",
-    "aiScore": 62,
+    "home": "Arnett Gardens",
+    "away": "Cavalier Sc",
+    "league": "JAM",
+    "date": "29.12.2026 01:00",
+    "matchCode": "4588233",
+    "odds": 1.1,
+    "patternScore": 70.91,
+    "patternText": "275.575/388.607",
+    "aiScore": 85,
     "picks": 2
   },
   "todayList": [
-    {
-      "home": "Gil Vicente FC",
-      "away": "FC Arouca",
-      "league": "POR",
-      "date": "28.12.2026 18:45",
-      "matchCode": "4517092",
-      "odds": 1.27,
-      "patternScore": 68.32,
-      "patternText": "250.941/367.320",
-      "aiScore": 62,
-      "picks": 2
-    },
     {
       "home": "Arnett Gardens",
       "away": "Cavalier Sc",
@@ -358,6 +346,18 @@
       "patternText": "275.575/388.607",
       "aiScore": 85,
       "picks": 2
+    },
+    {
+      "home": "Al-Kawkab",
+      "away": "Jerash Fc",
+      "league": "SUUD2",
+      "date": "29.12.2026 12:15",
+      "matchCode": "4572853",
+      "odds": 1.56,
+      "patternScore": 68.25,
+      "patternText": "213.774/313.244",
+      "aiScore": 52,
+      "picks": 1
     },
     {
       "home": "Melbourne Victory",
