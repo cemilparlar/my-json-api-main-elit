@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 14:41",
+  "updatedAt": "28.12.2026 14:50",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 79,
-      "lost": 44,
-      "total": 123,
-      "rate": 64.2
+      "won": 80,
+      "lost": 46,
+      "total": 126,
+      "rate": 63.5
     },
-    "totalAnalyses": 1646875,
+    "totalAnalyses": 1646883,
     "leagues": 255,
     "pro": {
       "won": 501,
-      "lost": 205,
-      "total": 706,
-      "rate": 71.0
+      "lost": 206,
+      "total": 707,
+      "rate": 70.9
     },
     "insights": {
-      "won": 865,
-      "lost": 372,
-      "total": 1237,
-      "rate": 69.9
+      "won": 866,
+      "lost": 374,
+      "total": 1240,
+      "rate": 69.8
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 710,
-    "analyses30d": 16529
+    "analyses24h": 706,
+    "analyses30d": 16524
   },
   "recentWins": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "type": "updated",
-      "at": "28.12.2026 12:58",
+      "at": "28.12.2026 14:46",
       "home": "Gil Vicente FC",
       "away": "FC Arouca"
     },
@@ -372,6 +372,18 @@
       "picks": 2
     },
     {
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "league": "AVUS",
+      "date": "29.12.2026 08:45",
+      "matchCode": "4546784",
+      "odds": 1.21,
+      "patternScore": 68.74,
+      "patternText": "204.030/296.825",
+      "aiScore": 68,
+      "picks": 3
+    },
+    {
       "home": "Al-Kawkab",
       "away": "Jerash Fc",
       "league": "SUUD2",
@@ -382,34 +394,22 @@
       "patternText": "213.586/312.966",
       "aiScore": 51,
       "picks": 1
-    },
-    {
-      "home": "RC Kouba",
-      "away": "GC Mascara",
-      "league": "CZYR2",
-      "date": "29.12.2026 13:00",
-      "matchCode": "4588926",
-      "odds": 1.31,
-      "patternScore": 67.91,
-      "patternText": "227.180/334.552",
-      "aiScore": 58,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "POR",
+      "at": "28.12.2026 14:46",
+      "count": 4
+    },
     {
       "home": "CS Maritimo",
       "away": "SC Braga",
       "league": "POR",
       "at": "28.12.2026 14:29",
       "count": 5
-    },
-    {
-      "home": "Gil Vicente FC",
-      "away": "FC Arouca",
-      "league": "POR",
-      "at": "28.12.2026 12:58",
-      "count": 8
     },
     {
       "home": "Al Kholood",
