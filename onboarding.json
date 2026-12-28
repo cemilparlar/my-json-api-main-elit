@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 14:58",
+  "updatedAt": "28.12.2026 15:07",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 80,
-      "lost": 46,
-      "total": 126,
-      "rate": 63.5
+      "won": 73,
+      "lost": 30,
+      "total": 103,
+      "rate": 70.9
     },
-    "totalAnalyses": 1646883,
-    "leagues": 255,
+    "totalAnalyses": 1646885,
+    "leagues": 254,
     "pro": {
-      "won": 501,
+      "won": 502,
       "lost": 206,
-      "total": 707,
+      "total": 708,
       "rate": 70.9
     },
     "insights": {
-      "won": 866,
+      "won": 871,
       "lost": 374,
-      "total": 1240,
-      "rate": 69.8
+      "total": 1245,
+      "rate": 70.0
     },
     "coupons": {
       "won": 0,
@@ -47,24 +47,10 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 706,
-    "analyses30d": 16524
+    "analyses24h": 676,
+    "analyses30d": 16193
   },
   "recentWins": [
-    {
-      "home": "USM El Harrach",
-      "away": "Saida",
-      "league": "CZYR2",
-      "date": "26.12.2026 13:00",
-      "prediction": "Over 2.5 Goals",
-      "odds": 2.12,
-      "probability": 81.82,
-      "patternScore": 67.79,
-      "aiScore": 51,
-      "firstHalf": "2 - 0",
-      "finalScore": "5 - 0",
-      "pro": true
-    },
     {
       "home": "Montego Bay Un",
       "away": "Racing United",
@@ -120,6 +106,20 @@
       "firstHalf": "1 - 1",
       "finalScore": "1 - 1",
       "pro": true
+    },
+    {
+      "home": "Amal Tiznit",
+      "away": "Raja Club Athletic",
+      "league": "FAS",
+      "date": "27.12.2026 16:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.7,
+      "probability": 100.0,
+      "patternScore": 57.08,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "2 - 1",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -243,14 +243,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "USM El Harrach",
-      "away": "Saida",
-      "prediction": "Over 2.5 Goals",
-      "odds": 2.12,
-      "at": "26.12.2026 13:00"
-    },
-    {
-      "type": "won",
       "home": "Montego Bay Un",
       "away": "Racing United",
       "prediction": "1st Half Double Chance X2",
@@ -272,6 +264,14 @@
       "prediction": "1st Half Result 2",
       "odds": 1.74,
       "at": "26.12.2026 18:00"
+    },
+    {
+      "type": "won",
+      "home": "Chapelton",
+      "away": "Tivoli Gardens",
+      "prediction": "Handicap (1:0) 1",
+      "odds": 1.73,
+      "at": "27.12.2026 20:00"
     },
     {
       "type": "updated",
@@ -305,7 +305,7 @@
     },
     {
       "type": "updated",
-      "at": "28.12.2026 14:29",
+      "at": "28.12.2026 15:02",
       "home": "CS Maritimo",
       "away": "SC Braga"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4537933",
     "odds": 1.36,
     "patternScore": 67.84,
-    "patternText": "226.921/334.479",
+    "patternText": "226.935/334.493",
     "aiScore": 53,
     "picks": 4
   },
@@ -343,7 +343,7 @@
       "matchCode": "4537933",
       "odds": 1.36,
       "patternScore": 67.84,
-      "patternText": "226.921/334.479",
+      "patternText": "226.935/334.493",
       "aiScore": 53,
       "picks": 4
     },
@@ -355,21 +355,9 @@
       "matchCode": "4517092",
       "odds": 1.19,
       "patternScore": 68.95,
-      "patternText": "251.264/364.420",
+      "patternText": "251.278/364.434",
       "aiScore": 70,
       "picks": 1
-    },
-    {
-      "home": "Khuraitiat",
-      "away": "Al Bidda",
-      "league": "KATYK",
-      "date": "28.12.2026 15:30",
-      "matchCode": "4564579",
-      "odds": 1.13,
-      "patternScore": 69.65,
-      "patternText": "272.023/390.539",
-      "aiScore": 82,
-      "picks": 3
     },
     {
       "home": "Arnett Gardens",
@@ -379,7 +367,7 @@
       "matchCode": "4588233",
       "odds": 1.1,
       "patternScore": 70.91,
-      "patternText": "275.333/388.265",
+      "patternText": "275.341/388.273",
       "aiScore": 85,
       "picks": 2
     },
@@ -391,25 +379,37 @@
       "matchCode": "4546784",
       "odds": 1.21,
       "patternScore": 68.74,
-      "patternText": "204.032/296.835",
+      "patternText": "204.036/296.839",
       "aiScore": 68,
       "picks": 3
+    },
+    {
+      "home": "Wadi Degla",
+      "away": "Asyut Petroleum",
+      "league": "MSR",
+      "date": "29.12.2026 15:00",
+      "matchCode": "4537932",
+      "odds": 1.98,
+      "patternScore": 67.0,
+      "patternText": "255.406/381.201",
+      "aiScore": 51,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "CS Maritimo",
+      "away": "SC Braga",
+      "league": "POR",
+      "at": "28.12.2026 15:02",
+      "count": 4
+    },
     {
       "home": "Gil Vicente FC",
       "away": "FC Arouca",
       "league": "POR",
       "at": "28.12.2026 14:46",
       "count": 4
-    },
-    {
-      "home": "CS Maritimo",
-      "away": "SC Braga",
-      "league": "POR",
-      "at": "28.12.2026 14:29",
-      "count": 5
     },
     {
       "home": "Al Kholood",
