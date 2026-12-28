@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 02:47",
+  "updatedAt": "28.12.2026 02:55",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 239,
       "rate": 63.6
     },
-    "totalAnalyses": 1646055,
+    "totalAnalyses": 1646056,
     "leagues": 258,
     "pro": {
       "won": 505,
@@ -286,23 +286,41 @@
       "away": "Macarthur FC"
     },
     {
+      "type": "updated",
+      "at": "28.12.2026 02:41",
+      "home": "Arema FC",
+      "away": "Persita Tangerang"
+    },
+    {
       "type": "analysis",
       "count": 445
     }
   ],
   "today": {
-    "home": "Western Sydney Wanderers",
-    "away": "Canberra United",
-    "league": "AVUSTW",
-    "date": "28.12.2026 06:00",
-    "matchCode": "4551595",
-    "odds": 1.09,
-    "patternScore": 66.1,
-    "patternText": "172.437/260.857",
-    "aiScore": 99,
+    "home": "Arema FC",
+    "away": "Persita Tangerang",
+    "league": "ENDL1",
+    "date": "28.12.2026 08:30",
+    "matchCode": "4550467",
+    "odds": 1.12,
+    "patternScore": 70.57,
+    "patternText": "124.846/176.922",
+    "aiScore": 89,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Arema FC",
+      "away": "Persita Tangerang",
+      "league": "ENDL1",
+      "date": "28.12.2026 08:30",
+      "matchCode": "4550467",
+      "odds": 1.12,
+      "patternScore": 70.57,
+      "patternText": "124.846/176.922",
+      "aiScore": 89,
+      "picks": 1
+    },
     {
       "home": "Western Sydney Wanderers",
       "away": "Canberra United",
@@ -350,18 +368,6 @@
       "patternText": "219.448/321.094",
       "aiScore": 65,
       "picks": 2
-    },
-    {
-      "home": "Al Taee",
-      "away": "Al Jeel",
-      "league": "SUUD1",
-      "date": "28.12.2026 12:30",
-      "matchCode": "4538779",
-      "odds": 1.17,
-      "patternScore": 69.4,
-      "patternText": "251.902/362.959",
-      "aiScore": 76,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
