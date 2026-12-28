@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 00:00",
+  "updatedAt": "28.12.2026 00:08",
   "config": {
     "pages": [
       "engine",
@@ -36,9 +36,9 @@
       "rate": 70.1
     },
     "insights": {
-      "won": 875,
+      "won": 874,
       "lost": 399,
-      "total": 1274,
+      "total": 1273,
       "rate": 68.7
     },
     "coupons": {
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "28.12.2026 00:07",
+      "home": "Western Sydney Wanderers",
+      "away": "Canberra United"
+    },
+    {
+      "type": "updated",
       "at": "27.12.2026 19:28",
       "home": "Chapelton",
       "away": "Tivoli Gardens"
@@ -291,30 +297,18 @@
     }
   ],
   "today": {
-    "home": "Sydney FC",
-    "away": "Macarthur FC",
-    "league": "AVUS",
-    "date": "28.12.2026 08:00",
-    "matchCode": "4546783",
-    "odds": 1.13,
-    "patternScore": 69.23,
-    "patternText": "210.766/304.426",
-    "aiScore": 84,
-    "picks": 4
+    "home": "Western Sydney Wanderers",
+    "away": "Canberra United",
+    "league": "AVUSTW",
+    "date": "28.12.2026 06:00",
+    "matchCode": "4551595",
+    "odds": 1.09,
+    "patternScore": 71.15,
+    "patternText": "303.044/425.903",
+    "aiScore": 88,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Sydney FC",
-      "away": "Macarthur FC",
-      "league": "AVUS",
-      "date": "28.12.2026 08:00",
-      "matchCode": "4546783",
-      "odds": 1.13,
-      "patternScore": 69.23,
-      "patternText": "210.766/304.426",
-      "aiScore": 84,
-      "picks": 4
-    },
     {
       "home": "Western Sydney Wanderers",
       "away": "Canberra United",
@@ -326,6 +320,18 @@
       "patternText": "303.044/425.903",
       "aiScore": 88,
       "picks": 1
+    },
+    {
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "league": "AVUS",
+      "date": "28.12.2026 08:00",
+      "matchCode": "4546783",
+      "odds": 1.13,
+      "patternScore": 69.23,
+      "patternText": "210.766/304.426",
+      "aiScore": 84,
+      "picks": 4
     },
     {
       "home": "Southport",
