@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 06:55",
+  "updatedAt": "28.12.2026 07:07",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 146,
-      "lost": 85,
-      "total": 231,
-      "rate": 63.2
+      "won": 140,
+      "lost": 84,
+      "total": 224,
+      "rate": 62.5
     },
-    "totalAnalyses": 1646292,
+    "totalAnalyses": 1646448,
     "leagues": 258,
     "pro": {
       "won": 506,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 654,
-    "analyses30d": 16967
+    "analyses24h": 764,
+    "analyses30d": 17078
   },
   "recentWins": [
     {
@@ -305,7 +305,7 @@
     },
     {
       "type": "analysis",
-      "count": 654
+      "count": 764
     }
   ],
   "today": {
@@ -317,7 +317,7 @@
     "odds": 1.41,
     "patternScore": 66.58,
     "patternText": "167.920/252.201",
-    "aiScore": 57,
+    "aiScore": 58,
     "picks": 1
   },
   "todayList": [
@@ -330,7 +330,31 @@
       "odds": 1.41,
       "patternScore": 66.58,
       "patternText": "167.920/252.201",
-      "aiScore": 57,
+      "aiScore": 58,
+      "picks": 1
+    },
+    {
+      "home": "Stanway Rovers",
+      "away": "Maldon And Tipt",
+      "league": "İNGNLP",
+      "date": "28.12.2026 13:00",
+      "matchCode": "4518360",
+      "odds": 1.28,
+      "patternScore": 68.34,
+      "patternText": "219.448/321.094",
+      "aiScore": 63,
+      "picks": 2
+    },
+    {
+      "home": "Musanze",
+      "away": "Bugesera",
+      "league": "RUA",
+      "date": "28.12.2026 13:00",
+      "matchCode": "4556575",
+      "odds": 1.13,
+      "patternScore": 69.54,
+      "patternText": "265.935/382.400",
+      "aiScore": 84,
       "picks": 1
     },
     {
@@ -346,43 +370,40 @@
       "picks": 2
     },
     {
-      "home": "Sydney FC",
-      "away": "Macarthur FC",
-      "league": "AVUS",
-      "date": "28.12.2026 08:00",
-      "matchCode": "4546783",
+      "home": "Al Arabi",
+      "away": "Lusail SC",
+      "league": "KATYK",
+      "date": "28.12.2026 13:00",
+      "matchCode": "4564576",
       "odds": 1.1,
-      "patternScore": 71.1,
-      "patternText": "143.684/202.081",
-      "aiScore": 95,
-      "picks": 2
-    },
-    {
-      "home": "Ethiopian Insurance",
-      "away": "Halaba Ketema",
-      "league": "ETH",
-      "date": "28.12.2026 12:30",
-      "matchCode": "4571999",
-      "odds": 1.06,
-      "patternScore": 71.38,
-      "patternText": "163.232/228.674",
-      "aiScore": 97,
+      "patternScore": 70.98,
+      "patternText": "171.339/241.375",
+      "aiScore": 94,
       "picks": 1
-    },
-    {
-      "home": "Southport",
-      "away": "Chester",
-      "league": "İCON",
-      "date": "28.12.2026 15:00",
-      "matchCode": "4515670",
-      "odds": 1.52,
-      "patternScore": 68.34,
-      "patternText": "142.457/208.443",
-      "aiScore": 52,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "SL Benfica",
+      "away": "Sporting CP",
+      "league": "POR",
+      "at": "28.12.2026 07:02",
+      "count": 7
+    },
+    {
+      "home": "Casa Pia AC",
+      "away": "FC Famalicao",
+      "league": "POR",
+      "at": "28.12.2026 06:59",
+      "count": 7
+    },
+    {
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "league": "İNP",
+      "at": "28.12.2026 06:56",
+      "count": 11
+    },
     {
       "home": "Newcastle United",
       "away": "Nottingham Forest",
@@ -431,27 +452,6 @@
       "league": "İNCL",
       "at": "28.12.2026 06:53",
       "count": 11
-    },
-    {
-      "home": "Watford",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "at": "28.12.2026 06:52",
-      "count": 5
-    },
-    {
-      "home": "Millwall",
-      "away": "Portsmouth",
-      "league": "İNCL",
-      "at": "28.12.2026 06:49",
-      "count": 6
-    },
-    {
-      "home": "Swansea",
-      "away": "Queens Park Rangers",
-      "league": "İNCL",
-      "at": "28.12.2026 06:49",
-      "count": 7
     }
   ],
   "paywall": {
