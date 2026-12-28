@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "28.12.2026 07:07",
+  "updatedAt": "28.12.2026 07:17",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 224,
       "rate": 62.5
     },
-    "totalAnalyses": 1646448,
+    "totalAnalyses": 1646532,
     "leagues": 258,
     "pro": {
       "won": 506,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 764,
-    "analyses30d": 17078
+    "analyses24h": 794,
+    "analyses30d": 17108
   },
   "recentWins": [
     {
@@ -287,6 +287,12 @@
     },
     {
       "type": "updated",
+      "at": "28.12.2026 07:15",
+      "home": "Al Arabi",
+      "away": "Lusail SC"
+    },
+    {
+      "type": "updated",
       "at": "28.12.2026 06:35",
       "home": "Al Taee",
       "away": "Al Jeel"
@@ -305,7 +311,7 @@
     },
     {
       "type": "analysis",
-      "count": 764
+      "count": 794
     }
   ],
   "today": {
@@ -354,7 +360,7 @@
       "odds": 1.13,
       "patternScore": 69.54,
       "patternText": "265.935/382.400",
-      "aiScore": 84,
+      "aiScore": 85,
       "picks": 1
     },
     {
@@ -378,11 +384,25 @@
       "odds": 1.1,
       "patternScore": 70.98,
       "patternText": "171.339/241.375",
-      "aiScore": 94,
+      "aiScore": 95,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Al Ettifaq",
+      "away": "Al Feiha",
+      "league": "SUUD",
+      "at": "28.12.2026 07:09",
+      "count": 4
+    },
+    {
+      "home": "Estoril Praia",
+      "away": "FC Alverca",
+      "league": "POR",
+      "at": "28.12.2026 07:08",
+      "count": 4
+    },
     {
       "home": "SL Benfica",
       "away": "Sporting CP",
@@ -438,20 +458,6 @@
       "league": "İNP",
       "at": "28.12.2026 06:53",
       "count": 5
-    },
-    {
-      "home": "Southam",
-      "away": "West Ham United",
-      "league": "İNCL",
-      "at": "28.12.2026 06:53",
-      "count": 5
-    },
-    {
-      "home": "Birmingham City",
-      "away": "Cardiff City",
-      "league": "İNCL",
-      "at": "28.12.2026 06:53",
-      "count": 11
     }
   ],
   "paywall": {
