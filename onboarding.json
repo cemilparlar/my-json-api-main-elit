@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 14:24",
+  "updatedAt": "29.12.2026 14:34",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 109,
-      "lost": 65,
-      "total": 174,
-      "rate": 62.6
+      "won": 111,
+      "lost": 66,
+      "total": 177,
+      "rate": 62.7
     },
-    "totalAnalyses": 1650540,
+    "totalAnalyses": 1650669,
     "leagues": 247,
     "pro": {
-      "won": 540,
-      "lost": 213,
-      "total": 753,
+      "won": 541,
+      "lost": 214,
+      "total": 755,
       "rate": 71.7
     },
     "insights": {
-      "won": 906,
-      "lost": 390,
-      "total": 1296,
+      "won": 908,
+      "lost": 391,
+      "total": 1299,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 675,
-    "analyses30d": 14852
+    "analyses24h": 680,
+    "analyses30d": 14831
   },
   "recentWins": [
     {
@@ -348,40 +348,40 @@
       "picks": 7
     },
     {
-      "home": "Wadi Degla",
-      "away": "Asyut Petroleum",
+      "home": "Al Wahda",
+      "away": "Jeddah Club",
+      "league": "SUUD1",
+      "date": "29.12.2026 15:25",
+      "matchCode": "4538783",
+      "odds": 1.47,
+      "patternScore": 67.98,
+      "patternText": "236.502/347.886",
+      "aiScore": 52,
+      "picks": 4
+    },
+    {
+      "home": "Modern Sc",
+      "away": "Al Masry",
       "league": "MSR",
-      "date": "29.12.2026 15:00",
-      "matchCode": "4537932",
-      "odds": 1.98,
-      "patternScore": 66.98,
-      "patternText": "255.992/382.177",
-      "aiScore": 50,
-      "picks": 5
-    },
-    {
-      "home": "Al Talaba",
-      "away": "FC Mosul",
-      "league": "IRAK",
-      "date": "29.12.2026 15:00",
-      "matchCode": "4540983",
-      "odds": 1.88,
-      "patternScore": 68.18,
-      "patternText": "148.513/217.811",
-      "aiScore": 51,
-      "picks": 3
-    },
-    {
-      "home": "AFC Wimbledon",
-      "away": "Luton Town",
-      "league": "İN1",
-      "date": "29.12.2026 19:45",
-      "matchCode": "4489485",
-      "odds": 1.56,
-      "patternScore": 69.01,
-      "patternText": "269.945/391.188",
-      "aiScore": 53,
+      "date": "29.12.2026 18:00",
+      "matchCode": "4537928",
+      "odds": 1.43,
+      "patternScore": 67.85,
+      "patternText": "147.762/217.782",
+      "aiScore": 57,
       "picks": 2
+    },
+    {
+      "home": "Watford",
+      "away": "Wolverhampton Wanderers",
+      "league": "İNCL",
+      "date": "29.12.2026 19:45",
+      "matchCode": "4488966",
+      "odds": 1.43,
+      "patternScore": 67.51,
+      "patternText": "248.513/368.132",
+      "aiScore": 52,
+      "picks": 3
     },
     {
       "home": "Everton",
@@ -389,19 +389,33 @@
       "league": "İNP",
       "date": "29.12.2026 20:15",
       "matchCode": "4481184",
-      "odds": 1.47,
-      "patternScore": 67.19,
-      "patternText": "220.497/328.188",
-      "aiScore": 53,
-      "picks": 5
+      "odds": 1.43,
+      "patternScore": 67.57,
+      "patternText": "213.861/316.522",
+      "aiScore": 52,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "Southam",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "at": "29.12.2026 14:27",
+      "count": 5
+    },
+    {
       "home": "Burnley",
       "away": "Lincoln City",
       "league": "İNCL",
-      "at": "29.12.2026 14:17",
+      "at": "29.12.2026 14:26",
+      "count": 6
+    },
+    {
+      "home": "Everton",
+      "away": "Manchester City",
+      "league": "İNP",
+      "at": "29.12.2026 14:26",
       "count": 4
     },
     {
@@ -452,20 +466,6 @@
       "league": "İNCL",
       "at": "29.12.2026 14:07",
       "count": 1
-    },
-    {
-      "home": "Norwich City",
-      "away": "Charlton Athletic",
-      "league": "İNCL",
-      "at": "29.12.2026 14:07",
-      "count": 3
-    },
-    {
-      "home": "Hull City",
-      "away": "Leeds United",
-      "league": "İNP",
-      "at": "29.12.2026 14:05",
-      "count": 7
     }
   ],
   "paywall": {
