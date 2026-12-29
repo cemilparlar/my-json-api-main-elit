@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 12:05",
+  "updatedAt": "29.12.2026 12:13",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 192,
       "rate": 64.1
     },
-    "totalAnalyses": 1650171,
+    "totalAnalyses": 1650219,
     "leagues": 247,
     "pro": {
       "won": 549,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 703,
-    "analyses30d": 15209
+    "analyses24h": 697,
+    "analyses30d": 15203
   },
   "recentWins": [
     {
@@ -360,6 +360,18 @@
       "picks": 4
     },
     {
+      "home": "Al Nasr Dubai",
+      "away": "Smail",
+      "league": "UMM",
+      "date": "29.12.2026 13:15",
+      "matchCode": "4595016",
+      "odds": 1.59,
+      "patternScore": 66.84,
+      "patternText": "245.841/367.825",
+      "aiScore": 52,
+      "picks": 1
+    },
+    {
       "home": "RC Arbaa",
       "away": "Sidi Mhamed Ben",
       "league": "CZYR2",
@@ -368,19 +380,7 @@
       "odds": 1.53,
       "patternScore": 66.99,
       "patternText": "166.092/247.941",
-      "aiScore": 54,
-      "picks": 2
-    },
-    {
-      "home": "Al Talaba",
-      "away": "FC Mosul",
-      "league": "IRAK",
-      "date": "29.12.2026 15:00",
-      "matchCode": "4540983",
-      "odds": 1.35,
-      "patternScore": 68.63,
-      "patternText": "134.813/196.435",
-      "aiScore": 60,
+      "aiScore": 55,
       "picks": 2
     },
     {
@@ -392,7 +392,7 @@
       "odds": 1.32,
       "patternScore": 67.87,
       "patternText": "179.789/264.917",
-      "aiScore": 61,
+      "aiScore": 62,
       "picks": 1
     }
   ],
