@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 18:48",
+  "updatedAt": "29.12.2026 19:00",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 54,
-      "lost": 38,
-      "total": 92,
-      "rate": 58.7
+      "won": 59,
+      "lost": 39,
+      "total": 98,
+      "rate": 60.2
     },
-    "totalAnalyses": 1651530,
+    "totalAnalyses": 1651560,
     "leagues": 247,
     "pro": {
-      "won": 548,
+      "won": 549,
       "lost": 216,
-      "total": 764,
-      "rate": 71.7
+      "total": 765,
+      "rate": 71.8
     },
     "insights": {
-      "won": 923,
-      "lost": 396,
-      "total": 1319,
+      "won": 926,
+      "lost": 397,
+      "total": 1323,
       "rate": 70.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 538,
-    "analyses30d": 14452
+    "analyses24h": 534,
+    "analyses30d": 14415
   },
   "recentWins": [
     {
@@ -277,6 +277,12 @@
       "type": "coupon",
       "size": 3,
       "odds": 1.51,
+      "at": "29.12.2026 19:00"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.51,
       "at": "29.12.2026 18:07"
     },
     {
@@ -314,39 +320,21 @@
       "at": "29.12.2026 18:09",
       "home": "Plymouth Argyle",
       "away": "MK Dons"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 18:29",
-      "home": "West Bromwich Albion",
-      "away": "Preston North End"
     }
   ],
   "today": {
-    "home": "Hull City",
-    "away": "Leeds United",
-    "league": "İNP",
-    "date": "29.12.2026 19:30",
-    "matchCode": "4481186",
-    "odds": 1.64,
-    "patternScore": 66.62,
-    "patternText": "254.119/381.431",
-    "aiScore": 52,
-    "picks": 6
+    "home": "AFC Wimbledon",
+    "away": "Luton Town",
+    "league": "İN1",
+    "date": "29.12.2026 19:45",
+    "matchCode": "4489485",
+    "odds": 1.53,
+    "patternScore": 68.14,
+    "patternText": "195.214/286.483",
+    "aiScore": 56,
+    "picks": 2
   },
   "todayList": [
-    {
-      "home": "Hull City",
-      "away": "Leeds United",
-      "league": "İNP",
-      "date": "29.12.2026 19:30",
-      "matchCode": "4481186",
-      "odds": 1.64,
-      "patternScore": 66.62,
-      "patternText": "254.119/381.431",
-      "aiScore": 52,
-      "picks": 6
-    },
     {
       "home": "AFC Wimbledon",
       "away": "Luton Town",
@@ -358,18 +346,6 @@
       "patternText": "195.214/286.483",
       "aiScore": 56,
       "picks": 2
-    },
-    {
-      "home": "Derby County",
-      "away": "Sheffield United",
-      "league": "İNCL",
-      "date": "29.12.2026 19:45",
-      "matchCode": "4488960",
-      "odds": 1.52,
-      "patternScore": 68.0,
-      "patternText": "235.983/347.057",
-      "aiScore": 53,
-      "picks": 3
     },
     {
       "home": "Reading",
@@ -394,9 +370,75 @@
       "patternText": "265.976/387.957",
       "aiScore": 58,
       "picks": 4
+    },
+    {
+      "home": "Southam",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "date": "29.12.2026 20:15",
+      "matchCode": "4488964",
+      "odds": 1.35,
+      "patternScore": 67.72,
+      "patternText": "210.733/311.170",
+      "aiScore": 56,
+      "picks": 4
+    },
+    {
+      "home": "Norwich City",
+      "away": "Charlton Athletic",
+      "league": "İNCL",
+      "date": "29.12.2026 19:45",
+      "matchCode": "4488963",
+      "odds": 1.35,
+      "patternScore": 67.65,
+      "patternText": "261.234/386.174",
+      "aiScore": 57,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Everton",
+      "away": "Manchester City",
+      "league": "İNP",
+      "at": "29.12.2026 18:53",
+      "count": 3
+    },
+    {
+      "home": "Watford",
+      "away": "Wolverhampton Wanderers",
+      "league": "İNCL",
+      "at": "29.12.2026 18:52",
+      "count": 4
+    },
+    {
+      "home": "Middlesbrough",
+      "away": "Bolton Wanderers",
+      "league": "İNCL",
+      "at": "29.12.2026 18:51",
+      "count": 4
+    },
+    {
+      "home": "West Bromwich Albion",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "at": "29.12.2026 18:50",
+      "count": 4
+    },
+    {
+      "home": "Norwich City",
+      "away": "Charlton Athletic",
+      "league": "İNCL",
+      "at": "29.12.2026 18:50",
+      "count": 3
+    },
+    {
+      "home": "Derby County",
+      "away": "Sheffield United",
+      "league": "İNCL",
+      "at": "29.12.2026 18:49",
+      "count": 5
+    },
     {
       "home": "Tottenham Hotspur",
       "away": "Brighton & Hove Albion",
@@ -412,27 +454,6 @@
       "count": 5
     },
     {
-      "home": "West Bromwich Albion",
-      "away": "Preston North End",
-      "league": "İNCL",
-      "at": "29.12.2026 18:29",
-      "count": 3
-    },
-    {
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "İNP",
-      "at": "29.12.2026 18:10",
-      "count": 4
-    },
-    {
-      "home": "Derby County",
-      "away": "Sheffield United",
-      "league": "İNCL",
-      "at": "29.12.2026 18:09",
-      "count": 6
-    },
-    {
       "home": "Birmingham City",
       "away": "Cardiff City",
       "league": "İNCL",
@@ -445,27 +466,6 @@
       "league": "İNCL",
       "at": "29.12.2026 16:55",
       "count": 6
-    },
-    {
-      "home": "Burnley",
-      "away": "Lincoln City",
-      "league": "İNCL",
-      "at": "29.12.2026 16:39",
-      "count": 5
-    },
-    {
-      "home": "Watford",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "at": "29.12.2026 16:17",
-      "count": 4
-    },
-    {
-      "home": "SL Benfica",
-      "away": "Sporting CP",
-      "league": "POR",
-      "at": "29.12.2026 15:59",
-      "count": 4
     }
   ],
   "paywall": {
