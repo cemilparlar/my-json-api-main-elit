@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 07:56",
+  "updatedAt": "29.12.2026 08:05",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 129,
-      "lost": 68,
-      "total": 197,
-      "rate": 65.5
+      "won": 124,
+      "lost": 67,
+      "total": 191,
+      "rate": 64.9
     },
-    "totalAnalyses": 1649661,
+    "totalAnalyses": 1649664,
     "leagues": 250,
     "pro": {
       "won": 551,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 674,
-    "analyses30d": 15428
+    "analyses24h": 665,
+    "analyses30d": 15415
   },
   "recentWins": [
     {
@@ -305,12 +305,6 @@
     },
     {
       "type": "updated",
-      "at": "29.12.2026 07:51",
-      "home": "Al Bukayriyah",
-      "away": "Al Najma"
-    },
-    {
-      "type": "updated",
       "at": "29.12.2026 06:41",
       "home": "Hottain",
       "away": "Mudhar"
@@ -320,6 +314,12 @@
       "at": "29.12.2026 07:52",
       "home": "MO Constantine",
       "away": "JS Djijel"
+    },
+    {
+      "type": "updated",
+      "at": "29.12.2026 07:51",
+      "home": "Telecom Egypt",
+      "away": "El Harby"
     }
   ],
   "today": {
@@ -346,18 +346,6 @@
       "patternText": "166.088/247.929",
       "aiScore": 54,
       "picks": 2
-    },
-    {
-      "home": "MO Constantine",
-      "away": "JS Djijel",
-      "league": "CZYR2",
-      "date": "29.12.2026 13:00",
-      "matchCode": "4588943",
-      "odds": 1.39,
-      "patternScore": 66.93,
-      "patternText": "167.959/250.953",
-      "aiScore": 56,
-      "picks": 3
     },
     {
       "home": "Dubai United",
@@ -392,8 +380,20 @@
       "odds": 1.27,
       "patternScore": 68.43,
       "patternText": "230.063/336.190",
-      "aiScore": 61,
+      "aiScore": 62,
       "picks": 2
+    },
+    {
+      "home": "Hottain",
+      "away": "Mudhar",
+      "league": "SUUD2",
+      "date": "29.12.2026 12:30",
+      "matchCode": "4572685",
+      "odds": 1.27,
+      "patternScore": 68.42,
+      "patternText": "234.524/342.772",
+      "aiScore": 62,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
