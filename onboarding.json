@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 19:08",
+  "updatedAt": "29.12.2026 19:19",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 59,
+      "won": 60,
       "lost": 39,
-      "total": 98,
-      "rate": 60.2
+      "total": 99,
+      "rate": 60.6
     },
-    "totalAnalyses": 1651561,
+    "totalAnalyses": 1651611,
     "leagues": 247,
     "pro": {
-      "won": 549,
+      "won": 550,
       "lost": 214,
-      "total": 763,
+      "total": 764,
       "rate": 72.0
     },
     "insights": {
-      "won": 923,
+      "won": 924,
       "lost": 393,
-      "total": 1316,
-      "rate": 70.1
+      "total": 1317,
+      "rate": 70.2
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 529,
-    "analyses30d": 14410
+    "analyses24h": 535,
+    "analyses30d": 14413
   },
   "recentWins": [
     {
@@ -317,36 +317,24 @@
     },
     {
       "type": "updated",
-      "at": "29.12.2026 18:09",
+      "at": "29.12.2026 19:12",
       "home": "Plymouth Argyle",
       "away": "MK Dons"
     }
   ],
   "today": {
-    "home": "AFC Wimbledon",
-    "away": "Luton Town",
+    "home": "Reading",
+    "away": "Peterborough United",
     "league": "İN1",
-    "date": "29.12.2026 19:45",
-    "matchCode": "4489485",
-    "odds": 1.53,
-    "patternScore": 68.14,
-    "patternText": "195.228/286.503",
-    "aiScore": 56,
+    "date": "29.12.2026 20:00",
+    "matchCode": "4489496",
+    "odds": 1.49,
+    "patternScore": 67.78,
+    "patternText": "207.230/305.726",
+    "aiScore": 52,
     "picks": 2
   },
   "todayList": [
-    {
-      "home": "AFC Wimbledon",
-      "away": "Luton Town",
-      "league": "İN1",
-      "date": "29.12.2026 19:45",
-      "matchCode": "4489485",
-      "odds": 1.53,
-      "patternScore": 68.14,
-      "patternText": "195.228/286.503",
-      "aiScore": 56,
-      "picks": 2
-    },
     {
       "home": "Reading",
       "away": "Peterborough United",
@@ -360,30 +348,6 @@
       "picks": 2
     },
     {
-      "home": "Watford",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "date": "29.12.2026 19:45",
-      "matchCode": "4488966",
-      "odds": 1.42,
-      "patternScore": 68.56,
-      "patternText": "280.446/409.045",
-      "aiScore": 56,
-      "picks": 3
-    },
-    {
-      "home": "Leyton Orient",
-      "away": "Leicester City",
-      "league": "İN1",
-      "date": "29.12.2026 19:45",
-      "matchCode": "4489490",
-      "odds": 1.41,
-      "patternScore": 68.56,
-      "patternText": "265.998/387.981",
-      "aiScore": 57,
-      "picks": 4
-    },
-    {
       "home": "Southam",
       "away": "West Ham United",
       "league": "İNCL",
@@ -394,6 +358,42 @@
       "patternText": "210.767/311.206",
       "aiScore": 56,
       "picks": 4
+    },
+    {
+      "home": "Everton",
+      "away": "Manchester City",
+      "league": "İNP",
+      "date": "29.12.2026 20:15",
+      "matchCode": "4481184",
+      "odds": 1.34,
+      "patternScore": 67.22,
+      "patternText": "164.200/244.281",
+      "aiScore": 60,
+      "picks": 3
+    },
+    {
+      "home": "Birmingham City",
+      "away": "Cardiff City",
+      "league": "İNCL",
+      "date": "29.12.2026 20:00",
+      "matchCode": "4488957",
+      "odds": 1.15,
+      "patternScore": 65.42,
+      "patternText": "302.000/461.634",
+      "aiScore": 70,
+      "picks": 5
+    },
+    {
+      "home": "SL Benfica",
+      "away": "Sporting CP",
+      "league": "POR",
+      "date": "29.12.2026 20:45",
+      "matchCode": "4517097",
+      "odds": 1.12,
+      "patternScore": 68.82,
+      "patternText": "248.902/361.647",
+      "aiScore": 84,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
@@ -401,8 +401,15 @@
       "home": "Everton",
       "away": "Manchester City",
       "league": "İNP",
-      "at": "29.12.2026 18:53",
-      "count": 3
+      "at": "29.12.2026 19:15",
+      "count": 5
+    },
+    {
+      "home": "Swansea",
+      "away": "Queens Park Rangers",
+      "league": "İNCL",
+      "at": "29.12.2026 19:14",
+      "count": 6
     },
     {
       "home": "Watford",
@@ -459,13 +466,6 @@
       "league": "İNCL",
       "at": "29.12.2026 17:52",
       "count": 12
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Blackburn",
-      "league": "İNCL",
-      "at": "29.12.2026 16:55",
-      "count": 6
     }
   ],
   "paywall": {
