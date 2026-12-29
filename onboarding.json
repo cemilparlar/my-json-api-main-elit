@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 13:35",
+  "updatedAt": "29.12.2026 13:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 172,
       "rate": 64.0
     },
-    "totalAnalyses": 1650392,
+    "totalAnalyses": 1650421,
     "leagues": 247,
     "pro": {
       "won": 541,
@@ -275,9 +275,21 @@
     },
     {
       "type": "updated",
-      "at": "29.12.2026 13:26",
+      "at": "29.12.2026 13:42",
       "home": "Wrexham AFC",
       "away": "Blackburn"
+    },
+    {
+      "type": "updated",
+      "at": "29.12.2026 13:43",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion"
+    },
+    {
+      "type": "updated",
+      "at": "29.12.2026 13:43",
+      "home": "Hull City",
+      "away": "Leeds United"
     },
     {
       "type": "updated",
@@ -308,18 +320,6 @@
       "at": "29.12.2026 12:04",
       "home": "Zed",
       "away": "Smouha SC"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 13:06",
-      "home": "Modern Sc",
-      "away": "Al Masry"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 13:06",
-      "home": "Casa Pia AC",
-      "away": "FC Famalicao"
     }
   ],
   "today": {
@@ -398,11 +398,25 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "league": "İNP",
+      "at": "29.12.2026 13:43",
+      "count": 6
+    },
+    {
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "İNP",
+      "at": "29.12.2026 13:43",
+      "count": 6
+    },
+    {
       "home": "Wrexham AFC",
       "away": "Blackburn",
       "league": "İNCL",
-      "at": "29.12.2026 13:26",
-      "count": 5
+      "at": "29.12.2026 13:42",
+      "count": 3
     },
     {
       "home": "Casa Pia AC",
@@ -452,20 +466,6 @@
       "league": "POR",
       "at": "28.12.2026 07:08",
       "count": 4
-    },
-    {
-      "home": "SL Benfica",
-      "away": "Sporting CP",
-      "league": "POR",
-      "at": "28.12.2026 07:02",
-      "count": 7
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "league": "İNP",
-      "at": "28.12.2026 06:56",
-      "count": 11
     }
   ],
   "paywall": {
