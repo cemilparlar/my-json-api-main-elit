@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 13:27",
+  "updatedAt": "29.12.2026 13:35",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 172,
       "rate": 64.0
     },
-    "totalAnalyses": 1650384,
+    "totalAnalyses": 1650392,
     "leagues": 247,
     "pro": {
-      "won": 542,
+      "won": 541,
       "lost": 214,
-      "total": 756,
+      "total": 755,
       "rate": 71.7
     },
     "insights": {
-      "won": 910,
+      "won": 907,
       "lost": 388,
-      "total": 1298,
-      "rate": 70.1
+      "total": 1295,
+      "rate": 70.0
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 673,
-    "analyses30d": 15048
+    "analyses24h": 672,
+    "analyses30d": 14978
   },
   "recentWins": [
     {
@@ -372,6 +372,18 @@
       "picks": 3
     },
     {
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "İNP",
+      "date": "29.12.2026 19:30",
+      "matchCode": "4481186",
+      "odds": 1.62,
+      "patternScore": 66.96,
+      "patternText": "253.477/378.537",
+      "aiScore": 51,
+      "picks": 6
+    },
+    {
       "home": "Modern Sc",
       "away": "Al Masry",
       "league": "MSR",
@@ -381,18 +393,6 @@
       "patternScore": 67.85,
       "patternText": "147.760/217.774",
       "aiScore": 57,
-      "picks": 2
-    },
-    {
-      "home": "Casa Pia AC",
-      "away": "FC Famalicao",
-      "league": "POR",
-      "date": "29.12.2026 18:45",
-      "matchCode": "4517090",
-      "odds": 1.33,
-      "patternScore": 68.88,
-      "patternText": "263.917/383.137",
-      "aiScore": 64,
       "picks": 2
     }
   ],
