@@ -3,115 +3,26 @@
   "stats7": {
     "multi": {
       "won": 0,
-      "lost": 1
+      "lost": 2
     },
     "cyz_3": {
       "won": 0,
-      "lost": 1
+      "lost": 2
     }
   },
   "stats30": {
     "multi": {
       "won": 13,
-      "lost": 29
+      "lost": 30
     },
     "cyz_3": {
       "won": 13,
-      "lost": 29
+      "lost": 30
     }
   },
-  "updatedAt": "29.12.2026 20:09",
-  "updatedAtUtc": "2026-12-29T20:09:00Z",
+  "updatedAt": "29.12.2026 20:17",
+  "updatedAtUtc": "2026-12-29T20:17:00Z",
   "upcoming": [
-    {
-      "id": "20261229-20-1",
-      "createdAt": "29.12.2026 17:07",
-      "createdAtUtc": "2026-12-29T17:07:00Z",
-      "size": 3,
-      "mbs": 1,
-      "totalOdds": 1.51,
-      "winChance": 51.85,
-      "firstKickoff": "29.12.2026 18:00",
-      "lastKickoff": "29.12.2026 19:45",
-      "status": "live",
-      "completedAt": null,
-      "kind": "cyz_3",
-      "group": "multi",
-      "formula": "3",
-      "multiScore": 86,
-      "effectiveOdds": 1.51,
-      "legs": [
-        {
-          "matchCode": "4537928",
-          "nesine": null,
-          "date": "29.12.2026 18:00",
-          "kickoffUtc": "2026-12-29T18:00:00Z",
-          "league": "MSR",
-          "home": "Modern Sc",
-          "away": "Al Masry",
-          "league_tr": "MSR",
-          "home_tr": "Modern Sc",
-          "away_tr": "Masryal Masry P",
-          "prediction": "Double Chance 12",
-          "prediction_tr": "Çifte Şans 1-2",
-          "odds": 1.18,
-          "probability": 81.25,
-          "patternScore": 70.62,
-          "patternText": "219.407/310.704",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 83
-        },
-        {
-          "matchCode": "4481186",
-          "nesine": null,
-          "date": "29.12.2026 19:30",
-          "kickoffUtc": "2026-12-29T19:30:00Z",
-          "league": "İNP",
-          "home": "Hull City",
-          "away": "Leeds United",
-          "league_tr": "İNP",
-          "home_tr": "Hull",
-          "away_tr": "Leeds Utd",
-          "prediction": "Double Chance 12",
-          "prediction_tr": "Çifte Şans 1-2",
-          "odds": 1.14,
-          "probability": 100.0,
-          "patternScore": 64.66,
-          "patternText": "228.101/352.773",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 90
-        },
-        {
-          "matchCode": "4515669",
-          "nesine": null,
-          "date": "29.12.2026 19:45",
-          "kickoffUtc": "2026-12-29T19:45:00Z",
-          "league": "İCON",
-          "home": "Gateshead(Sout",
-          "away": "Darlington 1883",
-          "league_tr": "İCON",
-          "home_tr": "Gateshead(Sout",
-          "away_tr": "Darlington 1883",
-          "prediction": "Under 4.5 Goals",
-          "prediction_tr": "4,5 Alt/Üst Alt",
-          "odds": 1.12,
-          "probability": 80.0,
-          "patternScore": 69.82,
-          "patternText": "172.354/246.863",
-          "mbs": 1,
-          "firstHalf": null,
-          "finalScore": null,
-          "status": "live",
-          "aiScore": 88
-        }
-      ]
-    },
     {
       "id": "20261229-21-1",
       "createdAt": "29.12.2026 18:07",
@@ -196,7 +107,7 @@
           "mbs": 1,
           "firstHalf": null,
           "finalScore": null,
-          "status": "pending",
+          "status": "live",
           "aiScore": 84
         }
       ]
@@ -291,5 +202,95 @@
       ]
     }
   ],
-  "completed": []
+  "completed": [
+    {
+      "id": "20261229-20-1",
+      "createdAt": "29.12.2026 17:07",
+      "createdAtUtc": "2026-12-29T17:07:00Z",
+      "size": 3,
+      "mbs": 1,
+      "totalOdds": 1.51,
+      "winChance": 51.85,
+      "firstKickoff": "29.12.2026 18:00",
+      "lastKickoff": "29.12.2026 19:45",
+      "status": "lost",
+      "completedAt": "29.12.2026 20:17",
+      "kind": "cyz_3",
+      "group": "multi",
+      "formula": "3",
+      "multiScore": 86,
+      "effectiveOdds": 1.51,
+      "legs": [
+        {
+          "matchCode": "4537928",
+          "nesine": null,
+          "date": "29.12.2026 18:00",
+          "kickoffUtc": "2026-12-29T18:00:00Z",
+          "league": "MSR",
+          "home": "Modern Sc",
+          "away": "Al Masry",
+          "league_tr": "MSR",
+          "home_tr": "Modern Sc",
+          "away_tr": "Masryal Masry P",
+          "prediction": "Double Chance 12",
+          "prediction_tr": "Çifte Şans 1-2",
+          "odds": 1.18,
+          "probability": 81.25,
+          "patternScore": 70.62,
+          "patternText": "219.407/310.704",
+          "mbs": 1,
+          "firstHalf": "0 - 0",
+          "finalScore": "0 - 0",
+          "status": "lost",
+          "aiScore": 83
+        },
+        {
+          "matchCode": "4481186",
+          "nesine": null,
+          "date": "29.12.2026 19:30",
+          "kickoffUtc": "2026-12-29T19:30:00Z",
+          "league": "İNP",
+          "home": "Hull City",
+          "away": "Leeds United",
+          "league_tr": "İNP",
+          "home_tr": "Hull",
+          "away_tr": "Leeds Utd",
+          "prediction": "Double Chance 12",
+          "prediction_tr": "Çifte Şans 1-2",
+          "odds": 1.14,
+          "probability": 100.0,
+          "patternScore": 64.66,
+          "patternText": "228.101/352.773",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "live",
+          "aiScore": 90
+        },
+        {
+          "matchCode": "4515669",
+          "nesine": null,
+          "date": "29.12.2026 19:45",
+          "kickoffUtc": "2026-12-29T19:45:00Z",
+          "league": "İCON",
+          "home": "Gateshead(Sout",
+          "away": "Darlington 1883",
+          "league_tr": "İCON",
+          "home_tr": "Gateshead(Sout",
+          "away_tr": "Darlington 1883",
+          "prediction": "Under 4.5 Goals",
+          "prediction_tr": "4,5 Alt/Üst Alt",
+          "odds": 1.12,
+          "probability": 80.0,
+          "patternScore": 69.82,
+          "patternText": "172.354/246.863",
+          "mbs": 1,
+          "firstHalf": null,
+          "finalScore": null,
+          "status": "live",
+          "aiScore": 88
+        }
+      ]
+    }
+  ]
 }
