@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 16:01",
+  "updatedAt": "29.12.2026 16:09",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 85,
       "rate": 58.8
     },
-    "totalAnalyses": 1651107,
+    "totalAnalyses": 1651108,
     "leagues": 247,
     "pro": {
       "won": 542,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 543,
-    "analyses30d": 14628
+    "analyses24h": 541,
+    "analyses30d": 14626
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 2.03,
       "probability": 100.0,
       "patternScore": 56.53,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 0",
       "pro": true
@@ -74,7 +74,7 @@
       "odds": 1.98,
       "probability": 100.0,
       "patternScore": 56.36,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "3 - 1",
       "pro": false
@@ -102,7 +102,7 @@
       "odds": 1.81,
       "probability": 75.0,
       "patternScore": 63.87,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": false
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "AFC Wimbledon",
-    "away": "Luton Town",
-    "league": "İN1",
-    "date": "29.12.2026 19:45",
-    "matchCode": "4489485",
-    "odds": 1.53,
-    "patternScore": 68.14,
-    "patternText": "195.128/286.363",
-    "aiScore": 55,
-    "picks": 2
+    "home": "Hull City",
+    "away": "Leeds United",
+    "league": "İNP",
+    "date": "29.12.2026 19:30",
+    "matchCode": "4481186",
+    "odds": 1.64,
+    "patternScore": 66.63,
+    "patternText": "254.021/381.263",
+    "aiScore": 51,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "İNP",
+      "date": "29.12.2026 19:30",
+      "matchCode": "4481186",
+      "odds": 1.64,
+      "patternScore": 66.63,
+      "patternText": "254.021/381.263",
+      "aiScore": 51,
+      "picks": 6
+    },
     {
       "home": "AFC Wimbledon",
       "away": "Luton Town",
@@ -344,7 +356,7 @@
       "odds": 1.53,
       "patternScore": 68.14,
       "patternText": "195.128/286.363",
-      "aiScore": 55,
+      "aiScore": 56,
       "picks": 2
     },
     {
@@ -382,18 +394,6 @@
       "patternText": "265.914/387.857",
       "aiScore": 57,
       "picks": 4
-    },
-    {
-      "home": "Bromley",
-      "away": "Oxford United",
-      "league": "İN1",
-      "date": "29.12.2026 19:45",
-      "matchCode": "4489488",
-      "odds": 1.37,
-      "patternScore": 68.62,
-      "patternText": "281.120/409.647",
-      "aiScore": 57,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
