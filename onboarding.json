@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 14:34",
+  "updatedAt": "29.12.2026 14:42",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 111,
-      "lost": 66,
-      "total": 177,
-      "rate": 62.7
+      "won": 119,
+      "lost": 74,
+      "total": 193,
+      "rate": 61.7
     },
-    "totalAnalyses": 1650669,
+    "totalAnalyses": 1650713,
     "leagues": 247,
     "pro": {
-      "won": 541,
-      "lost": 214,
-      "total": 755,
+      "won": 544,
+      "lost": 215,
+      "total": 759,
       "rate": 71.7
     },
     "insights": {
-      "won": 908,
-      "lost": 391,
-      "total": 1299,
+      "won": 913,
+      "lost": 393,
+      "total": 1306,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 680,
-    "analyses30d": 14831
+    "analyses24h": 679,
+    "analyses30d": 14830
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 1.81,
       "probability": 100.0,
       "patternScore": 60.6,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "6 - 1",
       "pro": false
@@ -287,7 +287,7 @@
     },
     {
       "type": "updated",
-      "at": "29.12.2026 14:05",
+      "at": "29.12.2026 14:42",
       "home": "Hull City",
       "away": "Leeds United"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4481186",
     "odds": 2.17,
     "patternScore": 67.05,
-    "patternText": "248.009/369.909",
+    "patternText": "248.017/369.919",
     "aiScore": 50,
     "picks": 7
   },
@@ -343,7 +343,7 @@
       "matchCode": "4481186",
       "odds": 2.17,
       "patternScore": 67.05,
-      "patternText": "248.009/369.909",
+      "patternText": "248.017/369.919",
       "aiScore": 50,
       "picks": 7
     },
@@ -355,8 +355,8 @@
       "matchCode": "4538783",
       "odds": 1.47,
       "patternScore": 67.98,
-      "patternText": "236.502/347.886",
-      "aiScore": 52,
+      "patternText": "236.522/347.912",
+      "aiScore": 53,
       "picks": 4
     },
     {
@@ -367,7 +367,7 @@
       "matchCode": "4537928",
       "odds": 1.43,
       "patternScore": 67.85,
-      "patternText": "147.762/217.782",
+      "patternText": "147.770/217.796",
       "aiScore": 57,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4488966",
       "odds": 1.43,
       "patternScore": 67.51,
-      "patternText": "248.513/368.132",
+      "patternText": "248.521/368.142",
       "aiScore": 52,
       "picks": 3
     },
@@ -390,13 +390,20 @@
       "date": "29.12.2026 20:15",
       "matchCode": "4481184",
       "odds": 1.43,
-      "patternScore": 67.57,
-      "patternText": "213.861/316.522",
-      "aiScore": 52,
+      "patternScore": 67.87,
+      "patternText": "207.967/306.415",
+      "aiScore": 53,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "İNP",
+      "at": "29.12.2026 14:42",
+      "count": 7
+    },
     {
       "home": "Southam",
       "away": "West Ham United",
@@ -459,13 +466,6 @@
       "league": "İNCL",
       "at": "29.12.2026 14:09",
       "count": 6
-    },
-    {
-      "home": "West Bromwich Albion",
-      "away": "Preston North End",
-      "league": "İNCL",
-      "at": "29.12.2026 14:07",
-      "count": 1
     }
   ],
   "paywall": {
