@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 09:36",
+  "updatedAt": "29.12.2026 09:44",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 189,
       "rate": 64.6
     },
-    "totalAnalyses": 1649843,
+    "totalAnalyses": 1649851,
     "leagues": 249,
     "pro": {
       "won": 551,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 676,
-    "analyses30d": 15408
+    "analyses24h": 672,
+    "analyses30d": 15404
   },
   "recentWins": [
     {
@@ -299,6 +299,12 @@
     },
     {
       "type": "updated",
+      "at": "29.12.2026 09:30",
+      "home": "El Geish",
+      "away": "Ceramica Cleopatra"
+    },
+    {
+      "type": "updated",
       "at": "29.12.2026 08:10",
       "home": "Kampala City Council FC",
       "away": "Kitara"
@@ -314,12 +320,6 @@
       "at": "29.12.2026 09:31",
       "home": "Al Wahda",
       "away": "Jeddah Club"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 06:41",
-      "home": "Hottain",
-      "away": "Mudhar"
     }
   ],
   "today": {
@@ -348,6 +348,18 @@
       "picks": 5
     },
     {
+      "home": "Al Wahda",
+      "away": "Jeddah Club",
+      "league": "SUUD1",
+      "date": "29.12.2026 15:25",
+      "matchCode": "4538783",
+      "odds": 1.98,
+      "patternScore": 67.11,
+      "patternText": "250.560/373.374",
+      "aiScore": 51,
+      "picks": 4
+    },
+    {
       "home": "RC Arbaa",
       "away": "Sidi Mhamed Ben",
       "league": "CZYR2",
@@ -358,18 +370,6 @@
       "patternText": "166.088/247.929",
       "aiScore": 54,
       "picks": 2
-    },
-    {
-      "home": "Al Wahda",
-      "away": "Jeddah Club",
-      "league": "SUUD1",
-      "date": "29.12.2026 15:25",
-      "matchCode": "4538783",
-      "odds": 1.48,
-      "patternScore": 66.56,
-      "patternText": "166.694/250.455",
-      "aiScore": 53,
-      "picks": 4
     },
     {
       "home": "Dubai United",
@@ -392,7 +392,7 @@
       "odds": 1.31,
       "patternScore": 67.91,
       "patternText": "227.420/334.890",
-      "aiScore": 58,
+      "aiScore": 57,
       "picks": 2
     }
   ],
