@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 14:52",
+  "updatedAt": "29.12.2026 15:00",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 118,
-      "lost": 72,
-      "total": 190,
-      "rate": 62.1
+      "won": 124,
+      "lost": 76,
+      "total": 200,
+      "rate": 62.0
     },
-    "totalAnalyses": 1650745,
+    "totalAnalyses": 1650789,
     "leagues": 247,
     "pro": {
-      "won": 544,
-      "lost": 215,
-      "total": 759,
-      "rate": 71.7
+      "won": 548,
+      "lost": 218,
+      "total": 766,
+      "rate": 71.5
     },
     "insights": {
-      "won": 913,
-      "lost": 393,
-      "total": 1306,
-      "rate": 69.9
+      "won": 918,
+      "lost": 397,
+      "total": 1315,
+      "rate": 69.8
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 685,
-    "analyses30d": 14840
+    "analyses24h": 551,
+    "analyses30d": 14770
   },
   "recentWins": [
     {
@@ -281,7 +281,13 @@
     },
     {
       "type": "updated",
-      "at": "29.12.2026 14:43",
+      "at": "29.12.2026 14:59",
+      "home": "Forest Green Rovers",
+      "away": "Solihull Moors"
+    },
+    {
+      "type": "updated",
+      "at": "29.12.2026 15:00",
       "home": "Tottenham Hotspur",
       "away": "Brighton & Hove Albion"
     },
@@ -314,12 +320,6 @@
       "at": "29.12.2026 14:08",
       "home": "Wigan Athletic",
       "away": "Notts County"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 14:16",
-      "home": "Newport County",
-      "away": "Shrewsbury Town"
     }
   ],
   "today": {
@@ -348,18 +348,6 @@
       "picks": 7
     },
     {
-      "home": "Al Wahda",
-      "away": "Jeddah Club",
-      "league": "SUUD1",
-      "date": "29.12.2026 15:25",
-      "matchCode": "4538783",
-      "odds": 1.47,
-      "patternScore": 67.98,
-      "patternText": "236.566/347.978",
-      "aiScore": 53,
-      "picks": 4
-    },
-    {
       "home": "Watford",
       "away": "Wolverhampton Wanderers",
       "league": "İNCL",
@@ -380,7 +368,7 @@
       "odds": 1.41,
       "patternScore": 68.57,
       "patternText": "265.822/387.689",
-      "aiScore": 57,
+      "aiScore": 58,
       "picks": 4
     },
     {
@@ -394,9 +382,35 @@
       "patternText": "281.016/409.459",
       "aiScore": 58,
       "picks": 1
+    },
+    {
+      "home": "GCR Temouchent",
+      "away": "USM Alger",
+      "league": "CZYR",
+      "date": "29.12.2026 16:45",
+      "matchCode": "4546183",
+      "odds": 1.35,
+      "patternScore": 67.85,
+      "patternText": "268.776/396.106",
+      "aiScore": 59,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "league": "İNP",
+      "at": "29.12.2026 15:00",
+      "count": 4
+    },
+    {
+      "home": "Casa Pia AC",
+      "away": "FC Famalicao",
+      "league": "POR",
+      "at": "29.12.2026 14:59",
+      "count": 5
+    },
     {
       "home": "Burnley",
       "away": "Lincoln City",
@@ -417,13 +431,6 @@
       "league": "İNP",
       "at": "29.12.2026 14:44",
       "count": 7
-    },
-    {
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "29.12.2026 14:43",
-      "count": 5
     },
     {
       "home": "Hull City",
@@ -459,13 +466,6 @@
       "league": "İNCL",
       "at": "29.12.2026 14:11",
       "count": 3
-    },
-    {
-      "home": "Derby County",
-      "away": "Sheffield United",
-      "league": "İNCL",
-      "at": "29.12.2026 14:09",
-      "count": 6
     }
   ],
   "paywall": {
