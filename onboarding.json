@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 06:10",
+  "updatedAt": "29.12.2026 06:32",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 197,
       "rate": 65.5
     },
-    "totalAnalyses": 1649476,
+    "totalAnalyses": 1649485,
     "leagues": 250,
     "pro": {
       "won": 551,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 646,
-    "analyses30d": 15417
+    "analyses24h": 649,
+    "analyses30d": 15420
   },
   "recentWins": [
     {
@@ -274,6 +274,18 @@
       "at": "27.12.2026 20:00"
     },
     {
+      "type": "updated",
+      "at": "29.12.2026 06:25",
+      "home": "Al-Kawkab",
+      "away": "Jerash Fc"
+    },
+    {
+      "type": "updated",
+      "at": "29.12.2026 06:26",
+      "home": "Al Bukayriyah",
+      "away": "Al Najma"
+    },
+    {
       "type": "kickoff",
       "home": "Melbourne Victory",
       "away": "Wellington Phoenix",
@@ -281,22 +293,34 @@
     },
     {
       "type": "analysis",
-      "count": 646
+      "count": 649
     }
   ],
   "today": {
-    "home": "Melbourne Victory",
-    "away": "Wellington Phoenix",
-    "league": "AVUS",
-    "date": "29.12.2026 08:45",
-    "matchCode": "4546784",
-    "odds": 1.21,
-    "patternScore": 68.73,
-    "patternText": "204.214/297.127",
-    "aiScore": 68,
-    "picks": 3
+    "home": "Al-Kawkab",
+    "away": "Jerash Fc",
+    "league": "SUUD2",
+    "date": "29.12.2026 12:15",
+    "matchCode": "4572853",
+    "odds": 1.56,
+    "patternScore": 68.24,
+    "patternText": "213.790/313.270",
+    "aiScore": 51,
+    "picks": 1
   },
   "todayList": [
+    {
+      "home": "Al-Kawkab",
+      "away": "Jerash Fc",
+      "league": "SUUD2",
+      "date": "29.12.2026 12:15",
+      "matchCode": "4572853",
+      "odds": 1.56,
+      "patternScore": 68.24,
+      "patternText": "213.790/313.270",
+      "aiScore": 51,
+      "picks": 1
+    },
     {
       "home": "Melbourne Victory",
       "away": "Wellington Phoenix",
@@ -308,6 +332,18 @@
       "patternText": "204.214/297.127",
       "aiScore": 68,
       "picks": 3
+    },
+    {
+      "home": "Hottain",
+      "away": "Mudhar",
+      "league": "SUUD2",
+      "date": "29.12.2026 12:30",
+      "matchCode": "4572685",
+      "odds": 1.19,
+      "patternScore": 68.86,
+      "patternText": "234.066/339.912",
+      "aiScore": 73,
+      "picks": 1
     },
     {
       "home": "Kheybar Khorra",
@@ -322,39 +358,15 @@
       "picks": 1
     },
     {
-      "home": "Wadi Degla",
-      "away": "Asyut Petroleum",
-      "league": "MSR",
-      "date": "29.12.2026 15:00",
-      "matchCode": "4537932",
-      "odds": 1.98,
-      "patternScore": 66.99,
-      "patternText": "255.974/382.133",
-      "aiScore": 51,
-      "picks": 5
-    },
-    {
-      "home": "Al Ain",
-      "away": "Ajman",
-      "league": "BAE",
-      "date": "29.12.2026 15:45",
-      "matchCode": "4576103",
-      "odds": 1.72,
-      "patternScore": 67.38,
-      "patternText": "244.360/362.638",
-      "aiScore": 51,
-      "picks": 4
-    },
-    {
-      "home": "Al-Kawkab",
-      "away": "Jerash Fc",
-      "league": "SUUD2",
-      "date": "29.12.2026 12:15",
-      "matchCode": "4572853",
-      "odds": 1.56,
-      "patternScore": 68.24,
-      "patternText": "213.790/313.270",
-      "aiScore": 51,
+      "home": "Al Bukayriyah",
+      "away": "Al Najma",
+      "league": "SUUD1",
+      "date": "29.12.2026 12:25",
+      "matchCode": "4538781",
+      "odds": 1.08,
+      "patternScore": 72.21,
+      "patternText": "207.197/286.919",
+      "aiScore": 98,
       "picks": 1
     }
   ],
