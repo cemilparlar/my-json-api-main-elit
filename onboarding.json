@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 14:00",
+  "updatedAt": "29.12.2026 14:13",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 110,
+      "won": 108,
       "lost": 62,
-      "total": 172,
-      "rate": 64.0
+      "total": 170,
+      "rate": 63.5
     },
-    "totalAnalyses": 1650429,
+    "totalAnalyses": 1650522,
     "leagues": 247,
     "pro": {
-      "won": 541,
-      "lost": 214,
-      "total": 755,
+      "won": 539,
+      "lost": 213,
+      "total": 752,
       "rate": 71.7
     },
     "insights": {
-      "won": 907,
-      "lost": 388,
-      "total": 1295,
+      "won": 905,
+      "lost": 387,
+      "total": 1292,
       "rate": 70.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 669,
-    "analyses30d": 14866
+    "analyses24h": 692,
+    "analyses30d": 14869
   },
   "recentWins": [
     {
@@ -287,39 +287,39 @@
     },
     {
       "type": "updated",
-      "at": "29.12.2026 13:43",
+      "at": "29.12.2026 14:05",
       "home": "Hull City",
       "away": "Leeds United"
     },
     {
       "type": "updated",
-      "at": "29.12.2026 12:21",
-      "home": "Al Sharjah",
-      "away": "Al Nasr Dubai"
+      "at": "29.12.2026 14:07",
+      "home": "West Bromwich Albion",
+      "away": "Preston North End"
     },
     {
       "type": "updated",
-      "at": "29.12.2026 12:21",
-      "home": "Dubai United",
-      "away": "Khorfakkan Club"
+      "at": "29.12.2026 14:08",
+      "home": "Wigan Athletic",
+      "away": "Notts County"
     },
     {
       "type": "updated",
-      "at": "29.12.2026 11:05",
-      "home": "Al Ain",
-      "away": "Ajman"
+      "at": "29.12.2026 14:06",
+      "home": "Colchester United",
+      "away": "Crawley Town"
     },
     {
       "type": "updated",
-      "at": "29.12.2026 12:05",
-      "home": "FC Penafiel",
-      "away": "Amarante Fc"
+      "at": "29.12.2026 14:10",
+      "home": "Port Vale",
+      "away": "Bristol Rovers"
     },
     {
       "type": "updated",
-      "at": "29.12.2026 12:04",
-      "home": "Zed",
-      "away": "Smouha SC"
+      "at": "29.12.2026 14:09",
+      "home": "Derby County",
+      "away": "Sheffield United"
     }
   ],
   "today": {
@@ -398,15 +398,64 @@
   ],
   "recentAnalyzed": [
     {
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "29.12.2026 13:43",
+      "home": "Swansea",
+      "away": "Queens Park Rangers",
+      "league": "İNCL",
+      "at": "29.12.2026 14:13",
+      "count": 5
+    },
+    {
+      "home": "Middlesbrough",
+      "away": "Bolton Wanderers",
+      "league": "İNCL",
+      "at": "29.12.2026 14:11",
+      "count": 8
+    },
+    {
+      "home": "Watford",
+      "away": "Wolverhampton Wanderers",
+      "league": "İNCL",
+      "at": "29.12.2026 14:11",
+      "count": 3
+    },
+    {
+      "home": "Derby County",
+      "away": "Sheffield United",
+      "league": "İNCL",
+      "at": "29.12.2026 14:09",
       "count": 6
+    },
+    {
+      "home": "Millwall",
+      "away": "Portsmouth",
+      "league": "İNCL",
+      "at": "29.12.2026 14:09",
+      "count": 6
+    },
+    {
+      "home": "West Bromwich Albion",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "at": "29.12.2026 14:07",
+      "count": 1
+    },
+    {
+      "home": "Norwich City",
+      "away": "Charlton Athletic",
+      "league": "İNCL",
+      "at": "29.12.2026 14:07",
+      "count": 3
     },
     {
       "home": "Hull City",
       "away": "Leeds United",
+      "league": "İNP",
+      "at": "29.12.2026 14:05",
+      "count": 7
+    },
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
       "league": "İNP",
       "at": "29.12.2026 13:43",
       "count": 6
@@ -417,55 +466,6 @@
       "league": "İNCL",
       "at": "29.12.2026 13:42",
       "count": 3
-    },
-    {
-      "home": "Casa Pia AC",
-      "away": "FC Famalicao",
-      "league": "POR",
-      "at": "29.12.2026 13:06",
-      "count": 4
-    },
-    {
-      "home": "Gil Vicente FC",
-      "away": "FC Arouca",
-      "league": "POR",
-      "at": "28.12.2026 16:42",
-      "count": 5
-    },
-    {
-      "home": "CS Maritimo",
-      "away": "SC Braga",
-      "league": "POR",
-      "at": "28.12.2026 15:21",
-      "count": 4
-    },
-    {
-      "home": "Al Kholood",
-      "away": "Al Hazm",
-      "league": "SUUD",
-      "at": "28.12.2026 11:19",
-      "count": 5
-    },
-    {
-      "home": "Al Ittihad Jeddah",
-      "away": "Al Taawon",
-      "league": "SUUD",
-      "at": "28.12.2026 07:20",
-      "count": 4
-    },
-    {
-      "home": "Al Ettifaq",
-      "away": "Al Feiha",
-      "league": "SUUD",
-      "at": "28.12.2026 07:09",
-      "count": 4
-    },
-    {
-      "home": "Estoril Praia",
-      "away": "FC Alverca",
-      "league": "POR",
-      "at": "28.12.2026 07:08",
-      "count": 4
     }
   ],
   "paywall": {
