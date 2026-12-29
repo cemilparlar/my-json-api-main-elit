@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 18:40",
+  "updatedAt": "29.12.2026 18:48",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 57,
-      "lost": 40,
-      "total": 97,
-      "rate": 58.8
+      "won": 54,
+      "lost": 38,
+      "total": 92,
+      "rate": 58.7
     },
-    "totalAnalyses": 1651504,
+    "totalAnalyses": 1651530,
     "leagues": 247,
     "pro": {
-      "won": 549,
+      "won": 548,
       "lost": 216,
-      "total": 765,
-      "rate": 71.8
+      "total": 764,
+      "rate": 71.7
     },
     "insights": {
-      "won": 925,
+      "won": 923,
       "lost": 396,
-      "total": 1321,
+      "total": 1319,
       "rate": 70.0
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 544,
-    "analyses30d": 14453
+    "analyses24h": 538,
+    "analyses30d": 14452
   },
   "recentWins": [
     {
@@ -299,13 +299,13 @@
     },
     {
       "type": "updated",
-      "at": "29.12.2026 18:28",
+      "at": "29.12.2026 18:48",
       "home": "Tottenham Hotspur",
       "away": "Brighton & Hove Albion"
     },
     {
       "type": "updated",
-      "at": "29.12.2026 15:58",
+      "at": "29.12.2026 18:48",
       "home": "Hull City",
       "away": "Leeds United"
     },
@@ -398,18 +398,25 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "league": "İNP",
+      "at": "29.12.2026 18:48",
+      "count": 5
+    },
+    {
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "İNP",
+      "at": "29.12.2026 18:48",
+      "count": 5
+    },
+    {
       "home": "West Bromwich Albion",
       "away": "Preston North End",
       "league": "İNCL",
       "at": "29.12.2026 18:29",
       "count": 3
-    },
-    {
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "29.12.2026 18:28",
-      "count": 7
     },
     {
       "home": "Everton",
@@ -459,13 +466,6 @@
       "league": "POR",
       "at": "29.12.2026 15:59",
       "count": 4
-    },
-    {
-      "home": "Hull City",
-      "away": "Leeds United",
-      "league": "İNP",
-      "at": "29.12.2026 15:58",
-      "count": 6
     }
   ],
   "paywall": {
