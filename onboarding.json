@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 06:00",
+  "updatedAt": "29.12.2026 06:10",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 130,
+      "won": 129,
       "lost": 68,
-      "total": 198,
-      "rate": 65.7
+      "total": 197,
+      "rate": 65.5
     },
-    "totalAnalyses": 1649469,
+    "totalAnalyses": 1649476,
     "leagues": 250,
     "pro": {
       "won": 551,
@@ -310,6 +310,18 @@
       "picks": 3
     },
     {
+      "home": "Kheybar Khorra",
+      "away": "Esteghlal",
+      "league": "IRAN",
+      "date": "29.12.2026 12:00",
+      "matchCode": "4580277",
+      "odds": 1.14,
+      "patternScore": 66.79,
+      "patternText": "367.533/550.302",
+      "aiScore": 77,
+      "picks": 1
+    },
+    {
       "home": "Wadi Degla",
       "away": "Asyut Petroleum",
       "league": "MSR",
@@ -344,18 +356,6 @@
       "patternText": "213.790/313.270",
       "aiScore": 51,
       "picks": 1
-    },
-    {
-      "home": "Al Wahda",
-      "away": "Jeddah Club",
-      "league": "SUUD1",
-      "date": "29.12.2026 15:25",
-      "matchCode": "4538783",
-      "odds": 1.48,
-      "patternScore": 66.56,
-      "patternText": "166.694/250.455",
-      "aiScore": 52,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
