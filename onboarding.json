@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 15:17",
+  "updatedAt": "29.12.2026 15:26",
   "config": {
     "pages": [
       "engine",
@@ -27,19 +27,19 @@
       "total": 92,
       "rate": 57.6
     },
-    "totalAnalyses": 1650931,
+    "totalAnalyses": 1650933,
     "leagues": 248,
     "pro": {
-      "won": 546,
+      "won": 544,
       "lost": 211,
-      "total": 757,
+      "total": 755,
       "rate": 72.1
     },
     "insights": {
-      "won": 922,
+      "won": 920,
       "lost": 392,
-      "total": 1314,
-      "rate": 70.2
+      "total": 1312,
+      "rate": 70.1
     },
     "coupons": {
       "won": 0,
@@ -51,6 +51,34 @@
     "analyses30d": 14755
   },
   "recentWins": [
+    {
+      "home": "ASM Oran",
+      "away": "WA Tlemcen",
+      "league": "CZYR2",
+      "date": "29.12.2026 13:00",
+      "prediction": "Over 2.5 Goals",
+      "odds": 2.03,
+      "probability": 100.0,
+      "patternScore": 56.53,
+      "aiScore": 50,
+      "firstHalf": "2 - 0",
+      "finalScore": "3 - 0",
+      "pro": true
+    },
+    {
+      "home": "US El Bayadh",
+      "away": "Mostaganem",
+      "league": "CZYR2",
+      "date": "29.12.2026 13:00",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.98,
+      "probability": 100.0,
+      "patternScore": 56.36,
+      "aiScore": 50,
+      "firstHalf": "1 - 1",
+      "finalScore": "3 - 1",
+      "pro": false
+    },
     {
       "home": "Montego Bay Un",
       "away": "Racing United",
@@ -91,34 +119,6 @@
       "aiScore": 52,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 2",
-      "pro": false
-    },
-    {
-      "home": "Chapelton",
-      "away": "Tivoli Gardens",
-      "league": "JAM",
-      "date": "27.12.2026 20:00",
-      "prediction": "Handicap (1:0) 1",
-      "odds": 1.73,
-      "probability": 75.0,
-      "patternScore": 64.26,
-      "aiScore": 51,
-      "firstHalf": "1 - 1",
-      "finalScore": "1 - 1",
-      "pro": true
-    },
-    {
-      "home": "Amal Tiznit",
-      "away": "Raja Club Athletic",
-      "league": "FAS",
-      "date": "27.12.2026 16:00",
-      "prediction": "Total Goals 2-3",
-      "odds": 1.7,
-      "probability": 100.0,
-      "patternScore": 57.08,
-      "aiScore": 51,
-      "firstHalf": "1 - 1",
-      "finalScore": "2 - 1",
       "pro": false
     }
   ],
@@ -243,6 +243,22 @@
   "ticker": [
     {
       "type": "won",
+      "home": "ASM Oran",
+      "away": "WA Tlemcen",
+      "prediction": "Over 2.5 Goals",
+      "odds": 2.03,
+      "at": "29.12.2026 13:00"
+    },
+    {
+      "type": "won",
+      "home": "US El Bayadh",
+      "away": "Mostaganem",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.98,
+      "at": "29.12.2026 13:00"
+    },
+    {
+      "type": "won",
       "home": "Montego Bay Un",
       "away": "Racing United",
       "prediction": "1st Half Double Chance X2",
@@ -256,22 +272,6 @@
       "prediction": "Total Goals 2-3",
       "odds": 1.81,
       "at": "27.12.2026 19:00"
-    },
-    {
-      "type": "won",
-      "home": "Shahaniya SC",
-      "away": "Mesaimeer",
-      "prediction": "Handicap (0:2) 2",
-      "odds": 1.73,
-      "at": "28.12.2026 15:30"
-    },
-    {
-      "type": "won",
-      "home": "Chapelton",
-      "away": "Tivoli Gardens",
-      "prediction": "Handicap (1:0) 1",
-      "odds": 1.73,
-      "at": "27.12.2026 20:00"
     },
     {
       "type": "updated",
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Hull City",
-    "away": "Leeds United",
+    "home": "Everton",
+    "away": "Manchester City",
     "league": "İNP",
-    "date": "29.12.2026 19:30",
-    "matchCode": "4481186",
-    "odds": 1.73,
-    "patternScore": 66.98,
-    "patternText": "249.697/372.773",
+    "date": "29.12.2026 20:15",
+    "matchCode": "4481184",
+    "odds": 1.83,
+    "patternScore": 66.57,
+    "patternText": "137.146/206.029",
     "aiScore": 51,
-    "picks": 7
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Everton",
+      "away": "Manchester City",
+      "league": "İNP",
+      "date": "29.12.2026 20:15",
+      "matchCode": "4481184",
+      "odds": 1.83,
+      "patternScore": 66.57,
+      "patternText": "137.146/206.029",
+      "aiScore": 51,
+      "picks": 6
+    },
     {
       "home": "Hull City",
       "away": "Leeds United",
@@ -343,7 +355,7 @@
       "matchCode": "4481186",
       "odds": 1.73,
       "patternScore": 66.98,
-      "patternText": "249.697/372.773",
+      "patternText": "249.755/372.879",
       "aiScore": 51,
       "picks": 7
     },
@@ -355,7 +367,7 @@
       "matchCode": "4488966",
       "odds": 1.43,
       "patternScore": 67.5,
-      "patternText": "248.593/368.264",
+      "patternText": "248.651/368.386",
       "aiScore": 52,
       "picks": 3
     },
@@ -367,7 +379,7 @@
       "matchCode": "4489490",
       "odds": 1.41,
       "patternScore": 68.56,
-      "patternText": "265.850/387.745",
+      "patternText": "265.908/387.851",
       "aiScore": 57,
       "picks": 4
     },
@@ -378,22 +390,10 @@
       "date": "29.12.2026 19:45",
       "matchCode": "4489488",
       "odds": 1.37,
-      "patternScore": 68.63,
-      "patternText": "281.052/409.515",
+      "patternScore": 68.62,
+      "patternText": "281.106/409.633",
       "aiScore": 58,
       "picks": 1
-    },
-    {
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "İNP",
-      "date": "29.12.2026 20:15",
-      "matchCode": "4481184",
-      "odds": 1.37,
-      "patternScore": 66.04,
-      "patternText": "73.978/112.019",
-      "aiScore": 61,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
