@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 11:57",
+  "updatedAt": "29.12.2026 12:05",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 124,
+      "won": 123,
       "lost": 69,
-      "total": 193,
-      "rate": 64.2
+      "total": 192,
+      "rate": 64.1
     },
-    "totalAnalyses": 1650151,
-    "leagues": 248,
+    "totalAnalyses": 1650171,
+    "leagues": 247,
     "pro": {
       "won": 549,
-      "lost": 224,
-      "total": 773,
-      "rate": 71.0
+      "lost": 220,
+      "total": 769,
+      "rate": 71.4
     },
     "insights": {
-      "won": 930,
-      "lost": 402,
-      "total": 1332,
-      "rate": 69.8
+      "won": 929,
+      "lost": 396,
+      "total": 1325,
+      "rate": 70.1
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 690,
-    "analyses30d": 15243
+    "analyses24h": 703,
+    "analyses30d": 15209
   },
   "recentWins": [
     {
@@ -275,13 +275,19 @@
     },
     {
       "type": "updated",
+      "at": "29.12.2026 12:04",
+      "home": "Wrexham AFC",
+      "away": "Blackburn"
+    },
+    {
+      "type": "updated",
       "at": "29.12.2026 11:05",
       "home": "Al Sharjah",
       "away": "Al Nasr Dubai"
     },
     {
       "type": "updated",
-      "at": "29.12.2026 11:20",
+      "at": "29.12.2026 12:02",
       "home": "Dubai United",
       "away": "Khorfakkan Club"
     },
@@ -293,33 +299,27 @@
     },
     {
       "type": "updated",
+      "at": "29.12.2026 12:05",
+      "home": "FC Penafiel",
+      "away": "Amarante Fc"
+    },
+    {
+      "type": "updated",
+      "at": "29.12.2026 12:04",
+      "home": "Zed",
+      "away": "Smouha SC"
+    },
+    {
+      "type": "updated",
+      "at": "29.12.2026 12:04",
+      "home": "Modern Sc",
+      "away": "Al Masry"
+    },
+    {
+      "type": "updated",
       "at": "29.12.2026 07:50",
       "home": "Melbourne Victory",
       "away": "Wellington Phoenix"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 09:50",
-      "home": "Al Talaba",
-      "away": "FC Mosul"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 09:30",
-      "home": "El Geish",
-      "away": "Ceramica Cleopatra"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 08:10",
-      "home": "Kampala City Council FC",
-      "away": "Kitara"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 09:51",
-      "home": "Kagera Sugar",
-      "away": "Pamba Jiji"
     }
   ],
   "today": {
@@ -398,6 +398,13 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Wrexham AFC",
+      "away": "Blackburn",
+      "league": "İNCL",
+      "at": "29.12.2026 12:04",
+      "count": 6
+    },
+    {
       "home": "Gil Vicente FC",
       "away": "FC Arouca",
       "league": "POR",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "28.12.2026 06:56",
       "count": 11
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "at": "28.12.2026 06:55",
-      "count": 8
     }
   ],
   "paywall": {
