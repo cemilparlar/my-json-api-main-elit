@@ -987,7 +987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "29.12.2026 19:45",
@@ -7797,7 +7797,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "29.12.2026 13:00",
@@ -10740,36 +10740,6 @@
         "aiScore": 94
     },
     {
-        "date": "29.12.2026 13:00",
-        "league": "ÜRD",
-        "matchCode": "4583696",
-        "home": "Al Arabi",
-        "away": "Al Hussein",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "75.0",
-        "odds": "1.21",
-        "matchCount": "12",
-        "matchLink": "4583696",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "1/1",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.12.2026 08:31",
-        "patternScore": 67.77,
-        "patternText": "247.719/365.507",
-        "patternInfo": {
-            "m": 68,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 66
-    },
-    {
         "date": "29.12.2026 08:45",
         "league": "AVUS",
         "matchCode": "4546784",
@@ -11038,5 +11008,65 @@
             "b": 100.0
         },
         "aiScore": 91
+    },
+    {
+        "date": "30.12.2026 12:30",
+        "league": "MSR2",
+        "matchCode": "4538182",
+        "home": "Maleyet Kafr El Dawar",
+        "away": "Ismaily SC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "100.0",
+        "odds": "1.65",
+        "matchCount": "2",
+        "matchLink": "4538182",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 56.63,
+        "patternText": "226.793/400.504",
+        "patternInfo": {
+            "m": 66,
+            "s": 3,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 51
+    },
+    {
+        "date": "30.12.2026 12:30",
+        "league": "MSR2",
+        "matchCode": "4538182",
+        "home": "Maleyet Kafr El Dawar",
+        "away": "Ismaily SC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "100.0",
+        "odds": "1.19",
+        "matchCount": "2",
+        "matchLink": "4538182",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 59.78,
+        "patternText": "278.949/466.626",
+        "patternInfo": {
+            "m": 81,
+            "s": 9,
+            "f": 7,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 67
     }
 ]
