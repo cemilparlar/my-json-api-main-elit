@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "29.12.2026 17:58",
+  "updatedAt": "29.12.2026 18:07",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 63,
-      "lost": 41,
-      "total": 104,
-      "rate": 60.6
+      "won": 57,
+      "lost": 40,
+      "total": 97,
+      "rate": 58.8
     },
-    "totalAnalyses": 1651429,
+    "totalAnalyses": 1651449,
     "leagues": 247,
     "pro": {
-      "won": 550,
+      "won": 549,
       "lost": 216,
-      "total": 766,
+      "total": 765,
       "rate": 71.8
     },
     "insights": {
-      "won": 926,
-      "lost": 398,
-      "total": 1324,
-      "rate": 69.9
+      "won": 925,
+      "lost": 396,
+      "total": 1321,
+      "rate": 70.0
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 1,
       "rate": 0.0
     },
-    "analyses24h": 562,
-    "analyses30d": 14498
+    "analyses24h": 548,
+    "analyses30d": 14481
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 2.03,
       "probability": 100.0,
       "patternScore": 56.53,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 0",
       "pro": true
@@ -74,7 +74,7 @@
       "odds": 1.98,
       "probability": 100.0,
       "patternScore": 56.36,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "3 - 1",
       "pro": false
@@ -102,7 +102,7 @@
       "odds": 1.81,
       "probability": 100.0,
       "patternScore": 60.6,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "6 - 1",
       "pro": false
@@ -116,7 +116,7 @@
       "odds": 1.81,
       "probability": 75.0,
       "patternScore": 63.87,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "1 - 1",
       "pro": false
@@ -277,6 +277,12 @@
       "type": "coupon",
       "size": 3,
       "odds": 1.51,
+      "at": "29.12.2026 18:07"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.51,
       "at": "29.12.2026 17:07"
     },
     {
@@ -314,39 +320,21 @@
       "at": "29.12.2026 14:07",
       "home": "West Bromwich Albion",
       "away": "Preston North End"
-    },
-    {
-      "type": "updated",
-      "at": "29.12.2026 14:08",
-      "home": "Wealdstone",
-      "away": "Eastleigh"
     }
   ],
   "today": {
-    "home": "Everton",
-    "away": "Manchester City",
+    "home": "Hull City",
+    "away": "Leeds United",
     "league": "İNP",
-    "date": "29.12.2026 20:15",
-    "matchCode": "4481184",
-    "odds": 1.97,
-    "patternScore": 66.56,
-    "patternText": "219.791/330.227",
-    "aiScore": 51,
-    "picks": 5
+    "date": "29.12.2026 19:30",
+    "matchCode": "4481186",
+    "odds": 1.64,
+    "patternScore": 66.62,
+    "patternText": "254.107/381.413",
+    "aiScore": 52,
+    "picks": 6
   },
   "todayList": [
-    {
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "İNP",
-      "date": "29.12.2026 20:15",
-      "matchCode": "4481184",
-      "odds": 1.97,
-      "patternScore": 66.56,
-      "patternText": "219.791/330.227",
-      "aiScore": 51,
-      "picks": 5
-    },
     {
       "home": "Hull City",
       "away": "Leeds United",
@@ -355,8 +343,8 @@
       "matchCode": "4481186",
       "odds": 1.64,
       "patternScore": 66.62,
-      "patternText": "254.065/381.371",
-      "aiScore": 51,
+      "patternText": "254.107/381.413",
+      "aiScore": 52,
       "picks": 6
     },
     {
@@ -367,7 +355,7 @@
       "matchCode": "4489485",
       "odds": 1.53,
       "patternScore": 68.14,
-      "patternText": "195.176/286.443",
+      "patternText": "195.194/286.461",
       "aiScore": 56,
       "picks": 2
     },
@@ -379,8 +367,8 @@
       "matchCode": "4489490",
       "odds": 1.41,
       "patternScore": 68.56,
-      "patternText": "265.946/387.921",
-      "aiScore": 57,
+      "patternText": "265.964/387.939",
+      "aiScore": 58,
       "picks": 4
     },
     {
@@ -391,9 +379,21 @@
       "matchCode": "4488964",
       "odds": 1.35,
       "patternScore": 67.72,
-      "patternText": "210.699/311.130",
-      "aiScore": 55,
+      "patternText": "210.717/311.148",
+      "aiScore": 56,
       "picks": 4
+    },
+    {
+      "home": "Wealdstone",
+      "away": "Eastleigh",
+      "league": "İBSL",
+      "date": "29.12.2026 19:45",
+      "matchCode": "4515132",
+      "odds": 1.32,
+      "patternScore": 69.01,
+      "patternText": "146.261/211.941",
+      "aiScore": 65,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
