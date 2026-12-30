@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 07:25",
+  "updatedAt": "30.12.2026 07:33",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 335,
       "rate": 67.2
     },
-    "totalAnalyses": 1652095,
+    "totalAnalyses": 1652113,
     "leagues": 247,
     "pro": {
       "won": 648,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 538,
-    "analyses30d": 14317
+    "analyses24h": 535,
+    "analyses30d": 14314
   },
   "recentWins": [
     {
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "30.12.2026 07:19",
-      "home": "Al Baqaa",
-      "away": "Shabab Al Ordon"
-    },
-    {
-      "type": "updated",
       "at": "30.12.2026 04:44",
       "home": "Brisbane Roar",
       "away": "Perth Glory Women"
@@ -320,6 +314,12 @@
       "at": "30.12.2026 07:18",
       "home": "Saida",
       "away": "Kolea"
+    },
+    {
+      "type": "updated",
+      "at": "30.12.2026 06:42",
+      "home": "Masar",
+      "away": "Haras El Hodood"
     }
   ],
   "today": {
@@ -348,6 +348,18 @@
       "picks": 1
     },
     {
+      "home": "Widad Amel",
+      "away": "USM El Harrach",
+      "league": "CZYR2",
+      "date": "30.12.2026 13:00",
+      "matchCode": "4588929",
+      "odds": 1.39,
+      "patternScore": 66.29,
+      "patternText": "158.266/238.746",
+      "aiScore": 53,
+      "picks": 4
+    },
+    {
       "home": "Masar",
       "away": "Haras El Hodood",
       "league": "MSR2",
@@ -356,7 +368,7 @@
       "odds": 1.38,
       "patternScore": 68.59,
       "patternText": "133.159/194.140",
-      "aiScore": 59,
+      "aiScore": 60,
       "picks": 1
     },
     {
@@ -372,28 +384,16 @@
       "picks": 1
     },
     {
-      "home": "Al Daklyeh",
-      "away": "El Mansoura",
-      "league": "MSR2",
-      "date": "30.12.2026 12:30",
-      "matchCode": "4538176",
-      "odds": 1.24,
-      "patternScore": 69.56,
-      "patternText": "218.363/313.910",
-      "aiScore": 72,
-      "picks": 2
-    },
-    {
-      "home": "Damak",
-      "away": "Al Jabalain",
-      "league": "SUUD1",
-      "date": "30.12.2026 12:40",
-      "matchCode": "4538785",
-      "odds": 1.17,
-      "patternScore": 68.8,
-      "patternText": "230.314/334.769",
-      "aiScore": 68,
-      "picks": 2
+      "home": "Al Minaa Basra",
+      "away": "Al Shorta",
+      "league": "IRAK",
+      "date": "30.12.2026 13:30",
+      "matchCode": "4540987",
+      "odds": 1.29,
+      "patternScore": 69.83,
+      "patternText": "142.334/203.818",
+      "aiScore": 63,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
