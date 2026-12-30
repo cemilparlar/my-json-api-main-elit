@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 06:18",
+  "updatedAt": "30.12.2026 06:27",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 335,
       "rate": 67.2
     },
-    "totalAnalyses": 1651998,
+    "totalAnalyses": 1652011,
     "leagues": 247,
     "pro": {
       "won": 648,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 524,
-    "analyses30d": 14303
+    "analyses24h": 525,
+    "analyses30d": 14304
   },
   "recentWins": [
     {
@@ -293,6 +293,12 @@
     },
     {
       "type": "updated",
+      "at": "30.12.2026 06:21",
+      "home": "Al-Saqer",
+      "away": "Hajer"
+    },
+    {
+      "type": "updated",
       "at": "30.12.2026 06:03",
       "home": "Buriram United",
       "away": "BG Pathum United"
@@ -304,29 +310,43 @@
       "away": "Port FC"
     },
     {
+      "type": "updated",
+      "at": "30.12.2026 06:21",
+      "home": "Kuching FA",
+      "away": "Penang FC"
+    },
+    {
       "type": "kickoff",
       "home": "Brisbane Roar",
       "away": "Perth Glory",
       "at": "30.12.2026 08:40"
-    },
-    {
-      "type": "analysis",
-      "count": 524
     }
   ],
   "today": {
-    "home": "Brisbane Roar",
-    "away": "Perth Glory",
-    "league": "AVUS",
-    "date": "30.12.2026 08:40",
-    "matchCode": "4546785",
-    "odds": 1.07,
-    "patternScore": 71.48,
-    "patternText": "132.643/185.572",
-    "aiScore": 93,
+    "home": "Al-Saqer",
+    "away": "Hajer",
+    "league": "SUUD1",
+    "date": "30.12.2026 12:20",
+    "matchCode": "4538784",
+    "odds": 1.23,
+    "patternScore": 68.67,
+    "patternText": "246.236/358.573",
+    "aiScore": 61,
     "picks": 2
   },
   "todayList": [
+    {
+      "home": "Al-Saqer",
+      "away": "Hajer",
+      "league": "SUUD1",
+      "date": "30.12.2026 12:20",
+      "matchCode": "4538784",
+      "odds": 1.23,
+      "patternScore": 68.67,
+      "patternText": "246.236/358.573",
+      "aiScore": 61,
+      "picks": 2
+    },
     {
       "home": "Brisbane Roar",
       "away": "Perth Glory",
@@ -374,18 +394,6 @@
       "patternText": "142.334/203.818",
       "aiScore": 63,
       "picks": 3
-    },
-    {
-      "home": "SL Benfica B",
-      "away": "Sporting CP B",
-      "league": "POR2",
-      "date": "30.12.2026 18:00",
-      "matchCode": "4517397",
-      "odds": 1.29,
-      "patternScore": 68.27,
-      "patternText": "154.270/225.965",
-      "aiScore": 62,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
