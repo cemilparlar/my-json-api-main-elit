@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 16:33",
+  "updatedAt": "30.12.2026 16:42",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 203,
+      "won": 205,
       "lost": 94,
-      "total": 297,
-      "rate": 68.4
+      "total": 299,
+      "rate": 68.6
     },
     "totalAnalyses": 1652327,
     "leagues": 247,
     "pro": {
-      "won": 636,
+      "won": 638,
       "lost": 248,
-      "total": 884,
-      "rate": 71.9
+      "total": 886,
+      "rate": 72.0
     },
     "insights": {
-      "won": 1040,
+      "won": 1042,
       "lost": 439,
-      "total": 1479,
-      "rate": 70.3
+      "total": 1481,
+      "rate": 70.4
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 465,
-    "analyses30d": 14257
+    "analyses24h": 463,
+    "analyses30d": 14250
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 7
     },
     {
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "league": "İNP",
-      "date": "30.12.2026 20:15",
-      "matchCode": "4481187",
-      "odds": 1.61,
-      "patternScore": 67.26,
-      "patternText": "216.771/322.289",
-      "aiScore": 52,
-      "picks": 5
-    },
-    {
       "home": "Aston Villa",
       "away": "Liverpool",
       "league": "İNP",
@@ -380,19 +368,31 @@
       "odds": 1.51,
       "patternScore": 67.24,
       "patternText": "240.206/357.254",
-      "aiScore": 52,
+      "aiScore": 51,
       "picks": 5
     },
     {
-      "home": "CR Belouizdad",
-      "away": "CS Constantine",
-      "league": "CZYR",
-      "date": "30.12.2026 19:00",
-      "matchCode": "4546178",
-      "odds": 1.35,
-      "patternScore": 66.46,
-      "patternText": "164.070/246.857",
-      "aiScore": 61,
+      "home": "Wydad AC",
+      "away": "FAR Rabat",
+      "league": "FAS",
+      "date": "30.12.2026 18:00",
+      "matchCode": "4582814",
+      "odds": 1.38,
+      "patternScore": 68.03,
+      "patternText": "263.718/387.661",
+      "aiScore": 55,
+      "picks": 4
+    },
+    {
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "league": "İNP",
+      "date": "30.12.2026 20:15",
+      "matchCode": "4481187",
+      "odds": 1.37,
+      "patternScore": 67.68,
+      "patternText": "214.344/316.693",
+      "aiScore": 57,
       "picks": 3
     }
   ],
