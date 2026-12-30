@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 10:25",
+  "updatedAt": "30.12.2026 10:33",
   "config": {
     "pages": [
       "engine",
@@ -31,14 +31,14 @@
     "leagues": 247,
     "pro": {
       "won": 647,
-      "lost": 251,
-      "total": 898,
-      "rate": 72.0
+      "lost": 250,
+      "total": 897,
+      "rate": 72.1
     },
     "insights": {
-      "won": 1058,
-      "lost": 448,
-      "total": 1506,
+      "won": 1057,
+      "lost": 447,
+      "total": 1504,
       "rate": 70.3
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 532,
-    "analyses30d": 14314
+    "analyses24h": 529,
+    "analyses30d": 14311
   },
   "recentWins": [
     {
@@ -372,18 +372,6 @@
       "picks": 3
     },
     {
-      "home": "Al Faisaly Amman",
-      "away": "Al Salt",
-      "league": "ÜRD",
-      "date": "30.12.2026 16:00",
-      "matchCode": "4583694",
-      "odds": 1.24,
-      "patternScore": 69.45,
-      "patternText": "148.169/213.357",
-      "aiScore": 74,
-      "picks": 2
-    },
-    {
       "home": "Al Daklyeh",
       "away": "El Mansoura",
       "league": "MSR2",
@@ -392,6 +380,18 @@
       "odds": 1.24,
       "patternScore": 69.56,
       "patternText": "218.365/313.912",
+      "aiScore": 73,
+      "picks": 2
+    },
+    {
+      "home": "Widad Temara",
+      "away": "Raja Club Athletic",
+      "league": "FAS",
+      "date": "30.12.2026 16:00",
+      "matchCode": "4582812",
+      "odds": 1.23,
+      "patternScore": 69.12,
+      "patternText": "164.373/237.812",
       "aiScore": 73,
       "picks": 2
     }
