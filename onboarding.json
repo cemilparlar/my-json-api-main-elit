@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 13:49",
+  "updatedAt": "30.12.2026 13:59",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 265,
       "rate": 71.7
     },
-    "totalAnalyses": 1652204,
+    "totalAnalyses": 1652243,
     "leagues": 247,
     "pro": {
       "won": 629,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 471,
-    "analyses30d": 14288
+    "analyses24h": 488,
+    "analyses30d": 14305
   },
   "recentWins": [
     {
@@ -287,9 +287,21 @@
     },
     {
       "type": "updated",
-      "at": "30.12.2026 07:56",
-      "home": "Brisbane Roar",
-      "away": "Perth Glory"
+      "at": "30.12.2026 13:49",
+      "home": "Fulham",
+      "away": "Arsenal"
+    },
+    {
+      "type": "updated",
+      "at": "30.12.2026 13:50",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth"
+    },
+    {
+      "type": "updated",
+      "at": "30.12.2026 13:49",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest"
     },
     {
       "type": "updated",
@@ -308,45 +320,21 @@
       "at": "30.12.2026 10:18",
       "home": "Newroz",
       "away": "Erbil SC"
-    },
-    {
-      "type": "updated",
-      "at": "30.12.2026 12:17",
-      "home": "SL Benfica B",
-      "away": "Sporting CP B"
-    },
-    {
-      "type": "updated",
-      "at": "30.12.2026 11:55",
-      "home": "Al Wahda",
-      "away": "Hatta Club"
     }
   ],
   "today": {
-    "home": "Fulham",
-    "away": "Arsenal",
-    "league": "İNP",
-    "date": "30.12.2026 19:30",
-    "matchCode": "4481185",
-    "odds": 1.72,
-    "patternScore": 66.66,
-    "patternText": "159.037/238.581",
-    "aiScore": 51,
-    "picks": 6
+    "home": "CD Feirense",
+    "away": "CD Tondela",
+    "league": "POR2",
+    "date": "30.12.2026 18:00",
+    "matchCode": "4517400",
+    "odds": 1.51,
+    "patternScore": 67.25,
+    "patternText": "240.052/356.952",
+    "aiScore": 52,
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "Fulham",
-      "away": "Arsenal",
-      "league": "İNP",
-      "date": "30.12.2026 19:30",
-      "matchCode": "4481185",
-      "odds": 1.72,
-      "patternScore": 66.66,
-      "patternText": "159.037/238.581",
-      "aiScore": 51,
-      "picks": 6
-    },
     {
       "home": "CD Feirense",
       "away": "CD Tondela",
@@ -372,18 +360,6 @@
       "picks": 2
     },
     {
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "date": "30.12.2026 19:30",
-      "matchCode": "4481189",
-      "odds": 1.29,
-      "patternScore": 67.94,
-      "patternText": "244.075/359.273",
-      "aiScore": 59,
-      "picks": 3
-    },
-    {
       "home": "Hibernian",
       "away": "St Mirren",
       "league": "İKP",
@@ -394,15 +370,67 @@
       "patternText": "263.907/386.961",
       "aiScore": 60,
       "picks": 3
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "league": "İNP",
+      "date": "30.12.2026 19:30",
+      "matchCode": "4481183",
+      "odds": 1.29,
+      "patternScore": 67.84,
+      "patternText": "255.948/377.293",
+      "aiScore": 59,
+      "picks": 5
+    },
+    {
+      "home": "Wydad AC",
+      "away": "FAR Rabat",
+      "league": "FAS",
+      "date": "30.12.2026 18:00",
+      "matchCode": "4582814",
+      "odds": 1.28,
+      "patternScore": 67.98,
+      "patternText": "276.071/406.093",
+      "aiScore": 63,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "league": "İNP",
+      "at": "30.12.2026 13:50",
+      "count": 5
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "league": "İNP",
+      "at": "30.12.2026 13:50",
+      "count": 8
+    },
     {
       "home": "Coventry City",
       "away": "Brentford",
       "league": "İNP",
       "at": "30.12.2026 13:49",
       "count": 5
+    },
+    {
+      "home": "Fulham",
+      "away": "Arsenal",
+      "league": "İNP",
+      "at": "30.12.2026 13:49",
+      "count": 7
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "at": "30.12.2026 13:49",
+      "count": 8
     },
     {
       "home": "Everton",
@@ -438,34 +466,6 @@
       "league": "İNCL",
       "at": "29.12.2026 18:50",
       "count": 4
-    },
-    {
-      "home": "Norwich City",
-      "away": "Charlton Athletic",
-      "league": "İNCL",
-      "at": "29.12.2026 18:50",
-      "count": 3
-    },
-    {
-      "home": "Derby County",
-      "away": "Sheffield United",
-      "league": "İNCL",
-      "at": "29.12.2026 18:49",
-      "count": 5
-    },
-    {
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "league": "İNP",
-      "at": "29.12.2026 18:48",
-      "count": 5
-    },
-    {
-      "home": "Hull City",
-      "away": "Leeds United",
-      "league": "İNP",
-      "at": "29.12.2026 18:48",
-      "count": 5
     }
   ],
   "paywall": {
