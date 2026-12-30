@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 18:56",
+  "updatedAt": "30.12.2026 19:05",
   "config": {
     "pages": [
       "engine",
@@ -22,13 +22,13 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 198,
-      "lost": 91,
-      "total": 289,
-      "rate": 68.5
+      "won": 196,
+      "lost": 87,
+      "total": 283,
+      "rate": 69.3
     },
     "totalAnalyses": 1652357,
-    "leagues": 247,
+    "leagues": 246,
     "pro": {
       "won": 642,
       "lost": 249,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 437,
-    "analyses30d": 14198
+    "analyses24h": 429,
+    "analyses30d": 14185
   },
   "recentWins": [
     {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Difaa",
-    "away": "Maghreb Fes",
-    "league": "FAS",
-    "date": "30.12.2026 20:00",
-    "matchCode": "4582811",
-    "odds": 1.34,
-    "patternScore": 67.49,
-    "patternText": "206.150/305.438",
+    "home": "Waterhouse",
+    "away": "Chapelton",
+    "league": "JAM",
+    "date": "31.12.2026 00:00",
+    "matchCode": "4588244",
+    "odds": 1.58,
+    "patternScore": 69.55,
+    "patternText": "98.404/141.477",
     "aiScore": 54,
-    "picks": 4
+    "picks": 3
   },
   "todayList": [
+    {
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "league": "JAM",
+      "date": "31.12.2026 00:00",
+      "matchCode": "4588244",
+      "odds": 1.58,
+      "patternScore": 69.55,
+      "patternText": "98.404/141.477",
+      "aiScore": 54,
+      "picks": 3
+    },
     {
       "home": "Difaa",
       "away": "Maghreb Fes",
@@ -346,30 +358,6 @@
       "patternText": "206.150/305.438",
       "aiScore": 54,
       "picks": 4
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "date": "30.12.2026 19:30",
-      "matchCode": "4481189",
-      "odds": 1.3,
-      "patternScore": 68.03,
-      "patternText": "246.511/362.355",
-      "aiScore": 56,
-      "picks": 5
-    },
-    {
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "league": "JAM",
-      "date": "31.12.2026 00:00",
-      "matchCode": "4588244",
-      "odds": 1.28,
-      "patternScore": 68.51,
-      "patternText": "191.865/280.047",
-      "aiScore": 68,
-      "picks": 1
     },
     {
       "home": "RSB Berkane",
@@ -392,7 +380,19 @@
       "odds": 1.21,
       "patternScore": 68.63,
       "patternText": "226.528/330.079",
-      "aiScore": 73,
+      "aiScore": 72,
+      "picks": 3
+    },
+    {
+      "home": "Aberdeen",
+      "away": "Motherwell",
+      "league": "İKP",
+      "date": "30.12.2026 19:45",
+      "matchCode": "4480594",
+      "odds": 1.21,
+      "patternScore": 68.31,
+      "patternText": "249.926/365.869",
+      "aiScore": 64,
       "picks": 3
     }
   ],
