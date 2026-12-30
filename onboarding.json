@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 12:52",
+  "updatedAt": "30.12.2026 13:00",
   "config": {
     "pages": [
       "engine",
@@ -23,23 +23,23 @@
     "days": 7,
     "last24h": {
       "won": 217,
-      "lost": 97,
-      "total": 314,
-      "rate": 69.1
+      "lost": 94,
+      "total": 311,
+      "rate": 69.8
     },
     "totalAnalyses": 1652200,
     "leagues": 247,
     "pro": {
-      "won": 637,
+      "won": 640,
       "lost": 250,
-      "total": 887,
-      "rate": 71.8
+      "total": 890,
+      "rate": 71.9
     },
     "insights": {
-      "won": 1042,
+      "won": 1046,
       "lost": 440,
-      "total": 1482,
-      "rate": 70.3
+      "total": 1486,
+      "rate": 70.4
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 523,
-    "analyses30d": 14296
+    "analyses24h": 470,
+    "analyses30d": 14286
   },
   "recentWins": [
     {
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "30.12.2026 12:51",
+      "home": "Cantoria 2017",
+      "away": "Ud San Pedro"
+    },
+    {
+      "type": "updated",
       "at": "30.12.2026 07:56",
       "home": "Brisbane Roar",
       "away": "Perth Glory"
@@ -314,12 +320,6 @@
       "at": "30.12.2026 12:17",
       "home": "SL Benfica B",
       "away": "Sporting CP B"
-    },
-    {
-      "type": "updated",
-      "at": "30.12.2026 11:55",
-      "home": "Al Wahda",
-      "away": "Hatta Club"
     }
   ],
   "today": {
@@ -372,6 +372,18 @@
       "picks": 5
     },
     {
+      "home": "Al Adalah",
+      "away": "Al Zulfi",
+      "league": "SUUD1",
+      "date": "30.12.2026 14:40",
+      "matchCode": "4538786",
+      "odds": 1.25,
+      "patternScore": 68.93,
+      "patternText": "148.553/215.526",
+      "aiScore": 68,
+      "picks": 1
+    },
+    {
       "home": "Al Jawiya",
       "away": "Al Golan",
       "league": "IRAK",
@@ -381,18 +393,6 @@
       "patternScore": 68.78,
       "patternText": "238.830/347.244",
       "aiScore": 65,
-      "picks": 2
-    },
-    {
-      "home": "Al Faisaly Amman",
-      "away": "Al Salt",
-      "league": "ÜRD",
-      "date": "30.12.2026 16:00",
-      "matchCode": "4583694",
-      "odds": 1.21,
-      "patternScore": 68.48,
-      "patternText": "148.375/216.673",
-      "aiScore": 67,
       "picks": 2
     }
   ],
