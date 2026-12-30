@@ -987,7 +987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "30.12.2026 13:30",
@@ -1887,7 +1887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "31.12.2026 08:00",
@@ -2877,7 +2877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "30.12.2026 18:00",
@@ -2907,7 +2907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "30.12.2026 18:00",
@@ -3537,7 +3537,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "29.12.2026 13:00",
@@ -3717,7 +3717,7 @@
             "e": 85,
             "b": 80.95
         },
-        "aiScore": 53
+        "aiScore": 54
     },
     {
         "date": "31.12.2026 11:15",
@@ -4587,7 +4587,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "29.12.2026 19:45",
@@ -6207,7 +6207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "29.12.2026 19:45",
@@ -6477,7 +6477,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "29.12.2026 19:45",
@@ -6687,7 +6687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "29.12.2026 19:45",
@@ -6927,7 +6927,7 @@
             "e": 85,
             "b": 82.61
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "29.12.2026 19:45",
@@ -7227,7 +7227,7 @@
             "e": 85,
             "b": 86.05
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "29.12.2026 19:45",
@@ -7527,7 +7527,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "29.12.2026 19:45",
@@ -7952,36 +7952,6 @@
     {
         "date": "30.12.2026 11:00",
         "league": "TAY",
-        "matchCode": "4539111",
-        "home": "Buriram United",
-        "away": "BG Pathum United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 1",
-        "ihtimal": "73.91",
-        "odds": "1.17",
-        "matchCount": "23",
-        "matchLink": "4539111",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "3/11",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "30.12.2026 06:03",
-        "patternScore": 68.53,
-        "patternText": "226.890/331.091",
-        "patternInfo": {
-            "m": 71,
-            "s": 5,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 73
-    },
-    {
-        "date": "30.12.2026 11:00",
-        "league": "TAY",
         "matchCode": "4539096",
         "home": "Chiangrai United",
         "away": "Port FC",
@@ -8038,5 +8008,35 @@
             "b": 100.0
         },
         "aiScore": 93
+    },
+    {
+        "date": "30.12.2026 11:00",
+        "league": "TAY",
+        "matchCode": "4539111",
+        "home": "Buriram United",
+        "away": "BG Pathum United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "100.0",
+        "odds": "1.33",
+        "matchCount": "11",
+        "matchLink": "4539111",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "3/11",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.12.2026 06:03",
+        "patternScore": 60.84,
+        "patternText": "138.302/227.307",
+        "patternInfo": {
+            "m": 62,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 62
     }
 ]
