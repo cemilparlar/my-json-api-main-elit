@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 06:35",
+  "updatedAt": "30.12.2026 06:44",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 335,
       "rate": 67.2
     },
-    "totalAnalyses": 1652014,
+    "totalAnalyses": 1652026,
     "leagues": 247,
     "pro": {
       "won": 648,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 523,
-    "analyses30d": 14302
+    "analyses24h": 528,
+    "analyses30d": 14307
   },
   "recentWins": [
     {
@@ -299,25 +299,27 @@
     },
     {
       "type": "updated",
+      "at": "30.12.2026 06:43",
+      "home": "Kahraba Ismailia",
+      "away": "El Saka El Hadi"
+    },
+    {
+      "type": "updated",
+      "at": "30.12.2026 06:41",
+      "home": "Al Daklyeh",
+      "away": "El Mansoura"
+    },
+    {
+      "type": "updated",
       "at": "30.12.2026 06:03",
       "home": "Buriram United",
       "away": "BG Pathum United"
     },
     {
       "type": "updated",
-      "at": "30.12.2026 05:03",
+      "at": "30.12.2026 06:41",
       "home": "Chiangrai United",
       "away": "Port FC"
-    },
-    {
-      "type": "kickoff",
-      "home": "Brisbane Roar",
-      "away": "Perth Glory",
-      "at": "30.12.2026 08:40"
-    },
-    {
-      "type": "analysis",
-      "count": 523
     }
   ],
   "today": {
@@ -358,6 +360,18 @@
       "picks": 1
     },
     {
+      "home": "Damak",
+      "away": "Al Jabalain",
+      "league": "SUUD1",
+      "date": "30.12.2026 12:40",
+      "matchCode": "4538785",
+      "odds": 1.17,
+      "patternScore": 68.8,
+      "patternText": "230.314/334.769",
+      "aiScore": 68,
+      "picks": 2
+    },
+    {
       "home": "Al-Saqer",
       "away": "Hajer",
       "league": "SUUD1",
@@ -379,18 +393,6 @@
       "patternScore": 70.79,
       "patternText": "317.299/448.228",
       "aiScore": 90,
-      "picks": 1
-    },
-    {
-      "home": "Kahraba Ismailia",
-      "away": "El Saka El Hadi",
-      "league": "MSR2",
-      "date": "30.12.2026 12:30",
-      "matchCode": "4538179",
-      "odds": 1.07,
-      "patternScore": 65.17,
-      "patternText": "210.608/323.154",
-      "aiScore": 97,
       "picks": 1
     }
   ],
