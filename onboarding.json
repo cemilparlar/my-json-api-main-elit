@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 13:25",
+  "updatedAt": "30.12.2026 13:33",
   "config": {
     "pages": [
       "engine",
@@ -30,15 +30,15 @@
     "totalAnalyses": 1652202,
     "leagues": 247,
     "pro": {
-      "won": 631,
+      "won": 629,
       "lost": 246,
-      "total": 877,
+      "total": 875,
       "rate": 71.9
     },
     "insights": {
-      "won": 1033,
+      "won": 1031,
       "lost": 434,
-      "total": 1467,
+      "total": 1465,
       "rate": 70.4
     },
     "coupons": {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "CD Feirense",
-    "away": "CD Tondela",
-    "league": "POR2",
-    "date": "30.12.2026 18:00",
-    "matchCode": "4517400",
-    "odds": 1.51,
-    "patternScore": 67.25,
-    "patternText": "240.052/356.952",
-    "aiScore": 52,
-    "picks": 5
+    "home": "Fulham",
+    "away": "Arsenal",
+    "league": "İNP",
+    "date": "30.12.2026 19:30",
+    "matchCode": "4481185",
+    "odds": 1.72,
+    "patternScore": 66.66,
+    "patternText": "159.037/238.581",
+    "aiScore": 51,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Fulham",
+      "away": "Arsenal",
+      "league": "İNP",
+      "date": "30.12.2026 19:30",
+      "matchCode": "4481185",
+      "odds": 1.72,
+      "patternScore": 66.66,
+      "patternText": "159.037/238.581",
+      "aiScore": 51,
+      "picks": 6
+    },
     {
       "home": "CD Feirense",
       "away": "CD Tondela",
@@ -360,6 +372,18 @@
       "picks": 2
     },
     {
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "league": "İNP",
+      "date": "30.12.2026 19:30",
+      "matchCode": "4481189",
+      "odds": 1.29,
+      "patternScore": 67.94,
+      "patternText": "244.075/359.273",
+      "aiScore": 59,
+      "picks": 3
+    },
+    {
       "home": "Wydad AC",
       "away": "FAR Rabat",
       "league": "FAS",
@@ -370,30 +394,6 @@
       "patternText": "276.071/406.093",
       "aiScore": 63,
       "picks": 5
-    },
-    {
-      "home": "Al Adalah",
-      "away": "Al Zulfi",
-      "league": "SUUD1",
-      "date": "30.12.2026 14:40",
-      "matchCode": "4538786",
-      "odds": 1.25,
-      "patternScore": 68.93,
-      "patternText": "148.567/215.540",
-      "aiScore": 68,
-      "picks": 1
-    },
-    {
-      "home": "Al Jawiya",
-      "away": "Al Golan",
-      "league": "IRAK",
-      "date": "30.12.2026 16:00",
-      "matchCode": "4540988",
-      "odds": 1.23,
-      "patternScore": 68.78,
-      "patternText": "238.872/347.286",
-      "aiScore": 65,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
