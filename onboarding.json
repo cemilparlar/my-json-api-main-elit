@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 13:41",
+  "updatedAt": "30.12.2026 13:49",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 265,
       "rate": 71.7
     },
-    "totalAnalyses": 1652202,
+    "totalAnalyses": 1652204,
     "leagues": 247,
     "pro": {
       "won": 629,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 470,
-    "analyses30d": 14287
+    "analyses24h": 471,
+    "analyses30d": 14288
   },
   "recentWins": [
     {
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "30.12.2026 13:49",
+      "home": "Coventry City",
+      "away": "Brentford"
+    },
+    {
+      "type": "updated",
       "at": "30.12.2026 07:56",
       "home": "Brisbane Roar",
       "away": "Perth Glory"
@@ -314,12 +320,6 @@
       "at": "30.12.2026 11:55",
       "home": "Al Wahda",
       "away": "Hatta Club"
-    },
-    {
-      "type": "updated",
-      "at": "30.12.2026 11:38",
-      "home": "Naft",
-      "away": "Al Zawraa"
     }
   ],
   "today": {
@@ -384,19 +384,26 @@
       "picks": 3
     },
     {
-      "home": "Wydad AC",
-      "away": "FAR Rabat",
-      "league": "FAS",
-      "date": "30.12.2026 18:00",
-      "matchCode": "4582814",
-      "odds": 1.28,
-      "patternScore": 67.98,
-      "patternText": "276.071/406.093",
-      "aiScore": 63,
-      "picks": 5
+      "home": "Hibernian",
+      "away": "St Mirren",
+      "league": "İKP",
+      "date": "30.12.2026 19:45",
+      "matchCode": "4480596",
+      "odds": 1.29,
+      "patternScore": 68.2,
+      "patternText": "263.907/386.961",
+      "aiScore": 60,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Coventry City",
+      "away": "Brentford",
+      "league": "İNP",
+      "at": "30.12.2026 13:49",
+      "count": 5
+    },
     {
       "home": "Everton",
       "away": "Manchester City",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "29.12.2026 18:48",
       "count": 5
-    },
-    {
-      "home": "Birmingham City",
-      "away": "Cardiff City",
-      "league": "İNCL",
-      "at": "29.12.2026 17:52",
-      "count": 12
     }
   ],
   "paywall": {
