@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 01:54",
+  "updatedAt": "30.12.2026 02:02",
   "config": {
     "pages": [
       "engine",
@@ -30,16 +30,16 @@
     "totalAnalyses": 1651890,
     "leagues": 247,
     "pro": {
-      "won": 649,
+      "won": 648,
       "lost": 253,
-      "total": 902,
-      "rate": 72.0
+      "total": 901,
+      "rate": 71.9
     },
     "insights": {
-      "won": 1066,
-      "lost": 454,
-      "total": 1520,
-      "rate": 70.1
+      "won": 1065,
+      "lost": 453,
+      "total": 1518,
+      "rate": 70.2
     },
     "coupons": {
       "won": 0,
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Montego Bay Un",
-      "away": "Racing United",
-      "league": "JAM",
-      "date": "28.12.2026 00:00",
-      "prediction": "1st Half Double Chance X2",
-      "odds": 1.81,
-      "probability": 100.0,
-      "patternScore": 60.6,
-      "aiScore": 52,
-      "firstHalf": "0 - 0",
-      "finalScore": "6 - 1",
-      "pro": false
-    },
-    {
       "home": "Al Wehdat",
       "away": "Al Jazeera Club",
       "league": "ÜRD",
@@ -120,6 +106,20 @@
       "firstHalf": "1 - 0",
       "finalScore": "3 - 2",
       "pro": true
+    },
+    {
+      "home": "El Geish",
+      "away": "Ceramica Cleopatra",
+      "league": "MSR",
+      "date": "29.12.2026 15:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.8,
+      "probability": 91.66666666666666,
+      "patternScore": 66.55,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 1",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Montego Bay Un",
-      "away": "Racing United",
-      "prediction": "1st Half Double Chance X2",
-      "odds": 1.81,
-      "at": "28.12.2026 00:00"
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Club",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.8,
+      "at": "29.12.2026 16:00"
     },
     {
       "type": "coupon",
