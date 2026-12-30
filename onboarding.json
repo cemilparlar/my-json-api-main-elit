@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 15:00",
+  "updatedAt": "30.12.2026 15:09",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 204,
-      "lost": 85,
-      "total": 289,
-      "rate": 70.6
+      "won": 203,
+      "lost": 89,
+      "total": 292,
+      "rate": 69.5
     },
-    "totalAnalyses": 1652294,
+    "totalAnalyses": 1652298,
     "leagues": 247,
     "pro": {
-      "won": 637,
-      "lost": 245,
-      "total": 882,
-      "rate": 72.2
+      "won": 635,
+      "lost": 248,
+      "total": 883,
+      "rate": 71.9
     },
     "insights": {
       "won": 1043,
-      "lost": 434,
-      "total": 1477,
-      "rate": 70.6
+      "lost": 439,
+      "total": 1482,
+      "rate": 70.4
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 497,
-    "analyses30d": 14292
+    "analyses24h": 483,
+    "analyses30d": 14278
   },
   "recentWins": [
     {
@@ -293,12 +293,6 @@
     },
     {
       "type": "updated",
-      "at": "30.12.2026 14:23",
-      "home": "Fulham",
-      "away": "Arsenal"
-    },
-    {
-      "type": "updated",
       "at": "30.12.2026 13:50",
       "home": "Crystal Palace",
       "away": "AFC Bournemouth"
@@ -311,7 +305,7 @@
     },
     {
       "type": "updated",
-      "at": "30.12.2026 14:25",
+      "at": "30.12.2026 15:02",
       "home": "Aston Villa",
       "away": "Liverpool"
     },
@@ -320,6 +314,12 @@
       "at": "30.12.2026 12:14",
       "home": "Al Ahli Dubai",
       "away": "Al Ittihad Kalb"
+    },
+    {
+      "type": "updated",
+      "at": "30.12.2026 15:00",
+      "home": "Al Jazira Club",
+      "away": "Baniyas SC"
     }
   ],
   "today": {
@@ -360,6 +360,18 @@
       "picks": 5
     },
     {
+      "home": "Coventry City",
+      "away": "Brentford",
+      "league": "İNP",
+      "date": "30.12.2026 19:30",
+      "matchCode": "4481182",
+      "odds": 1.49,
+      "patternScore": 66.72,
+      "patternText": "163.977/245.785",
+      "aiScore": 54,
+      "picks": 3
+    },
+    {
       "home": "Hibernian",
       "away": "St Mirren",
       "league": "İKP",
@@ -368,7 +380,7 @@
       "odds": 1.47,
       "patternScore": 67.43,
       "patternText": "238.479/353.687",
-      "aiScore": 55,
+      "aiScore": 54,
       "picks": 2
     },
     {
@@ -382,21 +394,16 @@
       "patternText": "214.270/316.547",
       "aiScore": 57,
       "picks": 4
-    },
-    {
-      "home": "Difaa",
-      "away": "Maghreb Fes",
-      "league": "FAS",
-      "date": "30.12.2026 20:00",
-      "matchCode": "4582811",
-      "odds": 1.36,
-      "patternScore": 69.07,
-      "patternText": "220.111/318.678",
-      "aiScore": 67,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "league": "İNP",
+      "at": "30.12.2026 15:02",
+      "count": 4
+    },
     {
       "home": "Coventry City",
       "away": "Brentford",
@@ -410,13 +417,6 @@
       "league": "İNP",
       "at": "30.12.2026 14:42",
       "count": 7
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "league": "İNP",
-      "at": "30.12.2026 14:25",
-      "count": 9
     },
     {
       "home": "Estoril Praia",
