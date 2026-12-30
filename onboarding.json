@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30.12.2026 06:44",
+  "updatedAt": "30.12.2026 06:52",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 335,
       "rate": 67.2
     },
-    "totalAnalyses": 1652026,
+    "totalAnalyses": 1652029,
     "leagues": 247,
     "pro": {
       "won": 648,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 528,
-    "analyses30d": 14307
+    "analyses24h": 526,
+    "analyses30d": 14305
   },
   "recentWins": [
     {
@@ -299,6 +299,12 @@
     },
     {
       "type": "updated",
+      "at": "30.12.2026 06:42",
+      "home": "Masar",
+      "away": "Haras El Hodood"
+    },
+    {
+      "type": "updated",
       "at": "30.12.2026 06:43",
       "home": "Kahraba Ismailia",
       "away": "El Saka El Hadi"
@@ -314,27 +320,33 @@
       "at": "30.12.2026 06:03",
       "home": "Buriram United",
       "away": "BG Pathum United"
-    },
-    {
-      "type": "updated",
-      "at": "30.12.2026 06:41",
-      "home": "Chiangrai United",
-      "away": "Port FC"
     }
   ],
   "today": {
-    "home": "Baladiyyat",
-    "away": "Proxy",
+    "home": "Masar",
+    "away": "Haras El Hodood",
     "league": "MSR2",
     "date": "30.12.2026 12:30",
-    "matchCode": "4538177",
-    "odds": 1.34,
-    "patternScore": 68.08,
-    "patternText": "131.820/193.638",
-    "aiScore": 58,
+    "matchCode": "4538183",
+    "odds": 1.38,
+    "patternScore": 68.59,
+    "patternText": "133.159/194.140",
+    "aiScore": 59,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Masar",
+      "away": "Haras El Hodood",
+      "league": "MSR2",
+      "date": "30.12.2026 12:30",
+      "matchCode": "4538183",
+      "odds": 1.38,
+      "patternScore": 68.59,
+      "patternText": "133.159/194.140",
+      "aiScore": 59,
+      "picks": 1
+    },
     {
       "home": "Baladiyyat",
       "away": "Proxy",
@@ -353,11 +365,11 @@
       "league": "MSR2",
       "date": "30.12.2026 12:30",
       "matchCode": "4538176",
-      "odds": 1.22,
-      "patternScore": 69.75,
-      "patternText": "313.386/449.304",
+      "odds": 1.24,
+      "patternScore": 69.56,
+      "patternText": "218.363/313.910",
       "aiScore": 72,
-      "picks": 1
+      "picks": 2
     },
     {
       "home": "Damak",
@@ -381,18 +393,6 @@
       "patternScore": 70.54,
       "patternText": "297.664/421.971",
       "aiScore": 86,
-      "picks": 1
-    },
-    {
-      "home": "Mega Sport",
-      "away": "Nasr",
-      "league": "MSR2",
-      "date": "30.12.2026 12:30",
-      "matchCode": "4538185",
-      "odds": 1.11,
-      "patternScore": 70.79,
-      "patternText": "317.299/448.228",
-      "aiScore": 90,
       "picks": 1
     }
   ],
