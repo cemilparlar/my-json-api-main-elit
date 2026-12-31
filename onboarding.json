@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 18:55",
+  "updatedAt": "31.12.2026 19:04",
   "config": {
     "pages": [
       "engine",
@@ -22,13 +22,13 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 95,
-      "lost": 70,
-      "total": 165,
-      "rate": 57.6
+      "won": 94,
+      "lost": 67,
+      "total": 161,
+      "rate": 58.4
     },
-    "totalAnalyses": 1807289,
-    "leagues": 249,
+    "totalAnalyses": 1807290,
+    "leagues": 248,
     "pro": {
       "won": 672,
       "lost": 265,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1367,
-    "analyses30d": 15435
+    "analyses24h": 1365,
+    "analyses30d": 15426
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.34,
       "probability": 100.0,
       "patternScore": 56.73,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 1",
       "pro": true
@@ -317,7 +317,7 @@
     },
     {
       "type": "analysis",
-      "count": 1367
+      "count": 1365
     }
   ],
   "today": {
@@ -358,6 +358,18 @@
       "picks": 1
     },
     {
+      "home": "North District FC",
+      "away": "Eastern AA",
+      "league": "HK1",
+      "date": "01.01.2027 07:00",
+      "matchCode": "4527615",
+      "odds": 1.38,
+      "patternScore": 68.4,
+      "patternText": "249.609/364.917",
+      "aiScore": 55,
+      "picks": 1
+    },
+    {
       "home": "Kashima Antlers",
       "away": "Gamba Osaka",
       "league": "JPK",
@@ -380,18 +392,6 @@
       "patternText": "252.642/367.380",
       "aiScore": 82,
       "picks": 2
-    },
-    {
-      "home": "North District FC",
-      "away": "Eastern AA",
-      "league": "HK1",
-      "date": "01.01.2027 07:00",
-      "matchCode": "4527615",
-      "odds": 1.38,
-      "patternScore": 68.4,
-      "patternText": "249.609/364.917",
-      "aiScore": 55,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
