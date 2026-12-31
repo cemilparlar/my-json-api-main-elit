@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 09:13",
+  "updatedAt": "31.12.2026 09:24",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 193,
       "rate": 62.7
     },
-    "totalAnalyses": 1799031,
+    "totalAnalyses": 1799245,
     "leagues": 249,
     "pro": {
       "won": 682,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1169,
-    "analyses30d": 15291
+    "analyses24h": 1339,
+    "analyses30d": 15461
   },
   "recentWins": [
     {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "FC Duhok",
-    "away": "Al Kahraba",
+    "home": "Al Gharraf",
+    "away": "Al Karma",
     "league": "IRAK",
-    "date": "31.12.2026 11:15",
-    "matchCode": "4540981",
-    "odds": 1.34,
-    "patternScore": 68.33,
-    "patternText": "236.711/346.441",
-    "aiScore": 61,
-    "picks": 2
+    "date": "31.12.2026 13:30",
+    "matchCode": "4540986",
+    "odds": 1.96,
+    "patternScore": 66.36,
+    "patternText": "156.149/235.299",
+    "aiScore": 50,
+    "picks": 3
   },
   "todayList": [
+    {
+      "home": "Al Gharraf",
+      "away": "Al Karma",
+      "league": "IRAK",
+      "date": "31.12.2026 13:30",
+      "matchCode": "4540986",
+      "odds": 1.96,
+      "patternScore": 66.36,
+      "patternText": "156.149/235.299",
+      "aiScore": 50,
+      "picks": 3
+    },
     {
       "home": "FC Duhok",
       "away": "Al Kahraba",
@@ -356,7 +368,7 @@
       "odds": 1.29,
       "patternScore": 68.4,
       "patternText": "235.276/343.949",
-      "aiScore": 61,
+      "aiScore": 60,
       "picks": 2
     },
     {
@@ -368,7 +380,7 @@
       "odds": 1.24,
       "patternScore": 68.84,
       "patternText": "252.305/366.511",
-      "aiScore": 63,
+      "aiScore": 62,
       "picks": 3
     },
     {
@@ -380,91 +392,79 @@
       "odds": 1.24,
       "patternScore": 68.52,
       "patternText": "244.926/357.448",
-      "aiScore": 67,
-      "picks": 1
-    },
-    {
-      "home": "Airbus Uk",
-      "away": "Connah's Quay Nomads",
-      "league": "GAL",
-      "date": "31.12.2026 12:30",
-      "matchCode": "4508522",
-      "odds": 1.18,
-      "patternScore": 69.18,
-      "patternText": "148.313/214.390",
-      "aiScore": 87,
+      "aiScore": 66,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Inter",
-      "away": "US Sassuolo",
+      "home": "Bologna FC",
+      "away": "Juventus",
       "league": "İTA",
-      "at": "31.12.2026 08:51",
+      "at": "31.12.2026 09:24",
+      "count": 7
+    },
+    {
+      "home": "Malaga CF",
+      "away": "Elche CF",
+      "league": "İS1",
+      "at": "31.12.2026 09:23",
       "count": 6
     },
     {
-      "home": "Sporting CP",
-      "away": "CD Santa Clara",
+      "home": "Real Oviedo",
+      "away": "Castellon",
+      "league": "İS2",
+      "at": "31.12.2026 09:23",
+      "count": 7
+    },
+    {
+      "home": "UD Las Palmas",
+      "away": "CD Tenerife",
+      "league": "İS2",
+      "at": "31.12.2026 09:23",
+      "count": 5
+    },
+    {
+      "home": "Racing Santander",
+      "away": "Athletic Bilbao",
+      "league": "İS1",
+      "at": "31.12.2026 09:22",
+      "count": 6
+    },
+    {
+      "home": "Parma Calcio",
+      "away": "SSC Napoli",
+      "league": "İTA",
+      "at": "31.12.2026 09:20",
+      "count": 14
+    },
+    {
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "league": "İNP",
+      "at": "31.12.2026 09:18",
+      "count": 5
+    },
+    {
+      "home": "Paris FC",
+      "away": "Le Havre AC",
+      "league": "FR1",
+      "at": "31.12.2026 09:17",
+      "count": 3
+    },
+    {
+      "home": "LOSC Lille",
+      "away": "RC Strasbourg",
+      "league": "FR1",
+      "at": "31.12.2026 09:17",
+      "count": 3
+    },
+    {
+      "home": "Moreirense FC",
+      "away": "Academico FC Viseu",
       "league": "POR",
-      "at": "31.12.2026 08:50",
-      "count": 5
-    },
-    {
-      "home": "FC Lorient",
-      "away": "AJ Auxerre",
-      "league": "FR1",
-      "at": "31.12.2026 08:49",
-      "count": 2
-    },
-    {
-      "home": "ESTAC Troyes",
-      "away": "Stade Rennais",
-      "league": "FR1",
-      "at": "31.12.2026 08:49",
-      "count": 11
-    },
-    {
-      "home": "Toulouse FC",
-      "away": "Angers SCO",
-      "league": "FR1",
-      "at": "31.12.2026 08:49",
-      "count": 4
-    },
-    {
-      "home": "AS Monaco",
-      "away": "OGC Nice",
-      "league": "FR1",
-      "at": "31.12.2026 08:48",
-      "count": 6
-    },
-    {
-      "home": "AC Monza",
-      "away": "AC Milan",
-      "league": "İTA",
-      "at": "31.12.2026 08:47",
-      "count": 5
-    },
-    {
-      "home": "Rodez AF",
-      "away": "Red Star FC",
-      "league": "FR2",
-      "at": "31.12.2026 08:47",
-      "count": 8
-    },
-    {
-      "home": "Grenoble Foot",
-      "away": "FC Sochaux",
-      "league": "FR2",
-      "at": "31.12.2026 08:46",
-      "count": 4
-    },
-    {
-      "home": "Clermont Foot",
-      "away": "Pau FC",
-      "league": "FR2",
-      "at": "31.12.2026 08:46",
+      "at": "31.12.2026 09:16",
       "count": 5
     }
   ],
