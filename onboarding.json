@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 10:23",
+  "updatedAt": "31.12.2026 10:32",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 204,
       "rate": 60.3
     },
-    "totalAnalyses": 1801003,
+    "totalAnalyses": 1801069,
     "leagues": 249,
     "pro": {
       "won": 683,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1385,
-    "analyses30d": 15507
+    "analyses24h": 1384,
+    "analyses30d": 15506
   },
   "recentWins": [
     {
@@ -287,7 +287,7 @@
     },
     {
       "type": "updated",
-      "at": "31.12.2026 07:11",
+      "at": "31.12.2026 10:24",
       "home": "Al Ettifaq",
       "away": "Al Feiha"
     },
@@ -360,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Al Ettifaq",
+      "away": "Al Feiha",
+      "league": "SUUD",
+      "date": "31.12.2026 13:10",
+      "matchCode": "4522658",
+      "odds": 1.29,
+      "patternScore": 68.3,
+      "patternText": "234.114/342.797",
+      "aiScore": 63,
+      "picks": 4
+    },
+    {
       "home": "Zamalek SC",
       "away": "ENPPI",
       "league": "MSRK",
@@ -382,21 +394,16 @@
       "patternText": "148.317/214.416",
       "aiScore": 87,
       "picks": 1
-    },
-    {
-      "home": "Damak",
-      "away": "Al Jabalain",
-      "league": "SUUD1",
-      "date": "31.12.2026 12:40",
-      "matchCode": "4538785",
-      "odds": 1.17,
-      "patternScore": 70.22,
-      "patternText": "299.074/425.922",
-      "aiScore": 76,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Al Ettifaq",
+      "away": "Al Feiha",
+      "league": "SUUD",
+      "at": "31.12.2026 10:24",
+      "count": 5
+    },
     {
       "home": "Al Kholood",
       "away": "Al Hazm",
@@ -458,13 +465,6 @@
       "away": "Sporting Gijon",
       "league": "İS2",
       "at": "31.12.2026 09:25",
-      "count": 7
-    },
-    {
-      "home": "Bologna FC",
-      "away": "Juventus",
-      "league": "İTA",
-      "at": "31.12.2026 09:24",
       "count": 7
     }
   ],
