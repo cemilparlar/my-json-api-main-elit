@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 18:21",
+  "updatedAt": "31.12.2026 18:30",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 165,
       "rate": 57.6
     },
-    "totalAnalyses": 1806984,
+    "totalAnalyses": 1807136,
     "leagues": 249,
     "pro": {
       "won": 672,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1364,
-    "analyses30d": 15432
+    "analyses24h": 1370,
+    "analyses30d": 15438
   },
   "recentWins": [
     {
@@ -63,6 +63,20 @@
       "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 1",
+      "pro": true
+    },
+    {
+      "home": "Naft Maysan",
+      "away": "Karbala",
+      "league": "IRAK",
+      "date": "31.12.2026 16:00",
+      "prediction": "1st Half Result X",
+      "odds": 1.96,
+      "probability": 100.0,
+      "patternScore": 55.66,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "2 - 2",
       "pro": true
     },
     {
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "1 - 2",
       "finalScore": "3 - 4",
-      "pro": false
-    },
-    {
-      "home": "Dunbeholden",
-      "away": "Montego Bay Uni",
-      "league": "JAM",
-      "date": "30.12.2026 20:00",
-      "prediction": "Handicap (2:0) 1",
-      "odds": 1.56,
-      "probability": 75.0,
-      "patternScore": 63.65,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 2",
       "pro": false
     }
   ],
@@ -251,6 +251,14 @@
     },
     {
       "type": "won",
+      "home": "Naft Maysan",
+      "away": "Karbala",
+      "prediction": "1st Half Result X",
+      "odds": 1.96,
+      "at": "31.12.2026 16:00"
+    },
+    {
+      "type": "won",
       "home": "Buriram United",
       "away": "BG Pathum United",
       "prediction": "Under 2.5 Goals",
@@ -266,14 +274,6 @@
       "at": "30.12.2026 19:45"
     },
     {
-      "type": "won",
-      "home": "Birmingham City",
-      "away": "Cardiff City",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.65,
-      "at": "29.12.2026 20:00"
-    },
-    {
       "type": "updated",
       "at": "31.12.2026 16:13",
       "home": "Al Ittihad Jeddah",
@@ -287,7 +287,7 @@
     },
     {
       "type": "updated",
-      "at": "31.12.2026 17:05",
+      "at": "31.12.2026 18:24",
       "home": "Portmore Unite",
       "away": "Arnett Gardens"
     },
@@ -299,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "31.12.2026 14:17",
+      "at": "31.12.2026 18:24",
       "home": "Tivoli Gardens",
       "away": "Tru-Juice"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4588246",
     "odds": 1.35,
     "patternScore": 67.7,
-    "patternText": "202.515/299.130",
+    "patternText": "202.519/299.134",
     "aiScore": 54,
     "picks": 1
   },
@@ -343,7 +343,7 @@
       "matchCode": "4588246",
       "odds": 1.35,
       "patternScore": 67.7,
-      "patternText": "202.515/299.130",
+      "patternText": "202.519/299.134",
       "aiScore": 54,
       "picks": 1
     },
@@ -355,8 +355,8 @@
       "matchCode": "4588245",
       "odds": 1.29,
       "patternScore": 68.62,
-      "patternText": "205.314/299.194",
-      "aiScore": 62,
+      "patternText": "205.322/299.202",
+      "aiScore": 61,
       "picks": 2
     },
     {
@@ -367,8 +367,8 @@
       "matchCode": "4588241",
       "odds": 1.1,
       "patternScore": 70.34,
-      "patternText": "283.614/403.218",
-      "aiScore": 89,
+      "patternText": "283.618/403.222",
+      "aiScore": 90,
       "picks": 1
     },
     {
