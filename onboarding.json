@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 07:09",
+  "updatedAt": "31.12.2026 07:20",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 120,
-      "lost": 71,
-      "total": 191,
-      "rate": 62.8
+      "won": 123,
+      "lost": 74,
+      "total": 197,
+      "rate": 62.4
     },
-    "totalAnalyses": 1652717,
+    "totalAnalyses": 1652802,
     "leagues": 248,
     "pro": {
       "won": 681,
-      "lost": 267,
-      "total": 948,
+      "lost": 268,
+      "total": 949,
       "rate": 71.8
     },
     "insights": {
-      "won": 1076,
-      "lost": 464,
-      "total": 1540,
-      "rate": 69.9
+      "won": 1078,
+      "lost": 466,
+      "total": 1544,
+      "rate": 69.8
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 525,
-    "analyses30d": 14642
+    "analyses24h": 592,
+    "analyses30d": 14709
   },
   "recentWins": [
     {
@@ -293,6 +293,12 @@
     },
     {
       "type": "updated",
+      "at": "31.12.2026 07:11",
+      "home": "Al Ettifaq",
+      "away": "Al Feiha"
+    },
+    {
+      "type": "updated",
       "at": "31.12.2026 06:49",
       "home": "Cardiff Mu",
       "away": "Barry Town United"
@@ -314,12 +320,6 @@
       "at": "31.12.2026 05:31",
       "home": "Al Karkh",
       "away": "Zakho FC"
-    },
-    {
-      "type": "updated",
-      "at": "31.12.2026 06:48",
-      "home": "FC Duhok",
-      "away": "Al Kahraba"
     }
   ],
   "today": {
@@ -372,16 +372,16 @@
       "picks": 1
     },
     {
-      "home": "Damak",
-      "away": "Al Jabalain",
-      "league": "SUUD1",
-      "date": "31.12.2026 12:40",
-      "matchCode": "4538785",
-      "odds": 1.15,
-      "patternScore": 70.71,
-      "patternText": "161.600/228.533",
-      "aiScore": 89,
-      "picks": 1
+      "home": "Al Ettifaq",
+      "away": "Al Feiha",
+      "league": "SUUD",
+      "date": "31.12.2026 13:10",
+      "matchCode": "4522658",
+      "odds": 1.11,
+      "patternScore": 68.91,
+      "patternText": "245.800/356.699",
+      "aiScore": 91,
+      "picks": 3
     },
     {
       "home": "Cardiff Mu",
@@ -392,11 +392,32 @@
       "odds": 1.09,
       "patternScore": 72.13,
       "patternText": "199.910/277.161",
-      "aiScore": 93,
+      "aiScore": 95,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "31.12.2026 07:18",
+      "count": 6
+    },
+    {
+      "home": "Cagliari Calcio",
+      "away": "Genoa CFC",
+      "league": "İTA",
+      "at": "31.12.2026 07:17",
+      "count": 7
+    },
+    {
+      "home": "Al Ettifaq",
+      "away": "Al Feiha",
+      "league": "SUUD",
+      "at": "31.12.2026 07:11",
+      "count": 4
+    },
     {
       "home": "Galatasaray",
       "away": "Konyaspor",
@@ -445,27 +466,6 @@
       "league": "İS2",
       "at": "31.12.2026 07:04",
       "count": 5
-    },
-    {
-      "home": "Girona FC",
-      "away": "CE Sabadell",
-      "league": "İS2",
-      "at": "31.12.2026 07:03",
-      "count": 8
-    },
-    {
-      "home": "Levante UD",
-      "away": "Valencia CF",
-      "league": "İS1",
-      "at": "31.12.2026 07:03",
-      "count": 4
-    },
-    {
-      "home": "Rayo Vallecano",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "31.12.2026 07:02",
-      "count": 6
     }
   ],
   "paywall": {
