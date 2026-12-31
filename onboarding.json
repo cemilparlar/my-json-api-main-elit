@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 15:10",
+  "updatedAt": "31.12.2026 15:19",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 102,
+      "won": 103,
       "lost": 66,
-      "total": 168,
-      "rate": 60.7
+      "total": 169,
+      "rate": 60.9
     },
-    "totalAnalyses": 1805027,
+    "totalAnalyses": 1805028,
     "leagues": 249,
     "pro": {
-      "won": 671,
+      "won": 673,
       "lost": 265,
-      "total": 936,
+      "total": 938,
       "rate": 71.7
     },
     "insights": {
-      "won": 1065,
+      "won": 1067,
       "lost": 464,
-      "total": 1529,
+      "total": 1531,
       "rate": 69.7
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 0.0
     },
     "analyses24h": 1351,
-    "analyses30d": 15463
+    "analyses30d": 15462
   },
   "recentWins": [
     {
@@ -305,12 +305,6 @@
     },
     {
       "type": "updated",
-      "at": "31.12.2026 09:10",
-      "home": "Damak",
-      "away": "Al Jabalain"
-    },
-    {
-      "type": "updated",
       "at": "31.12.2026 09:32",
       "home": "Al Kholood",
       "away": "Al Hazm"
@@ -320,6 +314,12 @@
       "at": "31.12.2026 14:36",
       "home": "Sohar SC",
       "away": "Saham Club"
+    },
+    {
+      "type": "updated",
+      "at": "31.12.2026 12:15",
+      "home": "Zamalek SC",
+      "away": "ENPPI"
     }
   ],
   "today": {
@@ -360,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Portmore Unite",
+      "away": "Arnett Gardens",
+      "league": "JAM",
+      "date": "31.12.2026 20:00",
+      "matchCode": "4588245",
+      "odds": 1.11,
+      "patternScore": 71.11,
+      "patternText": "369.164/519.160",
+      "aiScore": 93,
+      "picks": 2
+    },
+    {
       "home": "Tivoli Gardens",
       "away": "Tru-Juice",
       "league": "JAM",
@@ -369,18 +381,6 @@
       "patternScore": 70.34,
       "patternText": "283.492/403.036",
       "aiScore": 89,
-      "picks": 1
-    },
-    {
-      "home": "Portmore Unite",
-      "away": "Arnett Gardens",
-      "league": "JAM",
-      "date": "31.12.2026 20:00",
-      "matchCode": "4588245",
-      "odds": 1.09,
-      "patternScore": 71.11,
-      "patternText": "369.164/519.160",
-      "aiScore": 97,
       "picks": 1
     },
     {
