@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 07:20",
+  "updatedAt": "31.12.2026 07:34",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 197,
       "rate": 62.4
     },
-    "totalAnalyses": 1652802,
+    "totalAnalyses": 1797747,
     "leagues": 248,
     "pro": {
       "won": 681,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 592,
-    "analyses30d": 14709
+    "analyses24h": 711,
+    "analyses30d": 14828
   },
   "recentWins": [
     {
@@ -275,12 +275,6 @@
     },
     {
       "type": "updated",
-      "at": "31.12.2026 03:55",
-      "home": "Central Coast Mariners",
-      "away": "Melbourne City FC"
-    },
-    {
-      "type": "updated",
       "at": "31.12.2026 04:53",
       "home": "Central Coast Mariners",
       "away": "Melbourne City FC"
@@ -320,6 +314,12 @@
       "at": "31.12.2026 05:31",
       "home": "Al Karkh",
       "away": "Zakho FC"
+    },
+    {
+      "type": "updated",
+      "at": "31.12.2026 06:48",
+      "home": "FC Duhok",
+      "away": "Al Kahraba"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4540981",
     "odds": 2.74,
     "patternScore": 66.8,
-    "patternText": "136.039/203.645",
+    "patternText": "136.053/203.665",
     "aiScore": 50,
     "picks": 5
   },
@@ -343,9 +343,21 @@
       "matchCode": "4540981",
       "odds": 2.74,
       "patternScore": 66.8,
-      "patternText": "136.039/203.645",
+      "patternText": "136.053/203.665",
       "aiScore": 50,
       "picks": 5
+    },
+    {
+      "home": "Al Gharraf",
+      "away": "Al Karma",
+      "league": "IRAK",
+      "date": "31.12.2026 13:30",
+      "matchCode": "4540986",
+      "odds": 1.42,
+      "patternScore": 66.39,
+      "patternText": "153.297/230.913",
+      "aiScore": 54,
+      "picks": 1
     },
     {
       "home": "Doqarah",
@@ -355,8 +367,8 @@
       "matchCode": "4583695",
       "odds": 1.2,
       "patternScore": 68.74,
-      "patternText": "154.974/225.461",
-      "aiScore": 70,
+      "patternText": "155.008/225.513",
+      "aiScore": 69,
       "picks": 2
     },
     {
@@ -367,8 +379,8 @@
       "matchCode": "4508522",
       "odds": 1.18,
       "patternScore": 69.18,
-      "patternText": "148.291/214.362",
-      "aiScore": 88,
+      "patternText": "148.305/214.382",
+      "aiScore": 87,
       "picks": 1
     },
     {
@@ -378,25 +390,27 @@
       "date": "31.12.2026 13:10",
       "matchCode": "4522658",
       "odds": 1.11,
-      "patternScore": 68.91,
-      "patternText": "245.800/356.699",
-      "aiScore": 91,
-      "picks": 3
-    },
-    {
-      "home": "Cardiff Mu",
-      "away": "Barry Town United",
-      "league": "GAL",
-      "date": "31.12.2026 12:30",
-      "matchCode": "4508520",
-      "odds": 1.09,
-      "patternScore": 72.13,
-      "patternText": "199.910/277.161",
-      "aiScore": 95,
-      "picks": 1
+      "patternScore": 69.76,
+      "patternText": "147.000/210.721",
+      "aiScore": 92,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Torino FC",
+      "away": "Unione V.",
+      "league": "İTA",
+      "at": "31.12.2026 07:24",
+      "count": 6
+    },
+    {
+      "home": "ACF Fiorentina",
+      "away": "SS Lazio",
+      "league": "İTA",
+      "at": "31.12.2026 07:23",
+      "count": 3
+    },
     {
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
@@ -452,20 +466,6 @@
       "league": "İS2",
       "at": "31.12.2026 07:06",
       "count": 7
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "CA Osasuna",
-      "league": "İS1",
-      "at": "31.12.2026 07:05",
-      "count": 6
-    },
-    {
-      "home": "Real Valladolid",
-      "away": "Burgos CF",
-      "league": "İS2",
-      "at": "31.12.2026 07:04",
-      "count": 5
     }
   ],
   "paywall": {
