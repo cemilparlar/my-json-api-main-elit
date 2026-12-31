@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 12:18",
+  "updatedAt": "31.12.2026 12:26",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 119,
+      "won": 118,
       "lost": 81,
-      "total": 200,
-      "rate": 59.5
+      "total": 199,
+      "rate": 59.3
     },
-    "totalAnalyses": 1802599,
+    "totalAnalyses": 1802780,
     "leagues": 249,
     "pro": {
       "won": 679,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1392,
-    "analyses30d": 15499
+    "analyses24h": 1390,
+    "analyses30d": 15498
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.84,
       "probability": 72.73,
       "patternScore": 67.58,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 2",
       "pro": false
@@ -323,40 +323,28 @@
     }
   ],
   "today": {
-    "home": "Al Gharraf",
-    "away": "Al Karma",
-    "league": "IRAK",
-    "date": "31.12.2026 13:30",
-    "matchCode": "4540986",
-    "odds": 1.96,
-    "patternScore": 66.36,
-    "patternText": "156.153/235.321",
-    "aiScore": 51,
-    "picks": 3
+    "home": "Zamalek SC",
+    "away": "ENPPI",
+    "league": "MSRK",
+    "date": "31.12.2026 13:00",
+    "matchCode": "4580329",
+    "odds": 1.29,
+    "patternScore": 67.87,
+    "patternText": "209.192/308.234",
+    "aiScore": 60,
+    "picks": 1
   },
   "todayList": [
-    {
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "league": "IRAK",
-      "date": "31.12.2026 13:30",
-      "matchCode": "4540986",
-      "odds": 1.96,
-      "patternScore": 66.36,
-      "patternText": "156.153/235.321",
-      "aiScore": 51,
-      "picks": 3
-    },
     {
       "home": "Zamalek SC",
       "away": "ENPPI",
       "league": "MSRK",
       "date": "31.12.2026 13:00",
       "matchCode": "4580329",
-      "odds": 1.24,
-      "patternScore": 68.52,
-      "patternText": "244.930/357.470",
-      "aiScore": 67,
+      "odds": 1.29,
+      "patternScore": 67.87,
+      "patternText": "209.192/308.234",
+      "aiScore": 60,
       "picks": 1
     },
     {
@@ -379,7 +367,7 @@
       "matchCode": "4520139",
       "odds": 1.13,
       "patternScore": 69.01,
-      "patternText": "251.652/364.679",
+      "patternText": "251.656/364.685",
       "aiScore": 75,
       "picks": 2
     },
@@ -390,9 +378,21 @@
       "date": "31.12.2026 15:10",
       "matchCode": "4522660",
       "odds": 1.1,
-      "patternScore": 70.62,
-      "patternText": "325.618/461.117",
+      "patternScore": 70.61,
+      "patternText": "325.622/461.123",
       "aiScore": 92,
+      "picks": 2
+    },
+    {
+      "home": "Al Ettifaq",
+      "away": "Al Feiha",
+      "league": "SUUD",
+      "date": "31.12.2026 13:10",
+      "matchCode": "4522658",
+      "odds": 1.09,
+      "patternScore": 70.84,
+      "patternText": "324.343/457.859",
+      "aiScore": 96,
       "picks": 2
     }
   ],
