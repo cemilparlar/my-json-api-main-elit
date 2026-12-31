@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 14:53",
+  "updatedAt": "31.12.2026 15:02",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 100,
-      "lost": 63,
-      "total": 163,
-      "rate": 61.3
+      "won": 102,
+      "lost": 66,
+      "total": 168,
+      "rate": 60.7
     },
-    "totalAnalyses": 1804670,
+    "totalAnalyses": 1805007,
     "leagues": 249,
     "pro": {
-      "won": 676,
-      "lost": 266,
-      "total": 942,
-      "rate": 71.8
+      "won": 671,
+      "lost": 265,
+      "total": 936,
+      "rate": 71.7
     },
     "insights": {
-      "won": 1070,
-      "lost": 462,
-      "total": 1532,
-      "rate": 69.8
+      "won": 1065,
+      "lost": 464,
+      "total": 1529,
+      "rate": 69.7
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1335,
-    "analyses30d": 15460
+    "analyses24h": 1354,
+    "analyses30d": 15466
   },
   "recentWins": [
     {
@@ -64,34 +64,6 @@
       "firstHalf": "2 - 0",
       "finalScore": "3 - 1",
       "pro": true
-    },
-    {
-      "home": "ASM Oran",
-      "away": "WA Tlemcen",
-      "league": "CZYR2",
-      "date": "29.12.2026 13:00",
-      "prediction": "Over 2.5 Goals",
-      "odds": 2.03,
-      "probability": 100.0,
-      "patternScore": 56.53,
-      "aiScore": 50,
-      "firstHalf": "2 - 0",
-      "finalScore": "3 - 0",
-      "pro": true
-    },
-    {
-      "home": "US El Bayadh",
-      "away": "Mostaganem",
-      "league": "CZYR2",
-      "date": "29.12.2026 13:00",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.98,
-      "probability": 100.0,
-      "patternScore": 56.36,
-      "aiScore": 50,
-      "firstHalf": "1 - 1",
-      "finalScore": "3 - 1",
-      "pro": false
     },
     {
       "home": "Al Talaba",
@@ -119,6 +91,34 @@
       "aiScore": 50,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 2",
+      "pro": false
+    },
+    {
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Club",
+      "league": "ÜRD",
+      "date": "29.12.2026 16:00",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.8,
+      "probability": 80.0,
+      "patternScore": 67.34,
+      "aiScore": 51,
+      "firstHalf": "1 - 0",
+      "finalScore": "3 - 2",
+      "pro": true
+    },
+    {
+      "home": "El Geish",
+      "away": "Ceramica Cleopatra",
+      "league": "MSR",
+      "date": "29.12.2026 15:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.8,
+      "probability": 91.66666666666666,
+      "patternScore": 66.55,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "1 - 1",
       "pro": false
     }
   ],
@@ -251,27 +251,27 @@
     },
     {
       "type": "won",
-      "home": "ASM Oran",
-      "away": "WA Tlemcen",
-      "prediction": "Over 2.5 Goals",
-      "odds": 2.03,
-      "at": "29.12.2026 13:00"
-    },
-    {
-      "type": "won",
-      "home": "US El Bayadh",
-      "away": "Mostaganem",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.98,
-      "at": "29.12.2026 13:00"
-    },
-    {
-      "type": "won",
       "home": "Al Talaba",
       "away": "FC Mosul",
       "prediction": "Both Teams to Score - Yes",
       "odds": 1.88,
       "at": "29.12.2026 15:00"
+    },
+    {
+      "type": "won",
+      "home": "Buriram United",
+      "away": "BG Pathum United",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.84,
+      "at": "30.12.2026 11:00"
+    },
+    {
+      "type": "won",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Club",
+      "prediction": "Both Teams to Score - Yes",
+      "odds": 1.8,
+      "at": "29.12.2026 16:00"
     },
     {
       "type": "updated",
