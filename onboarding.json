@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 19:29",
+  "updatedAt": "31.12.2026 19:37",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 96,
-      "lost": 68,
-      "total": 164,
-      "rate": 58.5
+      "won": 82,
+      "lost": 57,
+      "total": 139,
+      "rate": 59.0
     },
-    "totalAnalyses": 1807632,
+    "totalAnalyses": 1807796,
     "leagues": 247,
     "pro": {
       "won": 673,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1367,
-    "analyses30d": 15427
+    "analyses24h": 1341,
+    "analyses30d": 15411
   },
   "recentWins": [
     {
@@ -317,60 +317,24 @@
     },
     {
       "type": "kickoff",
-      "home": "Tivoli Gardens",
-      "away": "Tru-Juice",
+      "home": "Portmore Unite",
+      "away": "Arnett Gardens",
       "at": "31.12.2026 20:00"
     }
   ],
   "today": {
-    "home": "Cavalier Sc",
-    "away": "Mount Pleasant",
-    "league": "JAM",
-    "date": "31.12.2026 20:00",
-    "matchCode": "4588246",
-    "odds": 1.35,
-    "patternScore": 67.7,
-    "patternText": "202.531/299.152",
-    "aiScore": 54,
+    "home": "North District FC",
+    "away": "Eastern AA",
+    "league": "HK1",
+    "date": "01.01.2027 07:00",
+    "matchCode": "4527615",
+    "odds": 1.38,
+    "patternScore": 68.4,
+    "patternText": "249.613/364.923",
+    "aiScore": 55,
     "picks": 1
   },
   "todayList": [
-    {
-      "home": "Cavalier Sc",
-      "away": "Mount Pleasant",
-      "league": "JAM",
-      "date": "31.12.2026 20:00",
-      "matchCode": "4588246",
-      "odds": 1.35,
-      "patternScore": 67.7,
-      "patternText": "202.531/299.152",
-      "aiScore": 54,
-      "picks": 1
-    },
-    {
-      "home": "Portmore Unite",
-      "away": "Arnett Gardens",
-      "league": "JAM",
-      "date": "31.12.2026 20:00",
-      "matchCode": "4588245",
-      "odds": 1.25,
-      "patternScore": 67.92,
-      "patternText": "207.700/305.810",
-      "aiScore": 63,
-      "picks": 2
-    },
-    {
-      "home": "Tivoli Gardens",
-      "away": "Tru-Juice",
-      "league": "JAM",
-      "date": "31.12.2026 20:00",
-      "matchCode": "4588241",
-      "odds": 1.09,
-      "patternScore": 72.13,
-      "patternText": "195.514/271.057",
-      "aiScore": 96,
-      "picks": 1
-    },
     {
       "home": "North District FC",
       "away": "Eastern AA",
@@ -394,6 +358,42 @@
       "patternText": "307.309/435.124",
       "aiScore": 86,
       "picks": 1
+    },
+    {
+      "home": "Auckland",
+      "away": "Adelaide United",
+      "league": "AVUS",
+      "date": "01.01.2027 04:00",
+      "matchCode": "4546787",
+      "odds": 1.11,
+      "patternScore": 68.77,
+      "patternText": "252.646/367.386",
+      "aiScore": 82,
+      "picks": 2
+    },
+    {
+      "home": "Al-Rayyan",
+      "away": "Al-Ain",
+      "league": "SUUD2",
+      "date": "01.01.2027 12:30",
+      "matchCode": "4572730",
+      "odds": 1.35,
+      "patternScore": 68.5,
+      "patternText": "155.342/226.782",
+      "aiScore": 58,
+      "picks": 2
+    },
+    {
+      "home": "Western Sydney Wanderers",
+      "away": "Macarthur FC",
+      "league": "AVUS",
+      "date": "01.01.2027 08:00",
+      "matchCode": "4546788",
+      "odds": 1.31,
+      "patternScore": 68.04,
+      "patternText": "236.994/348.340",
+      "aiScore": 60,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
