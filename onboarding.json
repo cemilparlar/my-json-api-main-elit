@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 07:59",
+  "updatedAt": "31.12.2026 08:09",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 199,
       "rate": 62.8
     },
-    "totalAnalyses": 1798029,
+    "totalAnalyses": 1798168,
     "leagues": 248,
     "pro": {
       "won": 682,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 877,
-    "analyses30d": 14994
+    "analyses24h": 939,
+    "analyses30d": 15056
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 1.88,
       "probability": 80.0,
       "patternScore": 68.18,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "1 - 1",
       "finalScore": "1 - 1",
       "pro": true
@@ -355,20 +355,8 @@
       "matchCode": "4508522",
       "odds": 1.18,
       "patternScore": 69.18,
-      "patternText": "148.305/214.382",
+      "patternText": "148.313/214.390",
       "aiScore": 87,
-      "picks": 1
-    },
-    {
-      "home": "Damak",
-      "away": "Al Jabalain",
-      "league": "SUUD1",
-      "date": "31.12.2026 12:40",
-      "matchCode": "4538785",
-      "odds": 1.15,
-      "patternScore": 69.65,
-      "patternText": "252.917/363.118",
-      "aiScore": 86,
       "picks": 1
     },
     {
@@ -379,7 +367,7 @@
       "matchCode": "4522658",
       "odds": 1.11,
       "patternScore": 69.76,
-      "patternText": "147.000/210.721",
+      "patternText": "147.002/210.723",
       "aiScore": 93,
       "picks": 2
     },
@@ -391,12 +379,31 @@
       "matchCode": "4508520",
       "odds": 1.09,
       "patternScore": 72.13,
-      "patternText": "199.932/277.189",
+      "patternText": "199.934/277.191",
       "aiScore": 94,
+      "picks": 1
+    },
+    {
+      "home": "Doqarah",
+      "away": "Al Ramtha",
+      "league": "ÜRD",
+      "date": "31.12.2026 12:00",
+      "matchCode": "4583695",
+      "odds": 1.07,
+      "patternScore": 71.7,
+      "patternText": "211.560/295.057",
+      "aiScore": 98,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "league": "İNP",
+      "at": "31.12.2026 08:06",
+      "count": 1
+    },
     {
       "home": "Nottingham Forest",
       "away": "Fulham",
@@ -459,13 +466,6 @@
       "league": "İS2",
       "at": "31.12.2026 07:07",
       "count": 7
-    },
-    {
-      "home": "Villarreal CF",
-      "away": "Sevilla FC",
-      "league": "İS1",
-      "at": "31.12.2026 07:07",
-      "count": 6
     }
   ],
   "paywall": {
