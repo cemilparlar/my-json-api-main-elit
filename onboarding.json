@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 09:04",
+  "updatedAt": "31.12.2026 09:13",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 193,
       "rate": 62.7
     },
-    "totalAnalyses": 1798843,
+    "totalAnalyses": 1799031,
     "leagues": 249,
     "pro": {
       "won": 682,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1162,
-    "analyses30d": 15284
+    "analyses24h": 1169,
+    "analyses30d": 15291
   },
   "recentWins": [
     {
@@ -293,19 +293,25 @@
     },
     {
       "type": "updated",
+      "at": "31.12.2026 09:12",
+      "home": "Strabane Athle",
+      "away": "Warrenpoint Tow"
+    },
+    {
+      "type": "updated",
       "at": "31.12.2026 06:49",
       "home": "Cardiff Mu",
       "away": "Barry Town United"
     },
     {
       "type": "updated",
-      "at": "31.12.2026 07:43",
+      "at": "31.12.2026 09:10",
       "home": "Damak",
       "away": "Al Jabalain"
     },
     {
       "type": "updated",
-      "at": "31.12.2026 06:49",
+      "at": "31.12.2026 09:10",
       "home": "Team",
       "away": "Deportivo Riestra"
     },
@@ -314,12 +320,6 @@
       "at": "31.12.2026 05:31",
       "home": "Al Karkh",
       "away": "Zakho FC"
-    },
-    {
-      "type": "updated",
-      "at": "31.12.2026 08:26",
-      "home": "Zamalek SC",
-      "away": "ENPPI"
     }
   ],
   "today": {
@@ -360,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Al Kholood",
+      "away": "Al Hazm",
+      "league": "SUUD",
+      "date": "31.12.2026 15:10",
+      "matchCode": "4522660",
+      "odds": 1.24,
+      "patternScore": 68.84,
+      "patternText": "252.305/366.511",
+      "aiScore": 63,
+      "picks": 3
+    },
+    {
       "home": "Zamalek SC",
       "away": "ENPPI",
       "league": "MSRK",
@@ -382,18 +394,6 @@
       "patternText": "148.313/214.390",
       "aiScore": 87,
       "picks": 1
-    },
-    {
-      "home": "Ards Fc",
-      "away": "Ballinamallard",
-      "league": "KİRL1",
-      "date": "31.12.2026 15:00",
-      "matchCode": "4520133",
-      "odds": 1.16,
-      "patternScore": 68.84,
-      "patternText": "253.302/367.962",
-      "aiScore": 70,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
