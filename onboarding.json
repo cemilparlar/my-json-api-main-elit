@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 17:57",
+  "updatedAt": "31.12.2026 18:06",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 101,
-      "lost": 74,
-      "total": 175,
-      "rate": 57.7
+      "won": 93,
+      "lost": 70,
+      "total": 163,
+      "rate": 57.1
     },
-    "totalAnalyses": 1806835,
+    "totalAnalyses": 1806940,
     "leagues": 249,
     "pro": {
-      "won": 675,
-      "lost": 268,
-      "total": 943,
-      "rate": 71.6
+      "won": 670,
+      "lost": 265,
+      "total": 935,
+      "rate": 71.7
     },
     "insights": {
-      "won": 1064,
-      "lost": 467,
-      "total": 1531,
-      "rate": 69.5
+      "won": 1059,
+      "lost": 463,
+      "total": 1522,
+      "rate": 69.6
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1376,
-    "analyses30d": 15475
+    "analyses24h": 1364,
+    "analyses30d": 15432
   },
   "recentWins": [
     {
@@ -80,20 +80,6 @@
       "pro": false
     },
     {
-      "home": "Al Wehdat",
-      "away": "Al Jazeera Club",
-      "league": "ÜRD",
-      "date": "29.12.2026 16:00",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.8,
-      "probability": 80.0,
-      "patternScore": 67.34,
-      "aiScore": 51,
-      "firstHalf": "1 - 0",
-      "finalScore": "3 - 2",
-      "pro": true
-    },
-    {
       "home": "Dundee United",
       "away": "Celtic",
       "league": "İKP",
@@ -119,6 +105,20 @@
       "aiScore": 51,
       "firstHalf": "1 - 2",
       "finalScore": "3 - 4",
+      "pro": false
+    },
+    {
+      "home": "Dunbeholden",
+      "away": "Montego Bay Uni",
+      "league": "JAM",
+      "date": "30.12.2026 20:00",
+      "prediction": "Handicap (2:0) 1",
+      "odds": 1.56,
+      "probability": 75.0,
+      "patternScore": 63.65,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "2 - 2",
       "pro": false
     }
   ],
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
-      "home": "Al Wehdat",
-      "away": "Al Jazeera Club",
-      "prediction": "Both Teams to Score - Yes",
-      "odds": 1.8,
-      "at": "29.12.2026 16:00"
-    },
-    {
-      "type": "won",
       "home": "Dundee United",
       "away": "Celtic",
       "prediction": "1st Half Double Chance 1X",
       "odds": 1.65,
       "at": "30.12.2026 19:45"
+    },
+    {
+      "type": "won",
+      "home": "Birmingham City",
+      "away": "Cardiff City",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.65,
+      "at": "29.12.2026 20:00"
     },
     {
       "type": "updated",
