@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 19:53",
+  "updatedAt": "31.12.2026 20:01",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 61,
-      "lost": 42,
-      "total": 103,
-      "rate": 59.2
+      "won": 55,
+      "lost": 39,
+      "total": 94,
+      "rate": 58.5
     },
-    "totalAnalyses": 1807922,
+    "totalAnalyses": 1807990,
     "leagues": 247,
     "pro": {
-      "won": 673,
-      "lost": 265,
-      "total": 938,
-      "rate": 71.7
+      "won": 672,
+      "lost": 263,
+      "total": 935,
+      "rate": 71.9
     },
     "insights": {
-      "won": 1062,
-      "lost": 464,
-      "total": 1526,
+      "won": 1056,
+      "lost": 462,
+      "total": 1518,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1305,
-    "analyses30d": 15401
+    "analyses24h": 1296,
+    "analyses30d": 15392
   },
   "recentWins": [
     {
@@ -310,16 +310,8 @@
       "away": "Ballinamallard"
     },
     {
-      "type": "kickoff",
-      "home": "Cavalier Sc",
-      "away": "Mount Pleasant",
-      "at": "31.12.2026 20:00"
-    },
-    {
-      "type": "kickoff",
-      "home": "Portmore Unite",
-      "away": "Arnett Gardens",
-      "at": "31.12.2026 20:00"
+      "type": "analysis",
+      "count": 1296
     }
   ],
   "today": {
@@ -346,6 +338,18 @@
       "patternText": "249.613/364.923",
       "aiScore": 55,
       "picks": 1
+    },
+    {
+      "home": "Western Sydney Wanderers",
+      "away": "Macarthur FC",
+      "league": "AVUS",
+      "date": "01.01.2027 08:00",
+      "matchCode": "4546788",
+      "odds": 1.31,
+      "patternScore": 68.04,
+      "patternText": "236.994/348.340",
+      "aiScore": 60,
+      "picks": 5
     },
     {
       "home": "Kashima Antlers",
@@ -382,18 +386,6 @@
       "patternText": "155.342/226.782",
       "aiScore": 58,
       "picks": 2
-    },
-    {
-      "home": "Western Sydney Wanderers",
-      "away": "Macarthur FC",
-      "league": "AVUS",
-      "date": "01.01.2027 08:00",
-      "matchCode": "4546788",
-      "odds": 1.31,
-      "patternScore": 68.04,
-      "patternText": "236.994/348.340",
-      "aiScore": 60,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
