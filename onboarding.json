@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 11:13",
+  "updatedAt": "31.12.2026 11:21",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 199,
       "rate": 59.3
     },
-    "totalAnalyses": 1801892,
+    "totalAnalyses": 1801976,
     "leagues": 249,
     "pro": {
       "won": 682,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1377,
-    "analyses30d": 15495
+    "analyses24h": 1379,
+    "analyses30d": 15497
   },
   "recentWins": [
     {
@@ -299,6 +299,12 @@
     },
     {
       "type": "updated",
+      "at": "31.12.2026 11:16",
+      "home": "Al Ittihad Jeddah",
+      "away": "Al Taawon"
+    },
+    {
+      "type": "updated",
       "at": "31.12.2026 09:10",
       "home": "Damak",
       "away": "Al Jabalain"
@@ -314,12 +320,6 @@
       "at": "31.12.2026 10:56",
       "home": "Sohar SC",
       "away": "Saham Club"
-    },
-    {
-      "type": "updated",
-      "at": "31.12.2026 09:10",
-      "home": "Team",
-      "away": "Deportivo Riestra"
     }
   ],
   "today": {
@@ -360,18 +360,6 @@
       "picks": 1
     },
     {
-      "home": "Damak",
-      "away": "Al Jabalain",
-      "league": "SUUD1",
-      "date": "31.12.2026 12:40",
-      "matchCode": "4538785",
-      "odds": 1.17,
-      "patternScore": 70.22,
-      "patternText": "299.074/425.922",
-      "aiScore": 76,
-      "picks": 2
-    },
-    {
       "home": "Sohar SC",
       "away": "Saham Club",
       "league": "UMM",
@@ -394,9 +382,35 @@
       "patternText": "251.652/364.679",
       "aiScore": 75,
       "picks": 2
+    },
+    {
+      "home": "Al Ittihad Jeddah",
+      "away": "Al Taawon",
+      "league": "SUUD",
+      "date": "31.12.2026 17:00",
+      "matchCode": "4522659",
+      "odds": 1.1,
+      "patternScore": 69.64,
+      "patternText": "164.337/235.993",
+      "aiScore": 89,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Racing Portuen",
+      "away": "Xerez Deportivo",
+      "league": "İSTL",
+      "at": "31.12.2026 11:17",
+      "count": 5
+    },
+    {
+      "home": "Al Ittihad Jeddah",
+      "away": "Al Taawon",
+      "league": "SUUD",
+      "at": "31.12.2026 11:16",
+      "count": 1
+    },
     {
       "home": "Al Ettifaq",
       "away": "Al Feiha",
@@ -452,20 +466,6 @@
       "league": "İS2",
       "at": "31.12.2026 09:27",
       "count": 5
-    },
-    {
-      "home": "Vitoria Guimaraes",
-      "away": "Rio Ave FC",
-      "league": "POR",
-      "at": "31.12.2026 09:25",
-      "count": 3
-    },
-    {
-      "home": "RCD Mallorca",
-      "away": "Sporting Gijon",
-      "league": "İS2",
-      "at": "31.12.2026 09:25",
-      "count": 7
     }
   ],
   "paywall": {
