@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 06:00",
+  "updatedAt": "31.12.2026 06:18",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 191,
       "rate": 62.8
     },
-    "totalAnalyses": 1652399,
+    "totalAnalyses": 1652402,
     "leagues": 247,
     "pro": {
       "won": 681,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 254,
-    "analyses30d": 14371
+    "analyses24h": 257,
+    "analyses30d": 14374
   },
   "recentWins": [
     {
@@ -298,6 +298,12 @@
       "away": "Al Kahraba"
     },
     {
+      "type": "updated",
+      "at": "31.12.2026 06:11",
+      "home": "Doqarah",
+      "away": "Al Ramtha"
+    },
+    {
       "type": "kickoff",
       "home": "Central Coast Mariners",
       "away": "Melbourne City FC",
@@ -305,7 +311,7 @@
     },
     {
       "type": "analysis",
-      "count": 254
+      "count": 257
     }
   ],
   "today": {
@@ -332,6 +338,18 @@
       "patternText": "218.877/324.303",
       "aiScore": 55,
       "picks": 2
+    },
+    {
+      "home": "Doqarah",
+      "away": "Al Ramtha",
+      "league": "ÜRD",
+      "date": "31.12.2026 12:00",
+      "matchCode": "4583695",
+      "odds": 1.11,
+      "patternScore": 70.6,
+      "patternText": "319.544/452.587",
+      "aiScore": 87,
+      "picks": 1
     },
     {
       "home": "Felgueiras 1932",
@@ -368,18 +386,6 @@
       "patternText": "252.285/366.473",
       "aiScore": 66,
       "picks": 3
-    },
-    {
-      "home": "Sohar SC",
-      "away": "Saham Club",
-      "league": "UMM",
-      "date": "31.12.2026 15:20",
-      "matchCode": "4595022",
-      "odds": 1.17,
-      "patternScore": 70.12,
-      "patternText": "311.857/444.723",
-      "aiScore": 75,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
