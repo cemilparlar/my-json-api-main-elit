@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 13:56",
+  "updatedAt": "31.12.2026 14:04",
   "config": {
     "pages": [
       "engine",
@@ -22,10 +22,10 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 94,
+      "won": 95,
       "lost": 62,
-      "total": 156,
-      "rate": 60.3
+      "total": 157,
+      "rate": 60.5
     },
     "totalAnalyses": 1803659,
     "leagues": 249,
@@ -48,7 +48,7 @@
       "rate": 0.0
     },
     "analyses24h": 1332,
-    "analyses30d": 15476
+    "analyses30d": 15471
   },
   "recentWins": [
     {
@@ -360,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Tivoli Gardens",
+      "away": "Tru-Juice",
+      "league": "JAM",
+      "date": "31.12.2026 20:00",
+      "matchCode": "4588241",
+      "odds": 1.1,
+      "patternScore": 68.88,
+      "patternText": "234.556/340.514",
+      "aiScore": 93,
+      "picks": 1
+    },
+    {
       "home": "Al Kholood",
       "away": "Al Hazm",
       "league": "SUUD",
@@ -372,27 +384,15 @@
       "picks": 2
     },
     {
-      "home": "Al Ittihad Jeddah",
-      "away": "Al Taawon",
-      "league": "SUUD",
-      "date": "31.12.2026 17:00",
-      "matchCode": "4522659",
-      "odds": 1.08,
-      "patternScore": 69.19,
-      "patternText": "265.742/384.048",
-      "aiScore": 89,
-      "picks": 1
-    },
-    {
-      "home": "Tivoli Gardens",
-      "away": "Tru-Juice",
+      "home": "Portmore Unite",
+      "away": "Arnett Gardens",
       "league": "JAM",
       "date": "31.12.2026 20:00",
-      "matchCode": "4588241",
-      "odds": 1.1,
-      "patternScore": 68.88,
-      "patternText": "234.556/340.514",
-      "aiScore": 93,
+      "matchCode": "4588245",
+      "odds": 1.09,
+      "patternScore": 71.1,
+      "patternText": "369.050/519.022",
+      "aiScore": 97,
       "picks": 1
     }
   ],
