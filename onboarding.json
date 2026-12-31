@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 07:44",
+  "updatedAt": "31.12.2026 07:59",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 123,
+      "won": 125,
       "lost": 74,
-      "total": 197,
-      "rate": 62.4
+      "total": 199,
+      "rate": 62.8
     },
-    "totalAnalyses": 1797886,
+    "totalAnalyses": 1798029,
     "leagues": 248,
     "pro": {
-      "won": 681,
+      "won": 682,
       "lost": 268,
-      "total": 949,
+      "total": 950,
       "rate": 71.8
     },
     "insights": {
-      "won": 1078,
+      "won": 1080,
       "lost": 466,
-      "total": 1544,
-      "rate": 69.8
+      "total": 1546,
+      "rate": 69.9
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 778,
-    "analyses30d": 14895
+    "analyses24h": 877,
+    "analyses30d": 14994
   },
   "recentWins": [
     {
@@ -328,11 +328,11 @@
     "league": "IRAK",
     "date": "31.12.2026 11:15",
     "matchCode": "4540981",
-    "odds": 2.74,
-    "patternScore": 66.8,
-    "patternText": "136.053/203.665",
-    "aiScore": 50,
-    "picks": 5
+    "odds": 1.4,
+    "patternScore": 66.87,
+    "patternText": "223.420/334.130",
+    "aiScore": 53,
+    "picks": 1
   },
   "todayList": [
     {
@@ -341,35 +341,11 @@
       "league": "IRAK",
       "date": "31.12.2026 11:15",
       "matchCode": "4540981",
-      "odds": 2.74,
-      "patternScore": 66.8,
-      "patternText": "136.053/203.665",
-      "aiScore": 50,
-      "picks": 5
-    },
-    {
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "league": "IRAK",
-      "date": "31.12.2026 13:30",
-      "matchCode": "4540986",
-      "odds": 1.42,
-      "patternScore": 66.39,
-      "patternText": "153.297/230.913",
+      "odds": 1.4,
+      "patternScore": 66.87,
+      "patternText": "223.420/334.130",
       "aiScore": 53,
       "picks": 1
-    },
-    {
-      "home": "Doqarah",
-      "away": "Al Ramtha",
-      "league": "ÜRD",
-      "date": "31.12.2026 12:00",
-      "matchCode": "4583695",
-      "odds": 1.2,
-      "patternScore": 68.74,
-      "patternText": "155.008/225.513",
-      "aiScore": 68,
-      "picks": 2
     },
     {
       "home": "Airbus Uk",
@@ -384,6 +360,18 @@
       "picks": 1
     },
     {
+      "home": "Damak",
+      "away": "Al Jabalain",
+      "league": "SUUD1",
+      "date": "31.12.2026 12:40",
+      "matchCode": "4538785",
+      "odds": 1.15,
+      "patternScore": 69.65,
+      "patternText": "252.917/363.118",
+      "aiScore": 86,
+      "picks": 1
+    },
+    {
       "home": "Al Ettifaq",
       "away": "Al Feiha",
       "league": "SUUD",
@@ -392,8 +380,20 @@
       "odds": 1.11,
       "patternScore": 69.76,
       "patternText": "147.000/210.721",
-      "aiScore": 92,
+      "aiScore": 93,
       "picks": 2
+    },
+    {
+      "home": "Cardiff Mu",
+      "away": "Barry Town United",
+      "league": "GAL",
+      "date": "31.12.2026 12:30",
+      "matchCode": "4508520",
+      "odds": 1.09,
+      "patternScore": 72.13,
+      "patternText": "199.932/277.189",
+      "aiScore": 94,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
