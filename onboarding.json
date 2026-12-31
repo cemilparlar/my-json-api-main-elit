@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 06:27",
+  "updatedAt": "31.12.2026 06:58",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 191,
       "rate": 62.8
     },
-    "totalAnalyses": 1652402,
+    "totalAnalyses": 1652531,
     "leagues": 247,
     "pro": {
       "won": 681,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 257,
-    "analyses30d": 14374
+    "analyses24h": 388,
+    "analyses30d": 14505
   },
   "recentWins": [
     {
@@ -287,13 +287,25 @@
     },
     {
       "type": "updated",
+      "at": "31.12.2026 06:48",
+      "home": "Airbus Uk",
+      "away": "Connah's Quay Nomads"
+    },
+    {
+      "type": "updated",
+      "at": "31.12.2026 06:49",
+      "home": "Damak",
+      "away": "Al Jabalain"
+    },
+    {
+      "type": "updated",
       "at": "31.12.2026 05:31",
       "home": "Al Karkh",
       "away": "Zakho FC"
     },
     {
       "type": "updated",
-      "at": "31.12.2026 05:31",
+      "at": "31.12.2026 06:48",
       "home": "FC Duhok",
       "away": "Al Kahraba"
     },
@@ -308,10 +320,6 @@
       "home": "Central Coast Mariners",
       "away": "Melbourne City FC",
       "at": "31.12.2026 08:00"
-    },
-    {
-      "type": "analysis",
-      "count": 257
     }
   ],
   "today": {
@@ -352,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Airbus Uk",
+      "away": "Connah's Quay Nomads",
+      "league": "GAL",
+      "date": "31.12.2026 12:30",
+      "matchCode": "4508522",
+      "odds": 1.08,
+      "patternScore": 70.75,
+      "patternText": "315.115/445.385",
+      "aiScore": 94,
+      "picks": 1
+    },
+    {
       "home": "Felgueiras 1932",
       "away": "CF Estrela da Amadora",
       "league": "POK",
@@ -374,21 +394,65 @@
       "patternText": "153.283/230.893",
       "aiScore": 55,
       "picks": 1
-    },
-    {
-      "home": "Al Kholood",
-      "away": "Al Hazm",
-      "league": "SUUD",
-      "date": "31.12.2026 15:10",
-      "matchCode": "4522660",
-      "odds": 1.24,
-      "patternScore": 68.84,
-      "patternText": "252.285/366.473",
-      "aiScore": 67,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Middlesbrough",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "at": "31.12.2026 06:57",
+      "count": 10
+    },
+    {
+      "home": "West Bromwich Albion",
+      "away": "Stoke City",
+      "league": "İNCL",
+      "at": "31.12.2026 06:56",
+      "count": 6
+    },
+    {
+      "home": "Birmingham City",
+      "away": "Portsmouth",
+      "league": "İNCL",
+      "at": "31.12.2026 06:54",
+      "count": 5
+    },
+    {
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "at": "31.12.2026 06:52",
+      "count": 4
+    },
+    {
+      "home": "Derby County",
+      "away": "Blackburn",
+      "league": "İNCL",
+      "at": "31.12.2026 06:52",
+      "count": 5
+    },
+    {
+      "home": "Norwich City",
+      "away": "Lincoln City",
+      "league": "İNCL",
+      "at": "31.12.2026 06:52",
+      "count": 3
+    },
+    {
+      "home": "Southam",
+      "away": "Cardiff City",
+      "league": "İNCL",
+      "at": "31.12.2026 06:51",
+      "count": 9
+    },
+    {
+      "home": "Millwall",
+      "away": "Wolverhampton Wanderers",
+      "league": "İNCL",
+      "at": "31.12.2026 06:50",
+      "count": 7
+    },
     {
       "home": "Ipswich Town",
       "away": "Chelsea",
@@ -402,62 +466,6 @@
       "league": "İNP",
       "at": "30.12.2026 19:28",
       "count": 4
-    },
-    {
-      "home": "Estoril Praia",
-      "away": "FC Alverca",
-      "league": "POR",
-      "at": "30.12.2026 19:27",
-      "count": 6
-    },
-    {
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "league": "İNP",
-      "at": "30.12.2026 18:51",
-      "count": 3
-    },
-    {
-      "home": "Fulham",
-      "away": "Arsenal",
-      "league": "İNP",
-      "at": "30.12.2026 18:51",
-      "count": 5
-    },
-    {
-      "home": "Coventry City",
-      "away": "Brentford",
-      "league": "İNP",
-      "at": "30.12.2026 18:50",
-      "count": 7
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "AFC Bournemouth",
-      "league": "İNP",
-      "at": "30.12.2026 18:50",
-      "count": 5
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "league": "İNP",
-      "at": "30.12.2026 18:50",
-      "count": 6
-    },
-    {
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "İNP",
-      "at": "29.12.2026 19:28",
-      "count": 4
-    },
-    {
-      "home": "Swansea",
-      "away": "Queens Park Rangers",
-      "league": "İNCL",
-      "at": "29.12.2026 19:14",
-      "count": 6
     }
   ],
   "paywall": {
