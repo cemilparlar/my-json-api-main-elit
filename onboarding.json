@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "31.12.2026 19:04",
+  "updatedAt": "31.12.2026 19:12",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 161,
       "rate": 58.4
     },
-    "totalAnalyses": 1807290,
+    "totalAnalyses": 1807417,
     "leagues": 248,
     "pro": {
       "won": 672,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1365,
-    "analyses30d": 15426
+    "analyses24h": 1366,
+    "analyses30d": 15427
   },
   "recentWins": [
     {
@@ -287,6 +287,12 @@
     },
     {
       "type": "updated",
+      "at": "31.12.2026 19:04",
+      "home": "Portmore Unite",
+      "away": "Arnett Gardens"
+    },
+    {
+      "type": "updated",
       "at": "31.12.2026 14:18",
       "home": "Cavalier Sc",
       "away": "Mount Pleasant"
@@ -314,10 +320,6 @@
       "home": "Tivoli Gardens",
       "away": "Tru-Juice",
       "at": "31.12.2026 20:00"
-    },
-    {
-      "type": "analysis",
-      "count": 1365
     }
   ],
   "today": {
@@ -344,6 +346,18 @@
       "patternText": "202.519/299.134",
       "aiScore": 54,
       "picks": 1
+    },
+    {
+      "home": "Portmore Unite",
+      "away": "Arnett Gardens",
+      "league": "JAM",
+      "date": "31.12.2026 20:00",
+      "matchCode": "4588245",
+      "odds": 1.25,
+      "patternScore": 67.92,
+      "patternText": "207.688/305.792",
+      "aiScore": 63,
+      "picks": 2
     },
     {
       "home": "Tivoli Gardens",
@@ -380,18 +394,6 @@
       "patternText": "307.305/435.118",
       "aiScore": 86,
       "picks": 1
-    },
-    {
-      "home": "Auckland",
-      "away": "Adelaide United",
-      "league": "AVUS",
-      "date": "01.01.2027 04:00",
-      "matchCode": "4546787",
-      "odds": 1.11,
-      "patternScore": 68.77,
-      "patternText": "252.642/367.380",
-      "aiScore": 82,
-      "picks": 2
     }
   ],
   "recentAnalyzed": [
