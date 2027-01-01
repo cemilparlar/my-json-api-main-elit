@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 20:32",
+  "updatedAt": "01.01.2027 20:41",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 236,
       "rate": 68.6
     },
-    "totalAnalyses": 1813881,
+    "totalAnalyses": 1813884,
     "leagues": 247,
     "pro": {
       "won": 747,
@@ -328,6 +328,18 @@
       "picks": 4
     },
     {
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "league": "AVUS",
+      "date": "02.01.2027 08:40",
+      "matchCode": "4546790",
+      "odds": 1.16,
+      "patternScore": 68.84,
+      "patternText": "313.425/455.327",
+      "aiScore": 78,
+      "picks": 3
+    },
+    {
       "home": "Canberra United",
       "away": "Melbourne Victory",
       "league": "AVUSTW",
@@ -361,18 +373,6 @@
       "patternScore": 71.21,
       "patternText": "298.324/418.940",
       "aiScore": 94,
-      "picks": 1
-    },
-    {
-      "home": "Shan United FC",
-      "away": "Yangon City",
-      "league": "MYN",
-      "date": "02.01.2027 08:30",
-      "matchCode": "4595216",
-      "odds": 1.06,
-      "patternScore": 71.29,
-      "patternText": "200.224/280.866",
-      "aiScore": 99,
       "picks": 1
     }
   ],
