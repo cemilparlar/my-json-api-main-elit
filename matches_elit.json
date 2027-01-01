@@ -927,7 +927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 67
     },
     {
         "date": "01.01.2027 15:00",
@@ -1707,7 +1707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "01.01.2027 15:00",
@@ -4257,7 +4257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "03.01.2027 15:15",
@@ -6147,7 +6147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "02.01.2027 14:00",
@@ -8457,7 +8457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "01.01.2027 13:00",
@@ -10377,7 +10377,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "02.01.2027 15:00",
@@ -13977,7 +13977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "31.12.2026 12:30",
@@ -14457,7 +14457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "03.01.2027 13:30",
@@ -17187,7 +17187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "04.01.2027 19:30",
@@ -18327,7 +18327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "31.12.2026 15:00",
@@ -18477,7 +18477,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "31.12.2026 17:00",
@@ -19770,66 +19770,6 @@
         "aiScore": 95
     },
     {
-        "date": "01.01.2027 04:45",
-        "league": "JPK",
-        "matchCode": "4595091",
-        "home": "Kashima Antlers",
-        "away": "Gamba Osaka",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "75.71",
-        "odds": "1.13",
-        "matchCount": "70",
-        "matchLink": "4595091",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "17/103",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "01.01.2027 03:48",
-        "patternScore": 70.25,
-        "patternText": "496.711/707.109",
-        "patternInfo": {
-            "m": 58,
-            "s": 7,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 81
-    },
-    {
-        "date": "01.01.2027 04:45",
-        "league": "JPK",
-        "matchCode": "4595091",
-        "home": "Kashima Antlers",
-        "away": "Gamba Osaka",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "71.43",
-        "odds": "1.19",
-        "matchCount": "70",
-        "matchLink": "4595091",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "17/103",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "01.01.2027 03:48",
-        "patternScore": 69.18,
-        "patternText": "387.827/560.575",
-        "patternInfo": {
-            "m": 47,
-            "s": 1,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 61
-    },
-    {
         "date": "01.01.2027 07:00",
         "league": "HK1",
         "matchCode": "4527615",
@@ -19917,7 +19857,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 78
     },
     {
         "date": "01.01.2027 04:00",
@@ -19948,5 +19888,35 @@
             "b": 100.0
         },
         "aiScore": 58
+    },
+    {
+        "date": "01.01.2027 04:45",
+        "league": "JPK",
+        "matchCode": "4595091",
+        "home": "Kashima Antlers",
+        "away": "Gamba Osaka",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "73.79",
+        "odds": "1.11",
+        "matchCount": "103",
+        "matchLink": "4595091",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "17/103",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "01.01.2027 03:48",
+        "patternScore": 66.18,
+        "patternText": "310.374/468.957",
+        "patternInfo": {
+            "m": 48,
+            "s": 2,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 66
     }
 ]
