@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 15:05",
+  "updatedAt": "01.01.2027 15:13",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 37,
-      "lost": 21,
-      "total": 58,
-      "rate": 63.8
+      "won": 36,
+      "lost": 20,
+      "total": 56,
+      "rate": 64.3
     },
-    "totalAnalyses": 1812091,
+    "totalAnalyses": 1812331,
     "leagues": 248,
     "pro": {
       "won": 667,
@@ -47,7 +47,7 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1299,
+    "analyses24h": 1297,
     "analyses30d": 15339
   },
   "recentWins": [
@@ -80,6 +80,20 @@
       "pro": true
     },
     {
+      "home": "Halaba Ketema",
+      "away": "Hawassa City FC",
+      "league": "ETH",
+      "date": "01.01.2027 13:00",
+      "prediction": "1st Half Double Chance 12",
+      "odds": 1.62,
+      "probability": 100.0,
+      "patternScore": 57.06,
+      "aiScore": 52,
+      "firstHalf": "1 - 0",
+      "finalScore": "1 - 1",
+      "pro": false
+    },
+    {
       "home": "Dunbeholden",
       "away": "Montego Bay Uni",
       "league": "JAM",
@@ -106,20 +120,6 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": false
-    },
-    {
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "league": "IRAK",
-      "date": "31.12.2026 13:30",
-      "prediction": "Both Teams to Score - No",
-      "odds": 1.41,
-      "probability": 100.0,
-      "patternScore": 55.84,
-      "aiScore": 52,
-      "firstHalf": "0 - 1",
-      "finalScore": "0 - 3",
-      "pro": true
     }
   ],
   "recentCoupons": [
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
+      "home": "Halaba Ketema",
+      "away": "Hawassa City FC",
+      "prediction": "1st Half Double Chance 12",
+      "odds": 1.62,
+      "at": "01.01.2027 13:00"
+    },
+    {
+      "type": "won",
       "home": "Dunbeholden",
       "away": "Montego Bay Uni",
       "prediction": "Handicap (2:0) 1",
       "odds": 1.56,
       "at": "30.12.2026 20:00"
-    },
-    {
-      "type": "won",
-      "home": "Central Coast Mariners",
-      "away": "Melbourne City FC",
-      "prediction": "Match Result 2",
-      "odds": 1.54,
-      "at": "31.12.2026 05:15"
     },
     {
       "type": "updated",
@@ -284,12 +284,6 @@
       "at": "01.01.2027 13:57",
       "home": "Wycombe Wanderers",
       "away": "Leicester City"
-    },
-    {
-      "type": "updated",
-      "at": "01.01.2027 09:10",
-      "home": "Southam",
-      "away": "Cardiff City"
     },
     {
       "type": "updated",
@@ -320,6 +314,12 @@
       "at": "01.01.2027 13:04",
       "home": "Reading",
       "away": "MK Dons"
+    },
+    {
+      "type": "updated",
+      "at": "01.01.2027 14:16",
+      "home": "Barnsley",
+      "away": "Notts County"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4481196",
     "odds": 1.28,
     "patternScore": 68.43,
-    "patternText": "259.644/379.442",
+    "patternText": "259.722/379.528",
     "aiScore": 61,
     "picks": 4
   },
@@ -343,7 +343,7 @@
       "matchCode": "4481196",
       "odds": 1.28,
       "patternScore": 68.43,
-      "patternText": "259.644/379.442",
+      "patternText": "259.722/379.528",
       "aiScore": 61,
       "picks": 4
     },
@@ -355,7 +355,7 @@
       "matchCode": "4488971",
       "odds": 1.21,
       "patternScore": 68.22,
-      "patternText": "268.893/394.182",
+      "patternText": "268.923/394.220",
       "aiScore": 60,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4508524",
       "odds": 1.12,
       "patternScore": 69.59,
-      "patternText": "303.451/436.039",
+      "patternText": "303.493/436.089",
       "aiScore": 84,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4595094",
       "odds": 1.09,
       "patternScore": 70.58,
-      "patternText": "266.778/377.980",
+      "patternText": "266.800/378.006",
       "aiScore": 90,
       "picks": 1
     },
@@ -391,7 +391,7 @@
       "matchCode": "4520135",
       "odds": 1.08,
       "patternScore": 71.21,
-      "patternText": "243.821/342.395",
+      "patternText": "243.839/342.421",
       "aiScore": 98,
       "picks": 1
     }
