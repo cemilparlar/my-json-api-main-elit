@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 17:54",
+  "updatedAt": "01.01.2027 18:05",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 148,
+      "won": 151,
       "lost": 76,
-      "total": 224,
-      "rate": 66.1
+      "total": 227,
+      "rate": 66.5
     },
-    "totalAnalyses": 1813155,
+    "totalAnalyses": 1813275,
     "leagues": 247,
     "pro": {
-      "won": 740,
+      "won": 741,
       "lost": 273,
-      "total": 1013,
+      "total": 1014,
       "rate": 73.1
     },
     "insights": {
-      "won": 1137,
+      "won": 1140,
       "lost": 488,
-      "total": 1625,
+      "total": 1628,
       "rate": 70.0
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 0.0
     },
     "analyses24h": 1293,
-    "analyses30d": 15279
+    "analyses30d": 15263
   },
   "recentWins": [
     {
@@ -372,6 +372,18 @@
       "picks": 4
     },
     {
+      "home": "Canberra United",
+      "away": "Melbourne Victory",
+      "league": "AVUSTW",
+      "date": "02.01.2027 06:00",
+      "matchCode": "4551601",
+      "odds": 1.11,
+      "patternScore": 69.77,
+      "patternText": "343.891/492.925",
+      "aiScore": 81,
+      "picks": 1
+    },
+    {
       "home": "Kowloon City FC",
       "away": "Shatin FC",
       "league": "HK1",
@@ -382,18 +394,6 @@
       "patternText": "335.259/489.544",
       "aiScore": 55,
       "picks": 1
-    },
-    {
-      "home": "Cagliari Calcio",
-      "away": "Genoa CFC",
-      "league": "İTA",
-      "date": "02.01.2027 11:30",
-      "matchCode": "4475203",
-      "odds": 1.22,
-      "patternScore": 68.21,
-      "patternText": "341.596/500.775",
-      "aiScore": 71,
-      "picks": 3
     }
   ],
   "recentAnalyzed": [
