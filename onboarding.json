@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 14:13",
+  "updatedAt": "01.01.2027 14:24",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 22,
+      "won": 23,
       "lost": 16,
-      "total": 38,
-      "rate": 57.9
+      "total": 39,
+      "rate": 59.0
     },
-    "totalAnalyses": 1811865,
+    "totalAnalyses": 1811936,
     "leagues": 248,
     "pro": {
       "won": 653,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1283,
-    "analyses30d": 15339
+    "analyses24h": 1315,
+    "analyses30d": 15367
   },
   "recentWins": [
     {
@@ -293,19 +293,19 @@
     },
     {
       "type": "updated",
-      "at": "01.01.2027 13:57",
+      "at": "01.01.2027 14:17",
       "home": "York",
       "away": "Salford City"
     },
     {
       "type": "updated",
-      "at": "01.01.2027 09:07",
+      "at": "01.01.2027 14:17",
       "home": "Wigan Athletic",
       "away": "Bradford City"
     },
     {
       "type": "updated",
-      "at": "01.01.2027 11:18",
+      "at": "01.01.2027 14:16",
       "home": "Norwich City",
       "away": "Lincoln City"
     },
@@ -317,7 +317,7 @@
     },
     {
       "type": "updated",
-      "at": "01.01.2027 13:21",
+      "at": "01.01.2027 14:16",
       "home": "Bristol City",
       "away": "West Ham United"
     }
@@ -330,7 +330,7 @@
     "matchCode": "4488970",
     "odds": 4.16,
     "patternScore": 67.5,
-    "patternText": "274.173/406.177",
+    "patternText": "274.183/406.187",
     "aiScore": 50,
     "picks": 9
   },
@@ -343,7 +343,7 @@
       "matchCode": "4488970",
       "odds": 4.16,
       "patternScore": 67.5,
-      "patternText": "274.173/406.177",
+      "patternText": "274.183/406.187",
       "aiScore": 50,
       "picks": 9
     },
@@ -355,7 +355,7 @@
       "matchCode": "4481196",
       "odds": 1.59,
       "patternScore": 68.08,
-      "patternText": "242.077/355.583",
+      "patternText": "242.087/355.593",
       "aiScore": 53,
       "picks": 2
     },
@@ -367,7 +367,7 @@
       "matchCode": "4488973",
       "odds": 1.59,
       "patternScore": 67.15,
-      "patternText": "185.723/276.584",
+      "patternText": "185.725/276.586",
       "aiScore": 51,
       "picks": 4
     },
@@ -379,7 +379,7 @@
       "matchCode": "4489502",
       "odds": 1.31,
       "patternScore": 68.52,
-      "patternText": "281.867/411.372",
+      "patternText": "281.877/411.382",
       "aiScore": 59,
       "picks": 3
     },
@@ -391,39 +391,74 @@
       "matchCode": "4490053",
       "odds": 1.26,
       "patternScore": 68.4,
-      "patternText": "258.939/378.590",
+      "patternText": "258.949/378.600",
       "aiScore": 64,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Watford",
-      "away": "Queens Park Rangers",
-      "league": "İNCL",
-      "at": "01.01.2027 13:59",
-      "count": 6
+      "home": "Leeds United",
+      "away": "Everton",
+      "league": "İNP",
+      "at": "01.01.2027 14:22",
+      "count": 8
     },
     {
       "home": "Burnley",
       "away": "Sheffield United",
       "league": "İNCL",
-      "at": "01.01.2027 13:59",
-      "count": 3
+      "at": "01.01.2027 14:21",
+      "count": 7
+    },
+    {
+      "home": "Watford",
+      "away": "Queens Park Rangers",
+      "league": "İNCL",
+      "at": "01.01.2027 14:20",
+      "count": 7
     },
     {
       "home": "West Bromwich Albion",
       "away": "Stoke City",
       "league": "İNCL",
-      "at": "01.01.2027 13:58",
-      "count": 3
+      "at": "01.01.2027 14:19",
+      "count": 6
+    },
+    {
+      "home": "Wrexham AFC",
+      "away": "Bolton Wanderers",
+      "league": "İNCL",
+      "at": "01.01.2027 14:18",
+      "count": 7
+    },
+    {
+      "home": "Birmingham City",
+      "away": "Portsmouth",
+      "league": "İNCL",
+      "at": "01.01.2027 14:17",
+      "count": 6
     },
     {
       "home": "Swansea",
       "away": "Charlton Athletic",
       "league": "İNCL",
-      "at": "01.01.2027 13:57",
-      "count": 3
+      "at": "01.01.2027 14:17",
+      "count": 5
+    },
+    {
+      "home": "Norwich City",
+      "away": "Lincoln City",
+      "league": "İNCL",
+      "at": "01.01.2027 14:16",
+      "count": 5
+    },
+    {
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "at": "01.01.2027 14:16",
+      "count": 10
     },
     {
       "home": "Middlesbrough",
@@ -431,41 +466,6 @@
       "league": "İNCL",
       "at": "01.01.2027 13:39",
       "count": 10
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Bolton Wanderers",
-      "league": "İNCL",
-      "at": "01.01.2027 13:22",
-      "count": 6
-    },
-    {
-      "home": "Bristol City",
-      "away": "West Ham United",
-      "league": "İNCL",
-      "at": "01.01.2027 13:21",
-      "count": 10
-    },
-    {
-      "home": "Derby County",
-      "away": "Blackburn",
-      "league": "İNCL",
-      "at": "01.01.2027 11:50",
-      "count": 6
-    },
-    {
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "at": "01.01.2027 11:32",
-      "count": 6
-    },
-    {
-      "home": "Norwich City",
-      "away": "Lincoln City",
-      "league": "İNCL",
-      "at": "01.01.2027 11:18",
-      "count": 5
     }
   ],
   "paywall": {
