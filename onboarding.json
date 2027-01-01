@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 17:00",
+  "updatedAt": "01.01.2027 17:09",
   "config": {
     "pages": [
       "engine",
@@ -22,22 +22,22 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 143,
-      "lost": 68,
-      "total": 211,
-      "rate": 67.8
+      "won": 147,
+      "lost": 67,
+      "total": 214,
+      "rate": 68.7
     },
-    "totalAnalyses": 1812938,
+    "totalAnalyses": 1812961,
     "leagues": 247,
     "pro": {
-      "won": 740,
-      "lost": 269,
-      "total": 1009,
-      "rate": 73.3
+      "won": 739,
+      "lost": 268,
+      "total": 1007,
+      "rate": 73.4
     },
     "insights": {
-      "won": 1135,
-      "lost": 480,
+      "won": 1136,
+      "lost": 479,
       "total": 1615,
       "rate": 70.3
     },
@@ -52,6 +52,20 @@
   },
   "recentWins": [
     {
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "date": "01.01.2027 15:00",
+      "prediction": "HT/FT 2/2",
+      "odds": 2.03,
+      "probability": 100.0,
+      "patternScore": 57.06,
+      "aiScore": 51,
+      "firstHalf": "0 - 1",
+      "finalScore": "1 - 2",
+      "pro": true
+    },
+    {
       "home": "Naft Maysan",
       "away": "Karbala",
       "league": "IRAK",
@@ -63,6 +77,20 @@
       "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 2",
+      "pro": true
+    },
+    {
+      "home": "Wigan Athletic",
+      "away": "Bradford City",
+      "league": "İN1",
+      "date": "01.01.2027 15:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.69,
+      "probability": 73.07692307692307,
+      "patternScore": 68.38,
+      "aiScore": 51,
+      "firstHalf": "1 - 0",
+      "finalScore": "1 - 1",
       "pro": true
     },
     {
@@ -80,45 +108,17 @@
       "pro": true
     },
     {
-      "home": "Halaba Ketema",
-      "away": "Hawassa City FC",
-      "league": "ETH",
-      "date": "01.01.2027 13:00",
-      "prediction": "1st Half Double Chance 12",
-      "odds": 1.62,
-      "probability": 100.0,
-      "patternScore": 57.06,
-      "aiScore": 52,
-      "firstHalf": "1 - 0",
-      "finalScore": "1 - 1",
-      "pro": false
-    },
-    {
-      "home": "Dunbeholden",
-      "away": "Montego Bay Uni",
-      "league": "JAM",
-      "date": "30.12.2026 20:00",
-      "prediction": "Handicap (2:0) 1",
-      "odds": 1.56,
-      "probability": 75.0,
-      "patternScore": 63.65,
-      "aiScore": 52,
-      "firstHalf": "0 - 0",
-      "finalScore": "2 - 2",
-      "pro": false
-    },
-    {
-      "home": "Central Coast Mariners",
-      "away": "Melbourne City FC",
-      "league": "AVUSTW",
-      "date": "31.12.2026 05:15",
-      "prediction": "Match Result 2",
-      "odds": 1.54,
-      "probability": 85.71,
-      "patternScore": 68.16,
-      "aiScore": 53,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 1",
+      "home": "Middlesbrough",
+      "away": "Preston North End",
+      "league": "İNCL",
+      "date": "01.01.2027 15:00",
+      "prediction": "Handicap (0:1) 1",
+      "odds": 1.63,
+      "probability": 83.33333333333334,
+      "patternScore": 67.08,
+      "aiScore": 51,
+      "firstHalf": "4 - 0",
+      "finalScore": "7 - 1",
       "pro": false
     }
   ],
@@ -243,6 +243,14 @@
   "ticker": [
     {
       "type": "won",
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "prediction": "HT/FT 2/2",
+      "odds": 2.03,
+      "at": "01.01.2027 15:00"
+    },
+    {
+      "type": "won",
       "home": "Naft Maysan",
       "away": "Karbala",
       "prediction": "1st Half Result X",
@@ -251,27 +259,19 @@
     },
     {
       "type": "won",
+      "home": "Wigan Athletic",
+      "away": "Bradford City",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.69,
+      "at": "01.01.2027 15:00"
+    },
+    {
+      "type": "won",
       "home": "Dundee United",
       "away": "Celtic",
       "prediction": "1st Half Double Chance 1X",
       "odds": 1.65,
       "at": "30.12.2026 19:45"
-    },
-    {
-      "type": "won",
-      "home": "Halaba Ketema",
-      "away": "Hawassa City FC",
-      "prediction": "1st Half Double Chance 12",
-      "odds": 1.62,
-      "at": "01.01.2027 13:00"
-    },
-    {
-      "type": "won",
-      "home": "Dunbeholden",
-      "away": "Montego Bay Uni",
-      "prediction": "Handicap (2:0) 1",
-      "odds": 1.56,
-      "at": "30.12.2026 20:00"
     },
     {
       "type": "updated",
@@ -329,8 +329,8 @@
     "date": "01.01.2027 20:00",
     "matchCode": "4481196",
     "odds": 1.12,
-    "patternScore": 69.61,
-    "patternText": "155.488/223.356",
+    "patternScore": 69.62,
+    "patternText": "155.830/223.828",
     "aiScore": 93,
     "picks": 3
   },
@@ -342,8 +342,8 @@
       "date": "01.01.2027 20:00",
       "matchCode": "4481196",
       "odds": 1.12,
-      "patternScore": 69.61,
-      "patternText": "155.488/223.356",
+      "patternScore": 69.62,
+      "patternText": "155.830/223.828",
       "aiScore": 93,
       "picks": 3
     },
@@ -354,8 +354,8 @@
       "date": "01.01.2027 19:45",
       "matchCode": "4520135",
       "odds": 1.08,
-      "patternScore": 71.21,
-      "patternText": "243.951/342.561",
+      "patternScore": 71.22,
+      "patternText": "244.405/343.145",
       "aiScore": 98,
       "picks": 1
     },
@@ -367,7 +367,7 @@
       "matchCode": "4546789",
       "odds": 1.25,
       "patternScore": 66.9,
-      "patternText": "221.615/331.264",
+      "patternText": "221.697/331.382",
       "aiScore": 62,
       "picks": 4
     },
@@ -379,7 +379,7 @@
       "matchCode": "4527616",
       "odds": 1.38,
       "patternScore": 68.49,
-      "patternText": "335.103/489.308",
+      "patternText": "335.247/489.512",
       "aiScore": 55,
       "picks": 1
     },
@@ -391,8 +391,8 @@
       "matchCode": "4544815",
       "odds": 1.17,
       "patternScore": 69.31,
-      "patternText": "355.220/512.486",
-      "aiScore": 71,
+      "patternText": "355.372/512.710",
+      "aiScore": 70,
       "picks": 1
     }
   ],
@@ -401,7 +401,7 @@
       "home": "Leeds United",
       "away": "Everton",
       "league": "İNP",
-      "at": "01.01.2027 16:31",
+      "at": "01.01.2027 17:09",
       "count": 5
     },
     {
