@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 11:35",
+  "updatedAt": "01.01.2027 11:43",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 66,
       "rate": 59.1
     },
-    "totalAnalyses": 1811142,
+    "totalAnalyses": 1811167,
     "leagues": 248,
     "pro": {
       "won": 676,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1312,
-    "analyses30d": 15395
+    "analyses24h": 1309,
+    "analyses30d": 15392
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 5
     },
     {
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "date": "01.01.2027 12:30",
-      "matchCode": "4488974",
-      "odds": 1.51,
-      "patternScore": 67.79,
-      "patternText": "255.797/377.358",
-      "aiScore": 52,
-      "picks": 4
-    },
-    {
       "home": "Wycombe Wanderers",
       "away": "Leicester City",
       "league": "İN1",
@@ -372,18 +360,6 @@
       "picks": 7
     },
     {
-      "home": "Bromley",
-      "away": "Stevenage",
-      "league": "İN1",
-      "date": "01.01.2027 15:00",
-      "matchCode": "4489500",
-      "odds": 1.37,
-      "patternScore": 68.21,
-      "patternText": "252.885/370.753",
-      "aiScore": 55,
-      "picks": 6
-    },
-    {
       "home": "Leyton Orient",
       "away": "Oxford United",
       "league": "İN1",
@@ -393,6 +369,30 @@
       "patternScore": 68.52,
       "patternText": "281.867/411.372",
       "aiScore": 59,
+      "picks": 3
+    },
+    {
+      "home": "NEOM SC",
+      "away": "Al Ahli Jeddah",
+      "league": "SUUD",
+      "date": "01.01.2027 14:00",
+      "matchCode": "4522665",
+      "odds": 1.29,
+      "patternScore": 68.3,
+      "patternText": "273.030/399.753",
+      "aiScore": 61,
+      "picks": 4
+    },
+    {
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "date": "01.01.2027 15:00",
+      "matchCode": "4488970",
+      "odds": 1.28,
+      "patternScore": 68.4,
+      "patternText": "188.774/275.999",
+      "aiScore": 63,
       "picks": 3
     }
   ],
