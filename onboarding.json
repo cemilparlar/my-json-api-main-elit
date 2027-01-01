@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 16:52",
+  "updatedAt": "01.01.2027 17:00",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 46,
-      "lost": 25,
-      "total": 71,
-      "rate": 64.8
+      "won": 143,
+      "lost": 68,
+      "total": 211,
+      "rate": 67.8
     },
-    "totalAnalyses": 1812918,
+    "totalAnalyses": 1812938,
     "leagues": 247,
     "pro": {
-      "won": 672,
-      "lost": 257,
-      "total": 929,
-      "rate": 72.3
+      "won": 740,
+      "lost": 269,
+      "total": 1009,
+      "rate": 73.3
     },
     "insights": {
-      "won": 1047,
-      "lost": 450,
-      "total": 1497,
-      "rate": 69.9
+      "won": 1135,
+      "lost": 480,
+      "total": 1615,
+      "rate": 70.3
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1296,
-    "analyses30d": 15310
+    "analyses24h": 1293,
+    "analyses30d": 15281
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 1.56,
       "probability": 75.0,
       "patternScore": 63.65,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "2 - 2",
       "pro": false
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "Burnley",
-    "away": "Sheffield United",
-    "league": "İNCL",
-    "date": "01.01.2027 17:30",
-    "matchCode": "4488971",
-    "odds": 1.21,
-    "patternScore": 68.22,
-    "patternText": "268.993/394.314",
-    "aiScore": 60,
+    "home": "Leeds United",
+    "away": "Everton",
+    "league": "İNP",
+    "date": "01.01.2027 20:00",
+    "matchCode": "4481196",
+    "odds": 1.12,
+    "patternScore": 69.61,
+    "patternText": "155.488/223.356",
+    "aiScore": 93,
     "picks": 3
   },
   "todayList": [
-    {
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "league": "İNCL",
-      "date": "01.01.2027 17:30",
-      "matchCode": "4488971",
-      "odds": 1.21,
-      "patternScore": 68.22,
-      "patternText": "268.993/394.314",
-      "aiScore": 60,
-      "picks": 3
-    },
     {
       "home": "Leeds United",
       "away": "Everton",
@@ -393,6 +381,18 @@
       "patternScore": 68.49,
       "patternText": "335.103/489.308",
       "aiScore": 55,
+      "picks": 1
+    },
+    {
+      "home": "Juventus U20",
+      "away": "Bologna U20",
+      "league": "İTAPŞ1",
+      "date": "02.01.2027 10:00",
+      "matchCode": "4544815",
+      "odds": 1.17,
+      "patternScore": 69.31,
+      "patternText": "355.220/512.486",
+      "aiScore": 71,
       "picks": 1
     }
   ],
