@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 15:55",
+  "updatedAt": "01.01.2027 16:03",
   "config": {
     "pages": [
       "engine",
@@ -23,22 +23,22 @@
     "days": 7,
     "last24h": {
       "won": 40,
-      "lost": 21,
-      "total": 61,
-      "rate": 65.6
+      "lost": 23,
+      "total": 63,
+      "rate": 63.5
     },
-    "totalAnalyses": 1812560,
-    "leagues": 248,
+    "totalAnalyses": 1812691,
+    "leagues": 247,
     "pro": {
-      "won": 666,
-      "lost": 253,
-      "total": 919,
-      "rate": 72.5
+      "won": 668,
+      "lost": 255,
+      "total": 923,
+      "rate": 72.4
     },
     "insights": {
-      "won": 1039,
-      "lost": 447,
-      "total": 1486,
+      "won": 1041,
+      "lost": 449,
+      "total": 1490,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1297,
-    "analyses30d": 15341
+    "analyses24h": 1295,
+    "analyses30d": 15328
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 3
     },
     {
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "league": "SUUD",
-      "date": "01.01.2027 16:30",
-      "matchCode": "4522662",
-      "odds": 1.11,
-      "patternScore": 68.82,
-      "patternText": "295.420/429.282",
-      "aiScore": 86,
-      "picks": 3
-    },
-    {
       "home": "Colwyn Bay",
       "away": "Caernarfon Town",
       "league": "GAL",
@@ -394,6 +382,18 @@
       "patternText": "243.865/342.455",
       "aiScore": 98,
       "picks": 1
+    },
+    {
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "league": "AVUS",
+      "date": "02.01.2027 04:00",
+      "matchCode": "4546789",
+      "odds": 1.25,
+      "patternScore": 66.9,
+      "patternText": "221.607/331.244",
+      "aiScore": 62,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
