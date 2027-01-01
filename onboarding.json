@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 14:24",
+  "updatedAt": "01.01.2027 14:32",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 23,
-      "lost": 16,
-      "total": 39,
-      "rate": 59.0
+      "won": 26,
+      "lost": 18,
+      "total": 44,
+      "rate": 59.1
     },
-    "totalAnalyses": 1811936,
+    "totalAnalyses": 1811986,
     "leagues": 248,
     "pro": {
-      "won": 653,
-      "lost": 250,
-      "total": 903,
-      "rate": 72.3
+      "won": 657,
+      "lost": 251,
+      "total": 908,
+      "rate": 72.4
     },
     "insights": {
-      "won": 1022,
-      "lost": 442,
-      "total": 1464,
-      "rate": 69.8
+      "won": 1027,
+      "lost": 443,
+      "total": 1470,
+      "rate": 69.9
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1315,
-    "analyses30d": 15367
+    "analyses24h": 1305,
+    "analyses30d": 15356
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.34,
       "probability": 100.0,
       "patternScore": 56.73,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 1",
       "pro": true
@@ -294,12 +294,6 @@
     {
       "type": "updated",
       "at": "01.01.2027 14:17",
-      "home": "York",
-      "away": "Salford City"
-    },
-    {
-      "type": "updated",
-      "at": "01.01.2027 14:17",
       "home": "Wigan Athletic",
       "away": "Bradford City"
     },
@@ -320,80 +314,86 @@
       "at": "01.01.2027 14:16",
       "home": "Bristol City",
       "away": "West Ham United"
+    },
+    {
+      "type": "updated",
+      "at": "01.01.2027 13:04",
+      "home": "Reading",
+      "away": "MK Dons"
     }
   ],
   "today": {
-    "home": "Bristol City",
-    "away": "West Ham United",
-    "league": "İNCL",
-    "date": "01.01.2027 15:00",
-    "matchCode": "4488970",
-    "odds": 4.16,
-    "patternScore": 67.5,
-    "patternText": "274.183/406.187",
-    "aiScore": 50,
-    "picks": 9
+    "home": "Leeds United",
+    "away": "Everton",
+    "league": "İNP",
+    "date": "01.01.2027 20:00",
+    "matchCode": "4481196",
+    "odds": 1.28,
+    "patternScore": 68.43,
+    "patternText": "259.578/379.350",
+    "aiScore": 61,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Bristol City",
-      "away": "West Ham United",
-      "league": "İNCL",
-      "date": "01.01.2027 15:00",
-      "matchCode": "4488970",
-      "odds": 4.16,
-      "patternScore": 67.5,
-      "patternText": "274.183/406.187",
-      "aiScore": 50,
-      "picks": 9
-    },
     {
       "home": "Leeds United",
       "away": "Everton",
       "league": "İNP",
       "date": "01.01.2027 20:00",
       "matchCode": "4481196",
-      "odds": 1.59,
-      "patternScore": 68.08,
-      "patternText": "242.087/355.593",
-      "aiScore": 53,
-      "picks": 2
-    },
-    {
-      "home": "Middlesbrough",
-      "away": "Preston North End",
-      "league": "İNCL",
-      "date": "01.01.2027 15:00",
-      "matchCode": "4488973",
-      "odds": 1.59,
-      "patternScore": 67.15,
-      "patternText": "185.725/276.586",
-      "aiScore": 51,
+      "odds": 1.28,
+      "patternScore": 68.43,
+      "patternText": "259.578/379.350",
+      "aiScore": 61,
       "picks": 4
     },
     {
-      "home": "Leyton Orient",
-      "away": "Oxford United",
-      "league": "İN1",
-      "date": "01.01.2027 15:00",
-      "matchCode": "4489502",
-      "odds": 1.31,
-      "patternScore": 68.52,
-      "patternText": "281.877/411.382",
-      "aiScore": 59,
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "league": "İNCL",
+      "date": "01.01.2027 17:30",
+      "matchCode": "4488971",
+      "odds": 1.21,
+      "patternScore": 68.22,
+      "patternText": "268.807/394.046",
+      "aiScore": 62,
       "picks": 3
     },
     {
-      "home": "Grimsby Town",
-      "away": "Tranmere Rovers",
-      "league": "İN2",
-      "date": "01.01.2027 15:00",
-      "matchCode": "4490053",
-      "odds": 1.26,
-      "patternScore": 68.4,
-      "patternText": "258.949/378.600",
-      "aiScore": 64,
-      "picks": 2
+      "home": "Colwyn Bay",
+      "away": "Caernarfon Town",
+      "league": "GAL",
+      "date": "01.01.2027 17:15",
+      "matchCode": "4508524",
+      "odds": 1.12,
+      "patternScore": 69.59,
+      "patternText": "303.377/435.931",
+      "aiScore": 83,
+      "picks": 1
+    },
+    {
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "league": "SUUD",
+      "date": "01.01.2027 16:30",
+      "matchCode": "4522662",
+      "odds": 1.1,
+      "patternScore": 69.27,
+      "patternText": "283.192/408.802",
+      "aiScore": 92,
+      "picks": 4
+    },
+    {
+      "home": "Khuraitiat",
+      "away": "Al Waab",
+      "league": "KATEK",
+      "date": "01.01.2027 16:00",
+      "matchCode": "4595094",
+      "odds": 1.09,
+      "patternScore": 70.58,
+      "patternText": "266.704/377.884",
+      "aiScore": 90,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
