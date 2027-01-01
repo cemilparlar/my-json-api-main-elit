@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 06:45",
+  "updatedAt": "01.01.2027 06:53",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 83,
       "rate": 54.2
     },
-    "totalAnalyses": 1809994,
+    "totalAnalyses": 1810000,
     "leagues": 248,
     "pro": {
       "won": 676,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1308,
-    "analyses30d": 15397
+    "analyses24h": 1307,
+    "analyses30d": 15396
   },
   "recentWins": [
     {
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "01.01.2027 06:47",
+      "home": "Al-Rayyan",
+      "away": "Al-Ain"
+    },
+    {
+      "type": "updated",
       "at": "01.01.2027 03:12",
       "home": "Auckland",
       "away": "Adelaide United"
@@ -311,7 +317,7 @@
     },
     {
       "type": "analysis",
-      "count": 1308
+      "count": 1307
     }
   ],
   "today": {
@@ -352,6 +358,18 @@
       "picks": 1
     },
     {
+      "home": "Abha",
+      "away": "Al Fateh",
+      "league": "SUUD",
+      "date": "01.01.2027 12:50",
+      "matchCode": "4522657",
+      "odds": 1.12,
+      "patternScore": 70.46,
+      "patternText": "343.813/487.974",
+      "aiScore": 91,
+      "picks": 2
+    },
+    {
       "home": "Mekelakeya",
       "away": "Adama City FC",
       "league": "ETH",
@@ -373,18 +391,6 @@
       "patternScore": 70.53,
       "patternText": "352.964/500.476",
       "aiScore": 94,
-      "picks": 1
-    },
-    {
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "league": "İNCL",
-      "date": "01.01.2027 12:30",
-      "matchCode": "4488974",
-      "odds": 1.09,
-      "patternScore": 70.74,
-      "patternText": "208.882/295.269",
-      "aiScore": 95,
       "picks": 1
     }
   ],
