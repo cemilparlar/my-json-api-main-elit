@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 12:58",
+  "updatedAt": "01.01.2027 13:06",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 29,
-      "lost": 24,
-      "total": 53,
-      "rate": 54.7
+      "won": 27,
+      "lost": 21,
+      "total": 48,
+      "rate": 56.2
     },
     "totalAnalyses": 1811449,
     "leagues": 248,
     "pro": {
       "won": 670,
-      "lost": 259,
-      "total": 929,
-      "rate": 72.1
+      "lost": 258,
+      "total": 928,
+      "rate": 72.2
     },
     "insights": {
       "won": 1044,
-      "lost": 454,
-      "total": 1498,
+      "lost": 453,
+      "total": 1497,
       "rate": 69.7
     },
     "coupons": {
@@ -48,7 +48,7 @@
       "rate": 0.0
     },
     "analyses24h": 1296,
-    "analyses30d": 15358
+    "analyses30d": 15342
   },
   "recentWins": [
     {
@@ -80,20 +80,6 @@
       "pro": true
     },
     {
-      "home": "Buriram United",
-      "away": "BG Pathum United",
-      "league": "TAY",
-      "date": "30.12.2026 11:00",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.84,
-      "probability": 72.73,
-      "patternScore": 67.58,
-      "aiScore": 51,
-      "firstHalf": "0 - 0",
-      "finalScore": "0 - 2",
-      "pro": false
-    },
-    {
       "home": "Dundee United",
       "away": "Celtic",
       "league": "İKP",
@@ -119,6 +105,20 @@
       "aiScore": 52,
       "firstHalf": "0 - 0",
       "finalScore": "2 - 2",
+      "pro": false
+    },
+    {
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City FC",
+      "league": "AVUSTW",
+      "date": "31.12.2026 05:15",
+      "prediction": "Match Result 2",
+      "odds": 1.54,
+      "probability": 85.71,
+      "patternScore": 68.16,
+      "aiScore": 53,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 1",
       "pro": false
     }
   ],
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
-      "home": "Buriram United",
-      "away": "BG Pathum United",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.84,
-      "at": "30.12.2026 11:00"
-    },
-    {
-      "type": "won",
       "home": "Dundee United",
       "away": "Celtic",
       "prediction": "1st Half Double Chance 1X",
       "odds": 1.65,
       "at": "30.12.2026 19:45"
+    },
+    {
+      "type": "won",
+      "home": "Dunbeholden",
+      "away": "Montego Bay Uni",
+      "prediction": "Handicap (2:0) 1",
+      "odds": 1.56,
+      "at": "30.12.2026 20:00"
     },
     {
       "type": "updated",
@@ -317,7 +317,7 @@
     },
     {
       "type": "updated",
-      "at": "01.01.2027 11:18",
+      "at": "01.01.2027 13:04",
       "home": "Reading",
       "away": "MK Dons"
     }
