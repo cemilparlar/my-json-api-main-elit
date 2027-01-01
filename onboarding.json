@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 06:20",
+  "updatedAt": "01.01.2027 06:28",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 83,
       "rate": 54.2
     },
-    "totalAnalyses": 1809983,
+    "totalAnalyses": 1809985,
     "leagues": 248,
     "pro": {
       "won": 676,
@@ -275,6 +275,12 @@
     },
     {
       "type": "updated",
+      "at": "01.01.2027 06:28",
+      "home": "Al-Qwarah",
+      "away": "Mudhar"
+    },
+    {
+      "type": "updated",
       "at": "01.01.2027 03:12",
       "home": "Auckland",
       "away": "Adelaide United"
@@ -293,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "01.01.2027 02:16",
+      "at": "01.01.2027 06:27",
       "home": "Western Sydney Wanderers",
       "away": "Macarthur FC"
     },
@@ -315,18 +321,30 @@
     }
   ],
   "today": {
-    "home": "Western Sydney Wanderers",
-    "away": "Macarthur FC",
-    "league": "AVUS",
-    "date": "01.01.2027 08:00",
-    "matchCode": "4546788",
-    "odds": 1.06,
-    "patternScore": 65.67,
-    "patternText": "217.282/330.869",
-    "aiScore": 98,
+    "home": "Al-Qwarah",
+    "away": "Mudhar",
+    "league": "SUUD2",
+    "date": "01.01.2027 12:25",
+    "matchCode": "4581276",
+    "odds": 1.07,
+    "patternScore": 70.64,
+    "patternText": "337.342/477.548",
+    "aiScore": 87,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Al-Qwarah",
+      "away": "Mudhar",
+      "league": "SUUD2",
+      "date": "01.01.2027 12:25",
+      "matchCode": "4581276",
+      "odds": 1.07,
+      "patternScore": 70.64,
+      "patternText": "337.342/477.548",
+      "aiScore": 87,
+      "picks": 1
+    },
     {
       "home": "Western Sydney Wanderers",
       "away": "Macarthur FC",
@@ -374,18 +392,6 @@
       "patternText": "316.571/463.725",
       "aiScore": 53,
       "picks": 4
-    },
-    {
-      "home": "York",
-      "away": "Salford City",
-      "league": "İN2",
-      "date": "01.01.2027 15:00",
-      "matchCode": "4490060",
-      "odds": 1.35,
-      "patternScore": 69.06,
-      "patternText": "351.748/509.348",
-      "aiScore": 55,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
