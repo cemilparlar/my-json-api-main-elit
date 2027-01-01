@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 07:01",
+  "updatedAt": "01.01.2027 07:10",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 83,
       "rate": 54.2
     },
-    "totalAnalyses": 1810004,
+    "totalAnalyses": 1810014,
     "leagues": 248,
     "pro": {
       "won": 676,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1307,
-    "analyses30d": 15395
+    "analyses24h": 1313,
+    "analyses30d": 15401
   },
   "recentWins": [
     {
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "01.01.2027 07:09",
+      "home": "Abha",
+      "away": "Al Fateh"
+    },
+    {
+      "type": "updated",
       "at": "01.01.2027 03:12",
       "home": "Auckland",
       "away": "Adelaide United"
@@ -304,14 +310,16 @@
       "away": "Macarthur FC"
     },
     {
+      "type": "updated",
+      "at": "01.01.2027 07:09",
+      "home": "Halaba Ketema",
+      "away": "Hawassa City FC"
+    },
+    {
       "type": "kickoff",
       "home": "Western Sydney Wanderers",
       "away": "Macarthur FC",
       "at": "01.01.2027 08:00"
-    },
-    {
-      "type": "analysis",
-      "count": 1307
     }
   ],
   "today": {
