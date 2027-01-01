@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 01:16",
+  "updatedAt": "01.01.2027 01:24",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1306,
-    "analyses30d": 15389
+    "analyses24h": 1305,
+    "analyses30d": 15388
   },
   "recentWins": [
     {
@@ -299,34 +299,22 @@
     },
     {
       "type": "analysis",
-      "count": 1306
+      "count": 1305
     }
   ],
   "today": {
-    "home": "North District FC",
-    "away": "Eastern AA",
-    "league": "HK1",
-    "date": "01.01.2027 07:00",
-    "matchCode": "4527615",
-    "odds": 1.38,
-    "patternScore": 68.4,
-    "patternText": "249.617/364.929",
-    "aiScore": 55,
-    "picks": 1
+    "home": "Auckland",
+    "away": "Adelaide United",
+    "league": "AVUS",
+    "date": "01.01.2027 04:00",
+    "matchCode": "4546787",
+    "odds": 1.2,
+    "patternScore": 68.64,
+    "patternText": "146.769/213.823",
+    "aiScore": 64,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "North District FC",
-      "away": "Eastern AA",
-      "league": "HK1",
-      "date": "01.01.2027 07:00",
-      "matchCode": "4527615",
-      "odds": 1.38,
-      "patternScore": 68.4,
-      "patternText": "249.617/364.929",
-      "aiScore": 55,
-      "picks": 1
-    },
     {
       "home": "Auckland",
       "away": "Adelaide United",
@@ -336,7 +324,7 @@
       "odds": 1.2,
       "patternScore": 68.64,
       "patternText": "146.769/213.823",
-      "aiScore": 65,
+      "aiScore": 64,
       "picks": 4
     },
     {
@@ -345,10 +333,22 @@
       "league": "JPK",
       "date": "01.01.2027 04:45",
       "matchCode": "4595091",
-      "odds": 1.12,
-      "patternScore": 70.33,
-      "patternText": "498.311/708.547",
-      "aiScore": 90,
+      "odds": 1.19,
+      "patternScore": 69.18,
+      "patternText": "387.827/560.575",
+      "aiScore": 64,
+      "picks": 2
+    },
+    {
+      "home": "North District FC",
+      "away": "Eastern AA",
+      "league": "HK1",
+      "date": "01.01.2027 07:00",
+      "matchCode": "4527615",
+      "odds": 1.05,
+      "patternScore": 69.84,
+      "patternText": "269.745/386.243",
+      "aiScore": 95,
       "picks": 1
     },
     {
