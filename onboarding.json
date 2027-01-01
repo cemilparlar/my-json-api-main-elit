@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 14:57",
+  "updatedAt": "01.01.2027 15:05",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 34,
+      "won": 37,
       "lost": 21,
-      "total": 55,
-      "rate": 61.8
+      "total": 58,
+      "rate": 63.8
     },
-    "totalAnalyses": 1812078,
+    "totalAnalyses": 1812091,
     "leagues": 248,
     "pro": {
-      "won": 664,
-      "lost": 252,
-      "total": 916,
+      "won": 667,
+      "lost": 253,
+      "total": 920,
       "rate": 72.5
     },
     "insights": {
-      "won": 1035,
-      "lost": 446,
-      "total": 1481,
+      "won": 1037,
+      "lost": 447,
+      "total": 1484,
       "rate": 69.9
     },
     "coupons": {
@@ -47,24 +47,10 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1305,
-    "analyses30d": 15356
+    "analyses24h": 1299,
+    "analyses30d": 15339
   },
   "recentWins": [
-    {
-      "home": "Mufulira Wande",
-      "away": "Red Arrows",
-      "league": "ZAM",
-      "date": "30.12.2026 13:00",
-      "prediction": "Match Result 1",
-      "odds": 3.34,
-      "probability": 100.0,
-      "patternScore": 56.73,
-      "aiScore": 50,
-      "firstHalf": "2 - 0",
-      "finalScore": "3 - 1",
-      "pro": true
-    },
     {
       "home": "Naft Maysan",
       "away": "Karbala",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": false
+    },
+    {
+      "home": "Al Gharraf",
+      "away": "Al Karma",
+      "league": "IRAK",
+      "date": "31.12.2026 13:30",
+      "prediction": "Both Teams to Score - No",
+      "odds": 1.41,
+      "probability": 100.0,
+      "patternScore": 55.84,
+      "aiScore": 52,
+      "firstHalf": "0 - 1",
+      "finalScore": "0 - 3",
+      "pro": true
     }
   ],
   "recentCoupons": [
@@ -243,14 +243,6 @@
   "ticker": [
     {
       "type": "won",
-      "home": "Mufulira Wande",
-      "away": "Red Arrows",
-      "prediction": "Match Result 1",
-      "odds": 3.34,
-      "at": "30.12.2026 13:00"
-    },
-    {
-      "type": "won",
       "home": "Naft Maysan",
       "away": "Karbala",
       "prediction": "1st Half Result X",
@@ -272,6 +264,14 @@
       "prediction": "Handicap (2:0) 1",
       "odds": 1.56,
       "at": "30.12.2026 20:00"
+    },
+    {
+      "type": "won",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City FC",
+      "prediction": "Match Result 2",
+      "odds": 1.54,
+      "at": "31.12.2026 05:15"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4481196",
     "odds": 1.28,
     "patternScore": 68.43,
-    "patternText": "259.620/379.412",
+    "patternText": "259.644/379.442",
     "aiScore": 61,
     "picks": 4
   },
@@ -343,7 +343,7 @@
       "matchCode": "4481196",
       "odds": 1.28,
       "patternScore": 68.43,
-      "patternText": "259.620/379.412",
+      "patternText": "259.644/379.442",
       "aiScore": 61,
       "picks": 4
     },
@@ -354,8 +354,8 @@
       "date": "01.01.2027 17:30",
       "matchCode": "4488971",
       "odds": 1.21,
-      "patternScore": 68.21,
-      "patternText": "268.869/394.152",
+      "patternScore": 68.22,
+      "patternText": "268.893/394.182",
       "aiScore": 60,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4508524",
       "odds": 1.12,
       "patternScore": 69.59,
-      "patternText": "303.419/436.001",
+      "patternText": "303.451/436.039",
       "aiScore": 84,
       "picks": 1
     },
@@ -379,7 +379,7 @@
       "matchCode": "4595094",
       "odds": 1.09,
       "patternScore": 70.58,
-      "patternText": "266.762/377.958",
+      "patternText": "266.778/377.980",
       "aiScore": 90,
       "picks": 1
     },
@@ -391,7 +391,7 @@
       "matchCode": "4520135",
       "odds": 1.08,
       "patternScore": 71.21,
-      "patternText": "243.813/342.381",
+      "patternText": "243.821/342.395",
       "aiScore": 98,
       "picks": 1
     }
