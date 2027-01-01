@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 19:27",
+  "updatedAt": "01.01.2027 19:35",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 159,
-      "lost": 76,
-      "total": 235,
-      "rate": 67.7
+      "won": 164,
+      "lost": 77,
+      "total": 241,
+      "rate": 68.0
     },
-    "totalAnalyses": 1813560,
+    "totalAnalyses": 1813633,
     "leagues": 247,
     "pro": {
-      "won": 745,
-      "lost": 273,
-      "total": 1018,
+      "won": 747,
+      "lost": 274,
+      "total": 1021,
       "rate": 73.2
     },
     "insights": {
-      "won": 1146,
-      "lost": 488,
-      "total": 1634,
-      "rate": 70.1
+      "won": 1151,
+      "lost": 489,
+      "total": 1640,
+      "rate": 70.2
     },
     "coupons": {
       "won": 0,
@@ -48,7 +48,7 @@
       "rate": 0.0
     },
     "analyses24h": 1294,
-    "analyses30d": 15233
+    "analyses30d": 15231
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "Leeds United",
-    "away": "Everton",
-    "league": "İNP",
-    "date": "01.01.2027 20:00",
-    "matchCode": "4481196",
-    "odds": 1.18,
-    "patternScore": 67.31,
-    "patternText": "98.836/146.847",
-    "aiScore": 86,
-    "picks": 3
+    "home": "Wellington Phoenix",
+    "away": "Newcastle Jets",
+    "league": "AVUS",
+    "date": "02.01.2027 04:00",
+    "matchCode": "4546789",
+    "odds": 1.25,
+    "patternScore": 66.9,
+    "patternText": "221.707/331.394",
+    "aiScore": 61,
+    "picks": 4
   },
   "todayList": [
-    {
-      "home": "Leeds United",
-      "away": "Everton",
-      "league": "İNP",
-      "date": "01.01.2027 20:00",
-      "matchCode": "4481196",
-      "odds": 1.18,
-      "patternScore": 67.31,
-      "patternText": "98.836/146.847",
-      "aiScore": 86,
-      "picks": 3
-    },
     {
       "home": "Wellington Phoenix",
       "away": "Newcastle Jets",
@@ -356,7 +344,7 @@
       "odds": 1.25,
       "patternScore": 66.9,
       "patternText": "221.707/331.394",
-      "aiScore": 62,
+      "aiScore": 61,
       "picks": 4
     },
     {
@@ -394,6 +382,18 @@
       "patternText": "298.318/418.934",
       "aiScore": 94,
       "picks": 1
+    },
+    {
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "date": "02.01.2027 13:00",
+      "matchCode": "4492435",
+      "odds": 2.19,
+      "patternScore": 67.02,
+      "patternText": "353.298/527.181",
+      "aiScore": 51,
+      "picks": 6
     }
   ],
   "recentAnalyzed": [
