@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 13:22",
+  "updatedAt": "01.01.2027 13:31",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 25,
-      "lost": 21,
-      "total": 46,
-      "rate": 54.3
+      "won": 22,
+      "lost": 16,
+      "total": 38,
+      "rate": 57.9
     },
-    "totalAnalyses": 1811457,
+    "totalAnalyses": 1811656,
     "leagues": 248,
     "pro": {
-      "won": 670,
+      "won": 665,
       "lost": 258,
-      "total": 928,
-      "rate": 72.2
+      "total": 923,
+      "rate": 72.0
     },
     "insights": {
-      "won": 1044,
+      "won": 1039,
       "lost": 453,
-      "total": 1497,
-      "rate": 69.7
+      "total": 1492,
+      "rate": 69.6
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1296,
-    "analyses30d": 15344
+    "analyses24h": 1287,
+    "analyses30d": 15343
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 3.34,
       "probability": 100.0,
       "patternScore": 56.73,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "2 - 0",
       "finalScore": "3 - 1",
       "pro": true
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Penybont FC",
-    "away": "Cambrian",
-    "league": "GAL",
-    "date": "01.01.2027 14:30",
-    "matchCode": "4508526",
-    "odds": 1.72,
-    "patternScore": 67.95,
-    "patternText": "203.482/299.466",
-    "aiScore": 52,
-    "picks": 3
+    "home": "Bristol City",
+    "away": "West Ham United",
+    "league": "İNCL",
+    "date": "01.01.2027 15:00",
+    "matchCode": "4488970",
+    "odds": 4.16,
+    "patternScore": 67.5,
+    "patternText": "274.173/406.177",
+    "aiScore": 50,
+    "picks": 9
   },
   "todayList": [
+    {
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "league": "İNCL",
+      "date": "01.01.2027 15:00",
+      "matchCode": "4488970",
+      "odds": 4.16,
+      "patternScore": 67.5,
+      "patternText": "274.173/406.177",
+      "aiScore": 50,
+      "picks": 9
+    },
     {
       "home": "Penybont FC",
       "away": "Cambrian",
@@ -382,18 +394,6 @@
       "patternText": "258.939/378.590",
       "aiScore": 64,
       "picks": 2
-    },
-    {
-      "home": "Swindon Town",
-      "away": "Crawley Town",
-      "league": "İN2",
-      "date": "01.01.2027 15:00",
-      "matchCode": "4490058",
-      "odds": 1.26,
-      "patternScore": 68.42,
-      "patternText": "282.565/412.997",
-      "aiScore": 59,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
