@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 15:15",
+  "updatedAt": "02.01.2027 15:24",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 99,
-      "lost": 65,
-      "total": 164,
-      "rate": 60.4
+      "won": 105,
+      "lost": 70,
+      "total": 175,
+      "rate": 60.0
     },
-    "totalAnalyses": 1819291,
+    "totalAnalyses": 1819294,
     "leagues": 243,
     "pro": {
-      "won": 554,
-      "lost": 234,
-      "total": 788,
-      "rate": 70.3
+      "won": 557,
+      "lost": 236,
+      "total": 793,
+      "rate": 70.2
     },
     "insights": {
-      "won": 849,
-      "lost": 409,
-      "total": 1258,
-      "rate": 67.5
+      "won": 853,
+      "lost": 413,
+      "total": 1266,
+      "rate": 67.4
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1193,
-    "analyses30d": 15093
+    "analyses24h": 1186,
+    "analyses30d": 15086
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4475207",
     "odds": 1.56,
     "patternScore": 67.25,
-    "patternText": "354.666/527.374",
+    "patternText": "354.686/527.412",
     "aiScore": 54,
     "picks": 9
   },
@@ -343,7 +343,7 @@
       "matchCode": "4475207",
       "odds": 1.56,
       "patternScore": 67.25,
-      "patternText": "354.666/527.374",
+      "patternText": "354.686/527.412",
       "aiScore": 54,
       "picks": 9
     },
@@ -355,7 +355,7 @@
       "matchCode": "4476637",
       "odds": 1.47,
       "patternScore": 67.0,
-      "patternText": "350.805/523.573",
+      "patternText": "350.845/523.667",
       "aiScore": 53,
       "picks": 3
     },
@@ -366,8 +366,8 @@
       "date": "02.01.2027 20:00",
       "matchCode": "4595283",
       "odds": 1.43,
-      "patternScore": 68.13,
-      "patternText": "155.871/228.800",
+      "patternScore": 68.12,
+      "patternText": "155.887/228.830",
       "aiScore": 60,
       "picks": 3
     },
@@ -379,7 +379,7 @@
       "matchCode": "4595281",
       "odds": 1.38,
       "patternScore": 68.56,
-      "patternText": "247.706/361.311",
+      "patternText": "247.730/361.353",
       "aiScore": 59,
       "picks": 2
     },
@@ -391,24 +391,45 @@
       "matchCode": "4589863",
       "odds": 1.33,
       "patternScore": 67.97,
-      "patternText": "178.472/262.556",
+      "patternText": "178.488/262.586",
       "aiScore": 62,
       "picks": 1
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "Stade Brest",
+      "away": "Marseille",
+      "league": "FR1",
+      "at": "02.01.2027 15:22",
+      "count": 6
+    },
+    {
+      "home": "AS Roma",
+      "away": "Frosinone Calcio",
+      "league": "İTA",
+      "at": "02.01.2027 15:22",
+      "count": 5
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "at": "02.01.2027 15:22",
+      "count": 5
+    },
+    {
+      "home": "ESTAC Troyes",
+      "away": "Stade Rennais",
+      "league": "FR1",
+      "at": "02.01.2027 15:22",
+      "count": 7
+    },
+    {
       "home": "Sporting CP",
       "away": "CD Santa Clara",
       "league": "POR",
       "at": "02.01.2027 15:00",
-      "count": 4
-    },
-    {
-      "home": "Stade Brest",
-      "away": "Marseille",
-      "league": "FR1",
-      "at": "02.01.2027 14:59",
       "count": 4
     },
     {
@@ -426,25 +447,11 @@
       "count": 6
     },
     {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "02.01.2027 14:40",
-      "count": 5
-    },
-    {
       "home": "USL Dunkerque",
       "away": "Boulogne",
       "league": "FR2",
       "at": "02.01.2027 14:40",
       "count": 5
-    },
-    {
-      "home": "AS Roma",
-      "away": "Frosinone Calcio",
-      "league": "İTA",
-      "at": "02.01.2027 14:39",
-      "count": 15
     },
     {
       "home": "Levante UD",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "02.01.2027 14:28",
       "count": 13
-    },
-    {
-      "home": "Sunderland",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "02.01.2027 14:27",
-      "count": 4
     }
   ],
   "paywall": {
