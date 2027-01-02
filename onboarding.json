@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "01.01.2027 23:59",
+  "updatedAt": "02.01.2027 00:07",
   "config": {
     "pages": [
       "engine",
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1297,
-    "analyses30d": 15087
+    "analyses24h": 1296,
+    "analyses30d": 15086
   },
   "recentWins": [
     {
@@ -292,23 +292,53 @@
       "away": "Newcastle Jets"
     },
     {
+      "type": "updated",
+      "at": "01.01.2027 23:59",
+      "home": "Sydney FC Women",
+      "away": "Brisbane Roar Women"
+    },
+    {
       "type": "analysis",
-      "count": 1297
+      "count": 1296
     }
   ],
   "today": {
-    "home": "Kowloon City FC",
-    "away": "Shatin FC",
-    "league": "HK1",
-    "date": "02.01.2027 10:00",
-    "matchCode": "4527616",
-    "odds": 1.38,
-    "patternScore": 68.49,
-    "patternText": "335.291/489.580",
-    "aiScore": 55,
+    "home": "Canberra United",
+    "away": "Melbourne Victory",
+    "league": "AVUSTW",
+    "date": "02.01.2027 06:00",
+    "matchCode": "4551601",
+    "odds": 1.11,
+    "patternScore": 69.77,
+    "patternText": "343.961/492.997",
+    "aiScore": 81,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Canberra United",
+      "away": "Melbourne Victory",
+      "league": "AVUSTW",
+      "date": "02.01.2027 06:00",
+      "matchCode": "4551601",
+      "odds": 1.11,
+      "patternScore": 69.77,
+      "patternText": "343.961/492.997",
+      "aiScore": 81,
+      "picks": 1
+    },
+    {
+      "home": "Sydney FC Women",
+      "away": "Brisbane Roar Women",
+      "league": "AVUSTW",
+      "date": "02.01.2027 05:50",
+      "matchCode": "4551600",
+      "odds": 1.09,
+      "patternScore": 70.95,
+      "patternText": "242.254/341.451",
+      "aiScore": 95,
+      "picks": 1
+    },
     {
       "home": "Kowloon City FC",
       "away": "Shatin FC",
@@ -343,30 +373,6 @@
       "patternScore": 69.31,
       "patternText": "355.418/512.776",
       "aiScore": 70,
-      "picks": 1
-    },
-    {
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "league": "AVUS",
-      "date": "02.01.2027 08:40",
-      "matchCode": "4546790",
-      "odds": 1.16,
-      "patternScore": 68.83,
-      "patternText": "313.427/455.331",
-      "aiScore": 78,
-      "picks": 3
-    },
-    {
-      "home": "Canberra United",
-      "away": "Melbourne Victory",
-      "league": "AVUSTW",
-      "date": "02.01.2027 06:00",
-      "matchCode": "4551601",
-      "odds": 1.11,
-      "patternScore": 69.77,
-      "patternText": "343.961/492.997",
-      "aiScore": 81,
       "picks": 1
     }
   ],
