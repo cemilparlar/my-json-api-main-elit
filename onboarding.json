@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 10:22",
+  "updatedAt": "02.01.2027 10:34",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 256,
       "rate": 68.4
     },
-    "totalAnalyses": 1816749,
+    "totalAnalyses": 1816836,
     "leagues": 245,
     "pro": {
       "won": 751,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1350,
-    "analyses30d": 15127
+    "analyses24h": 1371,
+    "analyses30d": 15131
   },
   "recentWins": [
     {
@@ -116,7 +116,7 @@
       "odds": 1.68,
       "probability": 100.0,
       "patternScore": 57.51,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 3",
       "pro": true
@@ -293,6 +293,24 @@
     },
     {
       "type": "updated",
+      "at": "02.01.2027 10:24",
+      "home": "Levante UD",
+      "away": "Valencia CF"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 10:24",
+      "home": "Girona FC",
+      "away": "CE Sabadell"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 10:24",
+      "home": "Real Madrid Castilla",
+      "away": "Europa"
+    },
+    {
+      "type": "updated",
       "at": "02.01.2027 09:21",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC"
@@ -302,24 +320,6 @@
       "at": "02.01.2027 10:03",
       "home": "Guilsfield Fc",
       "away": "Newtown AFC"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 10:04",
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester United"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 09:21",
-      "home": "Dundee",
-      "away": "Dundee United"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 07:11",
-      "home": "Wealdstone",
-      "away": "Aldershot"
     }
   ],
   "today": {
@@ -398,6 +398,34 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "RCD Espanyol",
+      "away": "FC Barcelona",
+      "league": "İS1",
+      "at": "02.01.2027 10:27",
+      "count": 13
+    },
+    {
+      "home": "Stade Brest",
+      "away": "Marseille",
+      "league": "FR1",
+      "at": "02.01.2027 10:26",
+      "count": 4
+    },
+    {
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "league": "İS1",
+      "at": "02.01.2027 10:24",
+      "count": 8
+    },
+    {
+      "home": "Girona FC",
+      "away": "CE Sabadell",
+      "league": "İS2",
+      "at": "02.01.2027 10:24",
+      "count": 6
+    },
+    {
       "home": "Sunderland",
       "away": "Hull City",
       "league": "İNP",
@@ -438,34 +466,6 @@
       "league": "İNP",
       "at": "02.01.2027 10:04",
       "count": 10
-    },
-    {
-      "home": "Cagliari Calcio",
-      "away": "Genoa CFC",
-      "league": "İTA",
-      "at": "02.01.2027 09:21",
-      "count": 5
-    },
-    {
-      "home": "Torino FC",
-      "away": "Unione V.",
-      "league": "İTA",
-      "at": "02.01.2027 09:21",
-      "count": 7
-    },
-    {
-      "home": "Eibar",
-      "away": "Real Sociedad B",
-      "league": "İS2",
-      "at": "02.01.2027 09:00",
-      "count": 4
-    },
-    {
-      "home": "Leeds United",
-      "away": "Everton",
-      "league": "İNP",
-      "at": "01.01.2027 19:09",
-      "count": 5
     }
   ],
   "paywall": {
