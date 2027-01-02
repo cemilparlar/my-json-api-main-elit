@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 09:07",
+  "updatedAt": "02.01.2027 09:15",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 256,
       "rate": 68.4
     },
-    "totalAnalyses": 1815815,
+    "totalAnalyses": 1815894,
     "leagues": 245,
     "pro": {
       "won": 751,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1336,
-    "analyses30d": 15130
+    "analyses24h": 1332,
+    "analyses30d": 15126
   },
   "recentWins": [
     {
@@ -80,6 +80,20 @@
       "pro": true
     },
     {
+      "home": "Eastern District FC",
+      "away": "Lee Man FC",
+      "league": "HK1",
+      "date": "02.01.2027 07:00",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.91,
+      "probability": 73.68,
+      "patternScore": 68.04,
+      "aiScore": 51,
+      "firstHalf": "0 - 0",
+      "finalScore": "0 - 1",
+      "pro": true
+    },
+    {
       "home": "Wigan Athletic",
       "away": "Bradford City",
       "league": "İN1",
@@ -102,24 +116,10 @@
       "odds": 1.68,
       "probability": 100.0,
       "patternScore": 57.51,
-      "aiScore": 51,
+      "aiScore": 52,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 3",
       "pro": true
-    },
-    {
-      "home": "Middlesbrough",
-      "away": "Preston North End",
-      "league": "İNCL",
-      "date": "01.01.2027 15:00",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 1.63,
-      "probability": 83.33333333333334,
-      "patternScore": 67.08,
-      "aiScore": 51,
-      "firstHalf": "4 - 0",
-      "finalScore": "7 - 1",
-      "pro": false
     }
   ],
   "recentCoupons": [
@@ -259,19 +259,19 @@
     },
     {
       "type": "won",
+      "home": "Eastern District FC",
+      "away": "Lee Man FC",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.91,
+      "at": "02.01.2027 07:00"
+    },
+    {
+      "type": "won",
       "home": "Wigan Athletic",
       "away": "Bradford City",
       "prediction": "Total Goals 2-3",
       "odds": 1.69,
       "at": "01.01.2027 15:00"
-    },
-    {
-      "type": "won",
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "prediction": "Over 3.5 Goals",
-      "odds": 1.68,
-      "at": "02.01.2027 04:00"
     },
     {
       "type": "updated",
@@ -330,7 +330,7 @@
     "matchCode": "4519767",
     "odds": 2.35,
     "patternScore": 65.02,
-    "patternText": "398.877/613.486",
+    "patternText": "398.911/613.538",
     "aiScore": 50,
     "picks": 3
   },
@@ -343,7 +343,7 @@
       "matchCode": "4519767",
       "odds": 2.35,
       "patternScore": 65.02,
-      "patternText": "398.877/613.486",
+      "patternText": "398.911/613.538",
       "aiScore": 50,
       "picks": 3
     },
@@ -355,7 +355,7 @@
       "matchCode": "4508989",
       "odds": 1.98,
       "patternScore": 67.71,
-      "patternText": "366.317/540.982",
+      "patternText": "366.359/541.042",
       "aiScore": 51,
       "picks": 5
     },
@@ -367,7 +367,7 @@
       "matchCode": "4576100",
       "odds": 1.67,
       "patternScore": 68.17,
-      "patternText": "277.000/406.320",
+      "patternText": "277.022/406.352",
       "aiScore": 53,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4589860",
       "odds": 1.65,
       "patternScore": 68.45,
-      "patternText": "359.428/525.118",
+      "patternText": "359.462/525.170",
       "aiScore": 52,
       "picks": 2
     },
@@ -391,7 +391,7 @@
       "matchCode": "4508985",
       "odds": 1.54,
       "patternScore": 67.12,
-      "patternText": "284.141/423.359",
+      "patternText": "284.171/423.395",
       "aiScore": 55,
       "picks": 4
     }
