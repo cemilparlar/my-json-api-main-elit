@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 17:59",
+  "updatedAt": "02.01.2027 18:07",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 338,
-      "lost": 183,
-      "total": 521,
+      "won": 344,
+      "lost": 186,
+      "total": 530,
       "rate": 64.9
     },
-    "totalAnalyses": 1820554,
+    "totalAnalyses": 1820662,
     "leagues": 242,
     "pro": {
-      "won": 682,
-      "lost": 279,
-      "total": 961,
-      "rate": 71.0
+      "won": 678,
+      "lost": 280,
+      "total": 958,
+      "rate": 70.8
     },
     "insights": {
-      "won": 1041,
-      "lost": 490,
+      "won": 1039,
+      "lost": 492,
       "total": 1531,
-      "rate": 68.0
+      "rate": 67.9
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 0.0
     },
-    "analyses24h": 1183,
-    "analyses30d": 15056
+    "analyses24h": 1186,
+    "analyses30d": 15051
   },
   "recentWins": [
     {
@@ -94,20 +94,6 @@
       "pro": true
     },
     {
-      "home": "Naft Maysan",
-      "away": "Karbala",
-      "league": "IRAK",
-      "date": "31.12.2026 16:00",
-      "prediction": "1st Half Result X",
-      "odds": 1.96,
-      "probability": 100.0,
-      "patternScore": 55.66,
-      "aiScore": 51,
-      "firstHalf": "1 - 1",
-      "finalScore": "2 - 2",
-      "pro": true
-    },
-    {
       "home": "Eastern District FC",
       "away": "Lee Man FC",
       "league": "HK1",
@@ -120,6 +106,20 @@
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
       "pro": true
+    },
+    {
+      "home": "Stenhousemuir",
+      "away": "Partick Thistle",
+      "league": "İKCL",
+      "date": "02.01.2027 15:00",
+      "prediction": "Total Goals 2-3",
+      "odds": 1.74,
+      "probability": 81.81818181818183,
+      "patternScore": 67.94,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "1 - 2",
+      "pro": false
     }
   ],
   "recentCoupons": [
@@ -267,11 +267,17 @@
     },
     {
       "type": "won",
-      "home": "Naft Maysan",
-      "away": "Karbala",
-      "prediction": "1st Half Result X",
-      "odds": 1.96,
-      "at": "31.12.2026 16:00"
+      "home": "Eastern District FC",
+      "away": "Lee Man FC",
+      "prediction": "Under 2.5 Goals",
+      "odds": 1.91,
+      "at": "02.01.2027 07:00"
+    },
+    {
+      "type": "coupon",
+      "size": 3,
+      "odds": 1.53,
+      "at": "02.01.2027 18:07"
     },
     {
       "type": "coupon",
@@ -314,12 +320,6 @@
       "at": "02.01.2027 12:09",
       "home": "Fabril do Barreiro",
       "away": "Pontevedra CF"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 12:10",
-      "home": "Unionistas De",
-      "away": "UD Logrones"
     }
   ],
   "today": {
@@ -330,7 +330,7 @@
     "matchCode": "4476633",
     "odds": 1.57,
     "patternScore": 67.98,
-    "patternText": "200.679/295.187",
+    "patternText": "200.681/295.195",
     "aiScore": 53,
     "picks": 2
   },
@@ -343,7 +343,7 @@
       "matchCode": "4476633",
       "odds": 1.57,
       "patternScore": 67.98,
-      "patternText": "200.679/295.187",
+      "patternText": "200.681/295.195",
       "aiScore": 53,
       "picks": 2
     },
@@ -355,7 +355,7 @@
       "matchCode": "4595283",
       "odds": 1.43,
       "patternScore": 68.14,
-      "patternText": "156.611/229.844",
+      "patternText": "156.613/229.848",
       "aiScore": 61,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4475207",
       "odds": 1.21,
       "patternScore": 68.2,
-      "patternText": "388.204/569.228",
+      "patternText": "388.210/569.236",
       "aiScore": 63,
       "picks": 4
     },
@@ -379,7 +379,7 @@
       "matchCode": "4492893",
       "odds": 1.17,
       "patternScore": 69.23,
-      "patternText": "356.374/514.772",
+      "patternText": "356.380/514.780",
       "aiScore": 79,
       "picks": 1
     },
@@ -391,12 +391,26 @@
       "matchCode": "4476634",
       "odds": 1.17,
       "patternScore": 68.56,
-      "patternText": "333.267/486.090",
+      "patternText": "333.281/486.106",
       "aiScore": 67,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Lorient",
+      "away": "AJ Auxerre",
+      "league": "FR1",
+      "at": "02.01.2027 18:02",
+      "count": 7
+    },
+    {
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "league": "İTA",
+      "at": "02.01.2027 18:01",
+      "count": 6
+    },
     {
       "home": "Toulouse FC",
       "away": "Angers SCO",
@@ -410,13 +424,6 @@
       "league": "FR1",
       "at": "02.01.2027 17:42",
       "count": 7
-    },
-    {
-      "home": "AC Monza",
-      "away": "AC Milan",
-      "league": "İTA",
-      "at": "02.01.2027 17:41",
-      "count": 8
     },
     {
       "home": "AS Monaco",
@@ -445,13 +452,6 @@
       "league": "FR2",
       "at": "02.01.2027 17:22",
       "count": 6
-    },
-    {
-      "home": "FC Lorient",
-      "away": "AJ Auxerre",
-      "league": "FR1",
-      "at": "02.01.2027 16:41",
-      "count": 3
     },
     {
       "home": "Sporting CP",
