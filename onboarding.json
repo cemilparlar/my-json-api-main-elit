@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 08:50",
+  "updatedAt": "02.01.2027 08:58",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 247,
       "rate": 68.0
     },
-    "totalAnalyses": 1815755,
+    "totalAnalyses": 1815776,
     "leagues": 245,
     "pro": {
       "won": 750,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1336,
-    "analyses30d": 15129
+    "analyses24h": 1335,
+    "analyses30d": 15128
   },
   "recentWins": [
     {
@@ -102,7 +102,7 @@
       "odds": 1.68,
       "probability": 100.0,
       "patternScore": 57.51,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 3",
       "pro": true
@@ -356,8 +356,32 @@
       "odds": 1.8,
       "patternScore": 67.5,
       "patternText": "232.551/344.521",
-      "aiScore": 52,
+      "aiScore": 51,
       "picks": 4
+    },
+    {
+      "home": "Dubai United",
+      "away": "Al Ain",
+      "league": "BAE",
+      "date": "02.01.2027 12:55",
+      "matchCode": "4576100",
+      "odds": 1.67,
+      "patternScore": 68.17,
+      "patternText": "277.000/406.320",
+      "aiScore": 53,
+      "picks": 2
+    },
+    {
+      "home": "Olympique Khou",
+      "away": "Usm Oujda",
+      "league": "FAS2",
+      "date": "02.01.2027 14:30",
+      "matchCode": "4589860",
+      "odds": 1.65,
+      "patternScore": 68.45,
+      "patternText": "359.428/525.118",
+      "aiScore": 52,
+      "picks": 2
     },
     {
       "home": "Pontypridd Tow",
@@ -370,30 +394,6 @@
       "patternText": "284.141/423.359",
       "aiScore": 55,
       "picks": 4
-    },
-    {
-      "home": "Eibar",
-      "away": "Real Sociedad B",
-      "league": "İS2",
-      "date": "02.01.2027 13:00",
-      "matchCode": "4492890",
-      "odds": 1.53,
-      "patternScore": 67.86,
-      "patternText": "343.882/506.782",
-      "aiScore": 52,
-      "picks": 5
-    },
-    {
-      "home": "AS Rouisset",
-      "away": "MC Oran",
-      "league": "CZYR",
-      "date": "02.01.2027 13:00",
-      "matchCode": "4546195",
-      "odds": 1.51,
-      "patternScore": 65.45,
-      "patternText": "423.198/646.577",
-      "aiScore": 53,
-      "picks": 8
     }
   ],
   "recentAnalyzed": [
