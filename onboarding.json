@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 10:42",
+  "updatedAt": "02.01.2027 10:52",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 175,
-      "lost": 81,
-      "total": 256,
+      "won": 180,
+      "lost": 83,
+      "total": 263,
       "rate": 68.4
     },
-    "totalAnalyses": 1816894,
+    "totalAnalyses": 1816994,
     "leagues": 245,
     "pro": {
-      "won": 751,
-      "lost": 277,
-      "total": 1028,
-      "rate": 73.1
+      "won": 753,
+      "lost": 278,
+      "total": 1031,
+      "rate": 73.0
     },
     "insights": {
-      "won": 1156,
-      "lost": 502,
-      "total": 1658,
-      "rate": 69.7
+      "won": 1160,
+      "lost": 503,
+      "total": 1663,
+      "rate": 69.8
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1368,
-    "analyses30d": 15128
+    "analyses24h": 1383,
+    "analyses30d": 15143
   },
   "recentWins": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 09:21",
+      "at": "02.01.2027 10:46",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4508989",
     "odds": 1.98,
     "patternScore": 67.71,
-    "patternText": "366.359/541.042",
+    "patternText": "366.381/541.076",
     "aiScore": 51,
     "picks": 5
   },
@@ -343,7 +343,7 @@
       "matchCode": "4508989",
       "odds": 1.98,
       "patternScore": 67.71,
-      "patternText": "366.359/541.042",
+      "patternText": "366.381/541.076",
       "aiScore": 51,
       "picks": 5
     },
@@ -355,7 +355,7 @@
       "matchCode": "4589860",
       "odds": 1.65,
       "patternScore": 68.45,
-      "patternText": "359.462/525.170",
+      "patternText": "359.484/525.212",
       "aiScore": 52,
       "picks": 2
     },
@@ -367,7 +367,7 @@
       "matchCode": "4574680",
       "odds": 1.57,
       "patternScore": 68.14,
-      "patternText": "347.092/509.383",
+      "patternText": "347.114/509.417",
       "aiScore": 54,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4508985",
       "odds": 1.54,
       "patternScore": 67.12,
-      "patternText": "284.171/423.395",
+      "patternText": "284.185/423.413",
       "aiScore": 55,
       "picks": 4
     },
@@ -391,12 +391,40 @@
       "matchCode": "4546195",
       "odds": 1.51,
       "patternScore": 65.45,
-      "patternText": "423.232/646.629",
+      "patternText": "423.258/646.667",
       "aiScore": 53,
       "picks": 8
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "ACF Fiorentina",
+      "away": "SS Lazio",
+      "league": "İTA",
+      "at": "02.01.2027 10:50",
+      "count": 8
+    },
+    {
+      "home": "Torino FC",
+      "away": "Unione V.",
+      "league": "İTA",
+      "at": "02.01.2027 10:50",
+      "count": 5
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "02.01.2027 10:47",
+      "count": 4
+    },
+    {
+      "home": "Cagliari Calcio",
+      "away": "Genoa CFC",
+      "league": "İTA",
+      "at": "02.01.2027 10:46",
+      "count": 3
+    },
     {
       "home": "RCD Espanyol",
       "away": "FC Barcelona",
@@ -438,34 +466,6 @@
       "league": "İNP",
       "at": "02.01.2027 10:10",
       "count": 1
-    },
-    {
-      "home": "Nottingham Forest",
-      "away": "Fulham",
-      "league": "İNP",
-      "at": "02.01.2027 10:09",
-      "count": 6
-    },
-    {
-      "home": "ACF Fiorentina",
-      "away": "SS Lazio",
-      "league": "İTA",
-      "at": "02.01.2027 10:08",
-      "count": 4
-    },
-    {
-      "home": "Rayo Vallecano",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "02.01.2027 10:07",
-      "count": 3
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "02.01.2027 10:04",
-      "count": 10
     }
   ],
   "paywall": {
