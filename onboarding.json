@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 06:27",
+  "updatedAt": "02.01.2027 06:36",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 248,
       "rate": 67.7
     },
-    "totalAnalyses": 1815057,
+    "totalAnalyses": 1815071,
     "leagues": 246,
     "pro": {
       "won": 750,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1303,
-    "analyses30d": 15096
+    "analyses24h": 1312,
+    "analyses30d": 15105
   },
   "recentWins": [
     {
@@ -317,24 +317,36 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 05:18",
-      "home": "Juventus U20",
-      "away": "Bologna U20"
+      "at": "02.01.2027 06:28",
+      "home": "Al-Kawkab",
+      "away": "Al Qous"
     }
   ],
   "today": {
-    "home": "Cagliari Calcio",
-    "away": "Genoa CFC",
-    "league": "İTA",
-    "date": "02.01.2027 11:30",
-    "matchCode": "4475203",
-    "odds": 1.35,
-    "patternScore": 68.48,
-    "patternText": "350.859/512.366",
-    "aiScore": 59,
-    "picks": 3
+    "home": "Brighton & Hove Albion",
+    "away": "Manchester United",
+    "league": "İNP",
+    "date": "02.01.2027 12:30",
+    "matchCode": "4481194",
+    "odds": 1.39,
+    "patternScore": 68.61,
+    "patternText": "360.691/525.679",
+    "aiScore": 56,
+    "picks": 4
   },
   "todayList": [
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "league": "İNP",
+      "date": "02.01.2027 12:30",
+      "matchCode": "4481194",
+      "odds": 1.39,
+      "patternScore": 68.61,
+      "patternText": "360.691/525.679",
+      "aiScore": 56,
+      "picks": 4
+    },
     {
       "home": "Cagliari Calcio",
       "away": "Genoa CFC",
@@ -348,16 +360,16 @@
       "picks": 3
     },
     {
-      "home": "Western Sydney Wanderers",
-      "away": "Adelaide United",
-      "league": "AVUSTW",
-      "date": "02.01.2027 07:00",
-      "matchCode": "4551602",
+      "home": "Cbe",
+      "away": "Sheger Ketema",
+      "league": "ETH",
+      "date": "02.01.2027 12:30",
+      "matchCode": "4572006",
       "odds": 1.23,
-      "patternScore": 65.61,
-      "patternText": "379.593/578.557",
-      "aiScore": 59,
-      "picks": 1
+      "patternScore": 68.16,
+      "patternText": "373.509/548.002",
+      "aiScore": 61,
+      "picks": 3
     },
     {
       "home": "Mirandes",
@@ -372,27 +384,15 @@
       "picks": 3
     },
     {
-      "home": "Shan United FC",
-      "away": "Yangon City",
-      "league": "MYN",
-      "date": "02.01.2027 08:30",
-      "matchCode": "4595216",
-      "odds": 1.17,
-      "patternScore": 69.2,
-      "patternText": "329.888/476.728",
-      "aiScore": 69,
-      "picks": 1
-    },
-    {
-      "home": "Juventus U20",
-      "away": "Bologna U20",
-      "league": "İTAPŞ1",
-      "date": "02.01.2027 10:00",
-      "matchCode": "4544815",
-      "odds": 1.16,
-      "patternScore": 68.97,
-      "patternText": "340.170/493.242",
-      "aiScore": 76,
+      "home": "FK SLNA Nitra",
+      "away": "Pho Hien FC",
+      "league": "VİETK",
+      "date": "02.01.2027 11:00",
+      "matchCode": "4593150",
+      "odds": 1.2,
+      "patternScore": 68.24,
+      "patternText": "371.391/544.225",
+      "aiScore": 67,
       "picks": 1
     }
   ],
