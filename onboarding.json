@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 06:02",
+  "updatedAt": "02.01.2027 06:10",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 248,
       "rate": 67.7
     },
-    "totalAnalyses": 1815004,
+    "totalAnalyses": 1815048,
     "leagues": 246,
     "pro": {
       "won": 750,
@@ -94,6 +94,20 @@
       "pro": true
     },
     {
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "league": "AVUS",
+      "date": "02.01.2027 04:00",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.68,
+      "probability": 100.0,
+      "patternScore": 57.51,
+      "aiScore": 51,
+      "firstHalf": "1 - 1",
+      "finalScore": "2 - 3",
+      "pro": true
+    },
+    {
       "home": "Middlesbrough",
       "away": "Preston North End",
       "league": "İNCL",
@@ -102,23 +116,9 @@
       "odds": 1.63,
       "probability": 83.33333333333334,
       "patternScore": 67.08,
-      "aiScore": 52,
+      "aiScore": 51,
       "firstHalf": "4 - 0",
       "finalScore": "7 - 1",
-      "pro": false
-    },
-    {
-      "home": "Halaba Ketema",
-      "away": "Hawassa City FC",
-      "league": "ETH",
-      "date": "01.01.2027 13:00",
-      "prediction": "1st Half Double Chance 12",
-      "odds": 1.62,
-      "probability": 100.0,
-      "patternScore": 57.06,
-      "aiScore": 52,
-      "firstHalf": "1 - 0",
-      "finalScore": "1 - 1",
       "pro": false
     }
   ],
@@ -267,11 +267,11 @@
     },
     {
       "type": "won",
-      "home": "Middlesbrough",
-      "away": "Preston North End",
-      "prediction": "Handicap (0:1) 1",
-      "odds": 1.63,
-      "at": "01.01.2027 15:00"
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "prediction": "Over 3.5 Goals",
+      "odds": 1.68,
+      "at": "02.01.2027 04:00"
     },
     {
       "type": "updated",
@@ -330,8 +330,8 @@
     "matchCode": "4475203",
     "odds": 1.35,
     "patternScore": 68.48,
-    "patternText": "350.839/512.330",
-    "aiScore": 60,
+    "patternText": "350.859/512.366",
+    "aiScore": 59,
     "picks": 3
   },
   "todayList": [
@@ -343,8 +343,8 @@
       "matchCode": "4475203",
       "odds": 1.35,
       "patternScore": 68.48,
-      "patternText": "350.839/512.330",
-      "aiScore": 60,
+      "patternText": "350.859/512.366",
+      "aiScore": 59,
       "picks": 3
     },
     {
@@ -355,8 +355,8 @@
       "matchCode": "4551602",
       "odds": 1.23,
       "patternScore": 65.61,
-      "patternText": "379.537/578.453",
-      "aiScore": 60,
+      "patternText": "379.593/578.557",
+      "aiScore": 59,
       "picks": 1
     },
     {
@@ -367,8 +367,8 @@
       "matchCode": "4595216",
       "odds": 1.17,
       "patternScore": 69.2,
-      "patternText": "329.872/476.696",
-      "aiScore": 70,
+      "patternText": "329.888/476.728",
+      "aiScore": 69,
       "picks": 1
     },
     {
@@ -379,7 +379,7 @@
       "matchCode": "4544815",
       "odds": 1.16,
       "patternScore": 68.97,
-      "patternText": "340.154/493.210",
+      "patternText": "340.170/493.242",
       "aiScore": 76,
       "picks": 1
     },
@@ -391,8 +391,8 @@
       "matchCode": "4493316",
       "odds": 1.13,
       "patternScore": 70.28,
-      "patternText": "451.080/641.828",
-      "aiScore": 79,
+      "patternText": "451.100/641.864",
+      "aiScore": 78,
       "picks": 1
     }
   ],
