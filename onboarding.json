@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 12:11",
+  "updatedAt": "02.01.2027 12:22",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 183,
+      "won": 182,
       "lost": 85,
-      "total": 268,
-      "rate": 68.3
+      "total": 267,
+      "rate": 68.2
     },
-    "totalAnalyses": 1817673,
+    "totalAnalyses": 1817735,
     "leagues": 245,
     "pro": {
-      "won": 749,
+      "won": 748,
       "lost": 277,
-      "total": 1026,
+      "total": 1025,
       "rate": 73.0
     },
     "insights": {
-      "won": 1150,
-      "lost": 503,
-      "total": 1653,
+      "won": 1149,
+      "lost": 502,
+      "total": 1651,
       "rate": 69.6
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1400,
-    "analyses30d": 15137
+    "analyses24h": 1391,
+    "analyses30d": 15127
   },
   "recentWins": [
     {
@@ -281,9 +281,9 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 06:12",
-      "home": "Mirandes",
-      "away": "Cultural Leonesa"
+      "at": "02.01.2027 12:02",
+      "home": "Torina",
+      "away": "Tropezon"
     },
     {
       "type": "updated",
@@ -293,7 +293,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 10:07",
+      "at": "02.01.2027 12:20",
       "home": "Rayo Vallecano",
       "away": "Atletico Madrid"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4475205",
     "odds": 2.0,
     "patternScore": 67.07,
-    "patternText": "260.875/388.983",
+    "patternText": "260.879/388.991",
     "aiScore": 51,
     "picks": 6
   },
@@ -343,7 +343,7 @@
       "matchCode": "4475205",
       "odds": 2.0,
       "patternScore": 67.07,
-      "patternText": "260.875/388.983",
+      "patternText": "260.879/388.991",
       "aiScore": 51,
       "picks": 6
     },
@@ -355,9 +355,21 @@
       "matchCode": "4508989",
       "odds": 1.98,
       "patternScore": 67.71,
-      "patternText": "366.387/541.082",
+      "patternText": "366.403/541.114",
       "aiScore": 51,
       "picks": 5
+    },
+    {
+      "home": "CR Khemis Zemamra",
+      "away": "Moghreb Tetouan",
+      "league": "FAS",
+      "date": "02.01.2027 18:00",
+      "matchCode": "4595281",
+      "odds": 1.7,
+      "patternScore": 67.81,
+      "patternText": "335.897/495.386",
+      "aiScore": 52,
+      "picks": 3
     },
     {
       "home": "Olympique Khou",
@@ -366,37 +378,67 @@
       "date": "02.01.2027 14:30",
       "matchCode": "4589860",
       "odds": 1.65,
-      "patternScore": 68.45,
-      "patternText": "359.490/525.218",
+      "patternScore": 68.44,
+      "patternText": "359.506/525.250",
       "aiScore": 53,
       "picks": 2
     },
     {
-      "home": "Dibba Al Fujairah",
-      "away": "Dubai City",
-      "league": "BAE2",
-      "date": "02.01.2027 12:50",
-      "matchCode": "4574680",
-      "odds": 1.57,
-      "patternScore": 68.14,
-      "patternText": "347.120/509.423",
-      "aiScore": 54,
+      "home": "Torquay",
+      "away": "Farnborough",
+      "league": "İCON",
+      "date": "02.01.2027 15:00",
+      "matchCode": "4516235",
+      "odds": 1.61,
+      "patternScore": 68.75,
+      "patternText": "265.998/386.906",
+      "aiScore": 53,
       "picks": 2
-    },
-    {
-      "home": "Pontypridd Tow",
-      "away": "Treowen Stars",
-      "league": "GALFAW",
-      "date": "02.01.2027 14:00",
-      "matchCode": "4508985",
-      "odds": 1.54,
-      "patternScore": 67.12,
-      "patternText": "284.187/423.415",
-      "aiScore": 56,
-      "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "ACF Fiorentina",
+      "away": "SS Lazio",
+      "league": "İTA",
+      "at": "02.01.2027 12:21",
+      "count": 3
+    },
+    {
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "at": "02.01.2027 12:20",
+      "count": 5
+    },
+    {
+      "home": "Grenoble Foot",
+      "away": "FC Sochaux",
+      "league": "FR2",
+      "at": "02.01.2027 12:13",
+      "count": 6
+    },
+    {
+      "home": "Montpellier HSC",
+      "away": "En Avant Guingamp",
+      "league": "FR2",
+      "at": "02.01.2027 12:12",
+      "count": 7
+    },
+    {
+      "home": "USL Dunkerque",
+      "away": "Boulogne",
+      "league": "FR2",
+      "at": "02.01.2027 12:12",
+      "count": 5
+    },
+    {
+      "home": "Rodez AF",
+      "away": "Red Star FC",
+      "league": "FR2",
+      "at": "02.01.2027 12:12",
+      "count": 4
+    },
     {
       "home": "Clermont Foot",
       "away": "Pau FC",
@@ -424,48 +466,6 @@
       "league": "İNP",
       "at": "02.01.2027 11:46",
       "count": 5
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "CA Osasuna",
-      "league": "İS1",
-      "at": "02.01.2027 11:45",
-      "count": 5
-    },
-    {
-      "home": "Brentford",
-      "away": "Crystal Palace",
-      "league": "İNP",
-      "at": "02.01.2027 11:45",
-      "count": 4
-    },
-    {
-      "home": "Stade Brest",
-      "away": "Marseille",
-      "league": "FR1",
-      "at": "02.01.2027 11:45",
-      "count": 7
-    },
-    {
-      "home": "Nottingham Forest",
-      "away": "Fulham",
-      "league": "İNP",
-      "at": "02.01.2027 11:44",
-      "count": 6
-    },
-    {
-      "home": "Eibar",
-      "away": "Real Sociedad B",
-      "league": "İS2",
-      "at": "02.01.2027 11:43",
-      "count": 3
-    },
-    {
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester United",
-      "league": "İNP",
-      "at": "02.01.2027 11:42",
-      "count": 8
     }
   ],
   "paywall": {
