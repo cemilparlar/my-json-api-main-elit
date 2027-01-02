@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 16:32",
+  "updatedAt": "02.01.2027 16:40",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 150,
-      "lost": 87,
-      "total": 237,
-      "rate": 63.3
+      "won": 152,
+      "lost": 91,
+      "total": 243,
+      "rate": 62.6
     },
-    "totalAnalyses": 1819781,
+    "totalAnalyses": 1819837,
     "leagues": 242,
     "pro": {
       "won": 584,
-      "lost": 250,
-      "total": 834,
-      "rate": 70.0
+      "lost": 252,
+      "total": 836,
+      "rate": 69.9
     },
     "insights": {
-      "won": 887,
-      "lost": 419,
-      "total": 1306,
-      "rate": 67.9
+      "won": 888,
+      "lost": 423,
+      "total": 1311,
+      "rate": 67.7
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 0.0
     },
-    "analyses24h": 1186,
-    "analyses30d": 15091
+    "analyses24h": 1185,
+    "analyses30d": 15090
   },
   "recentWins": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 14:10",
+      "at": "02.01.2027 16:40",
       "home": "Real Sociedad",
       "away": "CA Osasuna"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4475207",
     "odds": 1.53,
     "patternScore": 67.53,
-    "patternText": "342.753/507.553",
+    "patternText": "342.761/507.581",
     "aiScore": 52,
     "picks": 6
   },
@@ -343,7 +343,7 @@
       "matchCode": "4475207",
       "odds": 1.53,
       "patternScore": 67.53,
-      "patternText": "342.753/507.553",
+      "patternText": "342.761/507.581",
       "aiScore": 52,
       "picks": 6
     },
@@ -355,7 +355,7 @@
       "matchCode": "4595283",
       "odds": 1.43,
       "patternScore": 68.13,
-      "patternText": "156.027/229.016",
+      "patternText": "156.035/229.040",
       "aiScore": 60,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4595281",
       "odds": 1.38,
       "patternScore": 68.56,
-      "patternText": "247.910/361.599",
+      "patternText": "247.918/361.619",
       "aiScore": 59,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4517107",
       "odds": 1.27,
       "patternScore": 67.67,
-      "patternText": "326.649/482.719",
+      "patternText": "326.665/482.763",
       "aiScore": 56,
       "picks": 3
     },
@@ -391,12 +391,26 @@
       "matchCode": "4492437",
       "odds": 1.25,
       "patternScore": 68.23,
-      "patternText": "345.514/506.414",
+      "patternText": "345.522/506.442",
       "aiScore": 70,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Real Sociedad",
+      "away": "CA Osasuna",
+      "league": "İS1",
+      "at": "02.01.2027 16:40",
+      "count": 2
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "at": "02.01.2027 16:40",
+      "count": 6
+    },
     {
       "home": "AC Monza",
       "away": "AC Milan",
@@ -417,13 +431,6 @@
       "league": "İTA",
       "at": "02.01.2027 16:22",
       "count": 13
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "02.01.2027 16:02",
-      "count": 6
     },
     {
       "home": "Stade Brest",
@@ -458,13 +465,6 @@
       "away": "Boulogne",
       "league": "FR2",
       "at": "02.01.2027 14:40",
-      "count": 5
-    },
-    {
-      "home": "Levante UD",
-      "away": "Valencia CF",
-      "league": "İS1",
-      "at": "02.01.2027 14:28",
       "count": 5
     }
   ],
