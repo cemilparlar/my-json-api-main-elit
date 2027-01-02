@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 14:26",
+  "updatedAt": "02.01.2027 14:39",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 168,
-      "lost": 84,
-      "total": 252,
-      "rate": 66.7
+      "won": 175,
+      "lost": 87,
+      "total": 262,
+      "rate": 66.8
     },
-    "totalAnalyses": 1818804,
-    "leagues": 245,
+    "totalAnalyses": 1818828,
+    "leagues": 244,
     "pro": {
-      "won": 696,
-      "lost": 269,
-      "total": 965,
-      "rate": 72.1
+      "won": 695,
+      "lost": 266,
+      "total": 961,
+      "rate": 72.3
     },
     "insights": {
       "won": 1076,
-      "lost": 481,
-      "total": 1557,
-      "rate": 69.1
+      "lost": 477,
+      "total": 1553,
+      "rate": 69.3
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1367,
-    "analyses30d": 15107
+    "analyses24h": 1356,
+    "analyses30d": 15100
   },
   "recentWins": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 11:26",
+      "at": "02.01.2027 14:28",
       "home": "Levante UD",
       "away": "Valencia CF"
     },
@@ -330,7 +330,7 @@
     "matchCode": "4595281",
     "odds": 1.7,
     "patternScore": 67.8,
-    "patternText": "335.945/495.480",
+    "patternText": "335.959/495.496",
     "aiScore": 51,
     "picks": 3
   },
@@ -343,21 +343,9 @@
       "matchCode": "4595281",
       "odds": 1.7,
       "patternScore": 67.8,
-      "patternText": "335.945/495.480",
+      "patternText": "335.959/495.496",
       "aiScore": 51,
       "picks": 3
-    },
-    {
-      "home": "Torquay",
-      "away": "Farnborough",
-      "league": "İCON",
-      "date": "02.01.2027 15:00",
-      "matchCode": "4516235",
-      "odds": 1.61,
-      "patternScore": 68.74,
-      "patternText": "266.042/387.004",
-      "aiScore": 53,
-      "picks": 2
     },
     {
       "home": "AC Monza",
@@ -367,21 +355,9 @@
       "matchCode": "4475207",
       "odds": 1.56,
       "patternScore": 67.26,
-      "patternText": "354.398/526.926",
+      "patternText": "354.420/526.950",
       "aiScore": 54,
       "picks": 9
-    },
-    {
-      "home": "Carlisle United",
-      "away": "Solihull Moors",
-      "league": "İBSL",
-      "date": "02.01.2027 15:00",
-      "matchCode": "4515136",
-      "odds": 1.5,
-      "patternScore": 68.25,
-      "patternText": "379.118/555.487",
-      "aiScore": 53,
-      "picks": 4
     },
     {
       "home": "ESTAC Troyes",
@@ -391,12 +367,71 @@
       "matchCode": "4476637",
       "odds": 1.47,
       "patternScore": 67.01,
-      "patternText": "350.577/523.141",
+      "patternText": "350.591/523.157",
       "aiScore": 54,
       "picks": 3
+    },
+    {
+      "home": "Ittihad Tanger",
+      "away": "CODM Meknes",
+      "league": "FAS",
+      "date": "02.01.2027 20:00",
+      "matchCode": "4595283",
+      "odds": 1.43,
+      "patternScore": 68.13,
+      "patternText": "155.741/228.588",
+      "aiScore": 61,
+      "picks": 3
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "date": "02.01.2027 17:30",
+      "matchCode": "4481191",
+      "odds": 1.35,
+      "patternScore": 67.78,
+      "patternText": "337.781/498.345",
+      "aiScore": 60,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "FC Lorient",
+      "away": "AJ Auxerre",
+      "league": "FR1",
+      "at": "02.01.2027 14:31",
+      "count": 4
+    },
+    {
+      "home": "Stade Brest",
+      "away": "Marseille",
+      "league": "FR1",
+      "at": "02.01.2027 14:29",
+      "count": 4
+    },
+    {
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "league": "İS1",
+      "at": "02.01.2027 14:28",
+      "count": 5
+    },
+    {
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "league": "İNP",
+      "at": "02.01.2027 14:28",
+      "count": 13
+    },
+    {
+      "home": "Sunderland",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "02.01.2027 14:27",
+      "count": 4
+    },
     {
       "home": "Brentford",
       "away": "Crystal Palace",
@@ -431,41 +466,6 @@
       "league": "İS2",
       "at": "02.01.2027 14:13",
       "count": 2
-    },
-    {
-      "home": "Toulouse FC",
-      "away": "Angers SCO",
-      "league": "FR1",
-      "at": "02.01.2027 14:12",
-      "count": 5
-    },
-    {
-      "home": "FC Lorient",
-      "away": "AJ Auxerre",
-      "league": "FR1",
-      "at": "02.01.2027 14:12",
-      "count": 2
-    },
-    {
-      "home": "Real Sociedad",
-      "away": "CA Osasuna",
-      "league": "İS1",
-      "at": "02.01.2027 14:10",
-      "count": 4
-    },
-    {
-      "home": "Sunderland",
-      "away": "Hull City",
-      "league": "İNP",
-      "at": "02.01.2027 14:10",
-      "count": 6
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "02.01.2027 14:10",
-      "count": 6
     }
   ],
   "paywall": {
