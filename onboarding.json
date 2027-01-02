@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 07:01",
+  "updatedAt": "02.01.2027 07:13",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 246,
       "rate": 67.5
     },
-    "totalAnalyses": 1815187,
+    "totalAnalyses": 1815250,
     "leagues": 246,
     "pro": {
       "won": 750,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1316,
-    "analyses30d": 15111
+    "analyses24h": 1330,
+    "analyses30d": 15125
   },
   "recentWins": [
     {
@@ -281,6 +281,18 @@
     },
     {
       "type": "updated",
+      "at": "02.01.2027 07:10",
+      "home": "Eibar",
+      "away": "Real Sociedad B"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 07:09",
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid"
+    },
+    {
+      "type": "updated",
       "at": "02.01.2027 06:50",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC"
@@ -293,7 +305,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 06:50",
+      "at": "02.01.2027 07:06",
       "home": "Brighton & Hove Albion",
       "away": "Manchester United"
     },
@@ -305,21 +317,9 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 03:05",
-      "home": "Canberra United",
-      "away": "Melbourne Victory"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 01:19",
-      "home": "Western Sydney Wanderers",
-      "away": "Adelaide United"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 02:44",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar"
+      "at": "02.01.2027 07:11",
+      "home": "Wealdstone",
+      "away": "Aldershot"
     }
   ],
   "today": {
@@ -398,18 +398,32 @@
   ],
   "recentAnalyzed": [
     {
-      "home": "Cagliari Calcio",
-      "away": "Genoa CFC",
-      "league": "İTA",
-      "at": "02.01.2027 06:50",
+      "home": "Eibar",
+      "away": "Real Sociedad B",
+      "league": "İS2",
+      "at": "02.01.2027 07:10",
       "count": 4
+    },
+    {
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "at": "02.01.2027 07:09",
+      "count": 3
     },
     {
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
       "league": "İNP",
+      "at": "02.01.2027 07:06",
+      "count": 9
+    },
+    {
+      "home": "Cagliari Calcio",
+      "away": "Genoa CFC",
+      "league": "İTA",
       "at": "02.01.2027 06:50",
-      "count": 10
+      "count": 4
     },
     {
       "home": "Leeds United",
@@ -452,20 +466,6 @@
       "league": "İNCL",
       "at": "01.01.2027 14:17",
       "count": 6
-    },
-    {
-      "home": "Swansea",
-      "away": "Charlton Athletic",
-      "league": "İNCL",
-      "at": "01.01.2027 14:17",
-      "count": 5
-    },
-    {
-      "home": "Norwich City",
-      "away": "Lincoln City",
-      "league": "İNCL",
-      "at": "01.01.2027 14:16",
-      "count": 5
     }
   ],
   "paywall": {
