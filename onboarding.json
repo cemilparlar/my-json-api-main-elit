@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 16:40",
+  "updatedAt": "02.01.2027 16:49",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 152,
+      "won": 155,
       "lost": 91,
-      "total": 243,
-      "rate": 62.6
+      "total": 246,
+      "rate": 63.0
     },
-    "totalAnalyses": 1819837,
+    "totalAnalyses": 1819843,
     "leagues": 242,
     "pro": {
-      "won": 584,
+      "won": 585,
       "lost": 252,
-      "total": 836,
+      "total": 837,
       "rate": 69.9
     },
     "insights": {
-      "won": 888,
+      "won": 891,
       "lost": 423,
-      "total": 1311,
-      "rate": 67.7
+      "total": 1314,
+      "rate": 67.8
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 0.0
     },
-    "analyses24h": 1185,
-    "analyses30d": 15090
+    "analyses24h": 1181,
+    "analyses30d": 15086
   },
   "recentWins": [
     {
@@ -311,15 +311,15 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 16:40",
-      "home": "Real Sociedad",
-      "away": "CA Osasuna"
-    },
-    {
-      "type": "updated",
       "at": "02.01.2027 12:09",
       "home": "Fabril do Barreiro",
       "away": "Pontevedra CF"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 12:10",
+      "home": "Unionistas De",
+      "away": "UD Logrones"
     }
   ],
   "today": {
@@ -328,11 +328,11 @@
     "league": "İTA",
     "date": "02.01.2027 19:45",
     "matchCode": "4475207",
-    "odds": 1.53,
-    "patternScore": 67.53,
-    "patternText": "342.761/507.581",
-    "aiScore": 52,
-    "picks": 6
+    "odds": 1.6,
+    "patternScore": 67.85,
+    "patternText": "336.866/496.490",
+    "aiScore": 51,
+    "picks": 8
   },
   "todayList": [
     {
@@ -341,11 +341,23 @@
       "league": "İTA",
       "date": "02.01.2027 19:45",
       "matchCode": "4475207",
-      "odds": 1.53,
-      "patternScore": 67.53,
-      "patternText": "342.761/507.581",
-      "aiScore": 52,
-      "picks": 6
+      "odds": 1.6,
+      "patternScore": 67.85,
+      "patternText": "336.866/496.490",
+      "aiScore": 51,
+      "picks": 8
+    },
+    {
+      "home": "FC Lorient",
+      "away": "AJ Auxerre",
+      "league": "FR1",
+      "date": "02.01.2027 20:00",
+      "matchCode": "4476633",
+      "odds": 1.57,
+      "patternScore": 67.98,
+      "patternText": "200.023/294.219",
+      "aiScore": 53,
+      "picks": 2
     },
     {
       "home": "Ittihad Tanger",
@@ -360,6 +372,18 @@
       "picks": 3
     },
     {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "date": "02.01.2027 17:30",
+      "matchCode": "4481191",
+      "odds": 1.41,
+      "patternScore": 67.9,
+      "patternText": "338.819/499.027",
+      "aiScore": 53,
+      "picks": 6
+    },
+    {
       "home": "CR Khemis Zemamra",
       "away": "Moghreb Tetouan",
       "league": "FAS",
@@ -370,33 +394,30 @@
       "patternText": "247.918/361.619",
       "aiScore": 59,
       "picks": 2
+    }
+  ],
+  "recentAnalyzed": [
+    {
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "league": "İTA",
+      "at": "02.01.2027 16:41",
+      "count": 10
+    },
+    {
+      "home": "FC Lorient",
+      "away": "AJ Auxerre",
+      "league": "FR1",
+      "at": "02.01.2027 16:41",
+      "count": 3
     },
     {
       "home": "Sporting CP",
       "away": "CD Santa Clara",
       "league": "POR",
-      "date": "02.01.2027 20:30",
-      "matchCode": "4517107",
-      "odds": 1.27,
-      "patternScore": 67.67,
-      "patternText": "326.665/482.763",
-      "aiScore": 56,
-      "picks": 3
+      "at": "02.01.2027 16:41",
+      "count": 3
     },
-    {
-      "home": "Real Sociedad",
-      "away": "CA Osasuna",
-      "league": "İS1",
-      "date": "02.01.2027 17:30",
-      "matchCode": "4492437",
-      "odds": 1.25,
-      "patternScore": 68.23,
-      "patternText": "345.522/506.442",
-      "aiScore": 70,
-      "picks": 4
-    }
-  ],
-  "recentAnalyzed": [
     {
       "home": "Real Sociedad",
       "away": "CA Osasuna",
@@ -410,13 +431,6 @@
       "league": "İNP",
       "at": "02.01.2027 16:40",
       "count": 6
-    },
-    {
-      "home": "AC Monza",
-      "away": "AC Milan",
-      "league": "İTA",
-      "at": "02.01.2027 16:23",
-      "count": 9
     },
     {
       "home": "ESTAC Troyes",
@@ -437,20 +451,6 @@
       "away": "Marseille",
       "league": "FR1",
       "at": "02.01.2027 15:22",
-      "count": 6
-    },
-    {
-      "home": "Sporting CP",
-      "away": "CD Santa Clara",
-      "league": "POR",
-      "at": "02.01.2027 15:00",
-      "count": 4
-    },
-    {
-      "home": "FC Lorient",
-      "away": "AJ Auxerre",
-      "league": "FR1",
-      "at": "02.01.2027 14:41",
       "count": 6
     },
     {
