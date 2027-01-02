@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 06:52",
+  "updatedAt": "02.01.2027 07:01",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 168,
+      "won": 166,
       "lost": 80,
-      "total": 248,
-      "rate": 67.7
+      "total": 246,
+      "rate": 67.5
     },
-    "totalAnalyses": 1815183,
+    "totalAnalyses": 1815187,
     "leagues": 246,
     "pro": {
       "won": 750,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1321,
-    "analyses30d": 15114
+    "analyses24h": 1316,
+    "analyses30d": 15111
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 2.03,
       "probability": 100.0,
       "patternScore": 57.06,
-      "aiScore": 51,
+      "aiScore": 50,
       "firstHalf": "0 - 1",
       "finalScore": "1 - 2",
       "pro": true
@@ -323,29 +323,53 @@
     }
   ],
   "today": {
-    "home": "Brighton & Hove Albion",
-    "away": "Manchester United",
-    "league": "İNP",
-    "date": "02.01.2027 12:30",
-    "matchCode": "4481194",
-    "odds": 1.39,
-    "patternScore": 68.61,
-    "patternText": "360.691/525.679",
-    "aiScore": 56,
-    "picks": 4
+    "home": "Rayo Vallecano",
+    "away": "Atletico Madrid",
+    "league": "İS1",
+    "date": "02.01.2027 13:00",
+    "matchCode": "4492435",
+    "odds": 2.19,
+    "patternScore": 67.02,
+    "patternText": "353.326/527.227",
+    "aiScore": 51,
+    "picks": 6
   },
   "todayList": [
+    {
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "date": "02.01.2027 13:00",
+      "matchCode": "4492435",
+      "odds": 2.19,
+      "patternScore": 67.02,
+      "patternText": "353.326/527.227",
+      "aiScore": 51,
+      "picks": 6
+    },
     {
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
       "league": "İNP",
       "date": "02.01.2027 12:30",
       "matchCode": "4481194",
-      "odds": 1.39,
-      "patternScore": 68.61,
-      "patternText": "360.691/525.679",
-      "aiScore": 56,
+      "odds": 1.45,
+      "patternScore": 67.38,
+      "patternText": "274.298/407.071",
+      "aiScore": 55,
       "picks": 4
+    },
+    {
+      "home": "Al Dhafra",
+      "away": "Ajman",
+      "league": "BAE",
+      "date": "02.01.2027 12:55",
+      "matchCode": "4576099",
+      "odds": 1.35,
+      "patternScore": 68.39,
+      "patternText": "370.494/541.725",
+      "aiScore": 57,
+      "picks": 2
     },
     {
       "home": "Cagliari Calcio",
@@ -353,47 +377,23 @@
       "league": "İTA",
       "date": "02.01.2027 11:30",
       "matchCode": "4475203",
-      "odds": 1.35,
-      "patternScore": 68.48,
-      "patternText": "350.859/512.366",
-      "aiScore": 59,
-      "picks": 3
+      "odds": 1.29,
+      "patternScore": 68.91,
+      "patternText": "357.884/519.369",
+      "aiScore": 63,
+      "picks": 2
     },
     {
-      "home": "Cbe",
-      "away": "Sheger Ketema",
+      "home": "Welayta Dicha",
+      "away": "Sidama Bunna",
       "league": "ETH",
-      "date": "02.01.2027 12:30",
-      "matchCode": "4572006",
-      "odds": 1.23,
-      "patternScore": 68.16,
-      "patternText": "373.509/548.002",
-      "aiScore": 61,
+      "date": "02.01.2027 13:00",
+      "matchCode": "4572007",
+      "odds": 1.25,
+      "patternScore": 66.63,
+      "patternText": "258.066/387.295",
+      "aiScore": 62,
       "picks": 3
-    },
-    {
-      "home": "Mirandes",
-      "away": "Cultural Leonesa",
-      "league": "İS3",
-      "date": "02.01.2027 12:00",
-      "matchCode": "4493316",
-      "odds": 1.23,
-      "patternScore": 68.72,
-      "patternText": "357.144/519.700",
-      "aiScore": 69,
-      "picks": 3
-    },
-    {
-      "home": "FK SLNA Nitra",
-      "away": "Pho Hien FC",
-      "league": "VİETK",
-      "date": "02.01.2027 11:00",
-      "matchCode": "4593150",
-      "odds": 1.2,
-      "patternScore": 67.63,
-      "patternText": "265.710/392.879",
-      "aiScore": 68,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
