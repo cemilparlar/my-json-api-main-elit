@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 02:59",
+  "updatedAt": "02.01.2027 03:07",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 243,
       "rate": 67.9
     },
-    "totalAnalyses": 1814660,
+    "totalAnalyses": 1814728,
     "leagues": 246,
     "pro": {
       "won": 749,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1294,
-    "analyses30d": 15072
+    "analyses24h": 1296,
+    "analyses30d": 15074
   },
   "recentWins": [
     {
@@ -281,6 +281,12 @@
     },
     {
       "type": "updated",
+      "at": "02.01.2027 03:05",
+      "home": "Canberra United",
+      "away": "Melbourne Victory"
+    },
+    {
+      "type": "updated",
       "at": "02.01.2027 01:19",
       "home": "Western Sydney Wanderers",
       "away": "Adelaide United"
@@ -298,14 +304,22 @@
       "away": "Yangon City"
     },
     {
+      "type": "updated",
+      "at": "02.01.2027 03:06",
+      "home": "Hantharwady Un",
+      "away": "Dagon"
+    },
+    {
       "type": "kickoff",
       "home": "Wellington Phoenix",
       "away": "Newcastle Jets",
       "at": "02.01.2027 04:00"
     },
     {
-      "type": "analysis",
-      "count": 1294
+      "type": "kickoff",
+      "home": "Canberra United",
+      "away": "Melbourne Victory",
+      "at": "02.01.2027 06:00"
     }
   ],
   "today": {
@@ -358,6 +372,18 @@
       "picks": 1
     },
     {
+      "home": "Hantharwady Un",
+      "away": "Dagon",
+      "league": "MYN",
+      "date": "02.01.2027 09:00",
+      "matchCode": "4595215",
+      "odds": 1.05,
+      "patternScore": 70.99,
+      "patternText": "284.954/401.412",
+      "aiScore": 98,
+      "picks": 1
+    },
+    {
       "home": "Shan United FC",
       "away": "Yangon City",
       "league": "MYN",
@@ -368,18 +394,6 @@
       "patternText": "405.616/576.396",
       "aiScore": 92,
       "picks": 1
-    },
-    {
-      "home": "Rayo Vallecano",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "date": "02.01.2027 13:00",
-      "matchCode": "4492435",
-      "odds": 2.19,
-      "patternScore": 67.02,
-      "patternText": "353.306/527.191",
-      "aiScore": 51,
-      "picks": 6
     }
   ],
   "recentAnalyzed": [
