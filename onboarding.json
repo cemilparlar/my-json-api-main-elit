@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 03:57",
+  "updatedAt": "02.01.2027 04:06",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 165,
-      "lost": 78,
-      "total": 243,
-      "rate": 67.9
+      "won": 160,
+      "lost": 74,
+      "total": 234,
+      "rate": 68.4
     },
-    "totalAnalyses": 1814806,
+    "totalAnalyses": 1814814,
     "leagues": 246,
     "pro": {
       "won": 749,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1295,
-    "analyses30d": 15073
+    "analyses24h": 1290,
+    "analyses30d": 15077
   },
   "recentWins": [
     {
@@ -299,7 +299,19 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 03:42",
+      "at": "02.01.2027 04:03",
+      "home": "Kowloon City FC",
+      "away": "Shatin FC"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 04:03",
+      "home": "Juventus U20",
+      "away": "Bologna U20"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 04:02",
       "home": "Shan United FC",
       "away": "Yangon City"
     },
@@ -308,33 +320,33 @@
       "at": "02.01.2027 03:42",
       "home": "Hantharwady Un",
       "away": "Dagon"
-    },
-    {
-      "type": "kickoff",
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "at": "02.01.2027 04:00"
-    },
-    {
-      "type": "kickoff",
-      "home": "Canberra United",
-      "away": "Melbourne Victory",
-      "at": "02.01.2027 06:00"
     }
   ],
   "today": {
-    "home": "Western Sydney Wanderers",
-    "away": "Adelaide United",
-    "league": "AVUSTW",
-    "date": "02.01.2027 07:00",
-    "matchCode": "4551602",
-    "odds": 1.23,
-    "patternScore": 65.61,
-    "patternText": "379.537/578.453",
-    "aiScore": 59,
+    "home": "Kowloon City FC",
+    "away": "Shatin FC",
+    "league": "HK1",
+    "date": "02.01.2027 10:00",
+    "matchCode": "4527616",
+    "odds": 1.38,
+    "patternScore": 68.49,
+    "patternText": "335.291/489.580",
+    "aiScore": 55,
     "picks": 1
   },
   "todayList": [
+    {
+      "home": "Kowloon City FC",
+      "away": "Shatin FC",
+      "league": "HK1",
+      "date": "02.01.2027 10:00",
+      "matchCode": "4527616",
+      "odds": 1.38,
+      "patternScore": 68.49,
+      "patternText": "335.291/489.580",
+      "aiScore": 55,
+      "picks": 1
+    },
     {
       "home": "Western Sydney Wanderers",
       "away": "Adelaide United",
@@ -345,6 +357,18 @@
       "patternScore": 65.61,
       "patternText": "379.537/578.453",
       "aiScore": 59,
+      "picks": 1
+    },
+    {
+      "home": "Juventus U20",
+      "away": "Bologna U20",
+      "league": "İTAPŞ1",
+      "date": "02.01.2027 10:00",
+      "matchCode": "4544815",
+      "odds": 1.17,
+      "patternScore": 69.31,
+      "patternText": "355.418/512.776",
+      "aiScore": 71,
       "picks": 1
     },
     {
@@ -369,30 +393,6 @@
       "patternScore": 71.32,
       "patternText": "274.856/385.378",
       "aiScore": 91,
-      "picks": 1
-    },
-    {
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "league": "AVUS",
-      "date": "02.01.2027 08:40",
-      "matchCode": "4546790",
-      "odds": 1.09,
-      "patternScore": 69.78,
-      "patternText": "369.332/529.254",
-      "aiScore": 80,
-      "picks": 1
-    },
-    {
-      "home": "Hantharwady Un",
-      "away": "Dagon",
-      "league": "MYN",
-      "date": "02.01.2027 09:00",
-      "matchCode": "4595215",
-      "odds": 1.07,
-      "patternScore": 70.48,
-      "patternText": "409.346/580.772",
-      "aiScore": 95,
       "picks": 1
     }
   ],
