@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 12:52",
+  "updatedAt": "02.01.2027 13:01",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 170,
-      "lost": 80,
-      "total": 250,
-      "rate": 68.0
+      "won": 163,
+      "lost": 78,
+      "total": 241,
+      "rate": 67.6
     },
-    "totalAnalyses": 1817940,
+    "totalAnalyses": 1817962,
     "leagues": 245,
     "pro": {
-      "won": 728,
-      "lost": 272,
-      "total": 1000,
-      "rate": 72.8
+      "won": 706,
+      "lost": 268,
+      "total": 974,
+      "rate": 72.5
     },
     "insights": {
-      "won": 1118,
-      "lost": 491,
-      "total": 1609,
-      "rate": 69.5
+      "won": 1086,
+      "lost": 479,
+      "total": 1565,
+      "rate": 69.4
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1374,
-    "analyses30d": 15116
+    "analyses24h": 1382,
+    "analyses30d": 15117
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4508989",
     "odds": 1.98,
     "patternScore": 67.71,
-    "patternText": "366.403/541.114",
+    "patternText": "366.409/541.120",
     "aiScore": 51,
     "picks": 5
   },
@@ -343,7 +343,7 @@
       "matchCode": "4508989",
       "odds": 1.98,
       "patternScore": 67.71,
-      "patternText": "366.403/541.114",
+      "patternText": "366.409/541.120",
       "aiScore": 51,
       "picks": 5
     },
@@ -355,7 +355,7 @@
       "matchCode": "4595281",
       "odds": 1.7,
       "patternScore": 67.81,
-      "patternText": "335.897/495.386",
+      "patternText": "335.903/495.392",
       "aiScore": 51,
       "picks": 3
     },
@@ -366,8 +366,8 @@
       "date": "02.01.2027 14:30",
       "matchCode": "4589860",
       "odds": 1.65,
-      "patternScore": 68.44,
-      "patternText": "359.506/525.250",
+      "patternScore": 68.45,
+      "patternText": "359.512/525.256",
       "aiScore": 52,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4516235",
       "odds": 1.61,
       "patternScore": 68.75,
-      "patternText": "265.998/386.906",
+      "patternText": "266.000/386.908",
       "aiScore": 53,
       "picks": 2
     },
@@ -390,13 +390,41 @@
       "date": "02.01.2027 14:00",
       "matchCode": "4508746",
       "odds": 1.51,
-      "patternScore": 68.69,
-      "patternText": "377.277/549.209",
+      "patternScore": 68.7,
+      "patternText": "377.291/549.223",
       "aiScore": 55,
       "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Stade Brest",
+      "away": "Marseille",
+      "league": "FR1",
+      "at": "02.01.2027 12:57",
+      "count": 4
+    },
+    {
+      "home": "USL Dunkerque",
+      "away": "Boulogne",
+      "league": "FR2",
+      "at": "02.01.2027 12:57",
+      "count": 6
+    },
+    {
+      "home": "ACF Fiorentina",
+      "away": "SS Lazio",
+      "league": "İTA",
+      "at": "02.01.2027 12:55",
+      "count": 8
+    },
+    {
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "league": "İNP",
+      "at": "02.01.2027 12:55",
+      "count": 3
+    },
     {
       "home": "AFC Bournemouth",
       "away": "Aston Villa",
@@ -410,13 +438,6 @@
       "league": "İNP",
       "at": "02.01.2027 12:42",
       "count": 5
-    },
-    {
-      "home": "ACF Fiorentina",
-      "away": "SS Lazio",
-      "league": "İTA",
-      "at": "02.01.2027 12:39",
-      "count": 7
     },
     {
       "home": "Rayo Vallecano",
@@ -440,32 +461,11 @@
       "count": 7
     },
     {
-      "home": "USL Dunkerque",
-      "away": "Boulogne",
-      "league": "FR2",
-      "at": "02.01.2027 12:12",
-      "count": 5
-    },
-    {
       "home": "Rodez AF",
       "away": "Red Star FC",
       "league": "FR2",
       "at": "02.01.2027 12:12",
       "count": 4
-    },
-    {
-      "home": "Clermont Foot",
-      "away": "Pau FC",
-      "league": "FR2",
-      "at": "02.01.2027 12:11",
-      "count": 4
-    },
-    {
-      "home": "Dijon FCO",
-      "away": "FC Nantes",
-      "league": "FR2",
-      "at": "02.01.2027 12:10",
-      "count": 5
     }
   ],
   "paywall": {
