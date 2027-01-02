@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 10:11",
+  "updatedAt": "02.01.2027 10:22",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 256,
       "rate": 68.4
     },
-    "totalAnalyses": 1816713,
+    "totalAnalyses": 1816749,
     "leagues": 245,
     "pro": {
       "won": 751,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1336,
-    "analyses30d": 15113
+    "analyses24h": 1350,
+    "analyses30d": 15127
   },
   "recentWins": [
     {
@@ -360,6 +360,18 @@
       "picks": 2
     },
     {
+      "home": "Dibba Al Fujairah",
+      "away": "Dubai City",
+      "league": "BAE2",
+      "date": "02.01.2027 12:50",
+      "matchCode": "4574680",
+      "odds": 1.57,
+      "patternScore": 68.14,
+      "patternText": "347.092/509.383",
+      "aiScore": 53,
+      "picks": 2
+    },
+    {
       "home": "Pontypridd Tow",
       "away": "Treowen Stars",
       "league": "GALFAW",
@@ -382,21 +394,16 @@
       "patternText": "423.232/646.629",
       "aiScore": 53,
       "picks": 8
-    },
-    {
-      "home": "Carlisle United",
-      "away": "Solihull Moors",
-      "league": "İBSL",
-      "date": "02.01.2027 15:00",
-      "matchCode": "4515136",
-      "odds": 1.48,
-      "patternScore": 68.71,
-      "patternText": "391.101/569.195",
-      "aiScore": 54,
-      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Sunderland",
+      "away": "Hull City",
+      "league": "İNP",
+      "at": "02.01.2027 10:19",
+      "count": 9
+    },
     {
       "home": "Brentford",
       "away": "Crystal Palace",
@@ -459,13 +466,6 @@
       "league": "İNP",
       "at": "01.01.2027 19:09",
       "count": 5
-    },
-    {
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "league": "İNCL",
-      "at": "01.01.2027 14:21",
-      "count": 7
     }
   ],
   "paywall": {
