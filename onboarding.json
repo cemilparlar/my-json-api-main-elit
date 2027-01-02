@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 14:17",
+  "updatedAt": "02.01.2027 14:26",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 165,
-      "lost": 83,
-      "total": 248,
-      "rate": 66.5
+      "won": 168,
+      "lost": 84,
+      "total": 252,
+      "rate": 66.7
     },
-    "totalAnalyses": 1818625,
+    "totalAnalyses": 1818804,
     "leagues": 245,
     "pro": {
-      "won": 694,
-      "lost": 268,
-      "total": 962,
+      "won": 696,
+      "lost": 269,
+      "total": 965,
       "rate": 72.1
     },
     "insights": {
-      "won": 1073,
-      "lost": 480,
-      "total": 1553,
+      "won": 1076,
+      "lost": 481,
+      "total": 1557,
       "rate": 69.1
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1371,
-    "analyses30d": 15111
+    "analyses24h": 1367,
+    "analyses30d": 15107
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "ESTAC Troyes",
-    "away": "Stade Rennais",
-    "league": "FR1",
-    "date": "02.01.2027 20:00",
-    "matchCode": "4476637",
-    "odds": 2.08,
-    "patternScore": 66.65,
-    "patternText": "134.294/201.482",
+    "home": "CR Khemis Zemamra",
+    "away": "Moghreb Tetouan",
+    "league": "FAS",
+    "date": "02.01.2027 18:00",
+    "matchCode": "4595281",
+    "odds": 1.7,
+    "patternScore": 67.8,
+    "patternText": "335.945/495.480",
     "aiScore": 51,
-    "picks": 6
+    "picks": 3
   },
   "todayList": [
-    {
-      "home": "ESTAC Troyes",
-      "away": "Stade Rennais",
-      "league": "FR1",
-      "date": "02.01.2027 20:00",
-      "matchCode": "4476637",
-      "odds": 2.08,
-      "patternScore": 66.65,
-      "patternText": "134.294/201.482",
-      "aiScore": 51,
-      "picks": 6
-    },
     {
       "home": "CR Khemis Zemamra",
       "away": "Moghreb Tetouan",
@@ -355,7 +343,7 @@
       "matchCode": "4595281",
       "odds": 1.7,
       "patternScore": 67.8,
-      "patternText": "335.915/495.432",
+      "patternText": "335.945/495.480",
       "aiScore": 51,
       "picks": 3
     },
@@ -367,9 +355,21 @@
       "matchCode": "4516235",
       "odds": 1.61,
       "patternScore": 68.74,
-      "patternText": "266.032/386.984",
+      "patternText": "266.042/387.004",
       "aiScore": 53,
       "picks": 2
+    },
+    {
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "league": "İTA",
+      "date": "02.01.2027 19:45",
+      "matchCode": "4475207",
+      "odds": 1.56,
+      "patternScore": 67.26,
+      "patternText": "354.398/526.926",
+      "aiScore": 54,
+      "picks": 9
     },
     {
       "home": "Carlisle United",
@@ -377,26 +377,40 @@
       "league": "İBSL",
       "date": "02.01.2027 15:00",
       "matchCode": "4515136",
-      "odds": 1.48,
-      "patternScore": 68.71,
-      "patternText": "391.163/569.321",
-      "aiScore": 54,
-      "picks": 1
+      "odds": 1.5,
+      "patternScore": 68.25,
+      "patternText": "379.118/555.487",
+      "aiScore": 53,
+      "picks": 4
     },
     {
-      "home": "Taunton Town",
-      "away": "Yate Town",
-      "league": "İNGNLP",
-      "date": "02.01.2027 15:00",
-      "matchCode": "4518846",
-      "odds": 1.44,
-      "patternScore": 68.12,
-      "patternText": "408.144/599.182",
-      "aiScore": 56,
-      "picks": 1
+      "home": "ESTAC Troyes",
+      "away": "Stade Rennais",
+      "league": "FR1",
+      "date": "02.01.2027 20:00",
+      "matchCode": "4476637",
+      "odds": 1.47,
+      "patternScore": 67.01,
+      "patternText": "350.577/523.141",
+      "aiScore": 54,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "league": "İNP",
+      "at": "02.01.2027 14:26",
+      "count": 3
+    },
+    {
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "league": "İNP",
+      "at": "02.01.2027 14:25",
+      "count": 5
+    },
     {
       "home": "AS Monaco",
       "away": "OGC Nice",
@@ -452,20 +466,6 @@
       "league": "İNP",
       "at": "02.01.2027 14:10",
       "count": 6
-    },
-    {
-      "home": "AC Monza",
-      "away": "AC Milan",
-      "league": "İTA",
-      "at": "02.01.2027 14:10",
-      "count": 10
-    },
-    {
-      "home": "Brentford",
-      "away": "Crystal Palace",
-      "league": "İNP",
-      "at": "02.01.2027 14:09",
-      "count": 4
     }
   ],
   "paywall": {
