@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 16:23",
+  "updatedAt": "02.01.2027 16:32",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 154,
+      "won": 150,
       "lost": 87,
-      "total": 241,
-      "rate": 63.9
+      "total": 237,
+      "rate": 63.3
     },
-    "totalAnalyses": 1819652,
+    "totalAnalyses": 1819781,
     "leagues": 242,
     "pro": {
       "won": 584,
@@ -36,10 +36,10 @@
       "rate": 70.0
     },
     "insights": {
-      "won": 889,
-      "lost": 425,
-      "total": 1314,
-      "rate": 67.7
+      "won": 887,
+      "lost": 419,
+      "total": 1306,
+      "rate": 67.9
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 0.0
     },
-    "analyses24h": 1192,
-    "analyses30d": 15093
+    "analyses24h": 1186,
+    "analyses30d": 15091
   },
   "recentWins": [
     {
@@ -299,18 +299,6 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 10:24",
-      "home": "Girona FC",
-      "away": "CE Sabadell"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 10:24",
-      "home": "Real Madrid Castilla",
-      "away": "Europa"
-    },
-    {
-      "type": "updated",
       "at": "02.01.2027 12:43",
       "home": "Tarragona",
       "away": "Rayo Majadahond"
@@ -320,6 +308,18 @@
       "at": "02.01.2027 14:40",
       "home": "Real Valladolid",
       "away": "Burgos CF"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 14:10",
+      "home": "Real Sociedad",
+      "away": "CA Osasuna"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 12:09",
+      "home": "Fabril do Barreiro",
+      "away": "Pontevedra CF"
     }
   ],
   "today": {
@@ -328,11 +328,11 @@
     "league": "İTA",
     "date": "02.01.2027 19:45",
     "matchCode": "4475207",
-    "odds": 1.6,
-    "patternScore": 67.63,
-    "patternText": "345.286/510.578",
-    "aiScore": 51,
-    "picks": 7
+    "odds": 1.53,
+    "patternScore": 67.53,
+    "patternText": "342.753/507.553",
+    "aiScore": 52,
+    "picks": 6
   },
   "todayList": [
     {
@@ -341,11 +341,11 @@
       "league": "İTA",
       "date": "02.01.2027 19:45",
       "matchCode": "4475207",
-      "odds": 1.6,
-      "patternScore": 67.63,
-      "patternText": "345.286/510.578",
-      "aiScore": 51,
-      "picks": 7
+      "odds": 1.53,
+      "patternScore": 67.53,
+      "patternText": "342.753/507.553",
+      "aiScore": 52,
+      "picks": 6
     },
     {
       "home": "Ittihad Tanger",
@@ -355,7 +355,7 @@
       "matchCode": "4595283",
       "odds": 1.43,
       "patternScore": 68.13,
-      "patternText": "155.995/228.966",
+      "patternText": "156.027/229.016",
       "aiScore": 60,
       "picks": 3
     },
@@ -367,21 +367,9 @@
       "matchCode": "4595281",
       "odds": 1.38,
       "patternScore": 68.56,
-      "patternText": "247.890/361.569",
+      "patternText": "247.910/361.599",
       "aiScore": 59,
       "picks": 2
-    },
-    {
-      "home": "Ittihad De Kh.",
-      "away": "El Massira",
-      "league": "FAS2",
-      "date": "02.01.2027 17:00",
-      "matchCode": "4589863",
-      "odds": 1.33,
-      "patternScore": 67.98,
-      "patternText": "178.596/262.722",
-      "aiScore": 62,
-      "picks": 1
     },
     {
       "home": "Sporting CP",
@@ -391,9 +379,21 @@
       "matchCode": "4517107",
       "odds": 1.27,
       "patternScore": 67.67,
-      "patternText": "326.625/482.661",
+      "patternText": "326.649/482.719",
       "aiScore": 56,
       "picks": 3
+    },
+    {
+      "home": "Real Sociedad",
+      "away": "CA Osasuna",
+      "league": "İS1",
+      "date": "02.01.2027 17:30",
+      "matchCode": "4492437",
+      "odds": 1.25,
+      "patternScore": 68.23,
+      "patternText": "345.514/506.414",
+      "aiScore": 70,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
