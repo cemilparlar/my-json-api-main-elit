@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 15:58",
+  "updatedAt": "02.01.2027 16:06",
   "config": {
     "pages": [
       "engine",
@@ -22,23 +22,23 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 129,
+      "won": 126,
       "lost": 74,
-      "total": 203,
-      "rate": 63.5
+      "total": 200,
+      "rate": 63.0
     },
-    "totalAnalyses": 1819629,
-    "leagues": 243,
+    "totalAnalyses": 1819637,
+    "leagues": 242,
     "pro": {
-      "won": 569,
+      "won": 568,
       "lost": 239,
-      "total": 808,
+      "total": 807,
       "rate": 70.4
     },
     "insights": {
-      "won": 870,
+      "won": 869,
       "lost": 415,
-      "total": 1285,
+      "total": 1284,
       "rate": 67.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1188,
-    "analyses30d": 15088
+    "analyses24h": 1183,
+    "analyses30d": 15084
   },
   "recentWins": [
     {
@@ -330,7 +330,7 @@
     "matchCode": "4475207",
     "odds": 1.56,
     "patternScore": 67.26,
-    "patternText": "354.800/527.540",
+    "patternText": "354.834/527.588",
     "aiScore": 54,
     "picks": 9
   },
@@ -343,7 +343,7 @@
       "matchCode": "4475207",
       "odds": 1.56,
       "patternScore": 67.26,
-      "patternText": "354.800/527.540",
+      "patternText": "354.834/527.588",
       "aiScore": 54,
       "picks": 9
     },
@@ -355,7 +355,7 @@
       "matchCode": "4595283",
       "odds": 1.43,
       "patternScore": 68.13,
-      "patternText": "155.937/228.886",
+      "patternText": "155.943/228.894",
       "aiScore": 60,
       "picks": 3
     },
@@ -367,7 +367,7 @@
       "matchCode": "4595281",
       "odds": 1.38,
       "patternScore": 68.56,
-      "patternText": "247.780/361.409",
+      "patternText": "247.790/361.421",
       "aiScore": 60,
       "picks": 2
     },
@@ -379,7 +379,7 @@
       "matchCode": "4589863",
       "odds": 1.33,
       "patternScore": 67.98,
-      "patternText": "178.538/262.642",
+      "patternText": "178.544/262.650",
       "aiScore": 62,
       "picks": 1
     },
@@ -391,12 +391,33 @@
       "matchCode": "4517107",
       "odds": 1.27,
       "patternScore": 67.67,
-      "patternText": "326.467/482.441",
+      "patternText": "326.481/482.461",
       "aiScore": 56,
       "picks": 3
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "league": "İTA",
+      "at": "02.01.2027 16:03",
+      "count": 7
+    },
+    {
+      "home": "ESTAC Troyes",
+      "away": "Stade Rennais",
+      "league": "FR1",
+      "at": "02.01.2027 16:03",
+      "count": 6
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "at": "02.01.2027 16:02",
+      "count": 6
+    },
     {
       "home": "Stade Brest",
       "away": "Marseille",
@@ -410,20 +431,6 @@
       "league": "İTA",
       "at": "02.01.2027 15:22",
       "count": 5
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "02.01.2027 15:22",
-      "count": 5
-    },
-    {
-      "home": "ESTAC Troyes",
-      "away": "Stade Rennais",
-      "league": "FR1",
-      "at": "02.01.2027 15:22",
-      "count": 7
     },
     {
       "home": "Sporting CP",
@@ -459,13 +466,6 @@
       "league": "İS1",
       "at": "02.01.2027 14:28",
       "count": 5
-    },
-    {
-      "home": "Liverpool",
-      "away": "Coventry City",
-      "league": "İNP",
-      "at": "02.01.2027 14:28",
-      "count": 13
     }
   ],
   "paywall": {
