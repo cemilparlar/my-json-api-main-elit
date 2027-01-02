@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 16:57",
+  "updatedAt": "02.01.2027 17:07",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 155,
-      "lost": 91,
-      "total": 246,
-      "rate": 63.0
+      "won": 320,
+      "lost": 170,
+      "total": 490,
+      "rate": 65.3
     },
-    "totalAnalyses": 1820023,
+    "totalAnalyses": 1820205,
     "leagues": 242,
     "pro": {
-      "won": 585,
-      "lost": 252,
-      "total": 837,
-      "rate": 69.9
+      "won": 677,
+      "lost": 280,
+      "total": 957,
+      "rate": 70.7
     },
     "insights": {
-      "won": 891,
-      "lost": 423,
-      "total": 1314,
-      "rate": 67.8
+      "won": 1028,
+      "lost": 481,
+      "total": 1509,
+      "rate": 68.1
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 0.0
     },
-    "analyses24h": 1181,
-    "analyses30d": 15086
+    "analyses24h": 1180,
+    "analyses30d": 15056
   },
   "recentWins": [
     {
@@ -372,18 +372,6 @@
       "picks": 3
     },
     {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "date": "02.01.2027 17:30",
-      "matchCode": "4481191",
-      "odds": 1.41,
-      "patternScore": 67.9,
-      "patternText": "338.833/499.041",
-      "aiScore": 53,
-      "picks": 6
-    },
-    {
       "home": "CR Khemis Zemamra",
       "away": "Moghreb Tetouan",
       "league": "FAS",
@@ -394,15 +382,41 @@
       "patternText": "247.932/361.633",
       "aiScore": 59,
       "picks": 2
+    },
+    {
+      "home": "Grenoble Foot",
+      "away": "FC Sochaux",
+      "league": "FR2",
+      "date": "02.01.2027 18:00",
+      "matchCode": "4476949",
+      "odds": 1.23,
+      "patternScore": 68.36,
+      "patternText": "353.743/517.506",
+      "aiScore": 65,
+      "picks": 5
     }
   ],
   "recentAnalyzed": [
     {
+      "home": "AS Monaco",
+      "away": "OGC Nice",
+      "league": "FR1",
+      "at": "02.01.2027 17:03",
+      "count": 7
+    },
+    {
+      "home": "Toulouse FC",
+      "away": "Angers SCO",
+      "league": "FR1",
+      "at": "02.01.2027 17:03",
+      "count": 3
+    },
+    {
       "home": "AC Monza",
       "away": "AC Milan",
       "league": "İTA",
-      "at": "02.01.2027 16:41",
-      "count": 10
+      "at": "02.01.2027 17:02",
+      "count": 7
     },
     {
       "home": "FC Lorient",
@@ -452,20 +466,6 @@
       "league": "FR1",
       "at": "02.01.2027 15:22",
       "count": 6
-    },
-    {
-      "home": "Real Valladolid",
-      "away": "Burgos CF",
-      "league": "İS2",
-      "at": "02.01.2027 14:40",
-      "count": 6
-    },
-    {
-      "home": "USL Dunkerque",
-      "away": "Boulogne",
-      "league": "FR2",
-      "at": "02.01.2027 14:40",
-      "count": 5
     }
   ],
   "paywall": {
