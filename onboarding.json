@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 06:44",
+  "updatedAt": "02.01.2027 06:52",
   "config": {
     "pages": [
       "engine",
@@ -27,7 +27,7 @@
       "total": 248,
       "rate": 67.7
     },
-    "totalAnalyses": 1815133,
+    "totalAnalyses": 1815183,
     "leagues": 246,
     "pro": {
       "won": 750,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1309,
-    "analyses30d": 15102
+    "analyses24h": 1321,
+    "analyses30d": 15114
   },
   "recentWins": [
     {
@@ -281,7 +281,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 05:37",
+      "at": "02.01.2027 06:50",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC"
     },
@@ -290,6 +290,18 @@
       "at": "02.01.2027 06:12",
       "home": "Guilsfield Fc",
       "away": "Newtown AFC"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 06:50",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 06:50",
+      "home": "Dundee",
+      "away": "Dundee United"
     },
     {
       "type": "updated",
@@ -308,18 +320,6 @@
       "at": "02.01.2027 02:44",
       "home": "Sydney FC",
       "away": "Brisbane Roar"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 04:39",
-      "home": "Kowloon City FC",
-      "away": "Shatin FC"
-    },
-    {
-      "type": "updated",
-      "at": "02.01.2027 06:28",
-      "home": "Al-Kawkab",
-      "away": "Al Qous"
     }
   ],
   "today": {
@@ -401,8 +401,15 @@
       "home": "Cagliari Calcio",
       "away": "Genoa CFC",
       "league": "İTA",
-      "at": "02.01.2027 05:37",
+      "at": "02.01.2027 06:50",
       "count": 4
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "league": "İNP",
+      "at": "02.01.2027 06:50",
+      "count": 10
     },
     {
       "home": "Leeds United",
@@ -459,13 +466,6 @@
       "league": "İNCL",
       "at": "01.01.2027 14:16",
       "count": 5
-    },
-    {
-      "home": "Bristol City",
-      "away": "West Ham United",
-      "league": "İNCL",
-      "at": "01.01.2027 14:16",
-      "count": 10
     }
   ],
   "paywall": {
