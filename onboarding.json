@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 07:47",
+  "updatedAt": "02.01.2027 07:57",
   "config": {
     "pages": [
       "engine",
@@ -22,12 +22,12 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 166,
+      "won": 167,
       "lost": 80,
-      "total": 246,
-      "rate": 67.5
+      "total": 247,
+      "rate": 67.6
     },
-    "totalAnalyses": 1815445,
+    "totalAnalyses": 1815462,
     "leagues": 246,
     "pro": {
       "won": 750,
@@ -36,9 +36,9 @@
       "rate": 73.0
     },
     "insights": {
-      "won": 1160,
+      "won": 1161,
       "lost": 500,
-      "total": 1660,
+      "total": 1661,
       "rate": 69.9
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1332,
-    "analyses30d": 15127
+    "analyses24h": 1339,
+    "analyses30d": 15134
   },
   "recentWins": [
     {
@@ -281,12 +281,6 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 07:10",
-      "home": "Eibar",
-      "away": "Real Sociedad B"
-    },
-    {
-      "type": "updated",
       "at": "02.01.2027 07:26",
       "home": "Rayo Vallecano",
       "away": "Atletico Madrid"
@@ -305,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 07:26",
+      "at": "02.01.2027 07:49",
       "home": "Brighton & Hove Albion",
       "away": "Manchester United"
     },
@@ -320,6 +314,12 @@
       "at": "02.01.2027 07:11",
       "home": "Wealdstone",
       "away": "Aldershot"
+    },
+    {
+      "type": "updated",
+      "at": "02.01.2027 07:51",
+      "home": "FC Forli",
+      "away": "SS Sambenedettese"
     }
   ],
   "today": {
@@ -372,18 +372,6 @@
       "picks": 8
     },
     {
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester United",
-      "league": "İNP",
-      "date": "02.01.2027 12:30",
-      "matchCode": "4481194",
-      "odds": 1.45,
-      "patternScore": 67.38,
-      "patternText": "274.298/407.071",
-      "aiScore": 55,
-      "picks": 5
-    },
-    {
       "home": "Welwalo Adigrat University",
       "away": "Ethiopia Bunna",
       "league": "ETH",
@@ -394,29 +382,41 @@
       "patternText": "392.316/578.341",
       "aiScore": 55,
       "picks": 2
+    },
+    {
+      "home": "Wealdstone",
+      "away": "Aldershot",
+      "league": "İBSL",
+      "date": "02.01.2027 13:00",
+      "matchCode": "4515142",
+      "odds": 1.35,
+      "patternScore": 68.65,
+      "patternText": "353.551/514.979",
+      "aiScore": 61,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
     {
-      "home": "Rayo Vallecano",
-      "away": "Atletico Madrid",
-      "league": "İS1",
-      "at": "02.01.2027 07:26",
+      "home": "Eibar",
+      "away": "Real Sociedad B",
+      "league": "İS2",
+      "at": "02.01.2027 07:49",
       "count": 5
     },
     {
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
       "league": "İNP",
-      "at": "02.01.2027 07:26",
-      "count": 10
+      "at": "02.01.2027 07:49",
+      "count": 6
     },
     {
-      "home": "Eibar",
-      "away": "Real Sociedad B",
-      "league": "İS2",
-      "at": "02.01.2027 07:10",
-      "count": 4
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "league": "İS1",
+      "at": "02.01.2027 07:26",
+      "count": 5
     },
     {
       "home": "Cagliari Calcio",
