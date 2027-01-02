@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 15:24",
+  "updatedAt": "02.01.2027 15:33",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 105,
-      "lost": 70,
-      "total": 175,
-      "rate": 60.0
+      "won": 118,
+      "lost": 72,
+      "total": 190,
+      "rate": 62.1
     },
-    "totalAnalyses": 1819294,
+    "totalAnalyses": 1819387,
     "leagues": 243,
     "pro": {
-      "won": 557,
-      "lost": 236,
-      "total": 793,
+      "won": 561,
+      "lost": 238,
+      "total": 799,
       "rate": 70.2
     },
     "insights": {
-      "won": 853,
-      "lost": 413,
-      "total": 1266,
-      "rate": 67.4
+      "won": 860,
+      "lost": 414,
+      "total": 1274,
+      "rate": 67.5
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1186,
-    "analyses30d": 15086
+    "analyses24h": 1185,
+    "analyses30d": 15085
   },
   "recentWins": [
     {
@@ -348,18 +348,6 @@
       "picks": 9
     },
     {
-      "home": "ESTAC Troyes",
-      "away": "Stade Rennais",
-      "league": "FR1",
-      "date": "02.01.2027 20:00",
-      "matchCode": "4476637",
-      "odds": 1.47,
-      "patternScore": 67.0,
-      "patternText": "350.845/523.667",
-      "aiScore": 53,
-      "picks": 3
-    },
-    {
       "home": "Ittihad Tanger",
       "away": "CODM Meknes",
       "league": "FAS",
@@ -394,6 +382,18 @@
       "patternText": "178.488/262.586",
       "aiScore": 62,
       "picks": 1
+    },
+    {
+      "home": "Sporting CP",
+      "away": "CD Santa Clara",
+      "league": "POR",
+      "date": "02.01.2027 20:30",
+      "matchCode": "4517107",
+      "odds": 1.27,
+      "patternScore": 67.66,
+      "patternText": "326.345/482.305",
+      "aiScore": 56,
+      "picks": 3
     }
   ],
   "recentAnalyzed": [
