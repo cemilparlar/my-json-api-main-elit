@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 17:07",
+  "updatedAt": "02.01.2027 17:15",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 320,
-      "lost": 170,
-      "total": 490,
-      "rate": 65.3
+      "won": 328,
+      "lost": 176,
+      "total": 504,
+      "rate": 65.1
     },
-    "totalAnalyses": 1820205,
+    "totalAnalyses": 1820218,
     "leagues": 242,
     "pro": {
-      "won": 677,
+      "won": 679,
       "lost": 280,
-      "total": 957,
-      "rate": 70.7
+      "total": 959,
+      "rate": 70.8
     },
     "insights": {
-      "won": 1028,
-      "lost": 481,
-      "total": 1509,
-      "rate": 68.1
+      "won": 1034,
+      "lost": 487,
+      "total": 1521,
+      "rate": 68.0
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 0.0
     },
-    "analyses24h": 1180,
-    "analyses30d": 15056
+    "analyses24h": 1175,
+    "analyses30d": 15055
   },
   "recentWins": [
     {
@@ -63,6 +63,20 @@
       "aiScore": 50,
       "firstHalf": "1 - 1",
       "finalScore": "2 - 1",
+      "pro": false
+    },
+    {
+      "home": "Crusaders",
+      "away": "Linfield",
+      "league": "KİRL",
+      "date": "02.01.2027 15:00",
+      "prediction": "Over 3.5 Goals",
+      "odds": 2.1,
+      "probability": 75.0,
+      "patternScore": 64.8,
+      "aiScore": 50,
+      "firstHalf": "0 - 3",
+      "finalScore": "0 - 6",
       "pro": false
     },
     {
@@ -105,20 +119,6 @@
       "aiScore": 51,
       "firstHalf": "0 - 0",
       "finalScore": "0 - 1",
-      "pro": true
-    },
-    {
-      "home": "Wigan Athletic",
-      "away": "Bradford City",
-      "league": "İN1",
-      "date": "01.01.2027 15:00",
-      "prediction": "Total Goals 2-3",
-      "odds": 1.69,
-      "probability": 73.07692307692307,
-      "patternScore": 68.38,
-      "aiScore": 51,
-      "firstHalf": "1 - 0",
-      "finalScore": "1 - 1",
       "pro": true
     }
   ],
@@ -251,6 +251,14 @@
     },
     {
       "type": "won",
+      "home": "Crusaders",
+      "away": "Linfield",
+      "prediction": "Over 3.5 Goals",
+      "odds": 2.1,
+      "at": "02.01.2027 15:00"
+    },
+    {
+      "type": "won",
       "home": "Bristol City",
       "away": "West Ham United",
       "prediction": "HT/FT 2/2",
@@ -264,14 +272,6 @@
       "prediction": "1st Half Result X",
       "odds": 1.96,
       "at": "31.12.2026 16:00"
-    },
-    {
-      "type": "won",
-      "home": "Eastern District FC",
-      "away": "Lee Man FC",
-      "prediction": "Under 2.5 Goals",
-      "odds": 1.91,
-      "at": "02.01.2027 07:00"
     },
     {
       "type": "coupon",
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "AC Monza",
-    "away": "AC Milan",
-    "league": "İTA",
-    "date": "02.01.2027 19:45",
-    "matchCode": "4475207",
-    "odds": 1.6,
-    "patternScore": 67.85,
-    "patternText": "336.880/496.504",
-    "aiScore": 51,
-    "picks": 8
+    "home": "Toulouse FC",
+    "away": "Angers SCO",
+    "league": "FR1",
+    "date": "02.01.2027 20:00",
+    "matchCode": "4476636",
+    "odds": 1.85,
+    "patternScore": 67.59,
+    "patternText": "310.036/458.696",
+    "aiScore": 52,
+    "picks": 3
   },
   "todayList": [
+    {
+      "home": "Toulouse FC",
+      "away": "Angers SCO",
+      "league": "FR1",
+      "date": "02.01.2027 20:00",
+      "matchCode": "4476636",
+      "odds": 1.85,
+      "patternScore": 67.59,
+      "patternText": "310.036/458.696",
+      "aiScore": 52,
+      "picks": 3
+    },
     {
       "home": "AC Monza",
       "away": "AC Milan",
@@ -342,10 +354,10 @@
       "date": "02.01.2027 19:45",
       "matchCode": "4475207",
       "odds": 1.6,
-      "patternScore": 67.85,
-      "patternText": "336.880/496.504",
-      "aiScore": 51,
-      "picks": 8
+      "patternScore": 67.62,
+      "patternText": "346.190/511.998",
+      "aiScore": 52,
+      "picks": 7
     },
     {
       "home": "FC Lorient",
@@ -354,8 +366,8 @@
       "date": "02.01.2027 20:00",
       "matchCode": "4476633",
       "odds": 1.57,
-      "patternScore": 67.99,
-      "patternText": "200.033/294.229",
+      "patternScore": 67.98,
+      "patternText": "200.611/295.085",
       "aiScore": 53,
       "picks": 2
     },
@@ -366,8 +378,8 @@
       "date": "02.01.2027 20:00",
       "matchCode": "4595283",
       "odds": 1.43,
-      "patternScore": 68.13,
-      "patternText": "156.041/229.046",
+      "patternScore": 68.14,
+      "patternText": "156.543/229.746",
       "aiScore": 60,
       "picks": 3
     },
@@ -379,21 +391,9 @@
       "matchCode": "4595281",
       "odds": 1.38,
       "patternScore": 68.56,
-      "patternText": "247.932/361.633",
+      "patternText": "248.586/362.589",
       "aiScore": 59,
       "picks": 2
-    },
-    {
-      "home": "Grenoble Foot",
-      "away": "FC Sochaux",
-      "league": "FR2",
-      "date": "02.01.2027 18:00",
-      "matchCode": "4476949",
-      "odds": 1.23,
-      "patternScore": 68.36,
-      "patternText": "353.743/517.506",
-      "aiScore": 65,
-      "picks": 5
     }
   ],
   "recentAnalyzed": [
