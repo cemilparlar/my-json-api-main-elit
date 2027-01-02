@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 11:23",
+  "updatedAt": "02.01.2027 11:32",
   "config": {
     "pages": [
       "engine",
@@ -27,18 +27,18 @@
       "total": 263,
       "rate": 68.4
     },
-    "totalAnalyses": 1817233,
+    "totalAnalyses": 1817293,
     "leagues": 245,
     "pro": {
-      "won": 752,
-      "lost": 278,
-      "total": 1030,
+      "won": 750,
+      "lost": 277,
+      "total": 1027,
       "rate": 73.0
     },
     "insights": {
-      "won": 1159,
-      "lost": 503,
-      "total": 1662,
+      "won": 1156,
+      "lost": 502,
+      "total": 1658,
       "rate": 69.7
     },
     "coupons": {
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1403,
-    "analyses30d": 15147
+    "analyses24h": 1401,
+    "analyses30d": 15145
   },
   "recentWins": [
     {
@@ -60,7 +60,7 @@
       "odds": 2.03,
       "probability": 100.0,
       "patternScore": 57.06,
-      "aiScore": 50,
+      "aiScore": 51,
       "firstHalf": "0 - 1",
       "finalScore": "1 - 2",
       "pro": true
@@ -299,7 +299,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 10:24",
+      "at": "02.01.2027 11:26",
       "home": "Levante UD",
       "away": "Valencia CF"
     },
@@ -368,7 +368,7 @@
       "odds": 1.65,
       "patternScore": 68.45,
       "patternText": "359.484/525.212",
-      "aiScore": 52,
+      "aiScore": 53,
       "picks": 2
     },
     {
@@ -392,11 +392,25 @@
       "odds": 1.54,
       "patternScore": 67.12,
       "patternText": "284.185/423.413",
-      "aiScore": 55,
+      "aiScore": 56,
       "picks": 4
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "league": "İS1",
+      "at": "02.01.2027 11:26",
+      "count": 6
+    },
+    {
+      "home": "AS Roma",
+      "away": "Frosinone Calcio",
+      "league": "İTA",
+      "at": "02.01.2027 11:26",
+      "count": 12
+    },
     {
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
@@ -452,20 +466,6 @@
       "league": "İTA",
       "at": "02.01.2027 10:46",
       "count": 3
-    },
-    {
-      "home": "RCD Espanyol",
-      "away": "FC Barcelona",
-      "league": "İS1",
-      "at": "02.01.2027 10:27",
-      "count": 13
-    },
-    {
-      "home": "Levante UD",
-      "away": "Valencia CF",
-      "league": "İS1",
-      "at": "02.01.2027 10:24",
-      "count": 8
     }
   ],
   "paywall": {
