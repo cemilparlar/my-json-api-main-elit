@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 11:59",
+  "updatedAt": "02.01.2027 12:11",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 181,
-      "lost": 83,
-      "total": 264,
-      "rate": 68.6
+      "won": 183,
+      "lost": 85,
+      "total": 268,
+      "rate": 68.3
     },
-    "totalAnalyses": 1817524,
+    "totalAnalyses": 1817673,
     "leagues": 245,
     "pro": {
-      "won": 751,
+      "won": 749,
       "lost": 277,
-      "total": 1028,
-      "rate": 73.1
+      "total": 1026,
+      "rate": 73.0
     },
     "insights": {
-      "won": 1157,
-      "lost": 502,
-      "total": 1659,
-      "rate": 69.7
+      "won": 1150,
+      "lost": 503,
+      "total": 1653,
+      "rate": 69.6
     },
     "coupons": {
       "won": 0,
@@ -48,7 +48,7 @@
       "rate": 0.0
     },
     "analyses24h": 1400,
-    "analyses30d": 15144
+    "analyses30d": 15137
   },
   "recentWins": [
     {
@@ -398,6 +398,20 @@
   ],
   "recentAnalyzed": [
     {
+      "home": "Clermont Foot",
+      "away": "Pau FC",
+      "league": "FR2",
+      "at": "02.01.2027 12:11",
+      "count": 4
+    },
+    {
+      "home": "Dijon FCO",
+      "away": "FC Nantes",
+      "league": "FR2",
+      "at": "02.01.2027 12:10",
+      "count": 5
+    },
+    {
       "home": "Real Valladolid",
       "away": "Burgos CF",
       "league": "İS2",
@@ -452,20 +466,6 @@
       "league": "İNP",
       "at": "02.01.2027 11:42",
       "count": 8
-    },
-    {
-      "home": "Levante UD",
-      "away": "Valencia CF",
-      "league": "İS1",
-      "at": "02.01.2027 11:26",
-      "count": 6
-    },
-    {
-      "home": "AS Roma",
-      "away": "Frosinone Calcio",
-      "league": "İTA",
-      "at": "02.01.2027 11:26",
-      "count": 12
     }
   ],
   "paywall": {
