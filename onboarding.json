@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 12:22",
+  "updatedAt": "02.01.2027 12:33",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 182,
-      "lost": 85,
-      "total": 267,
-      "rate": 68.2
+      "won": 174,
+      "lost": 82,
+      "total": 256,
+      "rate": 68.0
     },
-    "totalAnalyses": 1817735,
+    "totalAnalyses": 1817749,
     "leagues": 245,
     "pro": {
-      "won": 748,
-      "lost": 277,
-      "total": 1025,
-      "rate": 73.0
+      "won": 728,
+      "lost": 272,
+      "total": 1000,
+      "rate": 72.8
     },
     "insights": {
-      "won": 1149,
-      "lost": 502,
-      "total": 1651,
-      "rate": 69.6
+      "won": 1120,
+      "lost": 494,
+      "total": 1614,
+      "rate": 69.4
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1391,
-    "analyses30d": 15127
+    "analyses24h": 1380,
+    "analyses30d": 15115
   },
   "recentWins": [
     {
@@ -323,30 +323,18 @@
     }
   ],
   "today": {
-    "home": "ACF Fiorentina",
-    "away": "SS Lazio",
-    "league": "İTA",
-    "date": "02.01.2027 14:00",
-    "matchCode": "4475205",
-    "odds": 2.0,
-    "patternScore": 67.07,
-    "patternText": "260.879/388.991",
+    "home": "Aberystwyth To",
+    "away": "Carmarthen",
+    "league": "GALFAW",
+    "date": "02.01.2027 14:30",
+    "matchCode": "4508989",
+    "odds": 1.98,
+    "patternScore": 67.71,
+    "patternText": "366.403/541.114",
     "aiScore": 51,
-    "picks": 6
+    "picks": 5
   },
   "todayList": [
-    {
-      "home": "ACF Fiorentina",
-      "away": "SS Lazio",
-      "league": "İTA",
-      "date": "02.01.2027 14:00",
-      "matchCode": "4475205",
-      "odds": 2.0,
-      "patternScore": 67.07,
-      "patternText": "260.879/388.991",
-      "aiScore": 51,
-      "picks": 6
-    },
     {
       "home": "Aberystwyth To",
       "away": "Carmarthen",
@@ -368,7 +356,7 @@
       "odds": 1.7,
       "patternScore": 67.81,
       "patternText": "335.897/495.386",
-      "aiScore": 52,
+      "aiScore": 51,
       "picks": 3
     },
     {
@@ -380,7 +368,7 @@
       "odds": 1.65,
       "patternScore": 68.44,
       "patternText": "359.506/525.250",
-      "aiScore": 53,
+      "aiScore": 52,
       "picks": 2
     },
     {
@@ -394,6 +382,18 @@
       "patternText": "265.998/386.906",
       "aiScore": 53,
       "picks": 2
+    },
+    {
+      "home": "Pontypridd Tow",
+      "away": "Treowen Stars",
+      "league": "GALFAW",
+      "date": "02.01.2027 14:00",
+      "matchCode": "4508985",
+      "odds": 1.54,
+      "patternScore": 67.12,
+      "patternText": "284.191/423.423",
+      "aiScore": 56,
+      "picks": 4
     }
   ],
   "recentAnalyzed": [
