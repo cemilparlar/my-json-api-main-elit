@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 17:24",
+  "updatedAt": "02.01.2027 17:33",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 324,
-      "lost": 176,
-      "total": 500,
-      "rate": 64.8
+      "won": 336,
+      "lost": 182,
+      "total": 518,
+      "rate": 64.9
     },
     "totalAnalyses": 1820385,
     "leagues": 242,
     "pro": {
-      "won": 677,
-      "lost": 278,
-      "total": 955,
-      "rate": 70.9
+      "won": 683,
+      "lost": 279,
+      "total": 962,
+      "rate": 71.0
     },
     "insights": {
-      "won": 1031,
-      "lost": 485,
-      "total": 1516,
-      "rate": 68.0
+      "won": 1043,
+      "lost": 489,
+      "total": 1532,
+      "rate": 68.1
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 5,
       "rate": 0.0
     },
-    "analyses24h": 1185,
-    "analyses30d": 15065
+    "analyses24h": 1179,
+    "analyses30d": 15056
   },
   "recentWins": [
     {
@@ -323,18 +323,30 @@
     }
   ],
   "today": {
-    "home": "Toulouse FC",
-    "away": "Angers SCO",
-    "league": "FR1",
-    "date": "02.01.2027 20:00",
-    "matchCode": "4476636",
-    "odds": 1.85,
-    "patternScore": 67.59,
-    "patternText": "310.092/458.780",
-    "aiScore": 52,
-    "picks": 3
+    "home": "AC Monza",
+    "away": "AC Milan",
+    "league": "İTA",
+    "date": "02.01.2027 19:45",
+    "matchCode": "4475207",
+    "odds": 2.19,
+    "patternScore": 67.57,
+    "patternText": "340.289/503.584",
+    "aiScore": 50,
+    "picks": 8
   },
   "todayList": [
+    {
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "league": "İTA",
+      "date": "02.01.2027 19:45",
+      "matchCode": "4475207",
+      "odds": 2.19,
+      "patternScore": 67.57,
+      "patternText": "340.289/503.584",
+      "aiScore": 50,
+      "picks": 8
+    },
     {
       "home": "Toulouse FC",
       "away": "Angers SCO",
@@ -346,18 +358,6 @@
       "patternText": "310.092/458.780",
       "aiScore": 52,
       "picks": 3
-    },
-    {
-      "home": "AC Monza",
-      "away": "AC Milan",
-      "league": "İTA",
-      "date": "02.01.2027 19:45",
-      "matchCode": "4475207",
-      "odds": 1.6,
-      "patternScore": 67.62,
-      "patternText": "346.246/512.082",
-      "aiScore": 52,
-      "picks": 7
     },
     {
       "home": "FC Lorient",
@@ -380,29 +380,43 @@
       "odds": 1.43,
       "patternScore": 68.14,
       "patternText": "156.563/229.782",
-      "aiScore": 60,
+      "aiScore": 61,
       "picks": 3
     },
     {
-      "home": "CR Khemis Zemamra",
-      "away": "Moghreb Tetouan",
-      "league": "FAS",
-      "date": "02.01.2027 18:00",
-      "matchCode": "4595281",
-      "odds": 1.38,
-      "patternScore": 68.56,
-      "patternText": "248.610/362.633",
-      "aiScore": 59,
-      "picks": 2
+      "home": "Granada CF",
+      "away": "UD Almeria",
+      "league": "İS2",
+      "date": "02.01.2027 20:00",
+      "matchCode": "4492893",
+      "odds": 1.17,
+      "patternScore": 69.23,
+      "patternText": "356.250/514.606",
+      "aiScore": 79,
+      "picks": 1
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AS Monaco",
+      "away": "OGC Nice",
+      "league": "FR1",
+      "at": "02.01.2027 17:25",
+      "count": 7
+    },
     {
       "home": "AC Monza",
       "away": "AC Milan",
       "league": "İTA",
       "at": "02.01.2027 17:24",
       "count": 11
+    },
+    {
+      "home": "ESTAC Troyes",
+      "away": "Stade Rennais",
+      "league": "FR1",
+      "at": "02.01.2027 17:24",
+      "count": 7
     },
     {
       "home": "Dijon FCO",
@@ -424,13 +438,6 @@
       "league": "FR2",
       "at": "02.01.2027 17:22",
       "count": 6
-    },
-    {
-      "home": "AS Monaco",
-      "away": "OGC Nice",
-      "league": "FR1",
-      "at": "02.01.2027 17:03",
-      "count": 7
     },
     {
       "home": "Toulouse FC",
@@ -459,13 +466,6 @@
       "league": "İS1",
       "at": "02.01.2027 16:40",
       "count": 2
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "02.01.2027 16:40",
-      "count": 6
     }
   ],
   "paywall": {
