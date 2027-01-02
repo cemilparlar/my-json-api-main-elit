@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "02.01.2027 12:42",
+  "updatedAt": "02.01.2027 12:52",
   "config": {
     "pages": [
       "engine",
@@ -22,24 +22,24 @@
   "stats": {
     "days": 7,
     "last24h": {
-      "won": 173,
-      "lost": 81,
-      "total": 254,
-      "rate": 68.1
+      "won": 170,
+      "lost": 80,
+      "total": 250,
+      "rate": 68.0
     },
-    "totalAnalyses": 1817900,
+    "totalAnalyses": 1817940,
     "leagues": 245,
     "pro": {
-      "won": 727,
+      "won": 728,
       "lost": 272,
-      "total": 999,
+      "total": 1000,
       "rate": 72.8
     },
     "insights": {
-      "won": 1119,
-      "lost": 494,
-      "total": 1613,
-      "rate": 69.4
+      "won": 1118,
+      "lost": 491,
+      "total": 1609,
+      "rate": 69.5
     },
     "coupons": {
       "won": 0,
@@ -47,8 +47,8 @@
       "total": 4,
       "rate": 0.0
     },
-    "analyses24h": 1383,
-    "analyses30d": 15120
+    "analyses24h": 1374,
+    "analyses30d": 15116
   },
   "recentWins": [
     {
@@ -317,7 +317,7 @@
     },
     {
       "type": "updated",
-      "at": "02.01.2027 10:56",
+      "at": "02.01.2027 12:43",
       "home": "Tarragona",
       "away": "Rayo Majadahond"
     }
@@ -384,19 +384,33 @@
       "picks": 2
     },
     {
-      "home": "Pontypridd Tow",
-      "away": "Treowen Stars",
+      "home": "Gresford Athle",
+      "away": "Llanuwchllyn",
       "league": "GALFAW",
       "date": "02.01.2027 14:00",
-      "matchCode": "4508985",
-      "odds": 1.54,
-      "patternScore": 67.12,
-      "patternText": "284.191/423.423",
-      "aiScore": 56,
-      "picks": 4
+      "matchCode": "4508746",
+      "odds": 1.51,
+      "patternScore": 68.69,
+      "patternText": "377.277/549.209",
+      "aiScore": 55,
+      "picks": 2
     }
   ],
   "recentAnalyzed": [
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "İNP",
+      "at": "02.01.2027 12:43",
+      "count": 6
+    },
+    {
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "league": "İNP",
+      "at": "02.01.2027 12:42",
+      "count": 5
+    },
     {
       "home": "ACF Fiorentina",
       "away": "SS Lazio",
@@ -451,20 +465,6 @@
       "away": "FC Nantes",
       "league": "FR2",
       "at": "02.01.2027 12:10",
-      "count": 5
-    },
-    {
-      "home": "Real Valladolid",
-      "away": "Burgos CF",
-      "league": "İS2",
-      "at": "02.01.2027 11:46",
-      "count": 6
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
-      "league": "İNP",
-      "at": "02.01.2027 11:46",
       "count": 5
     }
   ],
